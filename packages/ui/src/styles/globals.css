@@ -4,6 +4,7 @@
 @source "../../../apps/**/*.{ts,tsx}";
 @source "../**/*.{ts,tsx}";
 @source "../../../negotiation-ui/src";
+@source "../../../city-layout-ui/src";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -47,6 +48,19 @@
   --fb-orange-soft: oklch(0.95 0.06 75);
   --fb-red: oklch(0.52 0.2 27);
   --fb-red-soft: oklch(0.94 0.04 20);
+  /* City layout map: terrain, categories and highlights. */
+  --city-land: oklch(0.93 0.035 125);
+  --city-water: oklch(0.8 0.08 230);
+  --city-locked: oklch(0.6 0.01 250);
+  --city-start: oklch(0.86 0.08 80);
+  --city-fixed: oklch(0.36 0.02 60);
+  --city-culture: oklch(0.66 0.19 350);
+  --city-plain: oklch(0.62 0.02 70);
+  --city-coins: oklch(0.73 0.15 85);
+  --city-food: oklch(0.6 0.15 145);
+  --city-goods: oklch(0.55 0.17 300);
+  --city-barracks: oklch(0.56 0.19 25);
+  --city-highlight: oklch(0.58 0.2 255);
 }
 
 .dark {
@@ -87,9 +101,33 @@
   --fb-orange-soft: oklch(0.32 0.07 60);
   --fb-red: oklch(0.72 0.17 22);
   --fb-red-soft: oklch(0.3 0.08 22);
+  --city-land: oklch(0.38 0.035 130);
+  --city-water: oklch(0.42 0.08 235);
+  --city-locked: oklch(0.24 0 0);
+  --city-start: oklch(0.52 0.07 80);
+  --city-fixed: oklch(0.78 0.02 60);
+  --city-culture: oklch(0.7 0.17 350);
+  --city-plain: oklch(0.6 0.02 70);
+  --city-coins: oklch(0.78 0.14 85);
+  --city-food: oklch(0.68 0.15 145);
+  --city-goods: oklch(0.66 0.15 300);
+  --city-barracks: oklch(0.65 0.18 25);
+  --city-highlight: oklch(0.72 0.16 255);
 }
 
 @theme inline {
+  --color-city-land: var(--city-land);
+  --color-city-water: var(--city-water);
+  --color-city-locked: var(--city-locked);
+  --color-city-start: var(--city-start);
+  --color-city-fixed: var(--city-fixed);
+  --color-city-culture: var(--city-culture);
+  --color-city-plain: var(--city-plain);
+  --color-city-coins: var(--city-coins);
+  --color-city-food: var(--city-food);
+  --color-city-goods: var(--city-goods);
+  --color-city-barracks: var(--city-barracks);
+  --color-city-highlight: var(--city-highlight);
   --color-fb-green: var(--fb-green);
   --color-fb-green-soft: var(--fb-green-soft);
   --color-fb-orange: var(--fb-orange);

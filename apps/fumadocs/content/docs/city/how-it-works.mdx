@@ -1,0 +1,31 @@
+---
+title: How the optimizer works
+description: The model, the search and the packages behind the city layout optimizer.
+---
+
+## Packages
+
+| Package | What it does |
+| --- | --- |
+| `@hoh-tools/city-layout` | Game data, the input builder, the evaluator and the optimizer engine. Pure TypeScript, no UI. |
+| `@hoh-tools/city-layout-ui` | The React page, the state and the worker client. Used by the web app and the extension. |
+
+`packages/city-layout/scripts/build-data.ts` extracts the compact data from the raw game exports in `packages/city-layout/input/exports` (`BuildingDefinitionDTO`, `CityDefinitionDTO`, `ExpansionDefinitionDTO`) into `src/generated/gamedata.json`.
+
+## Culture and happiness
+
+A culture source with range _r_ reaches its footprint plus a ring _r_ tiles wide, diagonals included. A building gets the source's full points if any of its tiles is in reach; sources add up, each once per building. A building's happiness is the sum of the points that reach it, from placed culture sites, fixed buildings of unlocked expansions and city culture areas.
+
+With max happiness _M_, the tiers start at round(_M_/3), round(2*M*/3) and _M_. The tiered model pays the tier's threshold; the linear model pays min(happiness, _M_).
+
+## Objective
+
+For each resource, the score counts the share of its maximum possible culture bonus the layout captures, times its weight. An unplaced building costs more than any bonus can bring, so the search always places everything it can first.
+
+## Search
+
+The engine builds a first layout greedily (largest buildings first, packed tightly), then improves it with simulated annealing: it swaps, moves, shifts and re-places buildings, and now and then clears a window of the map and rebuilds it. Every move updates happiness incrementally, which keeps it at tens of thousands of moves per second per search. Several searches with different seeds run in parallel web workers, and the best layout wins.
+
+The intensity setting picks how many workers run and their duty cycle. Below Maximum, each worker works in slices of about 50 ms and rests between them. The schedule follows wall-clock time, so the rests count toward the search time.
+
+The experimental GPU mode keeps the CPU's greedy first layout and anneals it on the GPU. One GPU thread runs one chain, with its own occupancy bitset, happiness and incremental sums. The chains use the same score, tiers and temperature schedule (including the calibration and the reload at 75 %), but only the swap, move, shift and place moves. Greedy re-placing and ruin-and-recreate scan whole windows of the map, so they are left out. The worker sends short dispatches, sizes them to about 35 ms so the browser stays responsive, and reads back the best chains now and then. Their layouts are validated and re-scored exactly on the CPU before they are used.

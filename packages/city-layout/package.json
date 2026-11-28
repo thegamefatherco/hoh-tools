@@ -1,0 +1,33 @@
+{
+  "name": "@hoh-tools/city-layout",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./data": "./src/data.ts",
+    "./engine": "./src/engine.ts",
+    "./format": "./src/format.ts",
+    "./geometry": "./src/geometry.ts",
+    "./gpu": "./src/gpu/gpu-engine.ts",
+    "./input": "./src/input.ts",
+    "./scoring": "./src/scoring.ts",
+    "./setup": "./src/setup.ts",
+    "./timing": "./src/timing.ts",
+    "./validate": "./src/validate.ts"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "test": "bun test",
+    "build:data": "bun scripts/build-data.ts",
+    "build:icons": "bun scripts/build-icons.ts"
+  },
+  "dependencies": {
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@hoh-tools/config": "workspace:*",
+    "@types/bun": "latest",
+    "sharp": "^0.35.5",
+    "typescript": "^6.0.3"
+  }
+}
