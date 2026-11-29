@@ -21,8 +21,10 @@ import { ExpansionsPanel } from "./expansions-panel";
 import { LayoutMap } from "./layout-map";
 import { ObjectivePanel } from "./objective-panel";
 import type { OptimizerWorker } from "./optimizer-client";
+import { PresetsDialog } from "./presets-dialog";
 import { StatChips } from "./stat-chips";
 import { useCityLayout } from "./use-city-layout";
+import { usePresets } from "./use-presets";
 
 const PERCENT = 100;
 
@@ -37,6 +39,7 @@ export const CityLayoutOptimizer = ({
 }) => {
   const cityId = useId();
   const layout = useCityLayout(createWorker);
+  const presets = usePresets();
   const {
     load: handleLoad,
     showNotice: handleNotice,
@@ -118,6 +121,19 @@ export const CityLayoutOptimizer = ({
               </div>
               <div className="ml-auto flex flex-wrap gap-2">
                 <ModelNotesDialog />
+                <PresetsDialog
+                  city={city.id}
+                  onApply={(preset) => {
+                    dispatchCancelling({
+                      city: preset.city,
+                      setup: preset.setup,
+                      type: "apply-preset",
+                    });
+                    handleNotice(`Loaded preset “${preset.name}”.`);
+                  }}
+                  presets={presets}
+                  setup={setup}
+                />
                 <SaveLoadDialog onLoad={handleLoad} state={state} />
                 <ResetDialog
                   onResetAll={() => {

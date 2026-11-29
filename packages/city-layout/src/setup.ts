@@ -28,7 +28,7 @@ const resultSchema = z.object({
   sig: z.string(),
 });
 
-const citySetupSchema = z.object({
+export const citySetupSchema = z.object({
   inv: z.array(rowSchema).catch([]),
   result: resultSchema.nullable().catch(null),
   unlocked: z.array(z.string()).catch([]),
@@ -101,7 +101,7 @@ export const defaultState = (): SavedState => ({
   view: { ...DEFAULT_VIEW },
 });
 
-const describeIssue = (error: z.ZodError): string => {
+export const describeIssue = (error: z.ZodError): string => {
   const [issue] = error.issues;
   if (issue === undefined) {
     return "invalid setup";

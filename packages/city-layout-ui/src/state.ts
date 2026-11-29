@@ -20,6 +20,7 @@ export type Action =
   | { city: string; result: StoredResult; type: "result" }
   | { options: Partial<Options>; type: "options" }
   | { type: "view"; view: Partial<ViewOptions> }
+  | { city: string; setup: CitySetup; type: "apply-preset" }
   | { type: "reset-city" }
   | { type: "reset-all" };
 
@@ -54,6 +55,19 @@ export const reduce = (state: SavedState, action: Action): SavedState => {
     }
     case "view": {
       return { ...state, view: { ...state.view, ...action.view } };
+    }
+    case "apply-preset": {
+      if (!cityById(action.city)) {
+        return state;
+      }
+      return {
+        ...state,
+        cities: {
+          ...state.cities,
+          [action.city]: structuredClone(action.setup),
+        },
+        city: action.city,
+      };
     }
     case "reset-city": {
       const cities = Object.fromEntries(

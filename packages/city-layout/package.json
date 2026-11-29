@@ -10,6 +10,7 @@
     "./geometry": "./src/geometry.ts",
     "./gpu": "./src/gpu/gpu-engine.ts",
     "./input": "./src/input.ts",
+    "./presets": "./src/presets.ts",
     "./scoring": "./src/scoring.ts",
     "./setup": "./src/setup.ts",
     "./timing": "./src/timing.ts",
