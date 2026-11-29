@@ -204,6 +204,17 @@ export const buildingsForCity = (cityId: string): RawBuilding[] =>
     (building) => building.c.includes(cityId) && !AUTO_TYPES.has(building.t)
   );
 
+/** The levels of a building's family buildable in the city, highest first (includes itself). */
+export const levelSiblings = (
+  building: RawBuilding,
+  cityId: string
+): RawBuilding[] => {
+  const family = building.g ?? building.t;
+  return buildingsForCity(cityId)
+    .filter((other) => (other.g ?? other.t) === family)
+    .toSorted((left, right) => (right.lv ?? 0) - (left.lv ?? 0));
+};
+
 const VERSION_TOKEN = /^V\d+$/u;
 const MAX_CODE_LETTERS = 3;
 

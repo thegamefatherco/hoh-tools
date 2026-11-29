@@ -14,6 +14,9 @@
     "test": "bun test"
   },
   "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
     "@hoh-tools/city-layout": "workspace:*",
     "@hoh-tools/ui": "workspace:*",
     "lucide-react": "^1.56.0",

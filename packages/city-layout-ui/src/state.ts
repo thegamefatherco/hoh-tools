@@ -1,7 +1,9 @@
 import { buildingById, cityById, limitOf } from "@hoh-tools/city-layout/data";
+import type { RawBuilding } from "@hoh-tools/city-layout/data";
 import type {
   Pin,
   CitySetup,
+  InventoryRow,
   Options,
   SavedState,
   StoredResult,
@@ -181,6 +183,155 @@ export const unpinAll = (setup: CitySetup): CitySetup => ({
     qty: entry.qty,
   })),
 });
+
+/** Clears every pin of a row. */
+export const unpinRow =
+  (row: number) =>
+  (setup: CitySetup): CitySetup => ({
+    ...setup,
+    inv: setup.inv.map((entry, index) =>
+      index === row ? { cul: entry.cul, id: entry.id, qty: entry.qty } : entry
+    ),
+  });
+
+export interface OrderedRow {
+  /** Position in `inv`, which actions address. */
+  index: number;
+  row: InventoryRow;
+}
+
+/** Inventory rows in display order; rows missing from `order` follow in inventory order. */
+export const orderedRows = (setup: CitySetup): OrderedRow[] => {
+  const rank = new Map((setup.order ?? []).map((id, index) => [id, index]));
+  const rankOf = (row: InventoryRow): number =>
+    rank.get(row.id) ?? Number.MAX_SAFE_INTEGER;
+  return setup.inv
+    .map((row, index) => ({ index, row }))
+    .toSorted(
+      (left, right) =>
+        rankOf(left.row) - rankOf(right.row) || left.index - right.index
+    );
+};
+
+/** Moves a row to another row's place in the display order; the inventory itself is untouched. */
+export const reorderRows =
+  (fromId: string, toId: string) =>
+  (setup: CitySetup): CitySetup => {
+    const ids = orderedRows(setup).map(({ row }) => row.id);
+    const from = ids.indexOf(fromId);
+    const to = ids.indexOf(toId);
+    if (from === -1 || to === -1 || from === to) {
+      return setup;
+    }
+    ids.splice(from, 1);
+    ids.splice(to, 0, fromId);
+    return { ...setup, order: ids };
+  };
+
+/** The result signature an inventory produces (mirrors the engine's item expansion). */
+export const inventorySignature = (inv: readonly InventoryRow[]): string =>
+  inv
+    .flatMap((row) =>
+      buildingById(row.id)
+        ? Array.from({ length: Math.max(0, Math.trunc(row.qty)) }, () => row.id)
+        : []
+    )
+    .join("|");
+
+const sameFootprint = (left: RawBuilding, right: RawBuilding): boolean =>
+  left.w === right.w &&
+  left.h === right.h &&
+  (left.wa ?? 0) === (right.wa ?? 0);
+
+const withoutEmptyLocks = (
+  row: InventoryRow,
+  locks: InventoryRow["locks"]
+): InventoryRow =>
+  locks?.some(Boolean) ? { ...row, locks } : { ...row, locks: undefined };
+
+/** Pads a row's locks to its quantity so more locks can follow in order. */
+const paddedLocks = (row: InventoryRow): (Pin | null)[] =>
+  Array.from(
+    { length: row.qty },
+    (_value, index) => row.locks?.[index] ?? null
+  );
+
+export interface LevelChange {
+  notice: string | null;
+  setup: CitySetup;
+}
+
+/**
+ * Swaps a row's building for another level of it. Pins survive only when the footprint is the
+ * same; a level already in the inventory absorbs the row. With the same footprint and no merge
+ * the stored layout stays valid, so its signature is rewritten and the map is kept.
+ */
+export const changeLevel = (
+  setup: CitySetup,
+  row: number,
+  newId: string
+): LevelChange => {
+  const entry = setup.inv[row];
+  const from = entry ? buildingById(entry.id) : undefined;
+  const to = buildingById(newId);
+  if (!entry || !from || !to || entry.id === newId) {
+    return { notice: null, setup };
+  }
+  const keepsPins = sameFootprint(from, to);
+  const droppedPins = !keepsPins && Boolean(entry.locks?.some(Boolean));
+  const replaced = withoutEmptyLocks(
+    { cul: to.cu === "dyn" ? entry.cul : undefined, id: newId, qty: entry.qty },
+    keepsPins ? entry.locks : undefined
+  );
+  const existing = setup.inv.findIndex((other) => other.id === newId);
+  const notices: string[] = [];
+  if (droppedPins) {
+    notices.push("Pins dropped: the new level has a different footprint.");
+  }
+
+  if (existing === -1) {
+    const inv = setup.inv.map((other, index) =>
+      index === row ? replaced : other
+    );
+    const isLayoutKept =
+      keepsPins && setup.result?.sig === inventorySignature(setup.inv);
+    return {
+      notice: notices.join(" ") || null,
+      setup: {
+        ...setup,
+        inv,
+        order: setup.order?.map((id) => (id === entry.id ? newId : id)),
+        result:
+          isLayoutKept && setup.result
+            ? { ...setup.result, sig: inventorySignature(inv) }
+            : setup.result,
+      },
+    };
+  }
+
+  const target = setup.inv[existing];
+  const merged = withoutEmptyLocks({ ...target, qty: target.qty + entry.qty }, [
+    ...paddedLocks(target),
+    ...paddedLocks(replaced),
+  ]);
+  const inv = setup.inv
+    .map((other, index) => (index === existing ? merged : other))
+    .filter((_other, index) => index !== row);
+  const mergedIndex = existing > row ? existing - 1 : existing;
+  const capped = { ...setup, inv };
+  inv[mergedIndex] = {
+    ...merged,
+    qty: allowedQuantity(capped, mergedIndex, merged.qty),
+  };
+  notices.push("Merged into the row that already has that level.");
+  return {
+    notice: notices.join(" "),
+    setup: {
+      ...capped,
+      order: setup.order?.filter((id) => id !== entry.id),
+    },
+  };
+};
 
 export const setWeight =
   (category: string, weight: number) =>

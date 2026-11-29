@@ -30,6 +30,8 @@ const resultSchema = z.object({
 
 export const citySetupSchema = z.object({
   inv: z.array(rowSchema).catch([]),
+  /** Display order of the inventory rows by building id; cosmetic, the engine ignores it. */
+  order: z.array(z.string()).optional().catch([]),
   result: resultSchema.nullable().catch(null),
   unlocked: z.array(z.string()).catch([]),
   weights: z.record(z.string(), z.number()).catch({}),

@@ -11,6 +11,7 @@
     "./gpu": "./src/gpu/gpu-engine.ts",
     "./input": "./src/input.ts",
     "./presets": "./src/presets.ts",
+    "./query": "./src/query.ts",
     "./scoring": "./src/scoring.ts",
     "./setup": "./src/setup.ts",
     "./timing": "./src/timing.ts",
