@@ -175,6 +175,27 @@ export const setPin =
     }),
   });
 
+export interface PinChange {
+  /** Instance number within the row. */
+  index: number;
+  pin: Pin | null;
+  row: number;
+}
+
+/**
+ * One hand edit of the map: the new layout plus the pins it moves, adds or drops, applied
+ * together so the layout and the pins never disagree.
+ */
+export const commitEdit =
+  (result: StoredResult, pins: readonly PinChange[] = []) =>
+  (setup: CitySetup): CitySetup => {
+    let next: CitySetup = { ...setup, result };
+    for (const change of pins) {
+      next = setPin(change.row, change.index, change.pin)(next);
+    }
+    return next;
+  };
+
 export const unpinAll = (setup: CitySetup): CitySetup => ({
   ...setup,
   inv: setup.inv.map((entry) => ({

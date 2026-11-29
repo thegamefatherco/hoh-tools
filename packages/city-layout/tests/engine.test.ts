@@ -143,6 +143,46 @@ describe("optimizer", () => {
       scoreLayout(input, first) - 1e-9
     );
   });
+
+  test("warm start places stashed items and keeps pinned ones", () => {
+    const { options, setup } = loadSample();
+    const input = buildInput("Capital", setup, options, 5);
+    const start = createEngine(input).initial();
+    const homes = input.items
+      .map((item, index) => ({ index, item }))
+      .filter(({ item }) => item.row === 1);
+    const [pinned, ...rest] = homes;
+    const pin: [number, number, number] = [
+      start.px[pinned.index] + input.x0,
+      start.py[pinned.index] + input.y0,
+      start.rot[pinned.index],
+    ];
+    const warm = buildInput(
+      "Capital",
+      {
+        ...setup,
+        inv: setup.inv.map((row, index) =>
+          index === 1 ? { ...row, locks: [pin] } : row
+        ),
+      },
+      options,
+      6
+    );
+    warm.opts.timeMs = 400;
+    const stashed = new Set(rest.slice(0, 5).map(({ index }) => index));
+    warm.init = {
+      ...start,
+      placed: start.placed.map((flag, index) =>
+        stashed.has(index) ? 0 : flag
+      ),
+    };
+    const layout = createEngine(warm).run();
+    checkInvariants(warm, layout);
+    expect(layout.placed.every(Boolean)).toBe(true);
+    expect(layout.px[pinned.index] + warm.x0).toBe(pin[0]);
+    expect(layout.py[pinned.index] + warm.y0).toBe(pin[1]);
+    expect(layout.rot[pinned.index]).toBe(pin[2]);
+  });
 });
 
 /** A frozen clock: the schedule never moves, so only the iteration count matters. */

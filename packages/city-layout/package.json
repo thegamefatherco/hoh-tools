@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     "./data": "./src/data.ts",
+    "./edit": "./src/edit.ts",
     "./engine": "./src/engine.ts",
     "./format": "./src/format.ts",
     "./geometry": "./src/geometry.ts",

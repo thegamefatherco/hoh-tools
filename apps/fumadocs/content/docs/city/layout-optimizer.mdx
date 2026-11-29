@@ -34,7 +34,8 @@ Hover the **?** next to the match count for a reminder.
 
 ### Edit your list
 
-- **Level**: change a building's level from the menu on its row instead of removing and re-adding it. Pins stay if the new level has the same footprint, and so does the current layout. If that level is already in the list, the two rows merge.
+- **Level**: change a building's level from the menu on its row instead of removing and re-adding it. Pins stay if the new level has the same footprint. If that level is already in the list, the two rows merge.
+- **The layout stays**: adding, removing or changing buildings keeps the current layout. Buildings that are new, or no longer fit (for example on an expansion you locked again), wait in the [inventory](#edit-the-layout) until you place them or press **Continue**.
 - **Reorder**: drag a row by its handle, or focus the handle and use Space and the arrow keys. The order is only for you: it doesn't change the search or the layout. Clear the filter to reorder.
 - **Pins**: rows with buildings pinned on the map show a lock and how many are pinned, for example `2/3`. Click it to unpin them all.
 
@@ -48,7 +49,7 @@ Their culture values are not in the game files. Enter the points and range on th
 
 ## Run the search
 
-Press **Optimize**. The search runs for the time you picked (20 seconds by default) in several parallel searches, and the map shows the best layout found so far while it runs. **Stop** keeps the best layout found until then. **Continue** starts a new search from the current result, which often finds the last few percent.
+Press **Optimize**. The search runs for the time you picked (20 seconds by default) in several parallel searches, and the map shows the best layout found so far while it runs. **Stop** keeps the best layout found until then. **Continue** starts a new search from the layout on the map, which often finds the last few percent. It keeps pinned buildings where they are and also places the buildings in the inventory.
 
 Results are good but not provably optimal: two runs can differ by a few percent.
 
@@ -85,8 +86,35 @@ On the map, buildings are coloured by the resource they boost. Culture sites are
 - Buildings that depend on happiness have a face in their bottom-right corner for their tier, from neutral (tier 0) to beaming (tier 3).
 
 - **Hover** a building for its position, happiness, tier, the points it needs for the next tier, and its bonus. The culture sites that reach it are outlined.
-- **Click** a building to pin it where it is. Pinned buildings have a dashed outline and stay put in the next search; click again to unpin. **Unpin all** releases them all.
+- **Click** a building to pin it where it is (outside edit mode). Pinned buildings are darkened with a lock and stay put in the next search; click again to unpin. **Unpin all** releases them all.
 - **Isometric view** tilts the map like the game; **Culture ranges** outlines the reach of every culture site.
+
+## Edit the layout
+
+Use edit mode to start from a layout you already have, such as your city as it is in the game, and let the search improve it from there.
+
+1. Press **Edit layout** above the map, or press <kbd>E</kbd>. The **inventory** appears above the map: the buildings that aren't on the map. With no result yet, all your buildings start there.
+2. **Drag** buildings on the map to move them. While you drag, the outline is blue on a free spot and red where the building doesn't fit (wrong terrain, a fixed building, another building, or off the unlocked land). Let go on a red spot and the building goes back.
+3. **Place** buildings from the inventory: drag one onto the map, or click it and then click a free spot. Focus one and press <kbd>Enter</kbd> to put it on the first free spot, then move it with the arrow keys.
+4. **Stash** buildings you don't want placed by hand: drag them onto the inventory, or press <kbd>S</kbd>. **Stash all unpinned** clears the map except the pinned buildings.
+5. **Pin** the buildings that must stay with <kbd>P</kbd>, or **Pin all on map** once you've rebuilt your city. Moving a building doesn't pin it. Moving or rotating a pinned building keeps it pinned at its new spot. Stashing it unpins it.
+6. Press **Continue**. Pinned buildings stay where they are. The other buildings on the map are the starting point, and the search can still move them. It also places every building from the inventory where it fits. **Optimize** starts from scratch instead, keeping only the pins.
+
+You don't have to place every building: whatever is left in the inventory is placed by the search. Every change is saved right away, and **Undo** steps back through your edits.
+
+| Key | What it does |
+| --- | --- |
+| <kbd>E</kbd> | Turn edit mode on or off |
+| <kbd>R</kbd> | Rotate the building you're dragging, the selected one, or the one under the pointer |
+| <kbd>S</kbd> | Stash it in the inventory |
+| <kbd>P</kbd> | Pin or unpin it |
+| Arrow keys | Move the selected building one tile (<kbd>Shift</kbd>: five tiles) |
+| <kbd>Esc</kbd> | Cancel the drag, or clear the selection |
+| <kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>Z</kbd> | Undo |
+
+Shortcuts don't fire while you type in a text box. On a touch screen, tap a building to select it and use the **Rotate**, **Pin** and **Stash** buttons in the inventory.
+
+You can always rotate by hand. If **Allow rotation** is off, the search may turn unpinned buildings back upright; pin them to keep them rotated.
 
 ## Save and load
 

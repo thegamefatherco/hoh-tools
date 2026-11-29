@@ -30,3 +30,15 @@ const hashOf = (text: string): number => {
 export const categoryColor = (category: string): string =>
   CATEGORY_COLORS[category] ??
   EXTRA_COLORS[hashOf(category) % EXTRA_COLORS.length];
+
+/** A building's tile colour: its first boosted resource, culture pink, or plain grey. */
+export const itemFill = (item: {
+  culture: readonly [number, number] | null;
+  terms: readonly { category: string }[];
+}): string => {
+  const [firstTerm] = item.terms;
+  if (firstTerm) {
+    return categoryColor(firstTerm.category);
+  }
+  return item.culture ? "var(--city-culture)" : "var(--city-plain)";
+};

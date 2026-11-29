@@ -27,11 +27,14 @@ import type { CitySetup, ViewOptions } from "@hoh-tools/city-layout/setup";
 import { Alert, AlertDescription } from "@hoh-tools/ui/components/alert";
 import { Button } from "@hoh-tools/ui/components/button";
 import { Toggle } from "@hoh-tools/ui/components/toggle";
-import { Lock } from "lucide-react";
+import { cn } from "@hoh-tools/ui/lib/utils";
+import { Lock, Undo2 } from "lucide-react";
 import { useMemo, useRef, useState } from "react";
 import type { Dispatch, KeyboardEvent, PointerEvent, ReactNode } from "react";
 
-import { categoryColor } from "./colors";
+import { categoryColor, itemFill } from "./colors";
+import { EditOverlay } from "./edit-overlay";
+import { InventoryTray } from "./inventory-tray";
 import { setPin, unpinAll } from "./state";
 import type { Action } from "./state";
 import { happinessIconUrl, tileLabelOf } from "./tile-art";
@@ -43,6 +46,8 @@ import {
 } from "./tile-label";
 import type { FittedLabel } from "./tile-label";
 import type { Evaluation } from "./use-city-layout";
+import { useLayoutEditor } from "./use-layout-editor";
+import type { LayoutEditor } from "./use-layout-editor";
 
 const PERCENT = 100;
 const TOOLTIP_OFFSET = 14;
@@ -53,6 +58,8 @@ const HAPPINESS_TIERS = [0, 1, 2, 3] as const;
 const PIN_SHADE = 0.6;
 /** The lock on a pinned building, relative to the tile's happiness face size. */
 const PIN_ICON_SCALE = 1.4;
+/** Opacity of a building's old spot while it is dragged away. */
+const DRAGGED_OPACITY = 0.3;
 
 const pointsOf = (corners: Point[]): string =>
   corners.map(([x, y]) => `${x.toFixed(3)},${y.toFixed(3)}`).join(" ");
@@ -68,12 +75,23 @@ interface Hover {
   y: number;
 }
 
+/** What the pointer can do with a building, for its tooltip. */
+const hintOf = (item: EngineItem, editing: boolean): string => {
+  const pinned = item.lock !== null;
+  if (editing) {
+    return `${pinned ? "Pinned · " : ""}Drag to move · R rotate · S stash · P ${pinned ? "unpin" : "pin"}`;
+  }
+  return pinned ? "Pinned · click to unpin" : "Click to pin here";
+};
+
 const ItemDetails = ({
   index,
   input,
   layout,
   happiness,
+  editing,
 }: {
+  editing: boolean;
   happiness: number;
   index: number;
   input: EngineInput;
@@ -123,9 +141,7 @@ const ItemDetails = ({
         // oxlint-disable-next-line react/no-array-index-key -- static lines of one tooltip
         <span key={lineIndex}>{line}</span>
       ))}
-      <span className="opacity-70">
-        {item.lock ? "Pinned · click to unpin" : "Click to pin here"}
-      </span>
+      <span className="opacity-70">{hintOf(item, editing)}</span>
     </>
   );
 };
@@ -167,36 +183,38 @@ const PinnedMark = ({ corners, size }: { corners: Point[]; size: number }) => {
 
 const MapItem = ({
   corners,
+  editing,
   happiness,
+  isDragged,
   iso,
   item,
   label,
+  onActivate,
   onBlur,
   onFocus,
+  onPointerDown,
   onPointerMove,
-  onToggle,
   rotated,
 }: {
   corners: Point[];
+  editing: boolean;
   happiness: number;
+  /** Being dragged away: its old spot is dimmed. */
+  isDragged: boolean;
   iso: boolean;
   item: EngineItem;
   label: FittedLabel;
+  /** Click or Enter: pins outside edit mode, selects in edit mode. */
+  onActivate: () => void;
   onBlur: () => void;
   onFocus: () => void;
+  onPointerDown: (event: PointerEvent<SVGGElement>) => void;
   onPointerMove: (event: PointerEvent<SVGGElement>) => void;
-  onToggle: () => void;
   rotated: number;
 }) => {
   const building = buildingById(item.buildingId);
   const [w, h] = itemDims(item, rotated);
-  let fill = "var(--city-plain)";
-  const [firstTerm] = item.terms;
-  if (firstTerm) {
-    fill = categoryColor(firstTerm.category);
-  } else if (item.culture) {
-    fill = "var(--city-culture)";
-  }
+  const fill = itemFill(item);
   const hasBadge = Boolean(item.M);
   const tier = tierOf(happiness, item.M);
   const badgeUrl = hasBadge ? happinessIconUrl(Math.max(0, tier)) : null;
@@ -204,21 +222,30 @@ const MapItem = ({
   const tierText = hasBadge ? `, happiness tier ${Math.max(0, tier)}` : "";
   const isPinned = item.lock !== null;
   const pinSize = badgeSizeOf(w, h, iso) * PIN_ICON_SCALE;
+  const action = isPinned ? "unpin" : "pin";
+  const hint = editing
+    ? "Press Enter to select, then arrows to move, R to rotate, S to stash, P to pin."
+    : `Press Enter to ${action}.`;
   return (
     <g
-      aria-label={`${name}${tierText}${isPinned ? ", pinned" : ""}. Press Enter to ${isPinned ? "unpin" : "pin"}.`}
-      className="cursor-pointer outline-none"
+      aria-label={`${name}${tierText}${isPinned ? ", pinned" : ""}. ${hint}`}
+      className={cn(
+        "outline-none",
+        editing ? "cursor-grab active:cursor-grabbing" : "cursor-pointer"
+      )}
       onBlur={onBlur}
-      onClick={onToggle}
+      onClick={editing ? undefined : onActivate}
       onFocus={onFocus}
       onKeyDown={(event: KeyboardEvent<SVGGElement>) => {
         if (event.key === "Enter" || event.key === " ") {
           event.preventDefault();
-          onToggle();
+          onActivate();
         }
       }}
+      onPointerDown={editing ? onPointerDown : undefined}
       onPointerLeave={onBlur}
       onPointerMove={onPointerMove}
+      opacity={isDragged ? DRAGGED_OPACITY : undefined}
       role="button"
       tabIndex={0}
     >
@@ -266,19 +293,74 @@ const codeKeyOf = (labels: Iterable<FittedLabel>): CodeKeyEntry[] => {
     .toSorted((left, right) => left.code.localeCompare(right.code));
 };
 
+const EditButtons = ({ editor }: { editor: LayoutEditor }) => (
+  <>
+    <Button
+      onClick={() => {
+        editor.pinAllPlaced();
+      }}
+      size="sm"
+      variant="outline"
+    >
+      Pin all on map
+    </Button>
+    <Button
+      onClick={() => {
+        editor.stashAllUnpinned();
+      }}
+      size="sm"
+      variant="outline"
+    >
+      Stash all unpinned
+    </Button>
+    <Button
+      aria-label="Undo"
+      disabled={!editor.canUndo}
+      onClick={() => {
+        editor.undo();
+      }}
+      size="sm"
+      title="Undo (⌘/Ctrl+Z)"
+      variant="outline"
+    >
+      <Undo2 aria-hidden />
+      Undo
+    </Button>
+  </>
+);
+
 const MapToolbar = ({
+  canEdit,
   categories,
   codeKey,
   dispatch,
+  editing,
+  editor,
+  onEditingChange,
   view,
 }: {
+  canEdit: boolean;
   categories: readonly string[];
   codeKey: readonly CodeKeyEntry[];
   dispatch: Dispatch<Action>;
+  editing: boolean;
+  editor: LayoutEditor;
+  onEditingChange: (editing: boolean) => void;
   view: ViewOptions;
 }) => (
   <>
     <div className="flex flex-wrap items-center gap-2">
+      <Toggle
+        disabled={!canEdit}
+        onPressedChange={onEditingChange}
+        pressed={editing}
+        size="sm"
+        title="Edit layout (E)"
+        variant="outline"
+      >
+        {editing ? "Done editing" : "Edit layout"}
+        <kbd className="opacity-60">E</kbd>
+      </Toggle>
       <Toggle
         onPressedChange={(pressed) => {
           dispatch({ type: "view", view: { iso: pressed } });
@@ -308,8 +390,11 @@ const MapToolbar = ({
       >
         Unpin all
       </Button>
+      {editing ? <EditButtons editor={editor} /> : null}
       <span className="text-muted-foreground text-xs">
-        Hover for details · click a building to pin it for the next run
+        {editing
+          ? "Drag to move · R rotate · S stash · P pin · arrows nudge · Esc cancel · ⌘/Ctrl+Z undo"
+          : "Hover for details · click a building to pin it for the next run · E to edit"}
       </span>
     </div>
     <div className="text-muted-foreground flex flex-wrap gap-x-3 gap-y-1 text-xs">
@@ -358,43 +443,67 @@ const MapToolbar = ({
   </>
 );
 
+interface UnplacedGroup {
+  count: number;
+  name: string;
+}
+
+/** Unplaced items as "count × building", in item order. */
+const groupUnplaced = (
+  input: EngineInput,
+  unplaced: readonly number[]
+): UnplacedGroup[] => {
+  const counts = new Map<string, number>();
+  for (const index of unplaced) {
+    const { buildingId } = input.items[index];
+    counts.set(buildingId, (counts.get(buildingId) ?? 0) + 1);
+  }
+  return [...counts].map(([buildingId, count]) => {
+    const building = buildingById(buildingId);
+    return { count, name: building ? displayName(building) : buildingId };
+  });
+};
+
 const MapMessages = ({
   isPreview,
-  isStale,
-  unplacedNames,
+  unplaced,
 }: {
   isPreview: boolean;
-  isStale: boolean;
-  unplacedNames: readonly string[];
-}) => (
-  <>
-    {unplacedNames.length > 0 ? (
-      <Alert variant="destructive">
-        <AlertDescription>
-          <strong>
-            {unplacedNames.length} building
-            {unplacedNames.length > 1 ? "s" : ""} could not be placed:
-          </strong>{" "}
-          {unplacedNames.join(", ")}. Unlock more expansions, allow rotation, or
-          remove buildings.
-        </AlertDescription>
-      </Alert>
-    ) : null}
-    {isStale ? (
-      <Alert>
-        <AlertDescription className="text-foreground">
-          Your building list changed since the last run. Press{" "}
-          <strong>Optimize</strong> to recompute.
-        </AlertDescription>
-      </Alert>
-    ) : null}
-    {isPreview ? (
-      <p aria-live="polite" className="text-muted-foreground text-xs">
-        Live preview of the best layout so far…
-      </p>
-    ) : null}
-  </>
-);
+  unplaced: readonly UnplacedGroup[];
+}) => {
+  const total = unplaced.reduce((sum, group) => sum + group.count, 0);
+  return (
+    <>
+      {total > 0 ? (
+        <Alert>
+          <AlertDescription className="text-foreground grid gap-1.5">
+            <p>
+              <strong>
+                {total} building{total > 1 ? "s aren't" : " isn't"} on the map
+                (in the inventory).
+              </strong>{" "}
+              <strong>Continue</strong> places them where they fit. If they
+              still don't fit, unlock more expansions, allow rotation, or remove
+              buildings.
+            </p>
+            <ul className="grid gap-x-4 gap-y-0.5 sm:grid-cols-2">
+              {unplaced.map(({ count, name }) => (
+                <li key={name}>
+                  <span className="tabular-nums">{count}</span> × {name}
+                </li>
+              ))}
+            </ul>
+          </AlertDescription>
+        </Alert>
+      ) : null}
+      {isPreview ? (
+        <p aria-live="polite" className="text-muted-foreground text-xs">
+          Live preview of the best layout so far…
+        </p>
+      ) : null}
+    </>
+  );
+};
 
 const TerrainLayer = ({
   city,
@@ -606,14 +715,18 @@ const HoverOverlay = ({
 };
 
 /** The layout map, with hover details, pinning and view toggles. */
+// oxlint-disable-next-line max-lines-per-function, complexity -- the map wires hover, pinning and edit mode together
 export const LayoutMap = ({
   categories,
   city,
   dispatch,
+  editing,
   evaluation,
   input,
   isPreview,
+  onEditingChange,
   onNotice,
+  running,
   setup,
   view,
 }: {
@@ -621,10 +734,14 @@ export const LayoutMap = ({
   categories: readonly string[];
   city: RawCity;
   dispatch: Dispatch<Action>;
+  editing: boolean;
   evaluation: Evaluation;
   input: EngineInput;
   isPreview: boolean;
+  onEditingChange: (editing: boolean) => void;
   onNotice: (message: string) => void;
+  /** A search is running: edit mode is off. */
+  running: boolean;
   setup: CitySetup;
   view: ViewOptions;
 }) => {
@@ -675,6 +792,18 @@ export const LayoutMap = ({
   };
 
   const hovered = hover && layout?.placed[hover.index] ? hover.index : -1;
+  const editor = useLayoutEditor({
+    dispatch,
+    editing,
+    hovered,
+    input,
+    iso,
+    layout: layout ?? null,
+    onNotice,
+    setEditing: onEditingChange,
+    setup,
+  });
+  const { drag, svgRef } = editor;
 
   const fixedLabels = useMemo(
     () =>
@@ -713,29 +842,39 @@ export const LayoutMap = ({
     [fixedLabels, itemLabels]
   );
 
-  const unplacedNames =
-    ready?.report.unplaced.map((index) => {
-      const building = buildingById(input.items[index].buildingId);
-      return building ? displayName(building) : input.items[index].buildingId;
-    }) ?? [];
+  const unplaced =
+    editing || !ready ? [] : groupUnplaced(input, ready.report.unplaced);
 
   return (
     <div className="grid gap-3">
       <MapToolbar
+        canEdit={!running}
         categories={categories}
         codeKey={codeKey}
         dispatch={dispatch}
+        editing={editing}
+        editor={editor}
+        onEditingChange={onEditingChange}
         view={view}
       />
-      <MapMessages
-        isPreview={isPreview}
-        isStale={evaluation.kind === "stale"}
-        unplacedNames={unplacedNames}
-      />
+      <MapMessages isPreview={isPreview} unplaced={unplaced} />
+      {editing && layout ? (
+        <InventoryTray editor={editor} input={input} layout={layout} />
+      ) : null}
       <div className="relative" ref={wrapperRef}>
         <svg
-          aria-label="City layout map"
-          className="mx-auto block h-auto max-h-[calc(100svh-6rem)] w-full"
+          aria-label={editing ? "City layout map, editing" : "City layout map"}
+          className={cn(
+            "mx-auto block h-auto max-h-[calc(100svh-6rem)] w-full",
+            editing && "touch-none select-none"
+          )}
+          onPointerDown={(event) => {
+            // A press on empty ground clears the selection (buildings stop the event).
+            if (editing && !drag && event.target === event.currentTarget) {
+              editor.select(-1);
+            }
+          }}
+          ref={svgRef}
           role="group"
           viewBox={`0 0 ${size.width} ${size.height}`}
         >
@@ -756,7 +895,11 @@ export const LayoutMap = ({
                       layout.py[index],
                       ...itemDims(item, layout.rot[index])
                     )}
+                    editing={editing}
                     happiness={happiness[index]}
+                    isDragged={
+                      drag?.index === index && (drag.moved || drag.carry)
+                    }
                     iso={iso}
                     item={item}
                     // oxlint-disable-next-line react/no-array-index-key -- items are identified by position in the list
@@ -768,11 +911,19 @@ export const LayoutMap = ({
                     onFocus={() => {
                       setHover({ index, x: 0, y: 0 });
                     }}
+                    onActivate={() => {
+                      if (editing) {
+                        editor.select(index);
+                      } else {
+                        togglePin(index);
+                      }
+                    }}
+                    onPointerDown={(event) => {
+                      event.stopPropagation();
+                      editor.beginDrag(index, event);
+                    }}
                     onPointerMove={(event) => {
                       trackPointer(index, event);
-                    }}
-                    onToggle={() => {
-                      togglePin(index);
                     }}
                     rotated={layout.rot[index]}
                   />
@@ -788,6 +939,15 @@ export const LayoutMap = ({
               showRanges={view.ranges}
             />
           ) : null}
+          {editing && layout ? (
+            <EditOverlay
+              drag={drag}
+              input={input}
+              iso={iso}
+              layout={layout}
+              selected={editor.selected}
+            />
+          ) : null}
         </svg>
         {ready ? null : (
           <div className="pointer-events-none absolute inset-0 flex items-center justify-center p-4">
@@ -797,13 +957,14 @@ export const LayoutMap = ({
             </p>
           </div>
         )}
-        {layout && hover && hovered >= 0 ? (
+        {layout && hover && hovered >= 0 && !drag ? (
           <div
             className="bg-popover text-popover-foreground ring-foreground/10 pointer-events-none absolute z-10 grid gap-0.5 px-3 py-2 text-xs shadow-md ring-1"
             role="tooltip"
             style={{ left: hover.x, top: hover.y, width: TOOLTIP_WIDTH }}
           >
             <ItemDetails
+              editing={editing}
               happiness={happiness[hovered]}
               index={hovered}
               input={input}

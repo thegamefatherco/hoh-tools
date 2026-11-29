@@ -5,6 +5,7 @@ import type { CitySetup } from "@hoh-tools/city-layout/setup";
 
 import {
   changeLevel,
+  commitEdit,
   inventorySignature,
   orderedRows,
   reorderRows,
@@ -135,5 +136,29 @@ describe("unpinRow", () => {
     const next = unpinRow(0)(setup);
     expect(next.inv[0].locks).toBeUndefined();
     expect(next.inv[1].locks).toEqual([[3, 4, 0]]);
+  });
+});
+
+describe("commitEdit", () => {
+  test("sets the layout and changes pins in one step", () => {
+    const setup = setupWith([
+      { id: HOME_42, locks: [[1, 2, 0]], qty: 2 },
+      { id: FARM, qty: 1 },
+    ]);
+    const result = {
+      placed: [1, 1, 0],
+      px: [5, 9, 0],
+      py: [6, 9, 0],
+      rot: [1, 0, 0],
+      sig: inventorySignature(setup.inv),
+    };
+    const next = commitEdit(result, [
+      { index: 0, pin: [5, 6, 1], row: 0 },
+      { index: 0, pin: null, row: 1 },
+    ])(setup);
+    expect(next.result).toEqual(result);
+    expect(next.inv[0].locks).toEqual([[5, 6, 1]]);
+    expect(next.inv[1].locks).toEqual([null]);
+    expect(setup.inv[0].locks).toEqual([[1, 2, 0]]);
   });
 });

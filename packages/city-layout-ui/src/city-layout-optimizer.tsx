@@ -42,6 +42,7 @@ export const CityLayoutOptimizer = ({
   const presets = usePresets();
   const {
     load: handleLoad,
+    setEditing: handleEditingChange,
     showNotice: handleNotice,
     start: handleStart,
     stop: handleStop,
@@ -70,8 +71,6 @@ export const CityLayoutOptimizer = ({
   let placeholder: string | null = null;
   if (evaluation.kind === "empty") {
     placeholder = "No result yet: set up the city and press Optimize";
-  } else if (evaluation.kind === "stale") {
-    placeholder = "Buildings changed since the last run: optimize again";
   } else if (reports.length === 0) {
     placeholder = "Nothing in this layout benefits from culture";
   }
@@ -184,6 +183,11 @@ export const CityLayoutOptimizer = ({
               <ObjectivePanel
                 canContinue={evaluation.kind === "ready" && !layout.isPreview}
                 dispatch={dispatch}
+                inventoryCount={
+                  evaluation.kind === "ready" && !layout.isPreview
+                    ? evaluation.report.unplaced.length
+                    : 0
+                }
                 input={input}
                 onStart={handleStart}
                 onStop={handleStop}
@@ -197,10 +201,13 @@ export const CityLayoutOptimizer = ({
                 categories={legendCategories}
                 city={city}
                 dispatch={dispatch}
+                editing={layout.editing}
                 evaluation={evaluation}
                 input={input}
                 isPreview={layout.isPreview}
+                onEditingChange={handleEditingChange}
                 onNotice={handleNotice}
+                running={run.running}
                 setup={setup}
                 view={state.view}
               />

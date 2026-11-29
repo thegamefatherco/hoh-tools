@@ -107,6 +107,7 @@ export const ObjectivePanel = ({
   canContinue,
   dispatch,
   input,
+  inventoryCount,
   onStart,
   onStop,
   options,
@@ -116,6 +117,8 @@ export const ObjectivePanel = ({
   canContinue: boolean;
   dispatch: Dispatch<Action>;
   input: EngineInput;
+  /** Buildings off the map, waiting in the inventory. */
+  inventoryCount: number;
   onStart: (warm: boolean) => void;
   onStop: () => void;
   options: Options;
@@ -269,7 +272,7 @@ export const ObjectivePanel = ({
           onClick={() => {
             onStart(true);
           }}
-          title="Start from the best layout found so far"
+          title="Start from the layout on the map: pins stay, the inventory gets placed"
           variant="outline"
         >
           Continue
@@ -278,6 +281,13 @@ export const ObjectivePanel = ({
           Stop
         </Button>
       </div>
+      {inventoryCount > 0 && canContinue && !run.running ? (
+        <p className="text-muted-foreground text-xs">
+          <strong className="text-foreground">Continue</strong> places the{" "}
+          {inventoryCount} building{inventoryCount === 1 ? "" : "s"} in the
+          inventory and keeps pinned buildings where they are.
+        </p>
+      ) : null}
       <Progress aria-label="Search progress" value={percent} />
       <p aria-live="polite" className="text-muted-foreground min-h-4 text-xs">
         {status}

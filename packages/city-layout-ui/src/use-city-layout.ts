@@ -4,12 +4,8 @@ import {
   buildingById,
 } from "@hoh-tools/city-layout/data";
 import type { RawCity } from "@hoh-tools/city-layout/data";
-import {
-  buildInput,
-  signatureOf,
-  toLocalLayout,
-  toStoredResult,
-} from "@hoh-tools/city-layout/input";
+import { reconcileLayout } from "@hoh-tools/city-layout/edit";
+import { buildInput, toStoredResult } from "@hoh-tools/city-layout/input";
 import type { EngineInput, Layout } from "@hoh-tools/city-layout/input";
 import { reportLayout } from "@hoh-tools/city-layout/scoring";
 import type { LayoutReport } from "@hoh-tools/city-layout/scoring";
@@ -73,9 +69,12 @@ const saveState = (state: SavedState): void => {
   }
 };
 
+/**
+ * What the map shows. A stored result is fitted to the current buildings and expansions
+ * (`reconcileLayout`): whatever no longer fits waits in the inventory, unplaced.
+ */
 export type Evaluation =
   | { kind: "empty" }
-  | { kind: "stale" }
   | { kind: "ready"; layout: Layout; report: LayoutReport };
 
 export interface RunState {
@@ -117,6 +116,8 @@ const summaryMessage = (summary: RunSummary, where: string): string => {
 export interface CityLayout {
   city: RawCity;
   dispatch: Dispatch<Action>;
+  /** Edit mode: buildings are dragged by hand and can wait in the inventory. */
+  editing: boolean;
   evaluation: Evaluation;
   input: EngineInput;
   /** A live preview is shown instead of the stored result. */
@@ -125,6 +126,8 @@ export interface CityLayout {
   load: (text: string) => string | null;
   notice: string | null;
   run: RunState;
+  /** Turns edit mode on or off; it stays off while a search runs. */
+  setEditing: (editing: boolean) => void;
   setup: CitySetup;
   /** Shows a short notice to the player. */
   showNotice: (message: string) => void;
@@ -143,6 +146,7 @@ export const useCityLayout = (
   const [run, setRun] = useState<RunState>(IDLE);
   const [preview, setPreview] = useState<StoredResult | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
+  const [editing, setEditing] = useState(false);
   const runRef = useRef<OptimizerRun | null>(null);
   const noticeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -218,15 +222,19 @@ export const useCityLayout = (
 
   const shown = preview ?? setup.result;
   const evaluation = useMemo((): Evaluation => {
-    if (shown === null) {
+    if (shown === null && !editing) {
       return { kind: "empty" };
     }
-    if (shown.sig !== signatureOf(input)) {
-      return { kind: "stale" };
-    }
-    const layout = toLocalLayout(shown, input);
+    const layout = reconcileLayout(input, shown);
     return { kind: "ready", layout, report: reportLayout(input, layout) };
-  }, [input, shown]);
+  }, [editing, input, shown]);
+
+  const changeEditing = useCallback((next: boolean): void => {
+    if (next && runRef.current) {
+      return;
+    }
+    setEditing(next);
+  }, []);
 
   const start = (warm: boolean): void => {
     if (runRef.current) {
@@ -236,9 +244,12 @@ export const useCityLayout = (
       showNotice("Add some buildings first.");
       return;
     }
+    setEditing(false);
     const runInput: EngineInput = { ...input };
-    if (warm && setup.result?.sig === signatureOf(input)) {
-      runInput.init = toLocalLayout(setup.result, input);
+    // Continue: pins stay, placed buildings are the starting point, and the search
+    // places the buildings waiting in the inventory.
+    if (warm && evaluation.kind === "ready") {
+      runInput.init = evaluation.layout;
     }
     const { backend, intensity } = state.opts;
     const profile = profileFor(intensity, navigator.hardwareConcurrency);
@@ -308,12 +319,14 @@ export const useCityLayout = (
     city,
     dispatch,
     dispatchCancelling,
+    editing,
     evaluation,
     input,
     isPreview: preview !== null,
     load,
     notice,
     run,
+    setEditing: changeEditing,
     setup,
     showNotice,
     start,

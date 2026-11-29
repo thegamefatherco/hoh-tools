@@ -3,7 +3,9 @@ import type { EngineInput, Layout } from "./input.ts";
 import { itemDims } from "./scoring.ts";
 
 /** Cells covered by fixed buildings. */
-const fixedCells = (input: EngineInput): Set<number> => {
+export const fixedCells = (
+  input: Pick<EngineInput, "fixed" | "H" | "W">
+): Set<number> => {
   const cells = new Set<number>();
   for (const fixed of input.fixed) {
     for (let { y } = fixed; y < fixed.y + fixed.h; y += 1) {

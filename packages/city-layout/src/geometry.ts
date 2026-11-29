@@ -159,3 +159,25 @@ export const projectedSize = (
   }
   return { height: geometry.H * cell, width: geometry.W * cell };
 };
+
+/**
+ * The inverse of `projectRect` for one point: the local grid position (fractional) under a
+ * screen point of the projected map.
+ */
+export const unprojectPoint = (
+  sx: number,
+  sy: number,
+  gridHeight: number,
+  cell: number,
+  isometric: boolean
+): Point => {
+  if (isometric) {
+    const origin = gridHeight * cell * ISO_X;
+    const difference = (sx - origin) / (cell * ISO_X);
+    const sum = sy / (cell * ISO_Y);
+    const u = (difference + sum) / 2;
+    const v = (sum - difference) / 2;
+    return [u, gridHeight - v];
+  }
+  return [sx / cell, gridHeight - sy / cell];
+};
