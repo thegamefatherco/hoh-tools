@@ -10,6 +10,8 @@ export default defineConfig({
     // Vendored agent skills, not project code.
     ".agents/**",
     ".claude/skills/**",
+    // Generated protobuf-ts types.
+    "packages/protobufs/src/generated/**",
   ],
   rules: {
     "react/no-unescaped-entities": "off",

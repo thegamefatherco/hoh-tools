@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+message RoleDefinitionDTO {
+  string definition_id = 1;
+  repeated string permission = 2;
+  RoleDefinitionDTO lower_rank = 3;
+}

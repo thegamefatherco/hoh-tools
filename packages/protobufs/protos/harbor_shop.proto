@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+import "rarity.proto";
+
+message HarborShopDefinitionDTO {
+  string id = 1;
+  string type = 2;
+  repeated string shop_page_ids = 3;
+}
+
+message HarborShopOfferComponentDTO {
+  Rarity rarity = 1;
+  bool is_teaser = 2;
+}
+
+message HarborShopEventStateDTO {
+  string shop_definition_id = 1;
+}
+
+message HarborShopPromotionTraitDTO {
+  string shop_definition_id = 1;
+}

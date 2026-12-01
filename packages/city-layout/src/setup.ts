@@ -28,7 +28,12 @@ const resultSchema = z.object({
   sig: z.string(),
 });
 
+/** A setup that no game capture has touched. */
+const NOT_IMPORTED: number | undefined = undefined;
+
 export const citySetupSchema = z.object({
+  /** `capturedAt` of the game capture last imported or dismissed (extension only). */
+  imported: z.number().optional().catch(NOT_IMPORTED),
   inv: z.array(rowSchema).catch([]),
   /** Display order of the inventory rows by building id; cosmetic, the engine ignores it. */
   order: z.array(z.string()).optional().catch([]),
@@ -246,3 +251,13 @@ export const addToInventory = (
   }
   return { inventory: rows, notice };
 };
+
+/** The result signature an inventory produces (mirrors the engine's item expansion). */
+export const inventorySignature = (inv: readonly InventoryRow[]): string =>
+  inv
+    .flatMap((row) =>
+      buildingById(row.id)
+        ? Array.from({ length: Math.max(0, Math.trunc(row.qty)) }, () => row.id)
+        : []
+    )
+    .join("|");

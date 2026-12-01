@@ -1,0 +1,449 @@
+syntax = "proto3";
+
+import "google/protobuf/any.proto";
+import "google/protobuf/duration.proto";
+import "hero_abilities_enums.proto";
+import "hero_shared.proto";
+import "uuid.proto";
+
+enum HeroBattleState {
+  HeroBattleState_ACTIVE = 0;
+  HeroBattleState_WON = 1;
+  HeroBattleState_LOST = 2;
+}
+
+enum HeroBattleLostReason {
+  HeroBattleLostReason_DEFEATED = 0;
+  HeroBattleLostReason_TIME_IS_UP = 1;
+  HeroBattleLostReason_RETREATED = 2;
+}
+
+enum HeroBattleUnitStyle {
+  HeroBattleUnitStyle_DEFAULT = 0;
+  HeroBattleUnitStyle_MUMMY = 1;
+}
+
+enum UnitStatBoostSourceDTO {
+  UNIT_STAT_BOOST_SOURCE_UNKNOWN = 0;
+  UNIT_STAT_BOOST_SOURCE_UNIT = 1;
+  UNIT_STAT_BOOST_SOURCE_AWAKENING = 2;
+  UNIT_STAT_BOOST_SOURCE_BARRACKS = 3;
+  UNIT_STAT_BOOST_SOURCE_RELICS = 4;
+  UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET = 5;
+  UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE = 6;
+  UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE = 7;
+  UNIT_STAT_BOOST_SOURCE_BATTLE_MODE = 8;
+  UNIT_STAT_BOOST_SOURCE_PANTHEON = 9;
+  UNIT_STAT_BOOST_SOURCE_UNIT_DEFINITION = 10;
+  UNIT_STAT_BOOST_SOURCE_PVE_AUTOBALANCE = 11;
+}
+
+message HeroBattleResult {
+  HeroBattleState state = 1;
+  HeroBattleLostReason lost_reason = 2;
+  int32 stars = 3;
+}
+
+message HeroBattlePush {
+  HeroBattleDataDTO battle = 1;
+}
+
+message HeroStartBattleRequest {
+  UUID battle_id = 2;
+  google.protobuf.Any location = 3;
+  repeated HeroStartBattleHeroDTO heroes = 4;
+}
+
+message HeroStartBattleHeroDTO {
+  string hero_definition_id = 1;
+  int32 battlefield_slot = 2;
+  bool has_support_unit = 3;
+}
+
+message HeroStartBattleResponse {
+  HeroBattleDataDTO battle_data = 1;
+}
+
+message HeroCancelBattleRequest {
+  UUID battle_id = 2;
+}
+
+message RecordedBattleAction {
+  message TriggerAbilityForUnit {
+    int32 unit_id = 1;
+  }
+  message SetHeroAutoCast {
+    int32 unit_id = 1;
+    bool enabled = 2;
+  }
+  message BattleCheat {
+    oneof cheat {
+    RecordedBattleAction.KillUnits kill_units = 1;
+    RecordedBattleAction.SetUnitStat set_unit_stat = 2;
+    }
+  }
+  message KillUnits {
+    repeated int32 unit_ids = 1;
+  }
+  message SetUnitStat {
+    int32 unit_id = 1;
+    string stat_definition_id = 2;
+    FixedPointDTO value = 3;
+  }
+  FixedPointDTO time = 4;
+  oneof action {
+  RecordedBattleAction.TriggerAbilityForUnit trigger_ability_for_unit = 2;
+  bool try_toggle_auto_battle = 3;
+  RecordedBattleAction.SetHeroAutoCast set_hero_auto_cast = 5;
+  RecordedBattleAction.BattleCheat battle_cheat = 6;
+  }
+}
+
+message RecordedBattleActions {
+  repeated RecordedBattleAction actions = 1;
+}
+
+message HeroUnitStatsUpdateDTO {
+  string stat_definition_id = 1;
+  map<int32, FixedPointDTO> fp_stat_by_unit = 3;
+}
+
+message HeroFinishWaveResponse {
+  UUID battle_id = 1;
+  HeroBattleDataDTO battle_data = 2;
+}
+
+message HeroStartWaveRequest {
+  UUID battle_id = 2;
+}
+
+message HeroBattleDataDTO {
+  UUID battle_id = 1;
+  HeroBattleResult result = 2;
+  google.protobuf.Any location = 3;
+  string battlefield_definition_id = 4;
+  int32 wave = 5;
+  repeated HeroBattleSquadDTO player_units = 6;
+  repeated HeroBattleSquadDTO enemy_units = 7;
+}
+
+message HeroBattleSquadDTO {
+  int32 battlefield_slot = 1;
+  HeroBattleUnitDTO hero_unit = 2;
+  HeroBattleUnitGroupDTO supporting_unit = 3;
+  int32 wave = 4;
+}
+
+message HeroBattleUnitDTO {
+  HeroUnitDTO unit = 1;
+  HeroBattleUnitDataDTO unit_data = 2;
+}
+
+message HeroBattleUnitGroupDTO {
+  HeroUnitDTO unit = 1;
+  repeated HeroBattleUnitDataDTO unit_data = 2;
+}
+
+message HeroBattleUnitDataDTO {
+  int32 id_in_battle = 1;
+  map<string, FixedPointDTO> stats = 3;
+}
+
+message HeroUnitDTO {
+  string definition_id = 1;
+  int32 level = 2;
+  int32 ascension_level = 3;
+  repeated string ability_definition_ids = 4;
+  repeated UnitStatBoostDTO stat_boosts = 6;
+  repeated google.protobuf.Any domain_data = 7;
+  bool repeat_last_ability = 8;
+  int32 ability_level = 9;
+  int32 awakening_level = 10;
+  string star_up_definition_id = 11;
+  map<string, FixedPointDTO> stat_overrides = 12;
+  string color_override_definition_id = 13;
+}
+
+message HeroBattleConstantsDefinitionDTO {
+  string id = 1;
+  google.protobuf.Duration max_battle_duration = 2;
+  AttackCalculationValuesDTO attack_calculation_values = 3;
+  map<string, string> formula_fallback_by_stat = 4;
+  string fallback_formula_definition_id = 5;
+  FixedPointDTO splash_damage_exponent = 7;
+  float speed_up_option_feature = 8;
+  float speed_up_option_benefit = 9;
+  bool use_bidirectional_color_factor = 10;
+  map<string, FixedPointDTO> unit_stat_fallbacks = 11;
+  repeated string status_effect_interactions_ids = 12;
+  JoystickBattleConfigDTO joystick_battle_config = 13;
+  int32 temporary_unit_id_base = 14;
+}
+
+message JoystickBattleConfigDTO {
+  float influence_circle_radius = 1;
+  float min_follower_distance = 2;
+  float max_follower_distance = 3;
+  float min_follower_spacing = 4;
+}
+
+message AttackCalculationValuesDTO {
+  FixedPointDTO min_random_attack_factor = 4;
+  FixedPointDTO max_random_attack_factor = 5;
+  FixedPointDTO attack_exponent = 6;
+}
+
+message HeroBattleDefinitionDTO {
+  string definition_id = 1;
+  string battlefield_asset_set_definition_id = 2;
+  repeated string battle_wave_definition_ids = 3;
+  string battlefield_preset_definition_id = 4;
+  repeated int32 disabled_player_slot_ids = 5;
+  repeated google.protobuf.Any components = 8;
+  repeated HeroBattleHeroAndSupportUnitDTO preplaced_player_units = 10;
+  repeated string required_hero_colors_ids = 11;
+  repeated string required_hero_class_ids = 12;
+  repeated string required_hero_type_ids = 13;
+}
+
+message HeroBattleWaveDefinitionDTO {
+  string definition_id = 1;
+  repeated HeroBattleHeroAndSupportUnitDTO squads = 2;
+}
+
+message HeroBattleHeroAndSupportUnitDTO {
+  int32 battlefield_slot = 1;
+  HeroUnitDTO hero_unit = 2;
+  HeroUnitDTO supporting_unit = 3;
+}
+
+message JoystickLeadOrderDataDTO {
+  int32 order = 1;
+}
+
+message BattlefieldPresetDefinitionDTO {
+  string definition_id = 1;
+  map<string, FixedPointDTO> slotted_player_unit_stat_overrides = 2;
+  repeated string lane_definition_ids = 4;
+  repeated string slotted_player_unit_ability_definition_ids = 6;
+  google.protobuf.Duration max_battle_duration_override = 7;
+  repeated google.protobuf.Any win_conditions = 8;
+  repeated google.protobuf.Any lose_conditions = 9;
+  google.protobuf.Any battle_result_calculation = 10;
+  repeated BattleBoostDTO battle_boosts = 11;
+  bool has_support_squad = 12;
+  HeroBattleUnitStyle player_unit_style = 13;
+  HeroBattleUnitStyle enemy_unit_style = 14;
+  bool allow_player_input = 15;
+  bool pause_for_enemy_abilities = 16;
+  bool wait_for_active_abilities_on_battle_end = 17;
+  bool respect_battlefield_bounds_for_abilities = 20;
+  FixedPointDTO player_unit_rotation = 21;
+  FixedPointDTO enemy_unit_rotation = 22;
+}
+
+message BattleBoostDTO {
+  HeroTaskFilterDTO filter = 1;
+  repeated UnitStatBoostDTO boosts = 2;
+}
+
+message PlayerHeroSurvivorCalculationDTO {
+  map<int32, int32> hero_deaths_to_stars = 1;
+}
+
+message PlayerUnitHitPointCalculationDTO {
+  message StarsByRemainingHitPointPercentDTO {
+    int32 value = 2;
+    FixedPointDTO key = 3;
+  }
+  google.protobuf.Any filter = 1;
+  repeated PlayerUnitHitPointCalculationDTO.StarsByRemainingHitPointPercentDTO stars_by_remaining_hit_point_percent = 2;
+}
+
+message RemainingTimeCalculationDTO {
+  message StarsByRemainingTimeDTO {
+    google.protobuf.Duration key = 1;
+    int32 value = 2;
+  }
+  repeated RemainingTimeCalculationDTO.StarsByRemainingTimeDTO stars_by_remaining_time = 1;
+}
+
+message BattleTimerExpiredConditionDTO {
+}
+
+message UnitsDeadConditionDTO {
+  enum ModeDTO {
+    ALL = 0;
+    ANY = 1;
+  }
+  google.protobuf.Any filter = 1;
+  ModeDTO mode = 2;
+}
+
+message UnitsOnLaneDeadConditionDTO {
+  google.protobuf.Any filter = 1;
+}
+
+message BattlefieldLaneDefinitionDTO {
+  string definition_id = 1;
+  int32 lane_index = 2;
+  repeated BattlefieldSpawnPointDTO enemy_spawn_points = 3;
+  repeated BattlefieldLocationPointDTO location_points = 4;
+  repeated BattlefieldSlotDTO player_hero_slots = 5;
+  repeated BattlefieldSpawnPointDTO player_unit_spawn_points = 6;
+}
+
+message BattleFieldAssetSetDefinitionDTO {
+  string definition_id = 1;
+  string start = 2;
+  string middle = 3;
+  string end = 4;
+}
+
+message BattlefieldSpawnPointDTO {
+  int32 id = 1;
+  int32 x = 2;
+  int32 y = 3;
+  bool is_outside_of_battlefield = 4;
+  int32 attack_priority = 5;
+}
+
+message BattlefieldSlotDTO {
+  int32 id = 1;
+  int32 x = 2;
+  int32 y = 3;
+  int32 order = 6;
+  repeated string allowed_hero_class_ids = 7;
+}
+
+message BattlefieldLocationPointDTO {
+  int32 x = 1;
+  int32 y = 2;
+}
+
+message HeroBattleLocationTypeWrapper {
+  enum HeroBattleLocationTypeDTO {
+    CAMPAIGN = 0;
+    QUEST = 2;
+    TASK_POOL = 3;
+    PVP = 4;
+    HERO_TREASURE_HUNT = 5;
+    HERO_DEMO = 6;
+    TESLA_STORM = 7;
+    HISTORIC_BATTLE = 8;
+    WAR_OF_ATLANTIS = 9;
+    PVP_REVENGE = 10;
+    BATTLE_EVENT = 11;
+    LABYRINTH = 12;
+  }
+}
+
+message PveAutobalanceDTO {
+  repeated PveAutobalanceGroupDTO groups = 1;
+  repeated PveAutobalanceBoostSetDTO boost_sets = 2;
+}
+
+message PveAutobalanceGroupDTO {
+  HeroBattleLocationTypeWrapper.HeroBattleLocationTypeDTO location_type = 1;
+  string group = 2;
+  map<string, int32> percent_by_id = 3;
+}
+
+message PveAutobalanceBoostSetDTO {
+  int32 percent = 1;
+  repeated UnitStatBoostDTO enemy_boosts = 2;
+}
+
+message BattleValidationErrorPush {
+  string error = 1;
+}
+
+message UnitStatAttributeDefinitionDTO {
+  enum CalculationTypeDTO {
+    ADD = 0;
+    MULTIPLY = 1;
+    FACTOR_STAT_ADD = 2;
+    SOURCE_MULTIPLY = 3;
+  }
+  string definition_id = 1;
+  int32 order = 2;
+  CalculationTypeDTO calculation = 3;
+  string unit_stat_definition_id = 4;
+  string factor_unit_stat_definition_id = 5;
+}
+
+message BattleHeroOverrideDTO {
+  string hero_definition_id = 1;
+  string star_up_definition_id = 2;
+  int32 level = 3;
+  int32 ascension_level = 4;
+  int32 battle_ability_level = 5;
+  int32 awakening_level = 6;
+  repeated UnitStatBoostDTO boosts = 7;
+}
+
+message UnitStatBoostDTO {
+  int32 order = 1;
+  UnitStatAttributeDefinitionDTO.CalculationTypeDTO calculation = 2;
+  string unit_stat_definition_id = 3;
+  string factor_unit_stat_definition_id = 5;
+  string unit_stat_attribute_definition_id = 6;
+  repeated UnitStatBoostSourceDTO source_stats = 7;
+  UnitStatBoostSourceDTO source = 8;
+  FixedPointDTO value = 9;
+}
+
+message BattleSuggestionComponentDTO {
+  int32 suggested_power = 1;
+  repeated HeroUnitDTO suggested_heroes = 2;
+}
+
+message EnemyPreviewComponentDTO {
+  repeated EnemyPreviewDTO enemy_previews = 1;
+}
+
+message BattleHeroIndicatorComponentDTO {
+  repeated string status_effects = 1;
+  repeated AbilityClassificationType ability_classifications = 3;
+  repeated string recommended_damage_modifier_types = 4;
+}
+
+message BattleBossComponentDTO {
+  int32 battlefield_slot = 1;
+  repeated string marker_abilities = 2;
+}
+
+message EnemyPreviewDTO {
+  int32 lane_index = 1;
+  string unit_color_definition_id = 2;
+  string asset_id = 3;
+  int32 weakness_percentage = 5;
+  string weakness_status_effect_id = 6;
+  bool boss = 7;
+  bool show_color_background = 8;
+}
+
+message HeroBattleStatsRequest {
+  UUID battle_uuid = 2;
+}
+
+message HeroBattleStatsResponse {
+  message SquadStatsDTO {
+    HeroBattleStatsResponse.UnitStatDTO hero_stats = 1;
+    HeroBattleStatsResponse.UnitStatDTO support_unit_stats = 2;
+  }
+  message UnitStatDTO {
+    string unit_definition_id = 1;
+    float damage_dealt = 2;
+    float damage_taken = 3;
+    float healed = 4;
+    repeated HeroBattleStatsResponse.UnitStatDTO spawned_units = 5;
+    map<string, int32> abilities_used = 6;
+    string unit_color_definition_id = 7;
+  }
+  UUID battle_uuid = 1;
+  repeated HeroBattleStatsResponse.SquadStatsDTO attacker_squads = 2;
+  repeated HeroBattleStatsResponse.SquadStatsDTO target_squads = 3;
+  float attacker_remaining_hit_points_ratio = 4;
+  float target_remaining_hit_points_ratio = 5;
+}

@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+message FixedPointDTO {
+  int64 raw_value = 1;
+}
+
+message HeroTaskFilterDTO {
+  string hero_definition_id = 1;
+  string hero_class_definition_id = 2;
+  int32 min_level = 3;
+  int32 min_ascension_level = 4;
+  int32 min_awakening_level = 5;
+  int32 min_ability_level = 6;
+  string unit_rarity_definition_id = 7;
+  string unit_type_definition_id = 8;
+  string unit_color_definition_id = 9;
+}
+
+message RequiredHeroSetupDTO {
+  repeated string required_color_ids = 1;
+  repeated string required_class_ids = 2;
+  repeated string required_type_ids = 3;
+  int32 max_heroes_per_class = 4;
+}

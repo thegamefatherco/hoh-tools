@@ -18,12 +18,15 @@ import { useId } from "react";
 import { BuildingsPanel } from "./buildings-panel";
 import { ModelNotesDialog, ResetDialog, SaveLoadDialog } from "./dialogs";
 import { ExpansionsPanel } from "./expansions-panel";
+import { GameSyncBanner } from "./game-sync-banner";
 import { LayoutMap } from "./layout-map";
 import { ObjectivePanel } from "./objective-panel";
 import type { OptimizerWorker } from "./optimizer-client";
 import { PresetsDialog } from "./presets-dialog";
 import { StatChips } from "./stat-chips";
 import { useCityLayout } from "./use-city-layout";
+import { useGameImport } from "./use-game-import";
+import type { GameCities } from "./use-game-import";
 import { usePresets } from "./use-presets";
 
 const PERCENT = 100;
@@ -31,14 +34,22 @@ const PERCENT = 100;
 /**
  * The city layout optimizer page. Client-only: it reads local storage and runs web workers.
  * `createWorker` must be a stable (module-level) function; it starts one search worker.
+ * `gameCities` are the cities the extension read from the game; the web page has none.
  */
 export const CityLayoutOptimizer = ({
   createWorker,
+  gameCities,
 }: {
   createWorker: () => OptimizerWorker;
+  gameCities?: GameCities;
 }) => {
   const cityId = useId();
   const layout = useCityLayout(createWorker);
+  const {
+    dismiss: handleGameDismiss,
+    importNow: handleGameImport,
+    pending: gameCapture,
+  } = useGameImport(layout, gameCities);
   const presets = usePresets();
   const {
     load: handleLoad,
@@ -146,6 +157,14 @@ export const CityLayoutOptimizer = ({
                 />
               </div>
             </div>
+            {gameCapture ? (
+              <GameSyncBanner
+                capture={gameCapture}
+                onDismiss={handleGameDismiss}
+                onImport={handleGameImport}
+                running={run.running}
+              />
+            ) : null}
             <StatChips placeholder={placeholder} reports={reports} />
             <div className="bg-muted h-0.5 w-full overflow-hidden" aria-hidden>
               {run.running ? (

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+message AbsolutionRequest {
+}
+
+message AbsolutionResponse {
+  map<string, string> ab_tests = 1;
+}

@@ -1,0 +1,92 @@
+syntax = "proto3";
+
+import "google/protobuf/any.proto";
+import "google/protobuf/duration.proto";
+import "hero_abilities.proto";
+import "hero_battle.proto";
+import "hero_shared.proto";
+import "hero_unit.proto";
+
+message RecordedBattleDTO {
+  BattleConfigDTO config = 1;
+  repeated RecordedBattleAction actions = 2;
+  repeated string debug_events = 4;
+}
+
+message BattleConfigDTO {
+  message VfxHitTime {
+    string vfx_type = 1;
+    FixedPointDTO hit_time = 3;
+  }
+  message Constants {
+    AttackCalculationValuesDTO attack_calculation_values = 1;
+    bool use_bidirectional_color_factor = 2;
+    int32 temporary_unit_id_base = 3;
+    repeated BattleStatusEffectInteractionDTO status_effect_interactions = 4;
+    FixedPointDTO splash_damage_exponent = 5;
+  }
+  message SquadSpawnData {
+    int32 spawn_point_id = 1;
+    UnitSpawnDataDTO hero = 2;
+    UnitSpawnDataDTO support = 3;
+  }
+  message WaveConfig {
+    repeated BattleConfigDTO.SquadSpawnData enemy_squads = 1;
+  }
+  uint32 random_seed = 1;
+  google.protobuf.Duration duration = 2;
+  repeated google.protobuf.Any win_conditions = 3;
+  repeated google.protobuf.Any lose_conditions = 4;
+  repeated BattleConfigDTO.SquadSpawnData player_squads = 5;
+  repeated BattleConfigDTO.WaveConfig waves = 6;
+  bool pause_for_enemy_abilities = 7;
+  bool wait_for_active_abilities_on_battle_end = 8;
+  bool allow_player_input = 9;
+  BattleConfigDTO.Constants constants = 11;
+  repeated HeroUnitStatConfigDefinitionDTO unit_stat_config_definitions = 12;
+  repeated BattleStatusEffectDTO status_effect_definitions = 13;
+  repeated BattleEffectModifierTypeDTO effect_modifier_types = 14;
+  repeated BattlefieldLaneDefinitionDTO lanes = 15;
+  repeated int32 disabled_player_slots = 16;
+  repeated HeroUnitStatDefinitionDTO unit_stat_definitions = 20;
+  repeated PowerLevelPenaltyAdjusterDTO power_level_penalty_adjusters = 21;
+  repeated HeroUnitColorDefinitionDTO unit_colors = 23;
+  repeated BattleConfigDTO.VfxHitTime vfx_hit_times = 24;
+  repeated BattleAbilityDefinitionDTO extra_abilities = 26;
+  google.protobuf.Any result_calculation = 27;
+  bool respect_battlefield_bounds_for_abilities = 28;
+  FixedPointDTO player_unit_rotation_rad = 29;
+  FixedPointDTO enemy_unit_rotation_rad = 30;
+  repeated HeroUnitTypeDefinitionDTO unit_types = 31;
+}
+
+message BattleValidationRequestDTO {
+  RecordedBattleDTO recorded_battle = 1;
+}
+
+message BattleValidationResponseDTO {
+  BattleResultDTO result = 1;
+}
+
+message BattleResultDTO {
+  bool is_win = 1;
+  HeroBattleLostReason lose_reason = 2;
+  int32 win_stars = 3;
+  repeated BattleResultUnitStats player_unit_stats = 4;
+  repeated BattleResultUnitStats enemy_unit_stats = 5;
+  repeated HeroBattleStatsResponse.SquadStatsDTO attacker_squads = 6;
+  repeated HeroBattleStatsResponse.SquadStatsDTO target_squads = 7;
+  FixedPointDTO battle_duration = 8;
+  float player_remaining_hit_points_ratio = 9;
+  float enemy_remaining_hit_points_ratio = 10;
+}
+
+message BattleResultUnitStats {
+  string definition_id = 1;
+  int32 origin_unit_id = 2;
+  map<string, FixedPointDTO> tracked_stats = 3;
+  int32 battle_unit_id = 4;
+  int32 battlefield_slot = 5;
+  int32 wave = 6;
+  bool is_hero = 7;
+}

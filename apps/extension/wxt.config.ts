@@ -8,8 +8,20 @@ export default defineConfig({
     action: {},
     description: "Heroes of History tools in a side panel next to the game.",
     // Lets the background read the URL of game tabs, without the broad "tabs" permission.
-    host_permissions: ["*://*.heroesgame.com/*"],
+    host_permissions: [
+      "*://*.heroesgame.com/*",
+      "*://*.heroesofhistorygame.com/*",
+    ],
     name: "HoH Tools",
+    // The content script keeps the cities it reads from the game here.
+    permissions: ["storage"],
+    // The proxy the content script injects into game pages (entrypoints/injected.ts).
+    web_accessible_resources: [
+      {
+        matches: ["*://*.heroesgame.com/*", "*://*.heroesofhistorygame.com/*"],
+        resources: ["injected.js"],
+      },
+    ],
   },
   modules: ["@wxt-dev/module-react", "@wxt-dev/webextension-polyfill"],
   analysis: {

@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+import "building.proto";
+import "city.proto";
+import "player.proto";
+import "wonder.proto";
+
+message OtherCityDTO {
+  int64 id = 1;
+  PlayerInfoDTO player_profile = 2;
+  string definition_id = 3;
+  string name = 4;
+  repeated BuildingDTO buildings = 5;
+  repeated GridAreaDTO grid = 6;
+  ReworkedWondersDTO wonders = 7;
+}
+
+message VisitCityRequest {
+  int64 player_id = 1;
+  string city_definition_id = 3;
+}

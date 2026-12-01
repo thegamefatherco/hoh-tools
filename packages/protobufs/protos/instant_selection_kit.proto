@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+import "google/protobuf/any.proto";
+import "reward.proto";
+
+message InstantSelectionKitDefinitionDTO {
+  string id = 1;
+  repeated google.protobuf.Any rewards = 2;
+  string asset_id = 3;
+  repeated google.protobuf.Any components = 4;
+  repeated google.protobuf.Any traits = 5;
+}
+
+message InstantSelectionKitOpenRequest {
+  string definition_id = 1;
+  string reward_id = 2;
+}
+
+message InstantSelectionKitRewardDTO {
+  BaseRewardDTO base_data = 1;
+  string instant_selection_kit = 2;
+  int32 amount = 3;
+}

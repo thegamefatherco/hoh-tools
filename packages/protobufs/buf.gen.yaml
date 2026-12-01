@@ -1,0 +1,19 @@
+version: v2
+
+# Only TypeScript message types: hoh-tools decodes the game's responses, it never serves them.
+# The protos are the message protos of the tesla repo (packages/protobufs/protos, without api/).
+plugins:
+  # https://github.com/timostamm/protobuf-ts
+  - local: ./node_modules/@protobuf-ts/plugin/bin/protoc-gen-ts
+    out: src/generated/ts
+    include_imports: true
+    include_wkt: true
+    strategy: all
+    opt:
+      - output_typescript
+      - generate_dependencies
+      - keep_enum_prefix
+      - use_proto_field_name
+      - ts_nocheck
+      - eslint_disable
+      - optimize_speed

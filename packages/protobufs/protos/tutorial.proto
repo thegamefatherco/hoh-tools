@@ -1,0 +1,78 @@
+syntax = "proto3";
+
+import "google/protobuf/any.proto";
+import "init.proto";
+
+message FinishTutorialRequest {
+  string tutorial_key = 1;
+}
+
+message ResetTutorialRequest {
+  string tutorial_key = 1;
+}
+
+message StartTutorialRequest {
+  string tutorial_key = 1;
+}
+
+message TutorialConstantsDefinitionDTO {
+  string tutorial_battle_questline_id = 3;
+  string tutorial_support_units_encounter_id = 4;
+  string tutorial_hero_level_encounter_id = 5;
+  string tutorial_rift_id = 6;
+  repeated TutorialRewardDTO tutorial_rewards = 7;
+  string tutorial_rift_questline_id = 8;
+  string tutorial_research_questline_id = 9;
+  string tutorial_foundations_questline_id = 10;
+  string tutorial_support_units_questline_id = 11;
+  string tutorial_hero_level_questline_id = 12;
+  string tutorial_naya_recover_encounter_id = 13;
+  string tutorial_expansion_questline_id = 14;
+  repeated TutorialHeroInBattleDTO tutorial_heroes = 15;
+  string tutorial_expansion_encounter_id = 16;
+  string tutorial_auto_battle_encounter_id = 17;
+  string tutorial_culture_questline_id = 18;
+  string tutorial_battle_speed_encounter_id = 19;
+  string tutorial_building_a_community_questline_id = 20;
+  string tutorial_medium_farm_questline_id = 21;
+  string tutorial_agriculture_questline_id = 22;
+  string tutorial_battle_tactics_questline_id = 23;
+  string tutorial_city_planning_questline_id = 24;
+  string tutorial_dawn_of_a_new_age_questline_id = 25;
+  string tutorial_age_of_heroes_questline_id = 26;
+  string tutorial_follow_quest_book_encounter_id = 27;
+  string tutorial_tesla_storm_event_encounter_id = 28;
+  string tutorial_naya_recover_target_encounter_id = 29;
+  string tutorial_queen_boudicca_offer_show_case_encounter_id = 30;
+  string tutorial_queen_boudicca_offer_show_case_target_encounter_id = 31;
+  string tutorial_spear_fighting_technology_id = 32;
+  string tutorial_city_hall_building_id = 33;
+  string tutorial_farm_building_id = 34;
+  string tutorial_town_hall_building_id = 35;
+  repeated string tutorial_browser_registration_prompt_ids = 36;
+}
+
+message BrowserRegistrationPromptDefinitionDTO {
+  string id = 1;
+  repeated google.protobuf.Any requirements = 2;
+  string story_id = 3;
+  bool closable = 4;
+}
+
+message TutorialRewardDTO {
+  string tutorial_key = 1;
+  ActionComponentDTO reward = 2;
+  string base_tutorial_key = 3;
+  oneof display_on {
+  string building_group = 10;
+  string building_definition_id = 11;
+  string battle_definition_id = 12;
+  }
+}
+
+message TutorialHeroInBattleDTO {
+  string tutorial_key = 1;
+  string battle_definition_id = 2;
+  string hero_definition_id = 3;
+  string star_up_definition_id = 4;
+}

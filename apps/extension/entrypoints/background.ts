@@ -1,3 +1,6 @@
+import { CAPTURE_MESSAGE } from "@/lib/game-cities";
+import { saveStartupCities } from "@/lib/save-startup";
+
 /** Game pages: the side panel and the toolbar button are enabled on these tabs only. */
 const GAME_URL = /^https?:\/\/(?:[^/]+\.)?heroesgame\.com\//u;
 const GAME_URL_PATTERN = "*://*.heroesgame.com/*";
@@ -37,7 +40,32 @@ const configure = async (): Promise<void> => {
   );
 };
 
+const saveCapture = async (payload: unknown): Promise<void> => {
+  try {
+    await saveStartupCities(payload);
+  } catch (error) {
+    console.error("[hoh-tools] Could not read the city from the game", error);
+  }
+};
+
+/** Responses the content script captured from the game (see entrypoints/content.ts). */
+const listenForCaptures = (): void => {
+  browser.runtime.onMessage.addListener((message: unknown, sender) => {
+    const isCapture =
+      typeof message === "object" &&
+      message !== null &&
+      (message as { type?: unknown }).type === CAPTURE_MESSAGE &&
+      sender.id === browser.runtime.id &&
+      sender.tab !== undefined;
+    if (isCapture) {
+      void saveCapture((message as { payload: unknown }).payload);
+    }
+  });
+};
+
 export default defineBackground(() => {
+  listenForCaptures();
+
   // Firefox has no side panel API: there the panel is a sidebar, available on every site.
   if (browser.sidePanel === undefined) {
     return;

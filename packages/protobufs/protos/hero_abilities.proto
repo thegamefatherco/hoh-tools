@@ -1,0 +1,685 @@
+syntax = "proto3";
+
+import "gamedesign_enums.proto";
+import "google/protobuf/any.proto";
+import "google/protobuf/duration.proto";
+import "hero_abilities_enums.proto";
+import "hero_battle.proto";
+import "hero_shared.proto";
+
+message BattleAbilityDefinitionDTO {
+  string id = 1;
+  google.protobuf.Any trigger = 2;
+  repeated BattleEffectsDTO effects = 3;
+  google.protobuf.Duration duration = 4;
+  string description_loca_key = 5;
+  map<string, BattleAbilityDescriptionParameterDTO> description_parameters = 6;
+  google.protobuf.Duration wind_up_duration = 7;
+  BattleAbilityExecutionRequirementDTO execution_requirement = 8;
+  int32 animation_index = 9;
+  repeated string status_effects = 10;
+  int32 total_spawned_units = 11;
+  repeated AbilityClassificationType classifications = 13;
+  bool display_as_passive = 14;
+  string name_loca_key = 15;
+  repeated string damage_modifier_types = 16;
+}
+
+message BattleAbilityDescriptionParameterDTO {
+  double value = 1;
+  string type = 2;
+}
+
+message BattleEffectsDTO {
+  google.protobuf.Duration at_time = 1;
+  repeated BattleEffectTargetedDTO effects = 2;
+}
+
+message BattleEffectTargetedDTO {
+  google.protobuf.Any target = 1;
+  google.protobuf.Any effect = 2;
+  int32 distribute_instances = 3;
+}
+
+message BattleAbilityExecutionRequirementDTO {
+  google.protobuf.Any target = 1;
+  int32 min_units = 2;
+  repeated string blocking_immunities = 3;
+}
+
+message BattleStatusEffectDTO {
+  message StackStrategyDTO {
+    string battle_status_effect_id = 1;
+    string stack_strategy = 2;
+  }
+  string id = 1;
+  BattleEffectOrientation orientation = 2;
+  BattleEffectType type = 4;
+  repeated BattleStatusEffectDTO.StackStrategyDTO stack_strategies = 5;
+  google.protobuf.Any duration_adjuster = 6;
+  int32 stack_limit = 7;
+  bool cleanseable = 8;
+}
+
+message BattleEffectModifierTypeDTO {
+  string id = 1;
+  repeated string taken_stats = 2;
+  repeated string given_stats = 3;
+}
+
+message BattleStatusEffectInteractionDTO {
+  string id = 1;
+  google.protobuf.Any condition = 2;
+  repeated BattleEffectTargetedDTO effects = 3;
+}
+
+message BattleVfxTypeDTO {
+  string id = 1;
+  FixedPointDTO hit_time = 3;
+}
+
+message ManualTriggerDTO {
+  bool allow_manual_completion = 3;
+  FixedPointDTO special_consumed = 4;
+}
+
+message ConditionalTriggerDTO {
+  google.protobuf.Any ready = 2;
+  google.protobuf.Any trigger = 3;
+  ConditionalTriggerReadyVfxConfigDTO ready_vfx = 4;
+}
+
+message ConditionalTriggerReadyVfxConfigDTO {
+  string vfx_type = 1;
+  google.protobuf.Any affected_units_filter = 2;
+}
+
+message OrConditionDTO {
+  repeated google.protobuf.Any conditions = 1;
+}
+
+message AndConditionDTO {
+  repeated google.protobuf.Any conditions = 1;
+}
+
+message AbilityCompletedConditionDTO {
+  string ability_definition_id = 1;
+  google.protobuf.Any origin_unit_filter = 2;
+}
+
+message AbilityTriggeredConditionDTO {
+  string ability_definition_id = 1;
+  google.protobuf.Any origin_unit_filter = 3;
+}
+
+message ActiveAbilityTriggerRequestedConditionDTO {
+  google.protobuf.Any origin_unit_filter = 1;
+}
+
+message BattleStartConditionDTO {
+}
+
+message WaveStartConditionDTO {
+}
+
+message ActiveByDefaultConditionDTO {
+}
+
+message AlwaysActiveConditionDTO {
+}
+
+message CountdownConditionDTO {
+  google.protobuf.Duration duration = 1;
+}
+
+message UnitCountConditionDTO {
+  google.protobuf.Any filter = 1;
+  int32 min_units = 2;
+  int32 max_units = 3;
+  bool ignore_lanes = 4;
+}
+
+message DamageDealtConditionDTO {
+  bool require_critical_hit = 1;
+  BattleEffectOrigin effect_origin = 2;
+}
+
+message UnitDefinitionIdsConditionDTO {
+  repeated string unit_definition_ids = 1;
+}
+
+message UnitDefeatedConditionDTO {
+  google.protobuf.Any defeated_unit_filter = 1;
+  google.protobuf.Any defeated_by_filter = 2;
+}
+
+message UnitAffectedByMoveToEffectConditionDTO {
+  StatChangeTriggerUnitOrigin unit_origin = 1;
+}
+
+message HasStatusEffectConditionDTO {
+  string status_effect_definition_id = 1;
+  bool invert = 2;
+  repeated string status_effect_definition_ids = 3;
+}
+
+message UnitStatConditionDTO {
+  string stat_id = 1;
+  string base_stat_id = 4;
+  FixedPointDTO min_percentage = 5;
+  FixedPointDTO max_percentage = 6;
+}
+
+message BattleAbilityTargetSelectDTO {
+  google.protobuf.Any filter = 1;
+  google.protobuf.Any sort = 2;
+  int32 max_units = 4;
+  int32 skip_units = 5;
+  bool append_skipped_units = 6;
+  FixedPointDTO radius = 7;
+}
+
+message BattleAbilityLocationPointDTO {
+  int32 x = 1;
+  int32 y = 2;
+}
+
+message AllUnitsTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+  BattleAbilityTargetSelectDTO vfx_reference_units_select = 2;
+}
+
+message SelfTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+}
+
+message PreviousTargetCenterTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+}
+
+message PreviousTargetUnitsTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+}
+
+message SpawnPointTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+}
+
+message AbilityTriggeredPointTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+}
+
+message TargetedUnitTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+}
+
+message DamagedUnitTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+  bool require_critical_hit = 2;
+}
+
+message AffectedUnitTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+}
+
+message DefeatedUnitTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+}
+
+message RandomTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+}
+
+message MaxUnitCoveredTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+  bool offset_by_target_unit_radius = 2;
+}
+
+message BattlefieldSlotTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+  repeated int32 battlefield_slots = 3;
+}
+
+message BattlefieldLocationPointTargetDTO {
+  BattleAbilityTargetSelectDTO select = 1;
+  google.protobuf.Any selection_strategy = 2;
+}
+
+message FurthestPointSelectionDTO {
+  FixedPointDTO heroes_score_multiplier = 3;
+  FixedPointDTO non_heroes_score_multiplier = 4;
+}
+
+message BattlefieldCenterPointSelectionDTO {
+}
+
+message MaxUnitsCoveredPointSelectionDTO {
+  bool offset_by_target_unit_radius = 1;
+}
+
+message EnemyUnitsFilterDTO {
+}
+
+message FriendlyUnitsFilterDTO {
+}
+
+message IsHeroUnitFilterDTO {
+  repeated string hero_class_definition_ids = 1;
+}
+
+message IsNoHeroUnitFilterDTO {
+}
+
+message ExcludeAffectedTargetFilterDTO {
+}
+
+message ImmunitiesFilterDTO {
+  bool include = 1;
+  repeated string immunities = 2;
+}
+
+message AndFilterDTO {
+  repeated google.protobuf.Any filters = 1;
+}
+
+message StatusEffectFilterDTO {
+  string with_status_effect_definition_id = 1;
+}
+
+message UnitTypeFilterDTO {
+  string unit_type_definition_id = 1;
+  bool include = 2;
+}
+
+message SelfFilterDTO {
+}
+
+message IsInsideBattlefieldBoundsFilterDTO {
+}
+
+message ByUnitStatSortDTO {
+  string stat_id = 1;
+}
+
+message ByUnitStatDiffSortDTO {
+  string minuend_stat_id = 1;
+  string subtrahend_stat_id = 2;
+}
+
+message ReversedSortDTO {
+  google.protobuf.Any sort = 1;
+}
+
+message ByDistanceToCenterSortDTO {
+}
+
+message ByCombatPowerSortDTO {
+  google.protobuf.Any sort = 1;
+}
+
+message RandomSortDTO {
+}
+
+message HeroesFirstSortDTO {
+  google.protobuf.Any sort = 1;
+}
+
+message SelfLastSortDTO {
+  google.protobuf.Any sort = 1;
+}
+
+message WithoutStatusEffectFirstSortDTO {
+  google.protobuf.Any sort = 1;
+  string status_effect_definition_id = 2;
+}
+
+message WithMostStatusEffectStacksFirstSortDTO {
+  google.protobuf.Any sort = 1;
+  string status_effect_definition_id = 2;
+}
+
+message ByHeroClassSortDTO {
+  repeated string hero_class_definition_ids = 1;
+  google.protobuf.Any sort = 2;
+}
+
+message BaseBattleEffectDTO {
+  repeated string vfx_types = 1;
+}
+
+message StatChangeEffectDTO {
+  string stat_id = 1;
+  string base_stat_id = 3;
+  bool use_target_stat = 5;
+  repeated string vfx_types = 6;
+  bool use_stat_at_battle_start = 7;
+  google.protobuf.Any stat_target = 10;
+  google.protobuf.Any value_source = 14;
+  repeated string modifier_types = 17;
+  FixedPointDTO absolute_change = 18;
+  FixedPointDTO percentage_of_base_stat = 19;
+  FixedPointDTO stat_change_excess_value = 20;
+  FixedPointDTO stat_change_trigger_modifier_value = 21;
+  FixedPointDTO missing_hit_points_value = 22;
+  FixedPointDTO min_cap_value = 23;
+  FixedPointDTO max_cap_value = 24;
+}
+
+message UnitCountStatChangeEffectDTO {
+  StatChangeEffectDTO stat_change = 1;
+  google.protobuf.Any unit_count = 2;
+}
+
+message InvincibilityEffectDTO {
+  repeated string vfx_types = 1;
+}
+
+message RecurringEffectDTO {
+  repeated google.protobuf.Any effects = 1;
+  google.protobuf.Duration duration = 2;
+  int32 ticks = 3;
+  repeated string vfx_types = 4;
+  string status_effect_definition_id = 5;
+  BattleEffectParentCompletionBehaviour parent_completion_behaviour = 6;
+}
+
+message TemporaryEffectDTO {
+  repeated google.protobuf.Any effects = 1;
+  google.protobuf.Duration duration = 2;
+  repeated string vfx_types = 4;
+  string status_effect_definition_id = 5;
+  BattleEffectParentCompletionBehaviour parent_completion_behaviour = 7;
+  repeated string modifier_types = 8;
+}
+
+message TransformUnitEffectDTO {
+  repeated google.protobuf.Any effects = 1;
+  google.protobuf.Duration duration = 2;
+  repeated string vfx_types = 3;
+  string status_effect_definition_id = 4;
+  BattleEffectParentCompletionBehaviour parent_completion_behaviour = 5;
+  string asset_id = 6;
+}
+
+message ChanceEffectDTO {
+  google.protobuf.Any effect = 1;
+  repeated string vfx_types = 3;
+  FixedPointDTO chance = 4;
+}
+
+message CleanseEffectDTO {
+  repeated string vfx_types = 1;
+  repeated string status_effects = 2;
+  repeated BattleEffectType effect_types = 3;
+  BattleEffectOrientation orientation = 4;
+  int32 max_count = 5;
+}
+
+message ImmunityEffectDTO {
+  repeated string vfx_types = 1;
+  repeated string status_effects = 2;
+  repeated BattleEffectType effect_types = 3;
+  BattleEffectOrientation orientation = 4;
+}
+
+message MoveToEffectDTO {
+  repeated string vfx_types = 1;
+  google.protobuf.Any destination = 3;
+  Vector2DTO destination_offset = 4;
+  FixedPointDTO unit_radius_multiplier = 6;
+}
+
+message Vector2DTO {
+  FixedPointDTO x = 3;
+  FixedPointDTO y = 4;
+}
+
+message StunEffectDTO {
+  repeated string vfx_types = 1;
+  google.protobuf.Any destination = 2;
+}
+
+message CharmEffectDTO {
+  repeated string vfx_types = 1;
+  BattleEffectOrientation orientation = 2;
+  FixedPointDTO distance = 4;
+}
+
+message DamageBonusChargeEffectDTO {
+  repeated string vfx_types = 1;
+  google.protobuf.Any value_source = 2;
+}
+
+message FreezeEffectDTO {
+  repeated string vfx_types = 1;
+}
+
+message TauntEffectDTO {
+  repeated string vfx_types = 1;
+  google.protobuf.Any target = 2;
+}
+
+message MindControlEffectDTO {
+  repeated string vfx_types = 1;
+}
+
+message CastEffectDTO {
+  repeated string vfx_types = 1;
+  repeated google.protobuf.Any effects = 2;
+  string asset_id = 3;
+  CastEffectMovementPattern movement_pattern = 4;
+  google.protobuf.Any filter = 6;
+  int32 ticks = 8;
+  google.protobuf.Duration duration = 9;
+  bool hit_once_per_target = 10;
+  FixedPointDTO movement_pattern_scale = 11;
+  FixedPointDTO radius = 12;
+}
+
+message AuraEffectDTO {
+  repeated google.protobuf.Any effects = 1;
+  google.protobuf.Duration duration = 2;
+  int32 ticks = 3;
+  repeated string vfx_types = 4;
+  string status_effect_definition_id = 5;
+  google.protobuf.Any filter = 7;
+  BattleEffectParentCompletionBehaviour parent_completion_behaviour = 8;
+  FixedPointDTO radius = 9;
+}
+
+message SpiritLinkEffectDTO {
+  repeated string vfx_types = 1;
+}
+
+message DespawnEffectDTO {
+  repeated string vfx_types = 1;
+}
+
+message DamageTransferEffectDTO {
+  repeated string vfx_types = 1;
+  BattleEffectOrientation orientation = 3;
+  BattleEffectOrigin effect_origin = 4;
+  FixedPointDTO damage_percent = 5;
+}
+
+message AbilityBlockEffectDTO {
+  repeated string vfx_types = 1;
+}
+
+message NonTargetableEffectDTO {
+  enum ModeDTO {
+    ALL = 0;
+    FRIENDLY = 1;
+    ENEMY = 2;
+  }
+  repeated string vfx_types = 1;
+  ModeDTO mode = 2;
+}
+
+message GhostingEffectDTO {
+  repeated string vfx_types = 1;
+}
+
+message MultiLaneTargetableEffectDTO {
+  repeated string vfx_types = 1;
+}
+
+message SpawnSquadEffectDTO {
+  repeated string vfx_types = 1;
+  HeroUnitDTO hero_unit = 2;
+  HeroUnitDTO supporting_unit = 3;
+  repeated StatTransferMappingDTO stat_transfer_mappings = 4;
+  bool inherit_caster_level = 5;
+  bool inherit_power_value = 7;
+  repeated StatBoostMappingDTO stat_boost_mappings = 9;
+  Vector2DTO spawn_offset = 10;
+}
+
+message SpawnSquadCasterDataDTO {
+  UnitSpawnDataDTO hero = 1;
+  UnitSpawnDataDTO support_unit = 2;
+  repeated StatBoostMappingDTO stat_boost_mappings = 3;
+}
+
+message UnitSpawnDataDTO {
+  message AbilityCreateInfo {
+    BattleAbilityDefinitionDTO definition = 1;
+    bool is_relic_ability = 2;
+    repeated SpawnSquadCasterDataDTO spawn_effects = 3;
+  }
+  string definition_id = 1;
+  string color_definition_id = 2;
+  string type_definition_id = 3;
+  repeated UnitSpawnDataDTO.AbilityCreateInfo abilities = 7;
+  bool repeat_last_ability = 8;
+  int32 units_per_row = 9;
+  string hero_class_definition_id = 10;
+  FixedPointDTO power = 11;
+  map<string, FixedPointDTO> stat_values = 12;
+  map<string, FixedPointDTO> normalized_stat_restore_values = 13;
+  int32 level = 14;
+}
+
+message StatTransferMappingDTO {
+  string source_stat_id = 1;
+  string target_stat_id = 2;
+  bool use_base_stat = 4;
+  FixedPointDTO transfer_percentage = 5;
+}
+
+message StatBoostMappingDTO {
+  string stat_id = 1;
+  FixedPointDTO boost_percentage = 2;
+}
+
+message PropagateStatusEffectDTO {
+  repeated string vfx_types = 1;
+  string status_effect_definition_id = 2;
+  bool propagate_whole_stack = 3;
+}
+
+message AddPassiveAbilityEffectDTO {
+  repeated string vfx_types = 1;
+  string ability_definition_id = 2;
+}
+
+message ReplaceActiveAbilitySequenceEffectDTO {
+  repeated string vfx_types = 1;
+  repeated string ability_definition_ids = 2;
+  bool repeat_last_ability = 3;
+}
+
+message CreateStatChangeTriggerEffectDTO {
+  repeated string vfx_types = 1;
+  CreateStatChangeTriggerEffectConditionDTO condition = 2;
+  repeated BattleEffectTargetedDTO effects = 4;
+  bool use_origin_as_target_position = 5;
+  FixedPointDTO change_modifier = 6;
+}
+
+message CreateStatChangeTriggerEffectConditionDTO {
+  string stat_id = 1;
+  BattleEffectOrientation orientation = 2;
+  StatChangeTriggerUnitOrigin unit_origin = 3;
+  BattleEffectOrigin effect_origin = 4;
+  google.protobuf.Any filter = 5;
+  bool requires_excess_value = 6;
+}
+
+message CreateStatusEffectTriggerEffectDTO {
+  repeated string vfx_types = 1;
+  StatusEffectTriggerConditionDTO condition = 2;
+  repeated BattleEffectTargetedDTO effects = 4;
+}
+
+message StatusEffectTriggerConditionDTO {
+  string status_effect_group = 1;
+  StatChangeTriggerUnitOrigin unit_origin = 2;
+  BattleEffectOrigin effect_origin = 3;
+}
+
+message DamageEffectDTO {
+  repeated string vfx_types = 1;
+  bool apply_evasion = 3;
+  bool apply_accuracy = 4;
+  bool piercing_damage = 5;
+  bool calculate_damage = 6;
+  repeated string modifier_types = 8;
+  FixedPointDTO damage = 9;
+}
+
+message StatPercentageDTO {
+  string base_stat_id = 1;
+  bool use_target_stat = 2;
+  google.protobuf.Any stat_target = 3;
+  bool use_stat_at_battle_start = 4;
+  FixedPointDTO multiplier = 6;
+}
+
+message ChargeTimeStatPercentageDTO {
+  string ability = 1;
+  BattleEffectOrientation change_orientation = 4;
+  string base_stat_id = 5;
+  bool use_target_stat = 6;
+  bool use_stat_at_battle_start = 7;
+  google.protobuf.Any stat_target = 8;
+  FixedPointDTO min_percentage = 9;
+  FixedPointDTO max_percentage = 10;
+}
+
+message StatusEffectStackMultiplierDTO {
+  google.protobuf.Any value_source = 1;
+  string status_effect_definition_id = 2;
+  FixedPointDTO multiplier = 4;
+}
+
+message CleansedAmountMultiplierDTO {
+  google.protobuf.Any value_source = 1;
+  FixedPointDTO multiplier = 2;
+}
+
+message StatChangeExcessValueDTO {
+  FixedPointDTO multiplier = 2;
+}
+
+message EffectDurationDTO {
+  FixedPointDTO multiplier = 2;
+}
+
+message HeroClassBonusStatPercentageDTO {
+  string base_stat_id = 1;
+  bool use_target_stat = 2;
+  google.protobuf.Any stat_target = 3;
+  bool use_stat_at_battle_start = 4;
+  repeated string hero_class_definition_ids = 6;
+  FixedPointDTO multiplier = 8;
+  FixedPointDTO bonus_multiplier = 9;
+}
+
+message PowerLevelPenaltyAdjusterDTO {
+  string id = 1;
+  FixedPointDTO accepted_diff_percentage = 6;
+  FixedPointDTO accepted_diff_flat = 7;
+  FixedPointDTO penalty = 8;
+  FixedPointDTO min_cap_percentage = 9;
+}

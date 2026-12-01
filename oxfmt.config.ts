@@ -12,6 +12,8 @@ export default defineConfig({
     "packages/city-layout/fixtures/**",
     "packages/city-layout/input/**",
     "packages/city-layout/src/generated/**",
+    "packages/protobufs/protos/**",
+    "packages/protobufs/src/generated/**",
     // Vendored agent skills, not project code.
     ".agents/**",
     ".claude/skills/**",

@@ -1,0 +1,144 @@
+syntax = "proto3";
+
+import "google/protobuf/any.proto";
+import "hero_battle.proto";
+import "hero_shared.proto";
+import "init.proto";
+import "resource.proto";
+import "reward.proto";
+
+message RelicUpgradeRequest {
+  int64 relic_id = 2;
+  PartialPaymentDTO invested_premium = 3;
+}
+
+message RelicUnequipRequest {
+  int64 relic_id = 2;
+  PartialPaymentDTO invested_premium = 3;
+}
+
+message RelicEquipRequest {
+  PartialPaymentDTO invested_premium = 1;
+  int64 relic_id = 2;
+  string hero_definition_id = 3;
+}
+
+message RelicSalvageRequest {
+  enum RelicSalvageOriginDTO {
+    UNKNOWN = 0;
+    RELIC_LIST = 1;
+    REWARD_SCREEN = 2;
+  }
+  repeated int64 relic_ids = 1;
+  RelicSalvageOriginDTO origin = 2;
+}
+
+message RelicPush {
+  repeated RelicDTO relics = 1;
+}
+
+message RelicRemovedPush {
+  repeated int64 relic_ids = 1;
+}
+
+message RelicDTO {
+  int64 id = 1;
+  string definition_id = 2;
+  int32 level = 3;
+  int32 ascension_level = 4;
+  string equipped_on_hero_definition_id = 5;
+  bool is_new = 6;
+}
+
+message RelicDefinitionDTO {
+  message RelicLevelDataDTO {
+    bool ascension = 1;
+    int32 level = 2;
+    int32 ascension_level = 3;
+    string relic_cost_definition_id = 4;
+    repeated string abilities = 10;
+    repeated RelicDefinitionDTO.RelicStatBoostDTO stat_boosts = 11;
+    repeated RelicDefinitionDTO.RelicSpawnStatBoostDTO spawn_stat_boost_mappings = 12;
+  }
+  message RelicStatBoostDTO {
+    UnitStatBoostDTO boost = 1;
+    string relic_boost_age_modifier_definition_id = 2;
+  }
+  message RelicSpawnStatBoostDTO {
+    string stat_id = 1;
+    FixedPointDTO boost_percentage = 2;
+    string relic_boost_age_modifier_definition_id = 3;
+  }
+  string definition_id = 1;
+  string relic_rarity_definition_id = 2;
+  HeroTaskFilterDTO hero_equip_filter = 3;
+  repeated RelicDefinitionDTO.RelicLevelDataDTO level_data = 4;
+  repeated google.protobuf.Any components = 5;
+}
+
+message RelicBoostAgeModifierDefinitionDTO {
+  string definition_id = 1;
+  map<string, FixedPointDTO> modifier_by_age_definition_id = 4;
+  FixedPointDTO fallback = 5;
+}
+
+message RelicUnitDataDTO {
+  string relic_definition_id = 1;
+  int32 level = 2;
+  int32 ascension_level = 3;
+  string age_definition_id = 4;
+}
+
+message RelicCostDefinitionDTO {
+  string definition_id = 1;
+  ActionComponentDTO unequip_cost = 2;
+  ActionComponentDTO upgrade_cost = 3;
+  repeated RelicConsumptionDTO consumed_relics = 4;
+}
+
+message RelicConsumptionDTO {
+  string relic_definition_id = 1;
+  int64 amount = 2;
+}
+
+message RelicRewardDTO {
+  BaseRewardDTO base_data = 1;
+  string relic_definition_id = 2;
+  int64 granted_relic_id = 3;
+}
+
+message RelicRarityDefinitionDTO {
+  string definition_id = 1;
+  repeated google.protobuf.Any components = 2;
+}
+
+message SalvageComponentDTO {
+  string id = 1;
+  ActionComponentDTO salvage = 2;
+}
+
+message RelicMarkAsSeenRequest {
+  repeated int64 relic_ids = 1;
+}
+
+message RelicLevelFormulaTermDTO {
+  FixedPointDTO fallback = 2;
+}
+
+message RelicRarityFormulaTermDTO {
+  map<string, FixedPointDTO> factors_by_relic_rarity = 3;
+  FixedPointDTO fallback = 4;
+}
+
+message LevelUpRelicTaskDTO {
+  string id = 1;
+  int64 amount = 2;
+  repeated string relic_rarity_definition_ids = 3;
+}
+
+message AscendRelicTaskDTO {
+  string id = 1;
+  int64 amount = 2;
+  repeated string relic_rarity_definition_ids = 3;
+  repeated int32 ascension_levels = 4;
+}

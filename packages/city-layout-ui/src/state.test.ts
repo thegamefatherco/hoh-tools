@@ -1,13 +1,18 @@
 import { describe, expect, test } from "bun:test";
 
-import { emptyCitySetup } from "@hoh-tools/city-layout/setup";
+import {
+  defaultState,
+  emptyCitySetup,
+  inventorySignature,
+} from "@hoh-tools/city-layout/setup";
 import type { CitySetup } from "@hoh-tools/city-layout/setup";
 
 import {
   changeLevel,
   commitEdit,
-  inventorySignature,
+  markImported,
   orderedRows,
+  reduce,
   reorderRows,
   unpinRow,
 } from "./state";
@@ -160,5 +165,32 @@ describe("commitEdit", () => {
     expect(next.inv[0].locks).toEqual([[5, 6, 1]]);
     expect(next.inv[1].locks).toEqual([null]);
     expect(setup.inv[0].locks).toEqual([[1, 2, 0]]);
+  });
+});
+
+describe("game import", () => {
+  test("replaces another city's setup without switching to it", () => {
+    const setup = { ...setupWith([{ id: FARM, qty: 2 }]), imported: 5 };
+    const state = reduce(defaultState(), {
+      city: "Egypt",
+      setup,
+      type: "import-game",
+    });
+    expect(state.city).toBe("Capital");
+    expect(state.cities.Egypt).toEqual(setup);
+  });
+
+  test("a preset keeps the capture the player already saw", () => {
+    const seen = reduce(defaultState(), {
+      type: "update-city",
+      update: markImported(42),
+    });
+    const state = reduce(seen, {
+      city: "Capital",
+      setup: setupWith([{ id: HOME_42, qty: 1 }]),
+      type: "apply-preset",
+    });
+    expect(state.cities.Capital?.imported).toBe(42);
+    expect(state.cities.Capital?.inv).toEqual([{ id: HOME_42, qty: 1 }]);
   });
 });

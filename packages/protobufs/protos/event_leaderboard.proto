@@ -1,0 +1,44 @@
+syntax = "proto3";
+
+import "google/protobuf/timestamp.proto";
+import "init.proto";
+import "player.proto";
+
+message LeaderboardPlayerResourceEventComponentDTO {
+  string definition_id = 1;
+  int32 leaderboard_size = 2;
+  int64 points_to_qualify = 3;
+  string points_resource_definition_id = 4;
+  map<int64, ActionComponentDTO> ranking_rewards = 5;
+}
+
+message LeaderboardPlayerResourceEventStateDTO {
+  int64 group_id = 1;
+  int64 points = 2;
+  bool rewards_collected = 3;
+}
+
+message LeaderboardPush {
+  LeaderboardDTO leaderboard = 1;
+}
+
+message LeaderboardDTO {
+  int64 group_id = 1;
+  repeated ParticipantDTO participants = 2;
+  string definition_id = 3;
+}
+
+message ParticipantDTO {
+  int64 points = 1;
+  google.protobuf.Timestamp updated_at = 2;
+  oneof participant {
+  PlayerDetailsDTO player = 10;
+  }
+}
+
+message LeaderboardEntryUpdatedPush {
+  int64 group_id = 1;
+  int64 points_gained = 2;
+  ParticipantDTO participant = 3;
+  string definition_id = 4;
+}

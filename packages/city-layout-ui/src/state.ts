@@ -12,6 +12,7 @@ import type {
 import {
   citySetupOf,
   defaultState,
+  inventorySignature,
   limitUsed,
 } from "@hoh-tools/city-layout/setup";
 
@@ -23,6 +24,8 @@ export type Action =
   | { options: Partial<Options>; type: "options" }
   | { type: "view"; view: Partial<ViewOptions> }
   | { city: string; setup: CitySetup; type: "apply-preset" }
+  /** Replaces a city's setup with the one read from the game; the selected city stays. */
+  | { city: string; setup: CitySetup; type: "import-game" }
   | { type: "reset-city" }
   | { type: "reset-all" };
 
@@ -62,14 +65,21 @@ export const reduce = (state: SavedState, action: Action): SavedState => {
       if (!cityById(action.city)) {
         return state;
       }
+      // The game capture the player already saw stays seen.
+      const { imported } = citySetupOf(state, action.city);
       return {
         ...state,
         cities: {
           ...state.cities,
-          [action.city]: structuredClone(action.setup),
+          [action.city]: { ...structuredClone(action.setup), imported },
         },
         city: action.city,
       };
+    }
+    case "import-game": {
+      return cityById(action.city)
+        ? withCity(state, action.city, () => action.setup)
+        : state;
     }
     case "reset-city": {
       const cities = Object.fromEntries(
@@ -87,6 +97,11 @@ export const reduce = (state: SavedState, action: Action): SavedState => {
 };
 
 // City-setup updates. Each returns a function for the "update-city" action.
+
+/** Marks a game capture as seen, so its banner goes away until a newer one arrives. */
+export const markImported =
+  (capturedAt: number) =>
+  (setup: CitySetup): CitySetup => ({ ...setup, imported: capturedAt });
 
 export const setUnlocked =
   (unlocked: readonly string[]) =>
@@ -248,16 +263,6 @@ export const reorderRows =
     ids.splice(to, 0, fromId);
     return { ...setup, order: ids };
   };
-
-/** The result signature an inventory produces (mirrors the engine's item expansion). */
-export const inventorySignature = (inv: readonly InventoryRow[]): string =>
-  inv
-    .flatMap((row) =>
-      buildingById(row.id)
-        ? Array.from({ length: Math.max(0, Math.trunc(row.qty)) }, () => row.id)
-        : []
-    )
-    .join("|");
 
 const sameFootprint = (left: RawBuilding, right: RawBuilding): boolean =>
   left.w === right.w &&

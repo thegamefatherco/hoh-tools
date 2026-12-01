@@ -1,0 +1,191 @@
+syntax = "proto3";
+
+import "google/protobuf/timestamp.proto";
+
+message WorldInfoDTO {
+  int32 id = 1;
+  bool recommended = 2;
+  WorldAccountInfoDTO account_info = 3;
+}
+
+message WorldAccountInfoDTO {
+  google.protobuf.Timestamp last_login = 1;
+  string display_name = 2;
+  string age = 3;
+}
+
+message GetWorldsResponse {
+  repeated WorldInfoDTO worlds = 1;
+  int32 current_world_id = 2;
+}
+
+message String {
+}
+
+message CharEnumerator {
+}
+
+message Version {
+}
+
+message PermissionSet {
+}
+
+message WindowsIdentity {
+}
+
+message ConstructionCall {
+}
+
+message ConstructionResponse {
+}
+
+message MethodCall {
+}
+
+message MethodResponse {
+}
+
+message ReturnMessage {
+}
+
+message AssemblyName {
+}
+
+message SortedList {
+}
+
+message ArrayList {
+}
+
+message Hashtable {
+}
+
+message Columns {
+}
+
+message VisualElement {
+}
+
+message TextElement {
+}
+
+message CaptureCollection {
+}
+
+message GroupCollection {
+}
+
+message MatchCollection {
+}
+
+message PropertyDescriptorCollection {
+}
+
+message OrderedDictionary {
+}
+
+message DataView {
+}
+
+message PostLoadCommandBuffer {
+}
+
+message RemoteLogger {
+}
+
+message AuraSpec {
+}
+
+message CastSpec {
+}
+
+message ChanceSpec {
+}
+
+message RecurringSpec {
+}
+
+message SpawnSquadSpec {
+}
+
+message StatChangeSpec {
+}
+
+message TemporarySpec {
+}
+
+message TransformUnitSpec {
+}
+
+message Kernel {
+}
+
+message SentryContexts {
+}
+
+message SentryEvent {
+}
+
+message SentrySpan {
+}
+
+message SentryTransaction {
+}
+
+message SpanTracer {
+}
+
+message TransactionTracer {
+}
+
+message App {
+}
+
+message Browser {
+}
+
+message Device {
+}
+
+message Gpu {
+}
+
+message OperatingSystem {
+}
+
+message Response {
+}
+
+message Runtime {
+}
+
+message Trace {
+}
+
+message DisabledHub {
+}
+
+message ExpandoObject {
+}
+
+message TMP_Dropdown {
+}
+
+message TMP_InputField {
+}
+
+message TMP_ScrollbarEventHandler {
+}
+
+message JArray {
+}
+
+message JObject {
+}
+
+message JValue {
+}
+
+message ExtensionRegistry {
+}
