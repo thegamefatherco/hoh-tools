@@ -1,0 +1,5437 @@
+[
+  {
+    "id": "city.City_Arabia_Petra",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "construction_slots.City_Arabia_Petra",
+        "dto_type_url": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_Petra_CultureArea_1",
+        "x": 39,
+        "y": 30,
+        "width": 6,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_Petra_CultureArea_2",
+        "x": 30,
+        "y": 33,
+        "width": 12,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_Petra_CultureArea_3",
+        "x": 24,
+        "y": 33,
+        "width": 3,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_Petra_CultureArea_4",
+        "x": 12,
+        "y": 30,
+        "width": 15,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_Petra_CultureArea_5",
+        "x": 18,
+        "y": 24,
+        "width": 27,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_Petra_CultureArea_6",
+        "x": 18,
+        "y": 18,
+        "width": 3,
+        "height": 6,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_Petra_CultureArea_7",
+        "x": 6,
+        "y": 27,
+        "width": 9,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_Petra_CultureArea_8",
+        "x": 15,
+        "y": 18,
+        "width": 3,
+        "height": 3,
+        "points": 100
+      }
+    ],
+    "city_init_definition": {
+      "id": "city_init.CityInit_Arabia_Petra",
+      "components": [
+        {
+          "@type": "type.googleapis.com/InitialResourceComponentDTO",
+          "resources": [
+            {
+              "definition_id": "resource.dirham",
+              "amount": "1000"
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/InitialGridComponentDTO",
+          "expansion_size": 3,
+          "initial_grid_areas": [
+            {
+              "id": "expansion.Expansion_Arabia_Petra_1",
+              "city": "city.City_Arabia_Petra",
+              "x": 48,
+              "y": 48,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_2",
+              "city": "city.City_Arabia_Petra",
+              "x": 45,
+              "y": 48,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_3",
+              "city": "city.City_Arabia_Petra",
+              "x": 48,
+              "y": 45,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_4",
+              "city": "city.City_Arabia_Petra",
+              "x": 45,
+              "y": 45,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_5",
+              "city": "city.City_Arabia_Petra",
+              "x": 48,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_6",
+              "city": "city.City_Arabia_Petra",
+              "x": 45,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_7",
+              "city": "city.City_Arabia_Petra",
+              "x": 48,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_8",
+              "city": "city.City_Arabia_Petra",
+              "x": 45,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_9",
+              "city": "city.City_Arabia_Petra",
+              "x": 48,
+              "y": 36,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_10",
+              "city": "city.City_Arabia_Petra",
+              "x": 45,
+              "y": 36,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_11",
+              "city": "city.City_Arabia_Petra",
+              "x": 42,
+              "y": 36,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_12",
+              "city": "city.City_Arabia_Petra",
+              "x": 42,
+              "y": 33,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_13",
+              "city": "city.City_Arabia_Petra",
+              "x": 42,
+              "y": 30,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_14",
+              "city": "city.City_Arabia_Petra",
+              "x": 42,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_15",
+              "city": "city.City_Arabia_Petra",
+              "x": 42,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_Petra_16",
+              "city": "city.City_Arabia_Petra",
+              "x": 42,
+              "y": 45,
+              "finish": {}
+            }
+          ]
+        }
+      ]
+    },
+    "build_menu_types": [
+      "home",
+      "merchant",
+      "camelFarm",
+      "workshop",
+      "irrigation"
+    ],
+    "soft_currency_resource_definitions": [
+      {
+        "id": "resource.dirham",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.00112
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.gold_fal",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.003
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.003
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.003
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.003
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.003
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.003
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.003
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.003
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.003
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.003
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.003
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.coffee_beans",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.00125
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.brass",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0017
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.myrrh",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0035
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.oil",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.017
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.017
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.017
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.017
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.017
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.017
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.017
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.017
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.017
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.017
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.017
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      }
+    ],
+    "order": 6,
+    "asset_id": "City_Arabia",
+    "@type": "type.googleapis.com/CityDefinitionDTO"
+  },
+  {
+    "id": "city.City_China",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "construction_slots.City_China",
+        "dto_type_url": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+      }
+    ],
+    "city_init_definition": {
+      "id": "city_init.CityInit_China",
+      "components": [
+        {
+          "@type": "type.googleapis.com/InitialResourceComponentDTO",
+          "resources": [
+            {
+              "definition_id": "resource.wu_zhu",
+              "amount": "2000"
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/InitialGridComponentDTO",
+          "expansion_size": 4,
+          "initial_grid_areas": [
+            {
+              "id": "expansion.Expansion_China_1",
+              "city": "city.City_China",
+              "x": 31,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_China_2",
+              "city": "city.City_China",
+              "x": 27,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_China_3",
+              "city": "city.City_China",
+              "x": 27,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_China_4",
+              "city": "city.City_China",
+              "x": 31,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_China_5",
+              "city": "city.City_China",
+              "x": 23,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_China_6",
+              "city": "city.City_China",
+              "x": 27,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_China_7",
+              "city": "city.City_China",
+              "x": 31,
+              "y": 39,
+              "finish": {}
+            }
+          ]
+        }
+      ]
+    },
+    "build_menu_types": [
+      "home",
+      "riceFarm",
+      "workshop"
+    ],
+    "soft_currency_resource_definitions": [
+      {
+        "id": "resource.wu_zhu",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0016
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0016
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_China"
+        ]
+      },
+      {
+        "id": "resource.rice",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0111
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_China"
+        ]
+      }
+    ],
+    "order": 3,
+    "@type": "type.googleapis.com/CityDefinitionDTO"
+  },
+  {
+    "id": "city.City_Arabia_NoriasOfHama",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "construction_slots.City_Arabia_NoriasOfHama",
+        "dto_type_url": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_NoriasOfHama_CultureArea_1",
+        "x": 39,
+        "y": 30,
+        "width": 6,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_NoriasOfHama_CultureArea_2",
+        "x": 30,
+        "y": 33,
+        "width": 12,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_NoriasOfHama_CultureArea_3",
+        "x": 24,
+        "y": 33,
+        "width": 3,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_NoriasOfHama_CultureArea_4",
+        "x": 12,
+        "y": 30,
+        "width": 15,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_NoriasOfHama_CultureArea_5",
+        "x": 18,
+        "y": 24,
+        "width": 27,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_NoriasOfHama_CultureArea_6",
+        "x": 18,
+        "y": 18,
+        "width": 3,
+        "height": 6,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_NoriasOfHama_CultureArea_7",
+        "x": 6,
+        "y": 27,
+        "width": 9,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_NoriasOfHama_CultureArea_8",
+        "x": 15,
+        "y": 18,
+        "width": 3,
+        "height": 3,
+        "points": 100
+      }
+    ],
+    "city_init_definition": {
+      "id": "city_init.CityInit_Arabia_NoriasOfHama",
+      "components": [
+        {
+          "@type": "type.googleapis.com/InitialResourceComponentDTO",
+          "resources": [
+            {
+              "definition_id": "resource.dirham",
+              "amount": "1000"
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/InitialGridComponentDTO",
+          "expansion_size": 3,
+          "initial_grid_areas": [
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_1",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 48,
+              "y": 48,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_2",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 45,
+              "y": 48,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_3",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 48,
+              "y": 45,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_4",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 45,
+              "y": 45,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_5",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 48,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_6",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 45,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_7",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 48,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_8",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 45,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_9",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 48,
+              "y": 36,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_10",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 45,
+              "y": 36,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_11",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 42,
+              "y": 36,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_12",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 42,
+              "y": 33,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_13",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 42,
+              "y": 30,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_14",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 42,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_15",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 42,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_NoriasOfHama_16",
+              "city": "city.City_Arabia_NoriasOfHama",
+              "x": 42,
+              "y": 45,
+              "finish": {}
+            }
+          ]
+        }
+      ]
+    },
+    "build_menu_types": [
+      "home",
+      "merchant",
+      "camelFarm",
+      "workshop",
+      "irrigation"
+    ],
+    "soft_currency_resource_definitions": [
+      {
+        "id": "resource.dirham",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.00112
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.gold_fal",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.003
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.003
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.003
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.003
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.003
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.003
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.003
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.003
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.003
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.003
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.003
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.coffee_beans",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.00125
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.brass",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0017
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.myrrh",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0035
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.oil",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.017
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.017
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.017
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.017
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.017
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.017
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.017
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.017
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.017
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.017
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.017
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      }
+    ],
+    "order": 6,
+    "asset_id": "City_Arabia",
+    "@type": "type.googleapis.com/CityDefinitionDTO"
+  },
+  {
+    "id": "city.City_Ithaka",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "construction_slots.City_Ithaka",
+        "dto_type_url": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+      }
+    ],
+    "city_init_definition": {
+      "id": "city_init.CityInit_Ithaka",
+      "components": [
+        {
+          "@type": "type.googleapis.com/InitialResourceComponentDTO",
+          "resources": [
+            {
+              "definition_id": "resource.drachma",
+              "amount": "2000"
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/InitialGridComponentDTO",
+          "expansion_size": 4,
+          "initial_grid_areas": [
+            {
+              "id": "expansion.Expansion_Ithaka_1",
+              "city": "city.City_Ithaka",
+              "x": 35,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_2",
+              "city": "city.City_Ithaka",
+              "x": 39,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_3",
+              "city": "city.City_Ithaka",
+              "x": 35,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_4",
+              "city": "city.City_Ithaka",
+              "x": 39,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_5",
+              "city": "city.City_Ithaka",
+              "x": 19,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_6",
+              "city": "city.City_Ithaka",
+              "x": 23,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_7",
+              "city": "city.City_Ithaka",
+              "x": 27,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_8",
+              "city": "city.City_Ithaka",
+              "x": 19,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_9",
+              "city": "city.City_Ithaka",
+              "x": 23,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_10",
+              "city": "city.City_Ithaka",
+              "x": 27,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_11",
+              "city": "city.City_Ithaka",
+              "x": 19,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_12",
+              "city": "city.City_Ithaka",
+              "x": 23,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_13",
+              "city": "city.City_Ithaka",
+              "x": 27,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_14",
+              "city": "city.City_Ithaka",
+              "x": 27,
+              "y": 27,
+              "expansion_sub_type": "ExpansionSubType_WATER",
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Ithaka_15",
+              "city": "city.City_Ithaka",
+              "x": 19,
+              "y": 27,
+              "expansion_sub_type": "ExpansionSubType_WATER",
+              "finish": {}
+            }
+          ]
+        }
+      ]
+    },
+    "build_menu_types": [
+      "home",
+      "plantation",
+      "pier",
+      "workshop"
+    ],
+    "soft_currency_resource_definitions": [
+      {
+        "id": "resource.drachma",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0008
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Ithaka"
+        ]
+      },
+      {
+        "id": "resource.olives",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0055
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Ithaka"
+        ]
+      },
+      {
+        "id": "resource.grapes",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.00875
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.00875
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Ithaka"
+        ]
+      },
+      {
+        "id": "resource.octopus",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0095
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0095
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Ithaka"
+        ]
+      },
+      {
+        "id": "resource.mastic",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.01225
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Ithaka"
+        ]
+      }
+    ],
+    "order": 8,
+    "asset_id": "City_Ithaka",
+    "@type": "type.googleapis.com/CityDefinitionDTO"
+  },
+  {
+    "id": "city.City_Vikings",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "construction_slots.City_Vikings",
+        "dto_type_url": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+      }
+    ],
+    "city_init_definition": {
+      "id": "city_init.CityInit_Vikings",
+      "components": [
+        {
+          "@type": "type.googleapis.com/InitialResourceComponentDTO",
+          "resources": [
+            {
+              "definition_id": "resource.pennies",
+              "amount": "1500"
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/InitialGridComponentDTO",
+          "expansion_size": 3,
+          "initial_grid_areas": [
+            {
+              "id": "expansion.Expansion_Vikings_1",
+              "city": "city.City_Vikings",
+              "x": 30,
+              "y": 45,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Vikings_2",
+              "city": "city.City_Vikings",
+              "x": 33,
+              "y": 45,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Vikings_3",
+              "city": "city.City_Vikings",
+              "x": 36,
+              "y": 45,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Vikings_4",
+              "city": "city.City_Vikings",
+              "x": 39,
+              "y": 45,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Vikings_5",
+              "city": "city.City_Vikings",
+              "x": 30,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Vikings_6",
+              "city": "city.City_Vikings",
+              "x": 33,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Vikings_7",
+              "city": "city.City_Vikings",
+              "x": 36,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Vikings_8",
+              "city": "city.City_Vikings",
+              "x": 39,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Vikings_9",
+              "city": "city.City_Vikings",
+              "x": 39,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Vikings_10",
+              "city": "city.City_Vikings",
+              "x": 39,
+              "y": 36,
+              "finish": {}
+            }
+          ]
+        }
+      ]
+    },
+    "build_menu_types": [
+      "home",
+      "beehive",
+      "fishingPier",
+      "workshop"
+    ],
+    "soft_currency_resource_definitions": [
+      {
+        "id": "resource.pennies",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0008
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0008
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Vikings"
+        ]
+      },
+      {
+        "id": "resource.honey",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0015
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0015
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Vikings"
+        ]
+      },
+      {
+        "id": "resource.fish",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.002
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.002
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.002
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.002
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.002
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.002
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.002
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.002
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.002
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.002
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.002
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.002
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.002
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.002
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.002
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Vikings"
+        ]
+      }
+    ],
+    "order": 4,
+    "@type": "type.googleapis.com/CityDefinitionDTO"
+  },
+  {
+    "id": "city.City_Arabia_CityOfBrass",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "construction_slots.City_Arabia_CityOfBrass",
+        "dto_type_url": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_CityOfBrass_CultureArea_1",
+        "x": 39,
+        "y": 30,
+        "width": 6,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_CityOfBrass_CultureArea_2",
+        "x": 30,
+        "y": 33,
+        "width": 12,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_CityOfBrass_CultureArea_3",
+        "x": 24,
+        "y": 33,
+        "width": 3,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_CityOfBrass_CultureArea_4",
+        "x": 12,
+        "y": 30,
+        "width": 15,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_CityOfBrass_CultureArea_5",
+        "x": 18,
+        "y": 24,
+        "width": 27,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_CityOfBrass_CultureArea_6",
+        "x": 18,
+        "y": 18,
+        "width": 3,
+        "height": 6,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_CityOfBrass_CultureArea_7",
+        "x": 6,
+        "y": 27,
+        "width": 9,
+        "height": 3,
+        "points": 100
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Arabia_CityOfBrass_CultureArea_8",
+        "x": 15,
+        "y": 18,
+        "width": 3,
+        "height": 3,
+        "points": 100
+      }
+    ],
+    "city_init_definition": {
+      "id": "city_init.CityInit_Arabia_CityOfBrass",
+      "components": [
+        {
+          "@type": "type.googleapis.com/InitialResourceComponentDTO",
+          "resources": [
+            {
+              "definition_id": "resource.dirham",
+              "amount": "1000"
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/InitialGridComponentDTO",
+          "expansion_size": 3,
+          "initial_grid_areas": [
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_1",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 48,
+              "y": 48,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_2",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 45,
+              "y": 48,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_3",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 48,
+              "y": 45,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_4",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 45,
+              "y": 45,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_5",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 48,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_6",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 45,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_7",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 48,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_8",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 45,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_9",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 48,
+              "y": 36,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_10",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 45,
+              "y": 36,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_11",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 42,
+              "y": 36,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_12",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 42,
+              "y": 33,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_13",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 42,
+              "y": 30,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_14",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 42,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_15",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 42,
+              "y": 42,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Arabia_CityOfBrass_16",
+              "city": "city.City_Arabia_CityOfBrass",
+              "x": 42,
+              "y": 45,
+              "finish": {}
+            }
+          ]
+        }
+      ]
+    },
+    "build_menu_types": [
+      "home",
+      "merchant",
+      "camelFarm",
+      "workshop",
+      "irrigation"
+    ],
+    "soft_currency_resource_definitions": [
+      {
+        "id": "resource.dirham",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.00112
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.00112
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.gold_fal",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.003
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.003
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.003
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.003
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.003
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.003
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.003
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.003
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.003
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.003
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.003
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.coffee_beans",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.00125
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.00125
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.brass",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0017
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.myrrh",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0035
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      },
+      {
+        "id": "resource.oil",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.017
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.017
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.017
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.017
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.017
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.017
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.017
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.017
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.017
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.017
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.017
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Arabia_CityOfBrass",
+          "city.City_Arabia_NoriasOfHama",
+          "city.City_Arabia_Petra"
+        ]
+      }
+    ],
+    "order": 6,
+    "asset_id": "City_Arabia",
+    "@type": "type.googleapis.com/CityDefinitionDTO"
+  },
+  {
+    "id": "city.City_Egypt",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "construction_slots.City_Egypt",
+        "dto_type_url": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Egypt_CultureArea_1",
+        "x": 39,
+        "y": 23,
+        "width": 2,
+        "height": 28,
+        "points": 250
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_Egypt_CultureArea_2",
+        "x": 33,
+        "y": 23,
+        "width": 2,
+        "height": 28,
+        "points": 800
+      }
+    ],
+    "city_init_definition": {
+      "id": "city_init.CityInit_Egypt",
+      "components": [
+        {
+          "@type": "type.googleapis.com/InitialResourceComponentDTO",
+          "resources": [
+            {
+              "definition_id": "resource.deben",
+              "amount": "1000"
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/InitialGridComponentDTO",
+          "expansion_size": 4,
+          "initial_grid_areas": [
+            {
+              "id": "expansion.Expansion_Egypt_1",
+              "city": "city.City_Egypt",
+              "x": 47,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Egypt_2",
+              "city": "city.City_Egypt",
+              "x": 43,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Egypt_3",
+              "city": "city.City_Egypt",
+              "x": 43,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Egypt_4",
+              "city": "city.City_Egypt",
+              "x": 47,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Egypt_5",
+              "city": "city.City_Egypt",
+              "x": 39,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Egypt_6",
+              "city": "city.City_Egypt",
+              "x": 39,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Egypt_7",
+              "city": "city.City_Egypt",
+              "x": 39,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Egypt_8",
+              "city": "city.City_Egypt",
+              "x": 43,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Egypt_9",
+              "city": "city.City_Egypt",
+              "x": 47,
+              "y": 39,
+              "finish": {}
+            }
+          ]
+        }
+      ]
+    },
+    "build_menu_types": [
+      "home",
+      "papyrusField",
+      "goldMine",
+      "workshop",
+      "irrigation"
+    ],
+    "soft_currency_resource_definitions": [
+      {
+        "id": "resource.deben",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0005
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Egypt"
+        ]
+      },
+      {
+        "id": "resource.papyrus",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.005
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.005
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.005
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.005
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.005
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.005
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.005
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.005
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.005
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.005
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.005
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.005
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.005
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.005
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.005
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Egypt"
+        ]
+      },
+      {
+        "id": "resource.gold_ore",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0075
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Egypt"
+        ]
+      }
+    ],
+    "order": 2,
+    "@type": "type.googleapis.com/CityDefinitionDTO"
+  },
+  {
+    "id": "city.City_Mayas_SayilPalace",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "construction_slots.City_Mayas_SayilPalace",
+        "dto_type_url": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+      }
+    ],
+    "city_init_definition": {
+      "id": "city_init.CityInit_Mayas_SayilPalace",
+      "components": [
+        {
+          "@type": "type.googleapis.com/InitialResourceComponentDTO",
+          "resources": [
+            {
+              "definition_id": "resource.cocoa",
+              "amount": "1000"
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/InitialGridComponentDTO",
+          "expansion_size": 4,
+          "initial_grid_areas": [
+            {
+              "id": "expansion.Expansion_Mayas_SayilPalace_1",
+              "city": "city.City_Mayas_SayilPalace",
+              "x": 31,
+              "y": 35,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Mayas_SayilPalace_2",
+              "city": "city.City_Mayas_SayilPalace",
+              "x": 35,
+              "y": 35,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Mayas_SayilPalace_3",
+              "city": "city.City_Mayas_SayilPalace",
+              "x": 35,
+              "y": 31,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Mayas_SayilPalace_4",
+              "city": "city.City_Mayas_SayilPalace",
+              "x": 31,
+              "y": 31,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Mayas_SayilPalace_5",
+              "city": "city.City_Mayas_SayilPalace",
+              "x": 27,
+              "y": 31,
+              "finish": {}
+            }
+          ]
+        }
+      ]
+    },
+    "build_menu_types": [
+      "home",
+      "quarry",
+      "aviary",
+      "workshop"
+    ],
+    "soft_currency_resource_definitions": [
+      {
+        "id": "resource.cocoa",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0009
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Mayas_ChichenItza",
+          "city.City_Mayas_Tikal",
+          "city.City_Mayas_SayilPalace"
+        ]
+      },
+      {
+        "id": "resource.jade",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0035
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Mayas_ChichenItza",
+          "city.City_Mayas_Tikal",
+          "city.City_Mayas_SayilPalace"
+        ]
+      },
+      {
+        "id": "resource.obsidian",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0052
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Mayas_ChichenItza",
+          "city.City_Mayas_Tikal",
+          "city.City_Mayas_SayilPalace"
+        ]
+      },
+      {
+        "id": "resource.feathers",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.03
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.03
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.03
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.03
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.03
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.03
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.03
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Mayas_ChichenItza",
+          "city.City_Mayas_Tikal",
+          "city.City_Mayas_SayilPalace"
+        ],
+        "order": "1"
+      }
+    ],
+    "order": 5,
+    "asset_id": "City_Mayas",
+    "@type": "type.googleapis.com/CityDefinitionDTO"
+  },
+  {
+    "id": "city.City_Mayas_ChichenItza",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "construction_slots.City_Mayas_ChichenItza",
+        "dto_type_url": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+      }
+    ],
+    "city_init_definition": {
+      "id": "city_init.CityInit_Mayas_ChichenItza",
+      "components": [
+        {
+          "@type": "type.googleapis.com/InitialResourceComponentDTO",
+          "resources": [
+            {
+              "definition_id": "resource.cocoa",
+              "amount": "1000"
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/InitialGridComponentDTO",
+          "expansion_size": 4,
+          "initial_grid_areas": [
+            {
+              "id": "expansion.Expansion_Mayas_ChichenItza_1",
+              "city": "city.City_Mayas_ChichenItza",
+              "x": 31,
+              "y": 35,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Mayas_ChichenItza_2",
+              "city": "city.City_Mayas_ChichenItza",
+              "x": 35,
+              "y": 35,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Mayas_ChichenItza_3",
+              "city": "city.City_Mayas_ChichenItza",
+              "x": 35,
+              "y": 31,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Mayas_ChichenItza_4",
+              "city": "city.City_Mayas_ChichenItza",
+              "x": 31,
+              "y": 31,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Mayas_ChichenItza_5",
+              "city": "city.City_Mayas_ChichenItza",
+              "x": 27,
+              "y": 31,
+              "finish": {}
+            }
+          ]
+        }
+      ]
+    },
+    "build_menu_types": [
+      "home",
+      "quarry",
+      "aviary",
+      "workshop"
+    ],
+    "soft_currency_resource_definitions": [
+      {
+        "id": "resource.cocoa",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0009
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Mayas_ChichenItza",
+          "city.City_Mayas_Tikal",
+          "city.City_Mayas_SayilPalace"
+        ]
+      },
+      {
+        "id": "resource.jade",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0035
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Mayas_ChichenItza",
+          "city.City_Mayas_Tikal",
+          "city.City_Mayas_SayilPalace"
+        ]
+      },
+      {
+        "id": "resource.obsidian",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0052
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Mayas_ChichenItza",
+          "city.City_Mayas_Tikal",
+          "city.City_Mayas_SayilPalace"
+        ]
+      },
+      {
+        "id": "resource.feathers",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.03
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.03
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.03
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.03
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.03
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.03
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.03
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Mayas_ChichenItza",
+          "city.City_Mayas_Tikal",
+          "city.City_Mayas_SayilPalace"
+        ],
+        "order": "1"
+      }
+    ],
+    "order": 5,
+    "asset_id": "City_Mayas",
+    "@type": "type.googleapis.com/CityDefinitionDTO"
+  },
+  {
+    "id": "city.City_Capital",
+    "city_init_definition": {
+      "id": "city_init.CityInit_Capital",
+      "components": [
+        {
+          "@type": "type.googleapis.com/InitialResourceComponentDTO",
+          "resources": [
+            {
+              "definition_id": "resource.coins"
+            },
+            {
+              "definition_id": "resource.food"
+            },
+            {
+              "definition_id": "resource.research_points",
+              "amount": "2"
+            },
+            {
+              "definition_id": "resource.campaign_energy",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/InitialGridComponentDTO",
+          "expansion_size": 4,
+          "initial_grid_areas": [
+            {
+              "id": "expansion.Expansion_Capital_1",
+              "city": "city.City_Capital",
+              "x": 47,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Capital_2",
+              "city": "city.City_Capital",
+              "x": 43,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Capital_3",
+              "city": "city.City_Capital",
+              "x": 43,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Capital_4",
+              "city": "city.City_Capital",
+              "x": 47,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Capital_5",
+              "city": "city.City_Capital",
+              "x": 39,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Capital_6",
+              "city": "city.City_Capital",
+              "x": 39,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Capital_7",
+              "city": "city.City_Capital",
+              "x": 39,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Capital_8",
+              "city": "city.City_Capital",
+              "x": 43,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Capital_9",
+              "city": "city.City_Capital",
+              "x": 47,
+              "y": 39,
+              "finish": {}
+            }
+          ]
+        }
+      ]
+    },
+    "build_menu_types": [
+      "home",
+      "farm",
+      "barracks",
+      "workshop",
+      "cultureSite",
+      "special"
+    ],
+    "soft_currency_resource_definitions": [
+      {
+        "id": "resource.coins",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/StorageCapTraitDTO",
+            "affected_actions": [
+              "collect_production",
+              "cancel_production",
+              "skip_production"
+            ],
+            "base_capacity": "25000",
+            "subscription_benefit": "subscription_benefit.STORAGE_CAPACITY",
+            "subscription_capacity_multiplier": 2.0
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0760331
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0760331
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0092847
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0017041
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0009808
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0007171
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.000508
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0003962
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0003157
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0002549
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0002057
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0001663
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0001498
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.00014231
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0001309252
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Capital"
+        ]
+      },
+      {
+        "id": "resource.food",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/StorageCapTraitDTO",
+            "affected_actions": [
+              "collect_production",
+              "cancel_production",
+              "skip_production"
+            ],
+            "base_capacity": "25000",
+            "subscription_benefit": "subscription_benefit.STORAGE_CAPACITY",
+            "subscription_capacity_multiplier": 2.0
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.09
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.09
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0105882
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.00675
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.005
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0036
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0015128
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.001035211
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.000744513
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.000522715
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.000380599
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.000324717
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.000274008
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.000236472
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Capital"
+        ]
+      }
+    ],
+    "order": 1,
+    "can_visit": true,
+    "@type": "type.googleapis.com/CityDefinitionDTO"
+  },
+  {
+    "id": "city.City_AncientEgyptEvent",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "construction_slots.City_AncientEgyptEvent",
+        "dto_type_url": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_AncientEgyptEvent_CultureArea_1",
+        "x": 39,
+        "y": 23,
+        "width": 2,
+        "height": 28,
+        "points": 250
+      },
+      {
+        "@type": "type.googleapis.com/CityCultureAreaComponentDTO",
+        "id": "City_AncientEgyptEvent_CultureArea_2",
+        "x": 33,
+        "y": 23,
+        "width": 2,
+        "height": 28,
+        "points": 500
+      }
+    ],
+    "city_init_definition": {
+      "id": "city_init.CityInit_AncientEgyptEvent",
+      "components": [
+        {
+          "@type": "type.googleapis.com/InitialResourceComponentDTO",
+          "resources": [
+            {
+              "definition_id": "resource.ancient_egypt_deben",
+              "amount": "1000"
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/InitialGridComponentDTO",
+          "expansion_size": 4,
+          "initial_grid_areas": [
+            {
+              "id": "expansion.Expansion_AncientEgypt_Event_1",
+              "city": "city.City_AncientEgyptEvent",
+              "x": 47,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_AncientEgypt_Event_2",
+              "city": "city.City_AncientEgyptEvent",
+              "x": 43,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_AncientEgypt_Event_3",
+              "city": "city.City_AncientEgyptEvent",
+              "x": 43,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_AncientEgypt_Event_4",
+              "city": "city.City_AncientEgyptEvent",
+              "x": 47,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_AncientEgypt_Event_5",
+              "city": "city.City_AncientEgyptEvent",
+              "x": 39,
+              "y": 47,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_AncientEgypt_Event_6",
+              "city": "city.City_AncientEgyptEvent",
+              "x": 39,
+              "y": 43,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_AncientEgypt_Event_7",
+              "city": "city.City_AncientEgyptEvent",
+              "x": 39,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_AncientEgypt_Event_8",
+              "city": "city.City_AncientEgyptEvent",
+              "x": 43,
+              "y": 39,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_AncientEgypt_Event_9",
+              "city": "city.City_AncientEgyptEvent",
+              "x": 47,
+              "y": 39,
+              "finish": {}
+            }
+          ]
+        }
+      ]
+    },
+    "build_menu_types": [
+      "home",
+      "papyrusField",
+      "goldMine",
+      "workshop",
+      "irrigation"
+    ],
+    "soft_currency_resource_definitions": [
+      {
+        "id": "resource.ancient_egypt_deben",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0005
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0005
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_AncientEgyptEvent"
+        ]
+      },
+      {
+        "id": "resource.ancient_egypt_papyrus",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.005
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.005
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.005
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.005
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.005
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.005
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.005
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.005
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.005
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.005
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.005
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.005
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.005
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.005
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.005
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_AncientEgyptEvent"
+        ]
+      },
+      {
+        "id": "resource.ancient_egypt_gold_ore",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0075
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_AncientEgyptEvent"
+        ]
+      }
+    ],
+    "order": 7,
+    "asset_id": "City_AncientEgyptEvent",
+    "@type": "type.googleapis.com/CityDefinitionDTO"
+  },
+  {
+    "id": "city.City_Mayas_Tikal",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "construction_slots.City_Mayas_Tikal",
+        "dto_type_url": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+      }
+    ],
+    "city_init_definition": {
+      "id": "city_init.CityInit_Mayas_Tikal",
+      "components": [
+        {
+          "@type": "type.googleapis.com/InitialResourceComponentDTO",
+          "resources": [
+            {
+              "definition_id": "resource.cocoa",
+              "amount": "1000"
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/InitialGridComponentDTO",
+          "expansion_size": 4,
+          "initial_grid_areas": [
+            {
+              "id": "expansion.Expansion_Mayas_Tikal_1",
+              "city": "city.City_Mayas_Tikal",
+              "x": 31,
+              "y": 35,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Mayas_Tikal_2",
+              "city": "city.City_Mayas_Tikal",
+              "x": 35,
+              "y": 35,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Mayas_Tikal_3",
+              "city": "city.City_Mayas_Tikal",
+              "x": 35,
+              "y": 31,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Mayas_Tikal_4",
+              "city": "city.City_Mayas_Tikal",
+              "x": 31,
+              "y": 31,
+              "finish": {}
+            },
+            {
+              "id": "expansion.Expansion_Mayas_Tikal_5",
+              "city": "city.City_Mayas_Tikal",
+              "x": 27,
+              "y": 31,
+              "finish": {}
+            }
+          ]
+        }
+      ]
+    },
+    "build_menu_types": [
+      "home",
+      "quarry",
+      "aviary",
+      "workshop"
+    ],
+    "soft_currency_resource_definitions": [
+      {
+        "id": "resource.cocoa",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0009
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0009
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Mayas_ChichenItza",
+          "city.City_Mayas_Tikal",
+          "city.City_Mayas_SayilPalace"
+        ]
+      },
+      {
+        "id": "resource.jade",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0035
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Mayas_ChichenItza",
+          "city.City_Mayas_Tikal",
+          "city.City_Mayas_SayilPalace"
+        ]
+      },
+      {
+        "id": "resource.obsidian",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.0052
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.0052
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Mayas_ChichenItza",
+          "city.City_Mayas_Tikal",
+          "city.City_Mayas_SayilPalace"
+        ]
+      },
+      {
+        "id": "resource.feathers",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+          },
+          {
+            "@type": "type.googleapis.com/ConversionTraitDTO",
+            "resource": "resource.premium",
+            "age_factors": [
+              {
+                "age": "age.DawnAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.StoneAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.BronzeAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.MinoanEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.ClassicGreece",
+                "factor": 0.03
+              },
+              {
+                "age": "age.EarlyRome",
+                "factor": 0.03
+              },
+              {
+                "age": "age.RomanEmpire",
+                "factor": 0.03
+              },
+              {
+                "age": "age.ByzantineEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.AgeOfTheFranks",
+                "factor": 0.03
+              },
+              {
+                "age": "age.FeudalAge",
+                "factor": 0.03
+              },
+              {
+                "age": "age.IberianEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.KingdomOfSicily",
+                "factor": 0.03
+              },
+              {
+                "age": "age.HighMiddleAges",
+                "factor": 0.03
+              },
+              {
+                "age": "age.EarlyGothicEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.LateGothicEra",
+                "factor": 0.03
+              }
+            ]
+          }
+        ],
+        "resource_type": "soft_currency",
+        "cities": [
+          "city.City_Mayas_ChichenItza",
+          "city.City_Mayas_Tikal",
+          "city.City_Mayas_SayilPalace"
+        ],
+        "order": "1"
+      }
+    ],
+    "order": 5,
+    "asset_id": "City_Mayas",
+    "@type": "type.googleapis.com/CityDefinitionDTO"
+  }
+]

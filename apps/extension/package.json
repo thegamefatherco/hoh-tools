@@ -16,8 +16,13 @@
     "check-types": "tsc --noEmit"
   },
   "dependencies": {
+    "@hoh-tools/city-layout": "workspace:*",
+    "@hoh-tools/city-layout-ui": "workspace:*",
     "@hoh-tools/negotiation-ui": "workspace:*",
+    "@hoh-tools/protobufs": "workspace:*",
+    "@hoh-tools/proxy": "workspace:*",
     "@hoh-tools/ui": "workspace:*",
+    "lucide-react": "^1.56.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
   },

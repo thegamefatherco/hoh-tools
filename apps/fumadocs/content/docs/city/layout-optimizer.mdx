@@ -1,0 +1,149 @@
+---
+title: City layout optimizer
+description: Place your buildings where culture boosts the resources you care about most.
+---
+
+The city layout optimizer takes the expansions you have unlocked and the buildings you own, and searches for the placement that captures the most **culture bonus** for the resources you care about: coins, food, workshop goods, or a city's own resource.
+
+Open it on the web at `/city/layout-optimizer`, or in the [browser extension](/docs/treasure-hunt/extension) from the tool menu. In the extension's side panel the page stacks into one column; **Open in tab** shows the same tool in a full tab, with the map next to the settings.
+
+## Set up your city
+
+1. **City**: pick the city at the top. Each city keeps its own setup.
+2. **Expansions**: the map shows every expansion of the city, with the first one at the top-right, as in the game. The starting expansions (sandy) are always unlocked. Click an expansion to unlock or lock it, or drag over several. **Starting only** and **All (no blockers)** set them all at once.
+3. **Buildings**: type in the **Add a building** box to search by name or [filter](#filter-buildings), pick a building from the list (grouped by type, with its age, level and size) and press **Add**. List everything that sits in the city: the city hall, barracks and specials take space even without a culture effect.
+4. **Objective & model**: give each resource a weight. Weight 0 ignores it; barracks start at 0 because the game files don't say what their effect multiplies.
+
+The space summary under the building list tells you whether everything fits in the unlocked land.
+
+### Read your city from the game (extension)
+
+With the extension installed, it reads your city every time the game loads: the buildings, the unlocked expansions and where everything stands. Open the optimizer after the game has loaded.
+
+- A city with no setup yet fills itself, and the map shows your city as it is in the game.
+- A city that already has a setup shows **Your city from the game** after each new load. **Import from game** replaces the city's buildings, expansions and map. Your objective weights, culture values and row order stay. **Dismiss** hides it until the game loads again.
+
+The game only sends the cities it loads: the Capital and your current allied city. Cities read earlier are remembered. Buildings that expansions place (ritual sites, irrigation, extraction points) are already on the map, so they're not added to the list. Evolving buildings still need their culture values (see [Evolving buildings](#evolving-buildings)), and **Reset this city** refills it from the game.
+
+### Filter buildings
+
+The **Add a building** box and the **Filter added** box above your list accept the same filters. Mix them with plain words, which match the name:
+
+| Filter | Matches |
+| --- | --- |
+| `type:farm` | A type (`home`, `farm`, `workshop`, `barracks`, `special`, `cultureSite`, …), a family (`ruralFarm`, `siegeBarracks`) or a family's first word (`premium`, `siege`). `house`, `culture` and `military` work too. |
+| `type:farm,home` | Any of the listed values. |
+| `level:12`, `level:<12`, `level:>=12` | The building's level. The colon is optional before a comparison (`level<30`), and repeating a filter narrows it: `level:>12 level:<30`. |
+| `era:byz`, `age:gothic`, `age:>=feudal` | An age by part of its name, or a range of ages in game order. |
+| `size:3x3` | The footprint, either way round. |
+| `is:water`, `is:culture`, `is:pinned` | Water buildings, buildings with culture, and (in your list) rows with pinned buildings. |
+| `-type:home` | A leading `-` excludes the matches. |
+
+Hover the **?** next to the match count for a reminder.
+
+### Edit your list
+
+- **Level**: change a building's level from the menu on its row instead of removing and re-adding it. Pins stay if the new level has the same footprint. If that level is already in the list, the two rows merge.
+- **The layout stays**: adding, removing or changing buildings keeps the current layout. Buildings that are new, or no longer fit (for example on an expansion you locked again), wait in the [inventory](#edit-the-layout) until you place them or press **Continue**.
+- **Reorder**: drag a row by its handle, or focus the handle and use Space and the arrow keys. The order is only for you: it doesn't change the search or the layout. Clear the filter to reorder.
+- **Pins**: rows with buildings pinned on the map show a lock and how many are pinned, for example `2/3`. Click it to unpin them all.
+
+### Limits
+
+A city can have one City Hall and one barracks of each type. Adding another level of one of them replaces the one you had.
+
+### Evolving buildings
+
+Their culture values are not in the game files. Enter the points and range on the building's row in the list.
+
+## Run the search
+
+Press **Optimize**. The search runs for the time you picked (20 seconds by default) in several parallel searches, and the map shows the best layout found so far while it runs. **Stop** keeps the best layout found until then. **Continue** starts a new search from the layout on the map, which often finds the last few percent. It keeps pinned buildings where they are and also places the buildings in the inventory.
+
+Results are good but not provably optimal: two runs can differ by a few percent.
+
+### Intensity
+
+The search keeps your computer busy for the whole search time. If your fans spin up or the computer gets hot, lower **Intensity**:
+
+| Intensity | What it does |
+| --- | --- |
+| Maximum | Uses every core it can (up to 4), flat out. Fastest and hottest. |
+| Balanced (default) | Up to 2 searches, resting a quarter of the time. |
+| Light | 1 search, resting half of the time. |
+| Minimal | 1 search, resting three quarters of the time. Coolest. |
+
+The search time stays the same at every intensity. A lower intensity does less work in that time, so it may find a slightly worse layout. Pick a longer search time or press **Continue** to make up for it.
+
+### GPU (experimental)
+
+Set **Compute** to **GPU** to run the search on your graphics card with WebGPU. It runs hundreds to thousands of small searches at once, each using a simpler set of moves. Intensity sets how many searches run and how often the GPU rests.
+
+- It needs a browser with WebGPU, such as a recent Chrome or Edge. Without it, the option is greyed out. If the GPU fails to start, the search runs on the CPU and the status line says so.
+- On weaker or integrated graphics it can slow down the game tab while it runs. Below Maximum, it prefers the integrated GPU, which runs cooler.
+- Every GPU result is checked and scored on the CPU before it is shown, so an invalid layout never replaces yours.
+
+## Read the result
+
+The chips at the top show, for each weighted resource, how much of its maximum possible culture bonus the layout captures, and the bonus per hour. Hover a chip for the base and total output per hour and per day, and how many buildings sit in each tier.
+
+On the map, buildings are coloured by the resource they boost. Culture sites are pink, buildings without an effect grey, and fixed buildings dark. Every label ends with the building's level:
+
+- Homes show `H` and culture sites `C`, whatever their size, for example `H·12`.
+- Farms show the food icon, and workshops the icon of the good their level unlocks. Workshops whose good has no icon show their name.
+- The furnace shows the embers icon and its name; other buildings (City Hall, barracks and so on) show their name, or a short code when the tile is too small for it.
+- Buildings that depend on happiness have a face in their bottom-right corner for their tier, from neutral (tier 0) to beaming (tier 3).
+
+- **Hover** a building for its position, happiness, tier, the points it needs for the next tier, and its bonus. The culture sites that reach it are outlined.
+- **Click** a building to pin it where it is (outside edit mode). Pinned buildings are darkened with a lock and stay put in the next search; click again to unpin. **Unpin all** releases them all.
+- **Isometric view** tilts the map like the game; **Culture ranges** outlines the reach of every culture site.
+
+## Edit the layout
+
+Use edit mode to start from a layout you already have, such as your city as it is in the game, and let the search improve it from there.
+
+1. Press **Edit layout** above the map, or press <kbd>E</kbd>. The **inventory** appears above the map: the buildings that aren't on the map. With no result yet, all your buildings start there.
+2. **Drag** buildings on the map to move them. While you drag, the outline is blue on a free spot and red where the building doesn't fit (wrong terrain, a fixed building, another building, or off the unlocked land). Let go on a red spot and the building goes back.
+3. **Place** buildings from the inventory: drag one onto the map, or click it and then click a free spot. Focus one and press <kbd>Enter</kbd> to put it on the first free spot, then move it with the arrow keys.
+4. **Stash** buildings you don't want placed by hand: drag them onto the inventory, or press <kbd>S</kbd>. **Stash all unpinned** clears the map except the pinned buildings.
+5. **Pin** the buildings that must stay with <kbd>P</kbd>, or **Pin all on map** once you've rebuilt your city. Moving a building doesn't pin it. Moving or rotating a pinned building keeps it pinned at its new spot. Stashing it unpins it.
+6. Press **Continue**. Pinned buildings stay where they are. The other buildings on the map are the starting point, and the search can still move them. It also places every building from the inventory where it fits. **Optimize** starts from scratch instead, keeping only the pins.
+
+You don't have to place every building: whatever is left in the inventory is placed by the search. Every change is saved right away, and **Undo** steps back through your edits.
+
+| Key | What it does |
+| --- | --- |
+| <kbd>E</kbd> | Turn edit mode on or off |
+| <kbd>R</kbd> | Rotate the building you're dragging, the selected one, or the one under the pointer |
+| <kbd>S</kbd> | Stash it in the inventory |
+| <kbd>P</kbd> | Pin or unpin it |
+| Arrow keys | Move the selected building one tile (<kbd>Shift</kbd>: five tiles) |
+| <kbd>Esc</kbd> | Cancel the drag, or clear the selection |
+| <kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>Z</kbd> | Undo |
+
+Shortcuts don't fire while you type in a text box. On a touch screen, tap a building to select it and use the **Rotate**, **Pin** and **Stash** buttons in the inventory.
+
+You can always rotate by hand. If **Allow rotation** is off, the search may turn unpinned buildings back upright; pin them to keep them rotated.
+
+## Save and load
+
+Your setup saves in the browser automatically; in the extension the side panel and the tab share it. **Save / load** shows it as JSON: copy it to keep a backup or move it to another device, then paste it back and press **Load from box**, or load a file. The format is the same as the original optimizer page, so setups move between them.
+
+## Presets
+
+**Presets** keeps named versions of a city: its buildings, unlocked expansions, weights and optimized layout. Type a name and press **Save** to keep the current city; saving again under the same name updates that preset. **Load** replaces the city's current setup with the preset (save it first if you want to keep it).
+
+Presets stay in the browser, next to your setup. To share one, press the download button on its row: it saves a `.json` file. Anyone can press **Import a file…** to add it to their list, then **Load** it. A full Save / load setup is not a preset file; load that from **Save / load** instead.
+
+## What it assumes
+
+The game files don't confirm everything. The optimizer assumes:
+
+| Assumption | Confidence |
+| --- | --- |
+| A resource building's rate is extra output per hour per happiness point, so a fully happy building roughly doubles. | High |
+| The bonus pays in tiers at ⅓, ⅔ and full max happiness. Switch the model to **Linear** if that's wrong. | Medium-high |
+| A workshop's effect × max happiness ≈ 30 means +30% output. | Medium |
+| A building gets a culture site's full points if any of its tiles is in reach. | Matches player reports |
+| City culture areas (Arabia, Egypt event) count when a building touches them; you can switch to "fully inside". | Unknown |
+| One City Hall and one barracks of each type per city. | Player-stated |

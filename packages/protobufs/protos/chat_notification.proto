@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+import "google/protobuf/any.proto";
+import "google/protobuf/timestamp.proto";
+import "player.proto";
+
+message ChatNotificationPush {
+  repeated ChatNotificationDTO notifications = 1;
+  repeated PlayerInfoDTO players = 2;
+}
+
+message ChatNotificationDTO {
+  int64 id = 1;
+  int64 alliance_id = 2;
+  google.protobuf.Any data = 3;
+  google.protobuf.Timestamp timestamp = 4;
+  repeated int32 celebrated_by = 10;
+}
+
+message ChatNotificationCelebrateRequest {
+  int64 notification_id = 1;
+}
+
+message ChatNoticiationDeletedPush {
+  int64 id = 1;
+}

@@ -1,0 +1,61 @@
+syntax = "proto3";
+
+import "player.proto";
+import "playstyle.proto";
+
+message PlayerSearchRequest {
+  enum SearchMode {
+    SUGGESTION_ALLIANCE_LOCALE = 0;
+    SUGGESTION_ANY_LOCALES = 1;
+    NICKNAME = 2;
+    PLAYER_ID = 3;
+    PLAYER_ID_LIST = 4;
+    SUGGESTION_ALLIANCE_MEMBERS = 5;
+    CUSTOM_FILTERS = 6;
+  }
+  message SearchQuery {
+    int64 pagination_hero_power = 1;
+    string nickname = 2;
+    int32 player_id = 3;
+    string pagination_nickname = 4;
+    repeated int32 player_ids = 5;
+    PlayerSearchFilters filters = 6;
+    repeated int32 excluded_player_ids = 7;
+    int32 pagination_player_id = 8;
+  }
+  SearchMode search_type = 1;
+  PlayerSearchRequest.SearchQuery query = 2;
+}
+
+message PlayerSearchFilters {
+  repeated PlaystyleType playstyles = 1;
+  int64 min_hero_power = 2;
+  int64 max_hero_power = 3;
+  bool exclude_players_in_alliance = 4;
+  repeated string locales = 5;
+  int32 min_age_order = 6;
+  int32 min_ath_difficulty = 7;
+  string min_arena_tier = 8;
+  string min_elite_arena_tier = 9;
+  bool only_active_players = 10;
+  bool only_looking_for_alliance = 11;
+}
+
+message PlayerSearchResponse {
+  repeated PlayerSearchEntryDTO players = 1;
+  PlayerSearchHeroPowerRange hero_power_range = 2;
+}
+
+message PlayerSearchHeroPowerRange {
+  int64 min_hero_power = 1;
+  int64 max_hero_power = 2;
+}
+
+message PlayerSearchEntryDTO {
+  PlayerDetailsDTO player = 1;
+  int64 total_hero_power = 2;
+  string pvp_tier = 3;
+  int32 ath_difficulty = 4;
+  string pvp_elite_tier = 5;
+  repeated PlaystyleType preferred_playstyles = 6;
+}

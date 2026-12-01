@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 const LINKS = [
   { label: "Home", to: "/" },
   { label: "Negotiation solver", to: "/treasure-hunt/negotiation" },
+  { label: "City layout optimizer", to: "/city/layout-optimizer" },
 ] as const;
 
 const Header = () => (

@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+import "google/protobuf/any.proto";
+import "hero_abilities.proto";
+import "hero_battle.proto";
+import "hero_shared.proto";
+import "rarity.proto";
+
+message EventBattleBoostDefinitionDTO {
+  string id = 1;
+  Rarity rarity = 2;
+  google.protobuf.Any target = 3;
+  repeated EventBattleBoostLevelDTO levels = 4;
+  bool curse = 5;
+}
+
+message EventBattleBoostLevelDTO {
+  repeated UnitStatBoostDTO stat_boosts = 1;
+  repeated BattleAbilityDefinitionDTO passive_abilities = 2;
+  map<string, BattleAbilityDescriptionParameterDTO> description_parameters = 3;
+  int32 battles = 4;
+}
+
+message AllAlliesBoostTargetDTO {
+}
+
+message HeroFilterBoostTargetDTO {
+  HeroTaskFilterDTO filter = 1;
+}
+
+message BattleWideBoostTargetDTO {
+}

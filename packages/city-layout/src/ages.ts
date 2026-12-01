@@ -1,0 +1,36 @@
+/** The 15 ages in game order. */
+export const AGE_IDS = [
+  "DawnAge",
+  "StoneAge",
+  "BronzeAge",
+  "MinoanEra",
+  "ClassicGreece",
+  "EarlyRome",
+  "RomanEmpire",
+  "ByzantineEra",
+  "AgeOfTheFranks",
+  "FeudalAge",
+  "IberianEra",
+  "KingdomOfSicily",
+  "HighMiddleAges",
+  "EarlyGothicEra",
+  "LateGothicEra",
+] as const;
+
+export const AGE_LABELS: Readonly<Record<string, string>> = {
+  AgeOfTheFranks: "Age of the Franks",
+  BronzeAge: "Bronze Age",
+  ByzantineEra: "Byzantine Era",
+  ClassicGreece: "Classic Greece",
+  DawnAge: "Dawn Age",
+  EarlyGothicEra: "Early Gothic Era",
+  EarlyRome: "Early Rome",
+  FeudalAge: "Feudal Age",
+  HighMiddleAges: "High Middle Ages",
+  IberianEra: "Iberian Era",
+  KingdomOfSicily: "Kingdom of Sicily",
+  LateGothicEra: "Late Gothic Era",
+  MinoanEra: "Minoan Era",
+  RomanEmpire: "Roman Empire",
+  StoneAge: "Stone Age",
+};

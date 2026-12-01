@@ -1,0 +1,71 @@
+syntax = "proto3";
+
+import "google/protobuf/any.proto";
+import "init.proto";
+import "resource.proto";
+import "technology_state.proto";
+
+message AgeDefinitionDTO {
+  string id = 1;
+  int32 order = 2;
+  repeated google.protobuf.Any components = 3;
+}
+
+message TechnologyDefinitionDTO {
+  string id = 1;
+  string name = 2;
+  string age = 3;
+  int32 column = 4;
+  int32 order = 5;
+  repeated google.protobuf.Any components = 7;
+  repeated string city_definition_ids = 8;
+}
+
+message ResearchStateDTO {
+  repeated TechnologyDTO technologies = 1;
+}
+
+message TechnologyDTO {
+  string id = 1;
+  string definition_id = 2;
+  TechnologyState state = 3;
+  repeated ResourceDTO resources = 4;
+}
+
+message ResearchComponentDTO {
+  string id = 1;
+  ActionComponentDTO start = 3;
+  ActionComponentDTO finish = 4;
+}
+
+message ResearchRequirementDTO {
+  string id = 1;
+}
+
+message TechnologyColumnNotReachedRequirementDTO {
+  string id = 1;
+}
+
+message QuestsInAgeRequirementDTO {
+  string id = 1;
+}
+
+message InvestOnTechnologyRequest {
+  string technology_definition_id = 1;
+  int64 invested_premium = 4;
+  int64 research_points_to_invest = 5;
+}
+
+message UnlockTechnologyRequest {
+  string technology_definition_id = 1;
+  map<string, int64> invested_premium = 3;
+}
+
+message TechnologyPush {
+  TechnologyDTO technology = 1;
+}
+
+message AgeAdvancementChatNotificationDTO {
+  int32 player_id = 1;
+  string age_definition_id = 2;
+}

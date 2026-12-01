@@ -1,0 +1,247 @@
+syntax = "proto3";
+
+import "event_battle_boost.proto";
+import "google/protobuf/any.proto";
+import "google/protobuf/timestamp.proto";
+import "hero_battle.proto";
+import "hero_shared.proto";
+import "init.proto";
+import "reward.proto";
+
+message LabyrinthEventComponentDTO {
+  string id = 1;
+  LabyrinthMapDefinitionDTO map = 2;
+  int32 team_size = 3;
+  repeated string mandatory_hero_definition_id = 4;
+  RequiredHeroSetupDTO required_hero_setup = 5;
+  string medkit_resource_id = 6;
+  string energy_resource_id = 7;
+  string key_item_resource_id = 8;
+  int32 resolved_nodes_for_reset = 9;
+}
+
+message LabyrinthHealingItemTraitDTO {
+  float healing_amount = 1;
+}
+
+message LabyrinthEventStateDTO {
+  LabyrinthRunDTO current_run = 1;
+  int32 run_number = 2;
+  int32 successful_runs = 3;
+}
+
+message LabyrinthRunDTO {
+  LabyrinthLevelDefinitionDTO level = 1;
+  repeated LabyrinthUnveiledNodeDTO unveiled_nodes = 2;
+  map<string, FixedPointDTO> team = 3;
+  google.protobuf.Timestamp expires_at = 4;
+  repeated BattleHeroOverrideDTO allies = 5;
+  repeated string color_order_unit_color_definition_id = 6;
+  repeated LabyrinthRunBoostDTO owned_boosts = 7;
+  int32 required_key_items = 9;
+  bool completed = 10;
+  oneof pending {
+  LabyrinthBoostOfferingDTO pending_boost_offering = 8;
+  LabyrinthPendingScoutRevealDTO pending_scout_reveal = 11;
+  }
+}
+
+message LabyrinthPendingScoutRevealDTO {
+  string scout_node_definition_id = 1;
+  repeated string action_type_definition_id = 2;
+}
+
+message LabyrinthRunBoostDTO {
+  EventBattleBoostDefinitionDTO boost = 1;
+  int32 level = 2;
+  int32 remaining_battles = 3;
+}
+
+message LabyrinthBoostOfferingDTO {
+  repeated LabyrinthRunBoostDTO boosts = 1;
+  string source_node_definition_id = 2;
+}
+
+message LabyrinthUnveiledNodeDTO {
+  enum NodeState {
+    Locked = 0;
+    Unlocked = 1;
+    Resolved = 2;
+  }
+  string node_definition_id = 1;
+  google.protobuf.Any action = 2;
+  NodeState state = 3;
+  google.protobuf.Any action_state = 4;
+  ActionComponentDTO start = 5;
+}
+
+message LabyrinthBattleActionStateDTO {
+  repeated LabyrinthEnemyWaveDTO enemy_waves = 1;
+  string battle_definition_id = 2;
+}
+
+message LabyrinthEnemyWaveDTO {
+  repeated HeroBattleHeroAndSupportUnitDTO squads = 1;
+}
+
+message LabyrinthMapDefinitionDTO {
+  string id = 1;
+  repeated LabyrinthNodeDefinitionDTO nodes = 2;
+}
+
+message LabyrinthNodeDefinitionDTO {
+  enum LabyrinthNodeTag {
+    None_ = 0;
+    Bridge = 1;
+    Church = 2;
+    Riverside = 3;
+    Graveyard = 4;
+    Street = 5;
+    Establishment = 6;
+    Park = 7;
+    Station = 8;
+    Museum = 9;
+    Palace = 10;
+  }
+  string id = 1;
+  repeated LabyrinthNodeTag tags = 2;
+}
+
+message LabyrinthLevelDefinitionDTO {
+  string id = 1;
+  repeated LabyrinthActiveNodeDTO active_nodes = 2;
+}
+
+message LabyrinthActiveNodeDTO {
+  string node_definition_id = 1;
+  repeated LabyrinthConnectionDTO connections = 2;
+}
+
+message LabyrinthConnectionDTO {
+  string target_node_definition_id = 1;
+  repeated string intermediate_node_definition_ids = 2;
+}
+
+message LabyrinthActionTypeDefinitionDTO {
+  string id = 1;
+}
+
+message LabyrinthBattleActionDefinitionDTO {
+  string id = 1;
+  string action_type_definition_id = 2;
+  ActionComponentDTO start = 3;
+  ActionComponentDTO finish = 4;
+}
+
+message LabyrinthRiddleActionDefinitionDTO {
+  string id = 1;
+  string action_type_definition_id = 2;
+  int32 answer_count = 3;
+}
+
+message LabyrinthHideoutActionDefinitionDTO {
+  string id = 1;
+  string action_type_definition_id = 2;
+  string story_definition_id = 3;
+}
+
+message LabyrinthStashActionDefinitionDTO {
+  string id = 1;
+  string action_type_definition_id = 2;
+  ActionComponentDTO finish = 3;
+}
+
+message LabyrinthHospitalActionDefinitionDTO {
+  string id = 1;
+  string action_type_definition_id = 2;
+  ActionComponentDTO finish = 3;
+}
+
+message LabyrinthScoutActionDefinitionDTO {
+  string id = 1;
+  string action_type_definition_id = 2;
+  repeated HeroTaskFilterDTO requested_heroes = 3;
+  HeroTaskFilterDTO required_hero = 4;
+  repeated float matching_criteria_chances = 5;
+}
+
+message LabyrinthScoutActionDataDTO {
+  string hero_definition_id = 1;
+}
+
+message LabyrinthRiddleActionDataDTO {
+  int32 answer_index = 1;
+}
+
+message LabyrinthClaimCheckpointRequest {
+  int64 event_id = 1;
+  string component_id = 2;
+  string node_definition_id = 3;
+  google.protobuf.Any action_data = 4;
+}
+
+message LabyrinthBattleLocationDTO {
+  int64 event_id = 1;
+  string component_id = 2;
+  string node_definition_id = 3;
+}
+
+message LabyrinthSelectTeamRequest {
+  int64 event_id = 1;
+  string component_id = 2;
+  repeated string hero_definition_id = 3;
+}
+
+message LabyrinthResetRunRequest {
+  int64 event_id = 1;
+  string component_id = 2;
+}
+
+message LabyrinthHealHeroesRequest {
+  int64 event_id = 1;
+  string component_id = 2;
+  repeated string hero_definition_id = 3;
+  string medkit_resource_id = 4;
+}
+
+message LabyrinthAllyRewardDTO {
+  BaseRewardDTO base_data = 1;
+}
+
+message LabyrinthAllyGrantedRewardDTO {
+  LabyrinthAllyRewardDTO origin = 1;
+  BattleHeroOverrideDTO ally = 2;
+  string boosted_hero_definition_id = 3;
+}
+
+message LabyrinthHealingRewardDTO {
+  BaseRewardDTO base_data = 1;
+  float healing_amount = 2;
+}
+
+message LabyrinthKeyItemRequirementDTO {
+}
+
+message LabyrinthPickBoostRequest {
+  int64 event_id = 1;
+  string component_id = 2;
+  int32 offer_index = 3;
+}
+
+message LabyrinthPickScoutRevealRequest {
+  int64 event_id = 1;
+  string component_id = 2;
+  string action_type_definition_id = 3;
+}
+
+message StoryLabyrinthDisplayComponentDTO {
+  enum Trigger {
+    RunStart = 0;
+    ActionStart = 1;
+    ActionFinish = 2;
+  }
+  Trigger trigger = 1;
+  string labyrinth_component_id = 2;
+  string action_definition_id = 3;
+  int32 successful_runs = 4;
+}

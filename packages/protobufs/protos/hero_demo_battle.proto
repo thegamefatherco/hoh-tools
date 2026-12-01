@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+import "hero_battle.proto";
+
+message HeroDemoBattleLocationDTO {
+  string hero_demo_battle_definition_id = 1;
+}
+
+message HeroDemoBattleDefinitionDTO {
+  string definition_id = 1;
+  string hero_definition_id = 2;
+  string hero_battle_definition_id = 3;
+  repeated HeroBattleHeroAndSupportUnitDTO player_units = 4;
+}

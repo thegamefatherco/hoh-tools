@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+import "reward.proto";
+
+message EventSubscriptionComponentDTO {
+  string id = 1;
+  repeated string subscription_benefit_definition_ids = 2;
+}
+
+message EventSubscriptionStateDTO {
+  repeated string subscription_benefit_definition_ids = 1;
+}
+
+message EventSubscriptionRewardDTO {
+  BaseRewardDTO base_data = 1;
+  string event_subscription_component_id = 2;
+}

@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+import "hero_battle.proto";
+import "hero_battle_config.proto";
+import "hero_battle_log.proto";
+import "hero_shared.proto";
+import "uuid.proto";
+
+message HeroFinishWaveRequest {
+  UUID battle_id = 2;
+  repeated HeroUnitStatsUpdateDTO stats_after_wave = 3;
+  HeroBattleLogDTO battle_log = 4;
+  bool used_auto_battle = 6;
+  float battle_speed = 7;
+  repeated RecordedBattleAction recorded_actions = 8;
+  FixedPointDTO last_update_time = 10;
+  BattleResultDTO client_result = 11;
+  FixedPointDTO battle_time = 12;
+}

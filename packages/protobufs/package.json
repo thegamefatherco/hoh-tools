@@ -1,0 +1,27 @@
+{
+  "name": "@hoh-tools/protobufs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./startup": "./src/startup.ts",
+    "./google/*": "./src/generated/ts/google/protobuf/*.ts",
+    "./*": "./src/generated/ts/*.ts"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "test": "bun test",
+    "protobuf:generate": "buf generate",
+    "protobuf:lint": "buf lint protos"
+  },
+  "dependencies": {
+    "@protobuf-ts/runtime": "^2.11.1"
+  },
+  "devDependencies": {
+    "@bufbuild/buf": "^1.75.0",
+    "@hoh-tools/config": "workspace:*",
+    "@protobuf-ts/plugin": "^2.11.1",
+    "@types/bun": "latest",
+    "typescript": "^6.0.3"
+  }
+}

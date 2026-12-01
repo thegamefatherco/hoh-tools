@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+import "google/protobuf/timestamp.proto";
+import "init.proto";
+
+message LoginEventDefinitionDTO {
+  enum RewardGrantModeDTO {
+    LINEAR = 0;
+    CUMULATIVE = 1;
+    SPECIFIC_PERIOD = 2;
+  }
+  string id = 1;
+  string period_cron = 2;
+  RewardGrantModeDTO reward_mode = 3;
+  map<int32, ActionComponentDTO> rewards_by_day = 4;
+}
+
+message LoginEventStateDTO {
+  int32 unique_login_count = 1;
+  google.protobuf.Timestamp last_login_at = 2;
+  google.protobuf.Timestamp next_unlock_time = 3;
+  repeated int32 unlocked_reward_days = 4;
+  repeated int32 collected_reward_days = 5;
+  map<int32, google.protobuf.Timestamp> reward_day_collected_at = 6;
+}
+
+message CollectLoginEventRewardRequest {
+  int64 event_id = 1;
+  string login_event_definition_id = 2;
+  int32 reward_day = 3;
+}

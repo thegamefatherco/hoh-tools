@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+import "google/protobuf/any.proto";
+
+message OrRequirementDTO {
+  repeated google.protobuf.Any requirements = 1;
+}
+
+message NotRequirementDTO {
+  google.protobuf.Any requirement = 1;
+}
+
+message FeatureFlagRequirementDTO {
+  repeated string feature_flags = 1;
+  repeated string inverse_feature_flags = 2;
+}

@@ -1,0 +1,46 @@
+syntax = "proto3";
+
+enum SettingsTypeEnum {
+  PREMIUM_CONFIRMATION = 0;
+  PUSH_NOTIFICATIONS_DISABLED = 1;
+  HERO_FILTER_SELECTION = 2;
+  ONLINE_STATUS_HIDDEN = 3;
+  APP_RATING_SEEN_COUNT = 100;
+  SHOP_OFFER_HERO = 101;
+  USE_DTC_PAYMENT = 102;
+  LAST_DTC_OFFERED_TIME = 103;
+  LAST_PLAYER_AVATAR_OPEN_DATE = 104;
+  WOA_INTRO_CAROUSEL_SEEN = 105;
+  PANTHEON_INTRO_CAROUSEL_SEEN = 106;
+  HERO_LIST_FILTER = 107;
+  CHAT_SETTINGS_REVIEW_SEEN = 108;
+  BROWSER_REGISTRATION_PROMPT_SEEN = 109;
+  NON_ALLIANCE_CHAT_DEFAULT_NOTIFIED = 110;
+  BROWSER_NOTIFICATION_PROMPT_SEEN = 111;
+}
+
+message PlayerSettingsPush {
+  repeated PlayerEnumSettingsDTO enum_settings = 1;
+  repeated PlayerStringSettingsDTO string_settings = 2;
+}
+
+message UpdateEnumSettingsRequest {
+  SettingsTypeEnum type = 1;
+  int32 enum_value = 2;
+  bool active = 3;
+}
+
+message UpdateStringSettingsRequest {
+  SettingsTypeEnum type = 1;
+  string value = 2;
+}
+
+message PlayerEnumSettingsDTO {
+  SettingsTypeEnum type = 1;
+  repeated int32 active_enum_values = 2;
+}
+
+message PlayerStringSettingsDTO {
+  SettingsTypeEnum type = 1;
+  string value = 2;
+}
