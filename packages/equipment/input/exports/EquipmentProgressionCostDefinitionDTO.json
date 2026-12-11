@@ -1,0 +1,386 @@
+[
+  {
+    "definition_id": "equipment_progression_cost.rarity_5",
+    "level_costs": {
+      "1": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "50"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Guaranteed"
+      },
+      "2": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "95"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Guaranteed"
+      },
+      "3": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "125"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.High1"
+      },
+      "4": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "175"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.High1"
+      },
+      "5": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "235"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.High2"
+      },
+      "6": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "320"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Medium1"
+      },
+      "7": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "440"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Medium2"
+      },
+      "8": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "600"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Low1"
+      },
+      "9": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "820"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Low2"
+      },
+      "10": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "1100"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Low3"
+      },
+      "11": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "1500"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Tiny1"
+      },
+      "12": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "2100"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Tiny1"
+      },
+      "13": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "2800"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Tiny2"
+      },
+      "14": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "3900"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Tiny3"
+      },
+      "15": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "5300"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Tiny4"
+      }
+    },
+    "@type": "type.googleapis.com/EquipmentProgressionCostDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_progression_cost.rarity_2",
+    "level_costs": {
+      "1": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "25"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Guaranteed"
+      },
+      "2": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "45"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Guaranteed"
+      },
+      "3": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "55"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.High1"
+      }
+    },
+    "@type": "type.googleapis.com/EquipmentProgressionCostDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_progression_cost.rarity_3",
+    "level_costs": {
+      "1": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "30"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Guaranteed"
+      },
+      "2": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "55"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Guaranteed"
+      },
+      "3": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "70"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.High1"
+      },
+      "4": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "95"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.High1"
+      },
+      "5": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "125"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.High2"
+      },
+      "6": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "170"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Medium1"
+      },
+      "7": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "220"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Medium2"
+      }
+    },
+    "@type": "type.googleapis.com/EquipmentProgressionCostDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_progression_cost.rarity_4",
+    "level_costs": {
+      "1": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "40"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Guaranteed"
+      },
+      "2": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "75"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Guaranteed"
+      },
+      "3": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "100"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.High1"
+      },
+      "4": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "135"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.High1"
+      },
+      "5": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "180"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.High2"
+      },
+      "6": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "240"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Medium1"
+      },
+      "7": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "330"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Medium2"
+      },
+      "8": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "440"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Low1"
+      },
+      "9": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "590"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Low2"
+      },
+      "10": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "800"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Low3"
+      },
+      "11": {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.embers",
+            "amount": "1080"
+          }
+        ],
+        "equipment_level_up_chance_definition_id": "equipment_level_up_chance.Tiny1"
+      }
+    },
+    "@type": "type.googleapis.com/EquipmentProgressionCostDefinitionDTO"
+  }
+]

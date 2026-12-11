@@ -1,4 +1,6 @@
+import { recordCapture } from "@/lib/capture-log";
 import { CAPTURE_MESSAGE } from "@/lib/game-cities";
+import { saveEquipment } from "@/lib/save-equipment";
 import { saveStartupCities } from "@/lib/save-startup";
 
 /** Game pages: the side panel and the toolbar button are enabled on these tabs only. */
@@ -41,6 +43,16 @@ const configure = async (): Promise<void> => {
 };
 
 const saveCapture = async (payload: unknown): Promise<void> => {
+  try {
+    await recordCapture(payload);
+  } catch (error) {
+    console.error("[hoh-tools] Could not record a game call", error);
+  }
+  try {
+    await saveEquipment(payload);
+  } catch (error) {
+    console.error("[hoh-tools] Could not read equipment from the game", error);
+  }
   try {
     await saveStartupCities(payload);
   } catch (error) {

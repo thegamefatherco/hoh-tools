@@ -31,6 +31,15 @@ export const TOOLS: readonly Tool[] = [
     id: "city-layout",
     label: "City layout optimizer",
   },
+  {
+    component: lazy(async () => {
+      const { EquipmentTool } = await import("./equipment-tool");
+      return { default: EquipmentTool };
+    }),
+    description: "Sort your equipment and find each hero's best builds.",
+    id: "equipment",
+    label: "Equipment advisor",
+  },
 ];
 
 const [DEFAULT_TOOL] = TOOLS;

@@ -5,6 +5,8 @@ export enum ProxyEventSource {
 
 /** What a watched response is. */
 export enum ProxyEvent {
+  /** Any other game call (`/game/*`): equipment actions, battles, batches… */
+  GAME = "game",
   STARTUP = "startup",
 }
 
@@ -12,4 +14,10 @@ export enum ProxyEvent {
 export enum StorageKey {
   /** Cities read from the game: `Record<cityId, StoredGameCity>`. */
   CITY_SNAPSHOTS = "city-snapshots",
+  /** Recorded game calls, for working out what the game sends: `CaptureLogEntry[]`. */
+  CAPTURE_LOG = "capture-log",
+  /** Whether game calls are being recorded: `boolean`. */
+  CAPTURE_LOG_ENABLED = "capture-log-enabled",
+  /** Equipment and heroes read from the game: `Record<server, EquipmentSnapshot>`. */
+  EQUIPMENT_SNAPSHOTS = "equipment-snapshots",
 }

@@ -1,9 +1,12 @@
+import { snapshotBody, snapshotFetchBody } from "./body.ts";
 import type { ExtractedData } from "./types.ts";
 
 /**
  * Patches the page's `fetch` and `XMLHttpRequest` so responses can be read as they arrive.
  * It runs in the page's own JavaScript world (an injected script), never in the extension.
  * Port of the tesla proxy: handlers all run, and only responses the filter accepts are read.
+ * For those, the request body is copied too (equipment actions answer with an empty body, so
+ * what was asked is only in the request).
  */
 
 type Handler = (data: ExtractedData) => void;
@@ -12,6 +15,10 @@ const handlers: Handler[] = [];
 const requestUrls = new WeakMap<
   XMLHttpRequest,
   { method: string; url: string }
+>();
+const requestBodies = new WeakMap<
+  XMLHttpRequest,
+  Promise<ArrayBuffer | undefined>
 >();
 let shouldCapture: (url: URL) => boolean = () => false;
 let isPatched = false;
@@ -53,6 +60,16 @@ export const setProxyFilter = (filter: (url: URL) => boolean): void => {
   shouldCapture = filter;
 };
 
+const emitXhr = async (xhr: XMLHttpRequest, url: URL): Promise<void> => {
+  const response = xhr.response as ArrayBuffer;
+  emit({
+    method: requestUrls.get(xhr)?.method ?? "GET",
+    request: await requestBodies.get(xhr),
+    response,
+    url,
+  });
+};
+
 function onXhrLoad(this: XMLHttpRequest): void {
   const url = toUrl(this.responseURL);
   if (
@@ -62,11 +79,7 @@ function onXhrLoad(this: XMLHttpRequest): void {
   ) {
     return;
   }
-  emit({
-    method: requestUrls.get(this)?.method ?? "GET",
-    response: this.response,
-    url,
-  });
+  void emitXhr(this, url);
 }
 
 const patchXhr = (): void => {
@@ -86,6 +99,11 @@ const patchXhr = (): void => {
     ...args: Parameters<XMLHttpRequest["send"]>
   ): void {
     this.addEventListener("load", onXhrLoad, { passive: true });
+    const opened = requestUrls.get(this);
+    const url = opened === undefined ? null : toUrl(opened.url);
+    if (url !== null && shouldCapture(url)) {
+      requestBodies.set(this, snapshotBody(args[0]));
+    }
     Reflect.apply(originalSend, this, args);
   };
 };
@@ -93,14 +111,16 @@ const patchXhr = (): void => {
 /** Reads a copy of a fetch response; failures are logged, never thrown at the game. */
 const captureFetch = async (
   method: string,
-  response: Response
+  response: Response,
+  request: Promise<ArrayBuffer | undefined> | undefined
 ): Promise<void> => {
   const url = toUrl(response.url);
   if (url === null || !response.ok || !shouldCapture(url)) {
     return;
   }
   try {
-    emit({ method, response: await response.clone().arrayBuffer(), url });
+    const body = await response.clone().arrayBuffer();
+    emit({ method, request: await request, response: body, url });
   } catch (error) {
     console.error("[hoh-tools] Could not read a response", error);
   }
@@ -113,12 +133,18 @@ const patchFetch = (): void => {
     this: unknown,
     ...args: Parameters<typeof globalThis.fetch>
   ): Promise<Response> {
-    const response: Response = await Reflect.apply(originalFetch, this, args);
     const [input, init] = args;
+    const requestUrl = toUrl(input instanceof Request ? input.url : input);
+    // Copied before the original fetch, which consumes a Request's body.
+    const request =
+      requestUrl !== null && shouldCapture(requestUrl)
+        ? snapshotFetchBody(input, init)
+        : undefined;
+    const response: Response = await Reflect.apply(originalFetch, this, args);
     const method =
       init?.method ?? (input instanceof Request ? input.method : "GET");
     // The game gets its response right away; the copy is read on the side.
-    void captureFetch(method, response);
+    void captureFetch(method, response, request);
     return response;
   }
   // Bun's types add `preconnect`; the page's fetch is what gets replaced here.

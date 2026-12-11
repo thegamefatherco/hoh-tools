@@ -1,0 +1,32 @@
+[
+  {
+    "definition_id": "equipment_slot_type.Ring",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "order": 5,
+    "@type": "type.googleapis.com/EquipmentSlotTypeDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_slot_type.Hat",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "order": 3,
+    "@type": "type.googleapis.com/EquipmentSlotTypeDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_slot_type.Neck",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "order": 4,
+    "@type": "type.googleapis.com/EquipmentSlotTypeDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_slot_type.Hand",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "order": 1,
+    "@type": "type.googleapis.com/EquipmentSlotTypeDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_slot_type.Garment",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "order": 2,
+    "@type": "type.googleapis.com/EquipmentSlotTypeDefinitionDTO"
+  }
+]

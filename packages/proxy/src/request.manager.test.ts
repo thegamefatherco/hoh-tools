@@ -1,6 +1,7 @@
 import { describe, expect, test } from "bun:test";
 
-import { toBase64 } from "./managers/request.manager.ts";
+import { ProxyEvent } from "./enums.ts";
+import { findWatchedEvent, toBase64 } from "./managers/request.manager.ts";
 
 describe("toBase64", () => {
   test("matches the platform encoder, across chunk boundaries", () => {
@@ -10,5 +11,27 @@ describe("toBase64", () => {
 
   test("encodes an empty body", () => {
     expect(toBase64(new ArrayBuffer(0))).toBe("");
+  });
+});
+
+describe("findWatchedEvent", () => {
+  const rules = {
+    paths: { "/game/startup": { event: ProxyEvent.STARTUP } },
+    prefixes: [{ event: ProxyEvent.GAME, prefix: "/game/" }],
+  };
+
+  test("an exact path wins over a prefix", () => {
+    expect(findWatchedEvent(rules, "/game/startup")).toBe(ProxyEvent.STARTUP);
+  });
+
+  test("other game calls match the prefix", () => {
+    expect(findWatchedEvent(rules, "/game/equipment/sell")).toBe(
+      ProxyEvent.GAME
+    );
+  });
+
+  test("everything else is ignored", () => {
+    expect(findWatchedEvent(rules, "/assets/bundle.js")).toBeUndefined();
+    expect(findWatchedEvent({ paths: {} }, "/game/startup")).toBeUndefined();
   });
 });

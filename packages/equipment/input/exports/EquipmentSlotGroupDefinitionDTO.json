@@ -1,0 +1,10 @@
+[
+  {
+    "definition_id": "equipment_slot_group.Adornment",
+    "@type": "type.googleapis.com/EquipmentSlotGroupDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_slot_group.Armament",
+    "@type": "type.googleapis.com/EquipmentSlotGroupDefinitionDTO"
+  }
+]

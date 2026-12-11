@@ -76,6 +76,26 @@ describe("optimizer", () => {
     expect(scoreLayout(input, layout)).toBeGreaterThan(0);
   });
 
+  test("rotation and a tight map: incremental happiness matches the evaluator", () => {
+    const { options, setup } = loadSample();
+    const tight = { ...setup, unlocked: setup.unlocked.slice(0, -8) };
+    const input = buildInput("Capital", tight, { ...options, rotate: 1 }, 5);
+    input.opts.timeMs = SEARCH_MS;
+    input.opts.maxIterations = 20_000;
+    const engine = createEngine(input, { now: () => 0 });
+    const layout = engine.run();
+
+    checkInvariants(input, layout);
+    const state = engine.state();
+    const happiness = evaluateLayout(input, layout);
+    for (const [index, item] of input.items.entries()) {
+      if (item.K > 0 && item.M > 0) {
+        expect(state.happiness[index]).toBe(happiness[index]);
+      }
+    }
+    expect(state.score).toBeCloseTo(scoreLayout(input, layout), SCORE_DIGITS);
+  });
+
   test("pins stay where they are; invalid pins become movable", () => {
     const { options, setup } = loadSample();
     const pinned: CitySetup = {

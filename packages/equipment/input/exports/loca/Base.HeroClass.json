@@ -1,0 +1,62 @@
+{
+  "Base.HeroClass.AreaAttacker": [
+    "Area Attacker"
+  ],
+  "Base.HeroClass.AreaAttacker_Desc": [
+    "Area Attackers deal damage to all enemies in large areas. They excel against squads of smaller enemies.<br><line-height=50%><br></line-height><b><color=#3DA229>Strong</color> against:</b><br>•<indent=5%><color=#3DA229>Large Squads</color> in <color=#3DA229>Campaign</color>, <color=#3DA229>Treasure Hunt</color> and <color=#3DA229>Siege of Orléans</color>.</indent><br><line-height=50%><br></line-height><b><color=#CD2A25>Weak</color> against:</b><br>•<indent=5%><color=#CD2A25>Enemy Heroes</color> in Campaign, Arena and Treasure Hunt.</indent><br>•<indent=5%><color=#CD2A25>Tesla Storms.</color></indent>"
+  ],
+  "Base.HeroClass.Champion": [
+    "Champion"
+  ],
+  "Base.HeroClass.Champion_Desc": [
+    "Champions are offensive heroes that excel at dealing damage."
+  ],
+  "Base.HeroClass.Commander": [
+    "Commander"
+  ],
+  "Base.HeroClass.Commander_Desc": [
+    "Commanders are defensive heroes that excel at holding the line."
+  ],
+  "Base.HeroClass.Defender": [
+    "Defender"
+  ],
+  "Base.HeroClass.Defender_Desc": [
+    "Defenders charge into the breach and protect their allies.<br><line-height=50%><br></line-height><b><color=#3DA229>Strong</color> against:</b><br>•<indent=5%><color=#3DA229>Campaign</color>, <color=#3DA229>Arena</color>, <color=#3DA229>Treasure Hunt</color> and <color=#3DA229>Sparta's Last Stand</color>.</indent><br><line-height=50%><br></line-height><b><color=#CD2A25>Weak</color> against:</b><br>•<indent=5%><color=#CD2A25>Tesla Storms</color>.</indent>"
+  ],
+  "Base.HeroClass.Genius": [
+    "Genius"
+  ],
+  "Base.HeroClass.Genius_Desc": [
+    "Geniuses are offensive heroes that excel at causing explosions."
+  ],
+  "Base.HeroClass.GreatLeader": [
+    "Great Leader"
+  ],
+  "Base.HeroClass.GreatLeader_Desc": [
+    "Great Leaders are defensive heroes that boost their allies."
+  ],
+  "Base.HeroClass.Healer": [
+    "Healer"
+  ],
+  "Base.HeroClass.Healer_Desc": [
+    "Healers heal their allies. They <color=#3DA229>excel in every mode</color> but <color=#CD2A25>rely on others to deal damage</color>."
+  ],
+  "Base.HeroClass.Manipulator": [
+    "Manipulator"
+  ],
+  "Base.HeroClass.Manipulator_Desc": [
+    "Manipulators <color=#3DA229>weaken and control enemies</color>. Each has a special purpose. Some are strong against heroes, others are strong against large squads.<br><line-height=50%><br></line-height><b><color=#3DA229>Strong</color> against:</b><br>•<indent=5%><color=#3DA229>Campaign</color>, <color=#3DA229>Arena</color>, <color=#3DA229>Treasure Hunt</color>, <color=#3DA229>Siege of Orléans</color> and <color=#3DA229>Fall of Troy</color>.</indent><br><line-height=50%><br></line-height><b><color=#CD2A25>Weak</color> against:</b><br>•<indent=5%><color=#CD2A25>Tesla Storms</color>.</indent>"
+  ],
+  "Base.HeroClass.SingleStriker": [
+    "Single Striker"
+  ],
+  "Base.HeroClass.SingleStriker_Desc": [
+    "Single Strikers deal large amount of damage to single targets. They excel against enemy heroes.<br><line-height=50%><br></line-height><b><color=#3DA229>Strong</color> against:</b><br>•<indent=5%><color=#3DA229>Enemy Heroes</color> in <color=#3DA229>Campaign</color>, <color=#3DA229>Arena</color> and <color=#3DA229>Treasure Hunt</color>.</indent><br>•<indent=5%><color=#3DA229>Tesla Storms</color> and <color=#3DA229>Fall of Troy</color>.</indent><br><line-height=50%><br></line-height><b><color=#CD2A25>Weak</color> against:</b><br>•<indent=5%><color=#CD2A25>Large Squads</color> in Campaign and Treasure Hunt."
+  ],
+  "Base.HeroClass.Supporter": [
+    "Supporter"
+  ],
+  "Base.HeroClass.Supporter_Desc": [
+    "Supporters strengthen their allies. They <color=#3DA229>excel in every mode</color> but <color=#CD2A25>rely on others to deal damage</color>."
+  ]
+}

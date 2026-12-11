@@ -1,0 +1,26 @@
+[
+  {
+    "definition_id": "hero_class.SingleStriker",
+    "@type": "type.googleapis.com/HeroClassDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_class.Healer",
+    "@type": "type.googleapis.com/HeroClassDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_class.Defender",
+    "@type": "type.googleapis.com/HeroClassDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_class.Manipulator",
+    "@type": "type.googleapis.com/HeroClassDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_class.Supporter",
+    "@type": "type.googleapis.com/HeroClassDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_class.AreaAttacker",
+    "@type": "type.googleapis.com/HeroClassDefinitionDTO"
+  }
+]

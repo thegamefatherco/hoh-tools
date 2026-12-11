@@ -1,0 +1,7 @@
+[
+  {
+    "id": "equipment_cap.default",
+    "max_equipment_owned": 1200,
+    "@type": "type.googleapis.com/EquipmentCapRequirementDTO"
+  }
+]

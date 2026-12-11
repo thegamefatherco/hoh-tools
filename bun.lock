@@ -27,6 +27,8 @@
       "dependencies": {
         "@hoh-tools/city-layout": "workspace:*",
         "@hoh-tools/city-layout-ui": "workspace:*",
+        "@hoh-tools/equipment": "workspace:*",
+        "@hoh-tools/equipment-ui": "workspace:*",
         "@hoh-tools/negotiation-ui": "workspace:*",
         "@hoh-tools/protobufs": "workspace:*",
         "@hoh-tools/proxy": "workspace:*",
@@ -194,6 +196,34 @@
     "packages/config": {
       "name": "@hoh-tools/config",
       "version": "0.1.0",
+    },
+    "packages/equipment": {
+      "name": "@hoh-tools/equipment",
+      "version": "0.1.0",
+      "devDependencies": {
+        "@hoh-tools/config": "workspace:*",
+        "@hoh-tools/protobufs": "workspace:*",
+        "@types/bun": "latest",
+        "typescript": "^6.0.3",
+      },
+    },
+    "packages/equipment-ui": {
+      "name": "@hoh-tools/equipment-ui",
+      "version": "0.1.0",
+      "dependencies": {
+        "@hoh-tools/equipment": "workspace:*",
+        "@hoh-tools/ui": "workspace:*",
+        "lucide-react": "^1.56.0",
+        "react": "^19.3.0",
+        "react-dom": "^19.3.0",
+      },
+      "devDependencies": {
+        "@hoh-tools/config": "workspace:*",
+        "@types/bun": "latest",
+        "@types/react": "^19.3.0",
+        "@types/react-dom": "^19.3.0",
+        "typescript": "^6.0.3",
+      },
     },
     "packages/negotiation": {
       "name": "@hoh-tools/negotiation",
@@ -764,6 +794,10 @@
     "@hoh-tools/city-layout-ui": ["@hoh-tools/city-layout-ui@workspace:packages/city-layout-ui"],
 
     "@hoh-tools/config": ["@hoh-tools/config@workspace:packages/config"],
+
+    "@hoh-tools/equipment": ["@hoh-tools/equipment@workspace:packages/equipment"],
+
+    "@hoh-tools/equipment-ui": ["@hoh-tools/equipment-ui@workspace:packages/equipment-ui"],
 
     "@hoh-tools/negotiation": ["@hoh-tools/negotiation@workspace:packages/negotiation"],
 

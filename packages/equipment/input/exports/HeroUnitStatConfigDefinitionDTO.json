@@ -1,0 +1,388 @@
+[
+  {
+    "definition_id": "unit_stat_config.AttackBuffTakenAmp",
+    "unit_stat": "unit_stat.AttackBuffTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.StormcastDamageTakenAmp",
+    "unit_stat": "unit_stat.StormcastDamageTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.Defense",
+    "unit_stat": "unit_stat.Defense",
+    "min": 40.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.StatusEffectDurationAmp",
+    "unit_stat": "unit_stat.StatusEffectDurationAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.Attack",
+    "unit_stat": "unit_stat.Attack",
+    "min": 10.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.PoisonDamageTakenAmp",
+    "unit_stat": "unit_stat.PoisonDamageTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.AttackBuffGivenAmp",
+    "unit_stat": "unit_stat.AttackBuffGivenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.MaxFocus",
+    "unit_stat": "unit_stat.MaxFocus",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.InitialFocusInSecondsBonus",
+    "unit_stat": "unit_stat.InitialFocusInSecondsBonus",
+    "min": 0.0,
+    "formatting_type": "CUSTOM",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.PoisonDamageAmp",
+    "unit_stat": "unit_stat.PoisonDamageAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.SquadRows",
+    "unit_stat": "unit_stat.SquadRows",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.SingleTargetDamageAmp",
+    "unit_stat": "unit_stat.SingleTargetDamageAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.AttackRadius",
+    "unit_stat": "unit_stat.AttackRadius",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.BleedDamageAmp",
+    "unit_stat": "unit_stat.BleedDamageAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.ProjectileSpeed",
+    "unit_stat": "unit_stat.ProjectileSpeed",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.HealGivenAmp",
+    "unit_stat": "unit_stat.HealGivenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.HitTime",
+    "unit_stat": "unit_stat.HitTime",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.AoeDamageTakenAmp",
+    "unit_stat": "unit_stat.AoeDamageTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.Focus",
+    "unit_stat": "unit_stat.Focus",
+    "battle_start_unit_stat": "unit_stat.Focus",
+    "max_unit_stat": "unit_stat.MaxFocus",
+    "min": 0.0,
+    "regen_unit_stat": "unit_stat.FocusRegen",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.DefenseBuffGivenAmp",
+    "unit_stat": "unit_stat.DefenseBuffGivenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.AuraRangeAmp",
+    "unit_stat": "unit_stat.AuraRangeAmp",
+    "min": 0.0,
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.ExpectedSquadSize",
+    "unit_stat": "unit_stat.ExpectedSquadSize",
+    "min": 1.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.LightningDamageTakenAmp",
+    "unit_stat": "unit_stat.LightningDamageTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.BasicAttackDamageAmp",
+    "unit_stat": "unit_stat.BasicAttackDamageAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.CritHealChance",
+    "unit_stat": "unit_stat.CritHealChance",
+    "min": 0.0,
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.AssetRadius",
+    "unit_stat": "unit_stat.AssetRadius",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.DotDamageTakenAmp",
+    "unit_stat": "unit_stat.DotDamageTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.BaseDamage",
+    "unit_stat": "unit_stat.BaseDamage",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.MaxHitPoints",
+    "unit_stat": "unit_stat.MaxHitPoints",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.Accuracy",
+    "unit_stat": "unit_stat.Accuracy",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.ShieldGivenAmp",
+    "unit_stat": "unit_stat.ShieldGivenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.DefenseBuffTakenAmp",
+    "unit_stat": "unit_stat.DefenseBuffTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.HitPoints",
+    "unit_stat": "unit_stat.HitPoints",
+    "battle_start_unit_stat": "unit_stat.MaxHitPoints",
+    "max_unit_stat": "unit_stat.MaxHitPoints",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.DotDamageAmp",
+    "unit_stat": "unit_stat.DotDamageAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.BurnDamageAmp",
+    "unit_stat": "unit_stat.BurnDamageAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.BurnDamageTakenAmp",
+    "unit_stat": "unit_stat.BurnDamageTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.CritChance",
+    "unit_stat": "unit_stat.CritChance",
+    "min": 0.0,
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.LightningDamageAmp",
+    "unit_stat": "unit_stat.LightningDamageAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.StormcastDamageAmp",
+    "unit_stat": "unit_stat.StormcastDamageAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.AoeDamageAmp",
+    "unit_stat": "unit_stat.AoeDamageAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.DefenseDebuffGivenAmp",
+    "unit_stat": "unit_stat.DefenseDebuffGivenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.ShieldTakenAmp",
+    "unit_stat": "unit_stat.ShieldTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.MoveSpeed",
+    "unit_stat": "unit_stat.MoveSpeed",
+    "min": 0.0,
+    "formatting_type": "CUSTOM",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.FrostDamageAmp",
+    "unit_stat": "unit_stat.FrostDamageAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.DefenseDebuffTakenAmp",
+    "unit_stat": "unit_stat.DefenseDebuffTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.SquadSpacingX",
+    "unit_stat": "unit_stat.SquadSpacingX",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.SplashDamageDivisor",
+    "unit_stat": "unit_stat.SplashDamageDivisor",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.SquadSpacingY",
+    "unit_stat": "unit_stat.SquadSpacingY",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.Shield",
+    "unit_stat": "unit_stat.Shield",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.CritDamage",
+    "unit_stat": "unit_stat.CritDamage",
+    "min": 0.0,
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.StunDurationAmp",
+    "unit_stat": "unit_stat.StunDurationAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.Evasion",
+    "unit_stat": "unit_stat.Evasion",
+    "min": 0.0,
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.BasicAttackDamageTakenAmp",
+    "unit_stat": "unit_stat.BasicAttackDamageTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.SingleTargetDamageTakenAmp",
+    "unit_stat": "unit_stat.SingleTargetDamageTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.AttackSpeed",
+    "unit_stat": "unit_stat.AttackSpeed",
+    "min": 0.0,
+    "formatting_type": "CUSTOM",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.FrostDamageTakenAmp",
+    "unit_stat": "unit_stat.FrostDamageTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.HealTakenAmp",
+    "unit_stat": "unit_stat.HealTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.StunDurationTakenAmp",
+    "unit_stat": "unit_stat.StunDurationTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.AttackRange",
+    "unit_stat": "unit_stat.AttackRange",
+    "min": 0.0,
+    "formatting_type": "CUSTOM",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.SquadSize",
+    "unit_stat": "unit_stat.SquadSize",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.FocusRegen",
+    "unit_stat": "unit_stat.FocusRegen",
+    "min": 0.0,
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  },
+  {
+    "definition_id": "unit_stat_config.BleedDamageTakenAmp",
+    "unit_stat": "unit_stat.BleedDamageTakenAmp",
+    "formatting_type": "PERCENTAGE",
+    "@type": "type.googleapis.com/HeroUnitStatConfigDefinitionDTO"
+  }
+]

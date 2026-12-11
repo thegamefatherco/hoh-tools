@@ -1,0 +1,490 @@
+[
+  {
+    "definition_id": "hero_star_up.WilliamTellLegendary",
+    "action": {
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.william_tell_fragment",
+          "amount": "-100",
+          "partially_payable": true,
+          "from_resource_change": true
+        }
+      ]
+    },
+    "unit_definition_id": "unit.Unit_WilliamTellLegendary",
+    "backdrop_asset_id": "hero_backdrop_williamtell_starup",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_battle_ability.WilliamTellLegendary",
+        "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroProgressionComponentDTO",
+        "hero_progression_definition_id": "hero_progression.Star_5",
+        "hero_progression_cost_definition_id": "hero_progression_cost.Cost_Star_5",
+        "hero_progression_ascension_cost_definition_id": "hero_progression_ascension_cost.Blue_Champion_Star_5"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_class.SingleStriker",
+        "dto_type_url": "type.googleapis.com/HeroClassDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_awakening.Champion_Star_3",
+        "dto_type_url": "type.googleapis.com/HeroAwakeningComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroPassiveAbilityDisplayComponentDTO",
+        "asset_ids": [
+          "hero_battle_ability.WilliamTellLegendary_Passive"
+        ]
+      }
+    ],
+    "origin_hero_definition_id": "hero.WilliamTell",
+    "@type": "type.googleapis.com/HeroStarUpDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_star_up.HatshepsutLegendary",
+    "action": {
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.hatshepsut_legendary_fragment",
+          "amount": "-100",
+          "partially_payable": true,
+          "from_resource_change": true
+        }
+      ]
+    },
+    "unit_definition_id": "unit.Unit_HatshepsutLegendary",
+    "backdrop_asset_id": "bigbeat_ancient_egypt_backdrop",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_battle_ability.HatshepsutLegendary",
+        "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroProgressionComponentDTO",
+        "hero_progression_definition_id": "hero_progression.Star_5",
+        "hero_progression_cost_definition_id": "hero_progression_cost.Cost_Star_5",
+        "hero_progression_ascension_cost_definition_id": "hero_progression_ascension_cost.Green_GreatLeader_Star_5"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_class.Healer",
+        "dto_type_url": "type.googleapis.com/HeroClassDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_awakening.Hatshepsut",
+        "dto_type_url": "type.googleapis.com/HeroAwakeningComponentDTO"
+      }
+    ],
+    "origin_hero_definition_id": "hero.Hatshepsut",
+    "@type": "type.googleapis.com/HeroStarUpDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_star_up.UlyssesSGrantLegendary",
+    "action": {
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.ulysses_grant_legendary_fragment",
+          "amount": "-100",
+          "partially_payable": true,
+          "from_resource_change": true
+        }
+      ]
+    },
+    "unit_definition_id": "unit.Unit_UlyssesSGrantLegendary",
+    "backdrop_asset_id": "hero_backdrop_ulyssessgrantlegendary_starup",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_battle_ability.UlyssesSGrantLegendary",
+        "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroProgressionComponentDTO",
+        "hero_progression_definition_id": "hero_progression.Star_5",
+        "hero_progression_cost_definition_id": "hero_progression_cost.Cost_Star_5",
+        "hero_progression_ascension_cost_definition_id": "hero_progression_ascension_cost.Blue_Commander_Star_5"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_class.Defender",
+        "dto_type_url": "type.googleapis.com/HeroClassDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_awakening.Commander_Star_3",
+        "dto_type_url": "type.googleapis.com/HeroAwakeningComponentDTO"
+      }
+    ],
+    "origin_hero_definition_id": "hero.UlyssesSGrant",
+    "@type": "type.googleapis.com/HeroStarUpDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_star_up.MycroftHolmesLegendary",
+    "action": {
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.mycroft_holmes_legendary_fragment",
+          "amount": "-100",
+          "partially_payable": true,
+          "from_resource_change": true
+        }
+      ]
+    },
+    "unit_definition_id": "unit.Unit_MycroftHolmesLegendary",
+    "backdrop_asset_id": "hero_backdrop_mycroftholmes",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_battle_ability.MycroftHolmesLegendary",
+        "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroProgressionComponentDTO",
+        "hero_progression_definition_id": "hero_progression.Star_5",
+        "hero_progression_cost_definition_id": "hero_progression_cost.Cost_Star_5",
+        "hero_progression_ascension_cost_definition_id": "hero_progression_ascension_cost.Yellow_Commander_Star_5"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_class.Supporter",
+        "dto_type_url": "type.googleapis.com/HeroClassDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_awakening.MycroftHolmes",
+        "dto_type_url": "type.googleapis.com/HeroAwakeningComponentDTO"
+      }
+    ],
+    "origin_hero_definition_id": "hero.MycroftHolmes",
+    "@type": "type.googleapis.com/HeroStarUpDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_star_up.AdaLovelaceLegendary",
+    "action": {
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.ada_lovelace_legendary_fragment",
+          "amount": "-100",
+          "partially_payable": true,
+          "from_resource_change": true
+        }
+      ]
+    },
+    "unit_definition_id": "unit.Unit_AdaLovelaceLegendary",
+    "backdrop_asset_id": "hero_backdrop_adalovelace_starup",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_battle_ability.AdaLovelaceLegendary",
+        "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroProgressionComponentDTO",
+        "hero_progression_definition_id": "hero_progression.Star_5",
+        "hero_progression_cost_definition_id": "hero_progression_cost.Cost_Star_5",
+        "hero_progression_ascension_cost_definition_id": "hero_progression_ascension_cost.Yellow_Genius_Star_5"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_class.AreaAttacker",
+        "dto_type_url": "type.googleapis.com/HeroClassDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_awakening.Genius_Star_3",
+        "dto_type_url": "type.googleapis.com/HeroAwakeningComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroPassiveAbilityDisplayComponentDTO",
+        "asset_ids": [
+          "hero_battle_ability.AdaLovelaceLegendary_Passive_2",
+          "hero_battle_ability.AdaLovelaceLegendary_Passive"
+        ]
+      }
+    ],
+    "origin_hero_definition_id": "hero.AdaLovelace",
+    "@type": "type.googleapis.com/HeroStarUpDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_star_up.SherlockHolmesEpic",
+    "action": {
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.sherlock_holmes_fragment",
+          "amount": "-50",
+          "partially_payable": true,
+          "from_resource_change": true
+        }
+      ]
+    },
+    "unit_definition_id": "unit.Unit_SherlockHolmesEpic",
+    "backdrop_asset_id": "hero_backdrop_sherlockholmes",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_battle_ability.SherlockHolmesEpic",
+        "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroProgressionComponentDTO",
+        "hero_progression_definition_id": "hero_progression.Star_4",
+        "hero_progression_cost_definition_id": "hero_progression_cost.Cost_Star_4",
+        "hero_progression_ascension_cost_definition_id": "hero_progression_ascension_cost.Purple_Genius_Star_4"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_star_up.SherlockHolmesLegendary",
+        "dto_type_url": "type.googleapis.com/HeroStarUpDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_class.AreaAttacker",
+        "dto_type_url": "type.googleapis.com/HeroClassDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroHiddenComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroPassiveAbilityDisplayComponentDTO",
+        "asset_ids": [
+          "hero_battle_ability.SherlockHolmesEpic_Passive"
+        ]
+      }
+    ],
+    "origin_hero_definition_id": "hero.SherlockHolmes",
+    "@type": "type.googleapis.com/HeroStarUpDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_star_up.KingMinosLegendary",
+    "action": {
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.king_minos_legendary_fragment",
+          "amount": "-100",
+          "partially_payable": true,
+          "from_resource_change": true
+        }
+      ]
+    },
+    "unit_definition_id": "unit.Unit_KingMinosLegendary",
+    "backdrop_asset_id": "hero_backdrop_kingminoslegendary_starup",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_battle_ability.KingMinosLegendary",
+        "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroProgressionComponentDTO",
+        "hero_progression_definition_id": "hero_progression.Star_5",
+        "hero_progression_cost_definition_id": "hero_progression_cost.Cost_Star_5",
+        "hero_progression_ascension_cost_definition_id": "hero_progression_ascension_cost.Yellow_Champion_Star_5"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_class.Defender",
+        "dto_type_url": "type.googleapis.com/HeroClassDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_awakening.KingMinos",
+        "dto_type_url": "type.googleapis.com/HeroAwakeningComponentDTO"
+      }
+    ],
+    "origin_hero_definition_id": "hero.KingMinos",
+    "@type": "type.googleapis.com/HeroStarUpDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_star_up.SherlockHolmesLegendary",
+    "action": {
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.sherlock_holmes_fragment",
+          "amount": "-250",
+          "partially_payable": true,
+          "from_resource_change": true
+        }
+      ]
+    },
+    "unit_definition_id": "unit.Unit_SherlockHolmesLegendary",
+    "backdrop_asset_id": "hero_backdrop_sherlockholmes",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_battle_ability.SherlockHolmesLegendary",
+        "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroProgressionComponentDTO",
+        "hero_progression_definition_id": "hero_progression.Star_5",
+        "hero_progression_cost_definition_id": "hero_progression_cost.Cost_Star_5",
+        "hero_progression_ascension_cost_definition_id": "hero_progression_ascension_cost.Purple_Genius_Star_5"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_class.AreaAttacker",
+        "dto_type_url": "type.googleapis.com/HeroClassDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_awakening.SherlockHolmesLegendary",
+        "dto_type_url": "type.googleapis.com/HeroAwakeningComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroHiddenComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroPassiveAbilityDisplayComponentDTO",
+        "asset_ids": [
+          "hero_battle_ability.SherlockHolmesLegendary_Passive"
+        ]
+      }
+    ],
+    "origin_hero_definition_id": "hero.SherlockHolmes",
+    "@type": "type.googleapis.com/HeroStarUpDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_star_up.MiyamotoMusashiLegendary",
+    "action": {
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.miyamoto_musashi_legendary_fragment",
+          "amount": "-100",
+          "partially_payable": true,
+          "from_resource_change": true
+        }
+      ]
+    },
+    "unit_definition_id": "unit.Unit_MiyamotoMusashiLegendary",
+    "backdrop_asset_id": "hero_backdrop_miyamotomusashi_starup",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_battle_ability.MiyamotoMusashiLegendary",
+        "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroProgressionComponentDTO",
+        "hero_progression_definition_id": "hero_progression.Star_5",
+        "hero_progression_cost_definition_id": "hero_progression_cost.Cost_Star_5",
+        "hero_progression_ascension_cost_definition_id": "hero_progression_ascension_cost.Purple_Champion_Star_5"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_class.SingleStriker",
+        "dto_type_url": "type.googleapis.com/HeroClassDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_awakening.Champion_Star_3",
+        "dto_type_url": "type.googleapis.com/HeroAwakeningComponentDTO"
+      }
+    ],
+    "origin_hero_definition_id": "hero.MiyamotoMusashi",
+    "@type": "type.googleapis.com/HeroStarUpDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_star_up.TribalHealerLegendary",
+    "action": {
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.tribalhealer_legendary_fragment",
+          "amount": "-100",
+          "partially_payable": true,
+          "from_resource_change": true
+        }
+      ]
+    },
+    "unit_definition_id": "unit.Unit_NayaWildwalker",
+    "backdrop_asset_id": "hero_backdrop_grass",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_battle_ability.NayaWildwalker",
+        "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroProgressionComponentDTO",
+        "hero_progression_definition_id": "hero_progression.Star_4",
+        "hero_progression_cost_definition_id": "hero_progression_cost.Cost_Star_4",
+        "hero_progression_ascension_cost_definition_id": "hero_progression_ascension_cost.Green_GreatLeader_Star_4"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_class.Healer",
+        "dto_type_url": "type.googleapis.com/HeroClassDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_awakening.GreatLeader_Star_2",
+        "dto_type_url": "type.googleapis.com/HeroAwakeningComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroPassiveAbilityDisplayComponentDTO",
+        "asset_ids": [
+          "hero_battle_ability.NayaWildwalker_Passive"
+        ]
+      }
+    ],
+    "origin_hero_definition_id": "hero.TribalHealer",
+    "@type": "type.googleapis.com/HeroStarUpDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_star_up.AshokaTheGreatLegendary",
+    "action": {
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.ashoka_the_great_legendary_fragment",
+          "amount": "-100",
+          "partially_payable": true,
+          "from_resource_change": true
+        }
+      ]
+    },
+    "unit_definition_id": "unit.Unit_AshokaTheGreatLegendary",
+    "backdrop_asset_id": "hero_backdrop_ashokathegreatlegendary_starup",
+    "components": [
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_battle_ability.AshokaTheGreatLegendary",
+        "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
+      },
+      {
+        "@type": "type.googleapis.com/HeroProgressionComponentDTO",
+        "hero_progression_definition_id": "hero_progression.Star_5",
+        "hero_progression_cost_definition_id": "hero_progression_cost.Cost_Star_5",
+        "hero_progression_ascension_cost_definition_id": "hero_progression_ascension_cost.Red_GreatLeader_Star_5"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_class.Healer",
+        "dto_type_url": "type.googleapis.com/HeroClassDefinitionDTO"
+      },
+      {
+        "@type": "type.googleapis.com/GameDesignReference",
+        "id": "hero_awakening.GreatLeader_Star_3",
+        "dto_type_url": "type.googleapis.com/HeroAwakeningComponentDTO"
+      }
+    ],
+    "origin_hero_definition_id": "hero.AshokaTheGreat",
+    "@type": "type.googleapis.com/HeroStarUpDefinitionDTO"
+  }
+]

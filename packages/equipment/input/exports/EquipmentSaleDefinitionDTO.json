@@ -1,0 +1,426 @@
+[
+  {
+    "id": "equipment_sale.rarity_2",
+    "by_equipment_level": {
+      "1": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "30"
+          }
+        ]
+      },
+      "2": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "33"
+          }
+        ]
+      },
+      "3": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "38"
+          }
+        ]
+      },
+      "4": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "47"
+          }
+        ]
+      }
+    },
+    "@type": "type.googleapis.com/EquipmentSaleDefinitionDTO"
+  },
+  {
+    "id": "equipment_sale.rarity_5",
+    "by_equipment_level": {
+      "1": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "200"
+          }
+        ]
+      },
+      "2": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "206"
+          }
+        ]
+      },
+      "3": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "217"
+          }
+        ]
+      },
+      "4": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "236"
+          }
+        ]
+      },
+      "5": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "260"
+          }
+        ]
+      },
+      "6": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "305"
+          }
+        ]
+      },
+      "7": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "370"
+          }
+        ]
+      },
+      "8": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "470"
+          }
+        ]
+      },
+      "9": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "650"
+          }
+        ]
+      },
+      "10": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "930"
+          }
+        ]
+      },
+      "11": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "1370"
+          }
+        ]
+      },
+      "12": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "2270"
+          }
+        ]
+      },
+      "13": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "3500"
+          }
+        ]
+      },
+      "14": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "6000"
+          }
+        ]
+      },
+      "15": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "10000"
+          }
+        ]
+      },
+      "16": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "18000"
+          }
+        ]
+      }
+    },
+    "@type": "type.googleapis.com/EquipmentSaleDefinitionDTO"
+  },
+  {
+    "id": "equipment_sale.rarity_4",
+    "by_equipment_level": {
+      "1": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "120"
+          }
+        ]
+      },
+      "2": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "125"
+          }
+        ]
+      },
+      "3": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "134"
+          }
+        ]
+      },
+      "4": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "149"
+          }
+        ]
+      },
+      "5": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "170"
+          }
+        ]
+      },
+      "6": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "200"
+          }
+        ]
+      },
+      "7": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "250"
+          }
+        ]
+      },
+      "8": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "330"
+          }
+        ]
+      },
+      "9": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "460"
+          }
+        ]
+      },
+      "10": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "660"
+          }
+        ]
+      },
+      "11": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "980"
+          }
+        ]
+      },
+      "12": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "1630"
+          }
+        ]
+      }
+    },
+    "@type": "type.googleapis.com/EquipmentSaleDefinitionDTO"
+  },
+  {
+    "id": "equipment_sale.rarity_3",
+    "by_equipment_level": {
+      "1": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "70"
+          }
+        ]
+      },
+      "2": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "74"
+          }
+        ]
+      },
+      "3": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "80"
+          }
+        ]
+      },
+      "4": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "91"
+          }
+        ]
+      },
+      "5": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "105"
+          }
+        ]
+      },
+      "6": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "126"
+          }
+        ]
+      },
+      "7": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "160"
+          }
+        ]
+      },
+      "8": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.embers",
+            "amount": "213"
+          }
+        ]
+      }
+    },
+    "@type": "type.googleapis.com/EquipmentSaleDefinitionDTO"
+  }
+]

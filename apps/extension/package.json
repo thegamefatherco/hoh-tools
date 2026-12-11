@@ -18,6 +18,8 @@
   "dependencies": {
     "@hoh-tools/city-layout": "workspace:*",
     "@hoh-tools/city-layout-ui": "workspace:*",
+    "@hoh-tools/equipment": "workspace:*",
+    "@hoh-tools/equipment-ui": "workspace:*",
     "@hoh-tools/negotiation-ui": "workspace:*",
     "@hoh-tools/protobufs": "workspace:*",
     "@hoh-tools/proxy": "workspace:*",

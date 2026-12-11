@@ -58,9 +58,26 @@ export interface Engine {
   state: () => EngineState;
 }
 
+/** What one kind of move did during a search (benchmarks). */
+export interface OperatorStats {
+  /** Moves the acceptance rule kept. */
+  accepted: number;
+  calls: number;
+  /** Accepted moves that raised the shaped score. */
+  improved: number;
+  /** Wall time spent, including the acceptance test and any undo. */
+  ms: number;
+  /** Moves that produced a valid candidate layout. */
+  valid: number;
+  /** Work units spent (placement checks and evaluations). */
+  work: number;
+}
+
 export interface EngineEnvironment {
   /** Milliseconds clock; tests pass a fake one. */
   now?: () => number;
+  /** Filled with per-move statistics when given (benchmarks). */
+  stats?: Record<string, OperatorStats>;
 }
 
 const FREE = -1;
@@ -86,10 +103,15 @@ const MIN_TEMPERATURE = 1e-6;
 const RELOAD_AT = 0.75;
 const RESTORE_EPSILON = 1e-12;
 
+/**
+ * The move mix. Ruin-and-recreate costs ~200 cheap moves, so it gets a small share: in
+ * benchmarks 1–3 % beat the reference's 10 % on loose and tight cities alike, and an
+ * adaptive (ALNS) mix starved it and greedy on tight ones.
+ */
 const PLACE_UNPLACED = 0.05;
-const P_SWAP = PLACE_UNPLACED + 0.33;
-const P_RELOCATE = P_SWAP + 0.28;
-const P_SHIFT = P_RELOCATE + 0.14;
+const P_SWAP = PLACE_UNPLACED + 0.365;
+const P_RELOCATE = P_SWAP + 0.31;
+const P_SHIFT = P_RELOCATE + 0.155;
 const P_GREEDY = P_SHIFT + 0.1;
 
 const RELOCATE_TRIES = 25;
@@ -123,7 +145,7 @@ type Position = [number, number, number];
 // oxlint-disable-next-line max-lines-per-function, max-statements, complexity
 export const createEngine = (
   input: EngineInput,
-  { now = Date.now }: EngineEnvironment = {}
+  { now = Date.now, stats }: EngineEnvironment = {}
 ): Engine => {
   const { W, H, terrain, items } = input;
   const count = items.length;
@@ -174,7 +196,6 @@ export const createEngine = (
   let unplaced = count;
   const { totalW } = input;
   const penalty = unplacedPenalty(totalW);
-  const statics = staticSources(input);
 
   for (let cell = 0; cell < W * H; cell += 1) {
     occupancy[cell] = terrain[cell] ? FREE : BLOCKED;
@@ -196,23 +217,126 @@ export const createEngine = (
   const canRotate = (i: number): boolean =>
     allowRotation && items[i].w !== items[i].h;
 
-  const canPlace = (i: number, x: number, y: number, rot: number): boolean => {
-    const w = widthOf(i, rot);
-    const h = heightOf(i, rot);
-    if (x < 0 || y < 0 || x + w > W || y + h > H) {
-      return false;
+  /**
+   * Free run per cell: how many free cells of the cell's own terrain start at it, going
+   * right. `canPlace` then checks one cell per footprint row.
+   */
+  const freeRun = new Int16Array(W * H);
+  const runAt = (cell: number, x: number): number => {
+    if (occupancy[cell] !== FREE) {
+      return 0;
     }
+    return x + 1 < W &&
+      occupancy[cell + 1] === FREE &&
+      terrain[cell + 1] === terrain[cell]
+      ? freeRun[cell + 1] + 1
+      : 1;
+  };
+  for (let y = 0; y < H; y += 1) {
+    for (let x = W - 1; x >= 0; x -= 1) {
+      freeRun[y * W + x] = runAt(y * W + x, x);
+    }
+  }
+  /** Recomputes row y after cells [fromX, toX] changed; stops once the runs agree again. */
+  const refreshRow = (y: number, fromX: number, toX: number): void => {
+    const row = y * W;
+    for (let x = toX; x >= 0; x -= 1) {
+      const cell = row + x;
+      const next = runAt(cell, x);
+      if (x < fromX && freeRun[cell] === next) {
+        return;
+      }
+      freeRun[cell] = next;
+    }
+  };
+
+  /** Placement checks and evaluations so far: the cost measure of the moves. */
+  let work = 0;
+
+  /**
+   * 0 when i fits at (x, y, rot) (in bounds), else how many anchors to the right also fail:
+   * a row that blocks x blocks every anchor inside the same short free run.
+   */
+  const misfit = (i: number, x: number, y: number, rot: number): number => {
+    work += 1;
+    const w = widthOf(i, rot);
     const need = items[i].water ? 2 : 1;
-    for (let yy = y; yy < y + h; yy += 1) {
-      const row = yy * W;
-      for (let xx = x; xx < x + w; xx += 1) {
-        const cell = row + xx;
-        if (occupancy[cell] !== FREE || terrain[cell] !== need) {
-          return false;
-        }
+    for (
+      let cell = y * W + x, end = cell + heightOf(i, rot) * W;
+      cell < end;
+      cell += W
+    ) {
+      if (terrain[cell] !== need || freeRun[cell] < w) {
+        return Math.max(1, freeRun[cell]);
       }
     }
-    return true;
+    return 0;
+  };
+
+  const canPlace = (i: number, x: number, y: number, rot: number): boolean =>
+    x >= 0 &&
+    y >= 0 &&
+    x + widthOf(i, rot) <= W &&
+    y + heightOf(i, rot) <= H &&
+    misfit(i, x, y, rot) === 0;
+
+  /**
+   * Happiness grids, one per producer footprint: cell (x, y) holds the points a building of
+   * that footprint anchored at (x, y) gets from the static sources and the placed culture
+   * sources. A footprint at x overlaps a reach zone [zx, zx + zw) exactly when
+   * zx − w < x < zx + zw, so a source adds its points to one rectangle of each grid.
+   */
+  const grids: Float64Array[] = [];
+  const gridW: number[] = [];
+  const gridH: number[] = [];
+  const shapeOf = new Int16Array(2 * count);
+  const statics = staticSources(input);
+  {
+    const byShape = new Map<string, number>();
+    const gridFor = (w: number, h: number): number => {
+      const key = `${w}x${h}`;
+      const known = byShape.get(key);
+      if (known !== undefined) {
+        return known;
+      }
+      const grid = new Float64Array(W * H);
+      for (let y = 0; y + h <= H; y += 1) {
+        for (let x = 0; x + w <= W; x += 1) {
+          grid[y * W + x] = staticHappiness(statics, x, y, w, h, areaInside);
+        }
+      }
+      byShape.set(key, grids.length);
+      grids.push(grid);
+      gridW.push(w);
+      gridH.push(h);
+      return grids.length - 1;
+    };
+    for (const i of producers) {
+      shapeOf[2 * i] = gridFor(items[i].w, items[i].h);
+      shapeOf[2 * i + 1] = gridFor(items[i].h, items[i].w);
+    }
+  }
+
+  /** Adds `delta` to the anchors of every grid that culture source c (placed) reaches. */
+  const spreadToGrids = (c: number, delta: number): void => {
+    const range = items[c].culture?.[0] ?? 0;
+    const zx = px[c] - range;
+    const zy = py[c] - range;
+    const zw = widthOf(c, rotation[c]) + 2 * range;
+    const zh = heightOf(c, rotation[c]) + 2 * range;
+    for (let g = 0; g < grids.length; g += 1) {
+      const grid = grids[g];
+      const x0 = Math.max(0, zx - gridW[g] + 1);
+      const x1 = Math.min(W - gridW[g], zx + zw - 1);
+      const y0 = Math.max(0, zy - gridH[g] + 1);
+      const y1 = Math.min(H - gridH[g], zy + zh - 1);
+      for (let y = y0; y <= y1; y += 1) {
+        for (let cell = y * W + x0, end = y * W + x1; cell <= end; cell += 1) {
+          grid[cell] += delta;
+        }
+      }
+      work += 1;
+    }
   };
 
   const value = (i: number, h: number): number =>
@@ -220,48 +344,9 @@ export const createEngine = (
   const linear = (i: number, h: number): number =>
     items[i].K * Math.min(h, items[i].M);
 
-  /** Points culture source c (placed) gives to the rectangle. */
-  const contribution = (
-    c: number,
-    x: number,
-    y: number,
-    w: number,
-    h: number
-  ): number => {
-    const { culture } = items[c];
-    if (!culture) {
-      return 0;
-    }
-    const [range, points] = culture;
-    return rectsOverlap(
-      x,
-      y,
-      w,
-      h,
-      px[c] - range,
-      py[c] - range,
-      widthOf(c, rotation[c]) + 2 * range,
-      heightOf(c, rotation[c]) + 2 * range
-    )
-      ? points
-      : 0;
-  };
-
-  const happinessAt = (
-    i: number,
-    x: number,
-    y: number,
-    w: number,
-    h: number
-  ): number => {
-    let sum = staticHappiness(statics, x, y, w, h, areaInside);
-    for (const c of cultures) {
-      if (c !== i && placed[c]) {
-        sum += contribution(c, x, y, w, h);
-      }
-    }
-    return sum;
-  };
+  /** Happiness producer i would have at (x, y, rot); i itself must not be spreading. */
+  const happinessAt = (i: number, x: number, y: number, rot: number): number =>
+    grids[shapeOf[2 * i + rot]][y * W + x];
 
   const setOccupancy = (i: number, mark: number): void => {
     const w = widthOf(i, rotation[i]);
@@ -270,6 +355,7 @@ export const createEngine = (
       for (let xx = px[i]; xx < px[i] + w; xx += 1) {
         occupancy[yy * W + xx] = mark;
       }
+      refreshRow(yy, px[i], px[i] + w - 1);
     }
   };
 
@@ -280,6 +366,7 @@ export const createEngine = (
       return;
     }
     const [range] = culture;
+    spreadToGrids(i, delta);
     const ex = px[i] - range;
     const ey = py[i] - range;
     const ew = widthOf(i, rotation[i]) + 2 * range;
@@ -316,7 +403,7 @@ export const createEngine = (
     unplaced -= 1;
     setOccupancy(i, i);
     if (isProducer[i]) {
-      const h = happinessAt(i, x, y, widthOf(i, rot), heightOf(i, rot));
+      const h = happinessAt(i, x, y, rot);
       happiness[i] = h;
       sumTrue += value(i, h);
       sumLin += linear(i, h);
@@ -370,48 +457,72 @@ export const createEngine = (
     return touching / (2 * (w + h));
   };
 
-  /** Shaped score change of placing i at (x, y, rot), without mutating. */
-  const gainAt = (i: number, x: number, y: number, rot: number): number => {
-    let gain = 0;
-    const w = widthOf(i, rot);
-    const h = heightOf(i, rot);
-    if (isProducer[i]) {
-      const s = happinessAt(i, x, y, w, h);
-      gain += value(i, s) + lambda * linear(i, s);
+  /**
+   * Shaped gain culture source i would give the placed producers from each anchor of the
+   * window [x0, x1] × [y0, y1], for footprint w × h. Each producer's gain is fixed during a
+   * scan, and its anchors form a rectangle, so a 2D difference array sums them all at once:
+   * afterwards `cultureGain[(y − y0)·(x1 − x0 + 2) + x − x0]` is the gain at (x, y).
+   */
+  const cultureGain = new Float64Array((W + 2) * (H + 2));
+  const fillCultureGain = (
+    i: number,
+    w: number,
+    h: number,
+    x0: number,
+    y0: number,
+    x1: number,
+    y1: number
+  ): void => {
+    const [range, points] = items[i].culture ?? [0, 0];
+    const stride = x1 - x0 + 2;
+    const rows = y1 - y0 + 2;
+    cultureGain.fill(0, 0, stride * rows);
+    for (const q of producers) {
+      if (q === i || !placed[q]) {
+        continue;
+      }
+      const old = happiness[q];
+      const gain =
+        value(q, old + points) -
+        value(q, old) +
+        lambda * (linear(q, old + points) - linear(q, old));
+      if (gain === 0) {
+        continue;
+      }
+      // Anchors x with x − range < qx + qw and qx < x + w + range.
+      const ax0 = Math.max(x0, px[q] - w - range + 1);
+      const ax1 = Math.min(x1, px[q] + widthOf(q, rotation[q]) + range - 1);
+      const ay0 = Math.max(y0, py[q] - h - range + 1);
+      const ay1 = Math.min(y1, py[q] + heightOf(q, rotation[q]) + range - 1);
+      if (ax0 > ax1 || ay0 > ay1) {
+        continue;
+      }
+      const top = (ay0 - y0) * stride;
+      const bottom = (ay1 + 1 - y0) * stride;
+      cultureGain[top + ax0 - x0] += gain;
+      cultureGain[top + ax1 + 1 - x0] -= gain;
+      cultureGain[bottom + ax0 - x0] -= gain;
+      cultureGain[bottom + ax1 + 1 - x0] += gain;
     }
-    const { culture } = items[i];
-    if (isCulture[i] && culture) {
-      const [range, points] = culture;
-      for (const q of producers) {
-        if (
-          q !== i &&
-          placed[q] &&
-          rectsOverlap(
-            px[q],
-            py[q],
-            widthOf(q, rotation[q]),
-            heightOf(q, rotation[q]),
-            x - range,
-            y - range,
-            w + 2 * range,
-            h + 2 * range
-          )
-        ) {
-          const old = happiness[q];
-          gain +=
-            value(q, old + points) -
-            value(q, old) +
-            lambda * (linear(q, old + points) - linear(q, old));
+    for (let row = 0; row < rows; row += 1) {
+      const base = row * stride;
+      for (let column = 1; column < stride; column += 1) {
+        cultureGain[base + column] += cultureGain[base + column - 1];
+      }
+      if (row > 0) {
+        for (let column = 0; column < stride; column += 1) {
+          cultureGain[base + column] += cultureGain[base - stride + column];
         }
       }
     }
-    return gain;
+    work += producers.length;
   };
 
   // Tie-break weight for compactness; scaled up when packing is tight.
   let compactWeight = LOOSE_COMPACT_WEIGHT * totalW;
   let tight = false;
 
+  /** The best anchor for i in the window by shaped gain + compactness, or null. */
   const bestPosition = (
     i: number,
     fromX: number,
@@ -424,21 +535,43 @@ export const createEngine = (
     const rotations = canRotate(i) ? [0, 1] : [0];
     const x0 = Math.max(0, fromX);
     const y0 = Math.max(0, fromY);
-    const x1 = Math.min(W - 1, toX);
-    const y1 = Math.min(H - 1, toY);
     for (const rot of rotations) {
+      const x1 = Math.min(W - widthOf(i, rot), toX);
+      const y1 = Math.min(H - heightOf(i, rot), toY);
+      if (x1 < x0 || y1 < y0) {
+        continue;
+      }
+      const spreads = isCulture[i] === 1;
+      if (spreads) {
+        fillCultureGain(i, widthOf(i, rot), heightOf(i, rot), x0, y0, x1, y1);
+      }
+      const stride = x1 - x0 + 2;
       for (let y = y0; y <= y1; y += 1) {
-        for (let x = x0; x <= x1; x += 1) {
-          if (canPlace(i, x, y, rot)) {
+        for (let x = x0; x <= x1;) {
+          const skip = misfit(i, x, y, rot);
+          if (skip > 0) {
+            x += skip;
+            continue;
+          }
+          let gain = 0;
+          if (isProducer[i]) {
+            const s = happinessAt(i, x, y, rot);
+            gain += value(i, s) + lambda * linear(i, s);
+          }
+          if (spreads) {
+            gain += cultureGain[(y - y0) * stride + x - x0];
+          }
+          const tie = TIE_BREAK * random();
+          // Contact is at most 1: skip counting it when even full contact can't win.
+          if (gain + compactWeight + tie > bestValue) {
             const candidate =
-              gainAt(i, x, y, rot) +
-              compactWeight * contact(i, x, y, rot) +
-              TIE_BREAK * random();
+              gain + compactWeight * contact(i, x, y, rot) + tie;
             if (candidate > bestValue) {
               bestValue = candidate;
               best = [x, y, rot];
             }
           }
+          x += 1;
         }
       }
     }
@@ -589,9 +722,8 @@ export const createEngine = (
     return false;
   };
 
-  const trySwap = (): SnapshotEntry[] | null => {
-    const i = pickMovable();
-    const j = pickMovable();
+  /** Swaps placed items i and j (corner-aligned in each other's spot), or returns null. */
+  const swapPair = (i: number, j: number): SnapshotEntry[] | null => {
     if (
       i === j ||
       !placed[i] ||
@@ -621,6 +753,9 @@ export const createEngine = (
     restore(snap);
     return null;
   };
+
+  const trySwap = (): SnapshotEntry[] | null =>
+    swapPair(pickMovable(), pickMovable());
 
   const tryGreedy = (): SnapshotEntry[] | null => {
     const i = pickMovable();
@@ -752,24 +887,62 @@ export const createEngine = (
     return snap;
   };
 
+  /** The kind of the last move tried, for the statistics. */
+  let lastKind = "";
   const tryMove = (): SnapshotEntry[] | null => {
     const r = random();
     if (unplaced && r < PLACE_UNPLACED) {
+      lastKind = "place";
       return tryPlaceUnplaced();
     }
     if (r < P_SWAP) {
+      lastKind = "swap";
       return trySwap();
     }
     if (r < P_RELOCATE) {
+      lastKind = "relocate";
       return tryRelocate();
     }
     if (r < P_SHIFT) {
+      lastKind = "shift";
       return tryShift();
     }
     if (r < P_GREEDY) {
+      lastKind = "greedy";
       return tryGreedy();
     }
+    lastKind = "ruin";
     return tryRuin();
+  };
+
+  let moveStarted = 0;
+  /** Counts a finished move in `stats`. */
+  const record = (
+    workBefore: number,
+    valid: boolean,
+    accepted: boolean,
+    improved: boolean
+  ): void => {
+    if (!stats) {
+      return;
+    }
+    const entry = stats[lastKind] ?? {
+      accepted: 0,
+      calls: 0,
+      improved: 0,
+      ms: 0,
+      valid: 0,
+      work: 0,
+    };
+    const time = performance.now();
+    entry.ms += time - moveStarted;
+    moveStarted = time;
+    entry.calls += 1;
+    entry.valid += valid ? 1 : 0;
+    entry.accepted += accepted ? 1 : 0;
+    entry.improved += improved ? 1 : 0;
+    entry.work += work - workBefore;
+    stats[lastKind] = entry;
   };
 
   const exportLayout = (): Layout => ({
@@ -930,6 +1103,10 @@ export const createEngine = (
         }
         fresh = false;
         search.iterations += 1;
+        const workBefore = work;
+        if (stats) {
+          moveStarted = performance.now();
+        }
         const snap = tryMove();
         if (snap) {
           const next = shaped();
@@ -941,9 +1118,13 @@ export const createEngine = (
             search.t0 === null ? CALIBRATION_TEMPERATURE : search.temperature;
           if (delta >= 0 || random() < Math.exp(delta / t)) {
             accept(next);
+            record(workBefore, true, true, delta > 0);
           } else {
             restore(snap);
+            record(workBefore, true, false, false);
           }
+        } else {
+          record(workBefore, false, false, false);
         }
       }
       return finish();

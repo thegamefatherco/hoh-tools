@@ -4,12 +4,14 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./equipment-events": "./src/equipment-events.ts",
     "./startup": "./src/startup.ts",
     "./google/*": "./src/generated/ts/google/protobuf/*.ts",
     "./*": "./src/generated/ts/*.ts"
   },
   "scripts": {
     "check-types": "tsc --noEmit",
+    "decode-capture": "bun scripts/decode-capture.ts",
     "test": "bun test",
     "protobuf:generate": "buf generate",
     "protobuf:lint": "buf lint protos"

@@ -1,0 +1,326 @@
+[
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_Enchantress_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.Enchantress": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment1_Tier1_3_Tier2_2",
+    "weights_by_set_definition_id": {
+      "equipment_set.Magician": 1,
+      "equipment_set.Flapper": 1,
+      "equipment_set.Centurion": 1,
+      "equipment_set.Mystic": 1,
+      "equipment_set.Bedouin": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_Countess_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.Countess": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_RoyalEgyptian_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.RoyalEgyptian": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Armament_Tier0_2",
+    "weights_by_set_definition_id": {
+      "equipment_set.Worker": 1,
+      "equipment_set.Hunter": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Armament_Tier1_2",
+    "weights_by_set_definition_id": {
+      "equipment_set.Warrior": 1,
+      "equipment_set.Squire": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Armament_Tier1_5",
+    "weights_by_set_definition_id": {
+      "equipment_set.Bard": 1,
+      "equipment_set.Warrior": 1,
+      "equipment_set.Shaman": 1,
+      "equipment_set.Archer": 1,
+      "equipment_set.Squire": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_ScyllaDungeon_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.Enchantress": 1,
+      "equipment_set.Voyager": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_Ronin_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.Ronin": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_Ninja_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.Ninja": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_King_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.King": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_Statesman_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.Statesman": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_HornedKing_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.HornedKing": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.mockSetPool",
+    "weights_by_set_definition_id": {
+      "equipment_set.Scientist": 1,
+      "equipment_set.Warrior": 1,
+      "equipment_set.Worker": 1,
+      "equipment_set.Shaman": 1,
+      "equipment_set.Squire": 1,
+      "equipment_set.Samurai": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Armament_Tier2_5",
+    "weights_by_set_definition_id": {
+      "equipment_set.Scientist": 1,
+      "equipment_set.Monk": 1,
+      "equipment_set.Assassin": 1,
+      "equipment_set.Musketeer": 1,
+      "equipment_set.Samurai": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Armament_Tier2_5_Tier3_2",
+    "weights_by_set_definition_id": {
+      "equipment_set.Scientist": 1,
+      "equipment_set.Knight": 1,
+      "equipment_set.Assassin": 1,
+      "equipment_set.Monk": 1,
+      "equipment_set.Ninja": 1,
+      "equipment_set.Musketeer": 1,
+      "equipment_set.Samurai": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment2_Tier2_5_Tier3_2",
+    "weights_by_set_definition_id": {
+      "equipment_set.Pharaoh": 1,
+      "equipment_set.Quack": 1,
+      "equipment_set.Hussar": 1,
+      "equipment_set.Gladiator": 1,
+      "equipment_set.Warchief": 1,
+      "equipment_set.Adventurer": 1,
+      "equipment_set.Occultist": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_AnubisDungeon_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.Pharaoh": 1,
+      "equipment_set.Jackal": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment3_Tier1_5",
+    "weights_by_set_definition_id": {
+      "equipment_set.Magician": 1,
+      "equipment_set.Flapper": 1,
+      "equipment_set.Mangudai": 1,
+      "equipment_set.Druid": 1,
+      "equipment_set.General": 1,
+      "equipment_set.Lancer": 1,
+      "equipment_set.Pilot": 1,
+      "equipment_set.Khon": 1,
+      "equipment_set.Maori": 1,
+      "equipment_set.Bedouin": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_Dharma_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.Dharma": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment2_Tier1_2",
+    "weights_by_set_definition_id": {
+      "equipment_set.General": 1,
+      "equipment_set.Mangudai": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_Voyager_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.Voyager": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_Jackal_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.Jackal": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment3_Tier2_5",
+    "weights_by_set_definition_id": {
+      "equipment_set.Gladiator": 1,
+      "equipment_set.Noble": 1,
+      "equipment_set.Centurion": 1,
+      "equipment_set.Mystic": 1,
+      "equipment_set.Warchief": 1,
+      "equipment_set.Pirate": 1,
+      "equipment_set.Hussar": 1,
+      "equipment_set.Adventurer": 1,
+      "equipment_set.Occultist": 1,
+      "equipment_set.Jester": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment1_Tier1_2",
+    "weights_by_set_definition_id": {
+      "equipment_set.Lancer": 1,
+      "equipment_set.Maori": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment1_Tier2_5_Tier3_2",
+    "weights_by_set_definition_id": {
+      "equipment_set.Centurion": 1,
+      "equipment_set.Mystic": 1,
+      "equipment_set.King": 1,
+      "equipment_set.Reveler": 1,
+      "equipment_set.Noble": 1,
+      "equipment_set.Pirate": 1,
+      "equipment_set.Jester": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment1_Tier1_5",
+    "weights_by_set_definition_id": {
+      "equipment_set.Magician": 1,
+      "equipment_set.Flapper": 1,
+      "equipment_set.Lancer": 1,
+      "equipment_set.Maori": 1,
+      "equipment_set.Bedouin": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment1_Tier2_5",
+    "weights_by_set_definition_id": {
+      "equipment_set.Centurion": 1,
+      "equipment_set.Mystic": 1,
+      "equipment_set.Noble": 1,
+      "equipment_set.Pirate": 1,
+      "equipment_set.Jester": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Event_Warden_1",
+    "weights_by_set_definition_id": {
+      "equipment_set.Warden": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment2_Tier1_5",
+    "weights_by_set_definition_id": {
+      "equipment_set.General": 1,
+      "equipment_set.Pilot": 1,
+      "equipment_set.Mangudai": 1,
+      "equipment_set.Khon": 1,
+      "equipment_set.Druid": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment2_Tier2_5",
+    "weights_by_set_definition_id": {
+      "equipment_set.Warchief": 1,
+      "equipment_set.Adventurer": 1,
+      "equipment_set.Hussar": 1,
+      "equipment_set.Gladiator": 1,
+      "equipment_set.Occultist": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment2_Tier1_3_Tier2_2",
+    "weights_by_set_definition_id": {
+      "equipment_set.Pilot": 1,
+      "equipment_set.Gladiator": 1,
+      "equipment_set.Hussar": 1,
+      "equipment_set.Druid": 1,
+      "equipment_set.Khon": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Adornment3_Tier1_2",
+    "weights_by_set_definition_id": {
+      "equipment_set.General": 1,
+      "equipment_set.Lancer": 1,
+      "equipment_set.Mangudai": 1,
+      "equipment_set.Maori": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set_pool.Equipment_Reward_Armament_Tier1_3_Tier2_2",
+    "weights_by_set_definition_id": {
+      "equipment_set.Bard": 1,
+      "equipment_set.Shaman": 1,
+      "equipment_set.Archer": 1,
+      "equipment_set.Musketeer": 1,
+      "equipment_set.Samurai": 1
+    },
+    "@type": "type.googleapis.com/EquipmentSetPoolDefinitionDTO"
+  }
+]

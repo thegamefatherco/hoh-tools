@@ -1,0 +1,18 @@
+[
+  {
+    "definition_id": "equipment_rarity.3",
+    "@type": "type.googleapis.com/EquipmentRarityDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_rarity.4",
+    "@type": "type.googleapis.com/EquipmentRarityDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_rarity.5",
+    "@type": "type.googleapis.com/EquipmentRarityDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_rarity.2",
+    "@type": "type.googleapis.com/EquipmentRarityDefinitionDTO"
+  }
+]

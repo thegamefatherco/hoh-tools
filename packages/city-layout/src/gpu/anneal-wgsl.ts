@@ -22,7 +22,7 @@ struct Params {
 @group(0) @binding(5) var<storage, read_write> HAP: array<f32>;
 // Per chain: sumTrue, sumLin, current, bestScore, then CAL calibration samples.
 @group(0) @binding(6) var<storage, read_write> CF: array<f32>;
-// Per chain: rng state, unplaced, calibration sample count, spare.
+// Per chain: rng state, unplaced, calibration sample count, resample source (chain + 1, or 0).
 @group(0) @binding(7) var<storage, read_write> CU: array<u32>;
 
 const ITEM_U = 5u;
@@ -37,6 +37,7 @@ const PLACED_BIT = 33554432u; // 1 << 25
 const MODE_ANNEAL = 0u;
 const MODE_CALIBRATE = 1u;
 const MODE_REBUILD = 2u;
+const MODE_RESAMPLE = 3u;
 
 const PLACE_UNPLACED = 0.05;
 // Swap, relocate and shift keep the CPU engine's proportions (0.33 : 0.28 : 0.14).
@@ -384,7 +385,19 @@ fn main(@builtin(global_invocation_id) gid: vec3<u32>) {
   rng = CU[cu];
   unplaced = CU[cu + 1u];
 
-  if (P.mode == MODE_REBUILD) {
+  if (P.mode == MODE_RESAMPLE) {
+    // Population step: a chain marked with a source takes over that chain's best layout.
+    // Sources are never marked themselves, so their best slots stay put while others read.
+    let source = CU[cu + 3u];
+    if (source == 0u) { return; }
+    CU[cu + 3u] = 0u;
+    let from = (P.chains + source - 1u) * P.count;
+    for (var i = 0u; i < P.count; i += 1u) {
+      POS[bestBase + i] = POS[from + i];
+    }
+  }
+
+  if (P.mode == MODE_REBUILD || P.mode == MODE_RESAMPLE) {
     rebuild();
     CF[cf] = sumTrue;
     CF[cf + 1u] = sumLin;

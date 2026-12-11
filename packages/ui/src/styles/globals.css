@@ -5,6 +5,7 @@
 @source "../**/*.{ts,tsx}";
 @source "../../../negotiation-ui/src";
 @source "../../../city-layout-ui/src";
+@source "../../../equipment-ui/src";
 
 @custom-variant dark (&:is(.dark *));
 

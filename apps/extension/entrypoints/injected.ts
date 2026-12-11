@@ -1,13 +1,18 @@
 import { initializeProxy } from "@hoh-tools/proxy";
 import { ProxyEvent } from "@hoh-tools/proxy/enums";
 import { initializeRequestManager } from "@hoh-tools/proxy/managers/request.manager";
-import type { WatchedPaths } from "@hoh-tools/proxy/types";
+import type { WatchRules } from "@hoh-tools/proxy/types";
 
 /** Set on the page's window once patched, so a reinjected script (dev reloads) doesn't patch twice. */
 const PATCH_WINDOW_KEY = "__hohtools_proxy_patched";
 
-const WATCHED_PATHS: WatchedPaths = {
-  "/game/startup": { event: ProxyEvent.STARTUP },
+/**
+ * The startup response, plus every other game call: equipment actions answer with an empty
+ * body, so their requests and the pushes other calls carry are what keep the tools current.
+ */
+const WATCH_RULES: WatchRules = {
+  paths: { "/game/startup": { event: ProxyEvent.STARTUP } },
+  prefixes: [{ event: ProxyEvent.GAME, prefix: "/game/" }],
 };
 
 /**
@@ -22,5 +27,5 @@ export default defineUnlistedScript(() => {
   }
   page[PATCH_WINDOW_KEY] = true;
   initializeProxy();
-  initializeRequestManager(WATCHED_PATHS);
+  initializeRequestManager(WATCH_RULES);
 });

@@ -39,6 +39,9 @@ const PARAM_BYTES = 80;
 const MODE_ANNEAL = 0;
 const MODE_CALIBRATE = 1;
 const MODE_REBUILD = 2;
+const MODE_RESAMPLE = 3;
+/** CU slot where a chain is told which chain's best layout to take over. */
+const CU_SOURCE = 3;
 
 // Same schedule constants as the CPU engine (§6.4).
 const DEFAULT_LAMBDA = 0.25;
@@ -50,6 +53,15 @@ const WARM_TEMPERATURE_SCALE = 0.3;
 const TEMPERATURE_RATIO = 2000;
 const MIN_TEMPERATURE = 1e-6;
 const RELOAD_AT = 0.75;
+/**
+ * Population annealing (Hukushima & Iba 2003): this often, the worst quarter of the chains
+ * take over the best quarter's best layouts, so the effort gathers where the layouts are good.
+ * In a CPU check with 16 short chains it beat independent chains; with only a few long
+ * chains (the CPU workers) the loss of variety cost more than it gave.
+ */
+const RESAMPLE_EVERY = 0.1;
+const RESAMPLE_SHARE = 0.25;
+const MIN_RESAMPLE_CHAINS = 8;
 
 const START_ITERATIONS = 16;
 const MIN_ITERATIONS = 2;
@@ -302,6 +314,29 @@ export const runGpuSearch = async (
     return new Float32Array(bytes.buffer);
   };
 
+  /** The population step: the worst chains restart from the best chains' best layouts. */
+  const resample = async (): Promise<void> => {
+    const floatsNow = await readChainFloats();
+    const ranked = Array.from({ length: chains }, (_, chain) => chain).toSorted(
+      (left, right) =>
+        floatsNow[right * CF_STRIDE + BEST_SCORE] -
+        floatsNow[left * CF_STRIDE + BEST_SCORE]
+    );
+    const moved = Math.floor(chains * RESAMPLE_SHARE);
+    const source = new Uint32Array(1);
+    for (let k = 0; k < moved; k += 1) {
+      // Stored as chain + 1: 0 means "keep your own". writeBuffer copies the data at once.
+      source[0] = ranked[k] + 1;
+      device.queue.writeBuffer(
+        chainState,
+        (ranked[chains - 1 - k] * CU_STRIDE + CU_SOURCE) * BYTES,
+        source
+      );
+    }
+    writeParams(MODE_RESAMPLE, 0, 0, 0);
+    await dispatch();
+  };
+
   const startScore = scoreLayout(input, start);
   let best: Layout = start;
   let bestScore = startScore;
@@ -412,6 +447,7 @@ export const runGpuSearch = async (
     const tEnd = t0 / TEMPERATURE_RATIO;
 
     let reloaded = false;
+    let nextResample = RESAMPLE_EVERY;
     while (lost.reason === null) {
       const time = now();
       const fraction = (time - started) / timeMs;
@@ -423,6 +459,13 @@ export const runGpuSearch = async (
         writeParams(MODE_REBUILD, 0, 0, 0);
         // oxlint-disable-next-line no-await-in-loop -- the reload must land before annealing on
         await dispatch();
+      }
+      if (fraction >= nextResample) {
+        nextResample += RESAMPLE_EVERY;
+        if (chains >= MIN_RESAMPLE_CHAINS) {
+          // oxlint-disable-next-line no-await-in-loop -- the resample must land before annealing on
+          await resample();
+        }
       }
       const lambda = input.opts.tiered
         ? initialLambda * (1 - fraction) + LAMBDA_FLOOR

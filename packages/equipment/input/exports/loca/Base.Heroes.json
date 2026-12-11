@@ -1,0 +1,443 @@
+{
+  "Base.Heroes.hero.AbrahamLincoln_Name": [
+    "Abraham Lincoln"
+  ],
+  "Base.Heroes.hero.Achilles_Name": [
+    "Achilles"
+  ],
+  "Base.Heroes.hero.AdaBlackjack_Name": [
+    "Ada Blackjack"
+  ],
+  "Base.Heroes.hero.AdaLovelace_Name": [
+    "Ada Lovelace"
+  ],
+  "Base.Heroes.hero.AhmadIbnMajid_Name": [
+    "Ahmad ibn Majid"
+  ],
+  "Base.Heroes.hero.AlbertEinstein_Name": [
+    "Albert Einstein"
+  ],
+  "Base.Heroes.hero.AlexanderTheGreat_Name": [
+    "Alexander the Great"
+  ],
+  "Base.Heroes.hero.AminaQueenOfZazzau_Name": [
+    "Amina of Zazzau"
+  ],
+  "Base.Heroes.hero.ArtemisiaIOfCaria_Name": [
+    "Artemisia I of Caria"
+  ],
+  "Base.Heroes.hero.AshokaTheGreat_Name": [
+    "Ashoka the Great"
+  ],
+  "Base.Heroes.hero.AttilaTheHun_Name": [
+    "Attila the Hun"
+  ],
+  "Base.Heroes.hero.AztecTlacateccatl_Name": [
+    "Cuauhtémoc"
+  ],
+  "Base.Heroes.hero.BartholomewRoberts_Name": [
+    "Bartholomew Roberts"
+  ],
+  "Base.Heroes.hero.BenjaminFranklin_Name": [
+    "Benjamin Franklin"
+  ],
+  "Base.Heroes.hero.CatherineDeMedici_Name": [
+    "Catherine de' Medici"
+  ],
+  "Base.Heroes.hero.CatherineTheGreat_Name": [
+    "Catherine the Great"
+  ],
+  "Base.Heroes.hero.CecileFatiman_Name": [
+    "Cécile Fatiman"
+  ],
+  "Base.Heroes.hero.Charlemagne_Name": [
+    "Charlemagne"
+  ],
+  "Base.Heroes.hero.Circe_Name": [
+    "Circe"
+  ],
+  "Base.Heroes.hero.Cleopatra_Name": [
+    "Cleopatra"
+  ],
+  "Base.Heroes.hero.Confucius_Name": [
+    "Confucius"
+  ],
+  "Base.Heroes.hero.CyrusTheGreat_Name": [
+    "Cyrus the Great"
+  ],
+  "Base.Heroes.hero.DArtagnan_Name": [
+    "D'Artagnan"
+  ],
+  "Base.Heroes.hero.DrJohnWatson_Name": [
+    "Dr. John Watson"
+  ],
+  "Base.Heroes.hero.Dracula_Name": [
+    "Vlad Dracula"
+  ],
+  "Base.Heroes.hero.EgyptianVizier_Name": [
+    "Mereruka"
+  ],
+  "Base.Heroes.hero.ElCid_Name": [
+    "El Cid"
+  ],
+  "Base.Heroes.hero.Eurylochus_Name": [
+    "Eurylochus"
+  ],
+  "Base.Heroes.hero.FlorenceNightingale_Name": [
+    "Florence Nightingale"
+  ],
+  "Base.Heroes.hero.Geisha_Name": [
+    "Yoshino Dayu"
+  ],
+  "Base.Heroes.hero.GeorgeWashington_Name": [
+    "George Washington"
+  ],
+  "Base.Heroes.hero.GiacomoCasanova_Name": [
+    "Giacomo Casanova"
+  ],
+  "Base.Heroes.hero.Gilgamesh_Name": [
+    "Gilgamesh"
+  ],
+  "Base.Heroes.hero.GreekMathematician_Name": [
+    "Euclid"
+  ],
+  "Base.Heroes.hero.HannibalBarca_Name": [
+    "Hannibal Barca"
+  ],
+  "Base.Heroes.hero.HarryHoudini_Name": [
+    "Harry Houdini"
+  ],
+  "Base.Heroes.hero.HarunAlRashid_Name": [
+    "Harun al-Rashid"
+  ],
+  "Base.Heroes.hero.Hatshepsut_Name": [
+    "Hatshepsut"
+  ],
+  "Base.Heroes.hero.Hector_Name": [
+    "Hector of Troy"
+  ],
+  "Base.Heroes.hero.HelenOfTroy_Name": [
+    "Helen of Troy"
+  ],
+  "Base.Heroes.hero.Hercules_Name": [
+    "Hercules"
+  ],
+  "Base.Heroes.hero.HermannTheCheruscan_Name": [
+    "Hermann the Cheruscan"
+  ],
+  "Base.Heroes.hero.Hoplit_Name": [
+    "Miltiades"
+  ],
+  "Base.Heroes.hero.HowardCarter_Name": [
+    "Howard Carter"
+  ],
+  "Base.Heroes.hero.HuaMulan_Name": [
+    "Hua Mulan"
+  ],
+  "Base.Heroes.hero.Imhotep_Name": [
+    "Imhotep"
+  ],
+  "Base.Heroes.hero.Inanna_Name": [
+    "Semiramis"
+  ],
+  "Base.Heroes.hero.InspectorLestrade_Name": [
+    "Inspector Lestrade"
+  ],
+  "Base.Heroes.hero.IreneAdler_Name": [
+    "Irene Adler"
+  ],
+  "Base.Heroes.hero.IsabellaI_Name": [
+    "Isabella I"
+  ],
+  "Base.Heroes.hero.Ishtar_Name": [
+    "Ishtar"
+  ],
+  "Base.Heroes.hero.IvarTheBoneless_Name": [
+    "Ivar the Boneless"
+  ],
+  "Base.Heroes.hero.JaguarWarrior_Name": [
+    "Ocelotl"
+  ],
+  "Base.Heroes.hero.JaneAusten_Name": [
+    "Jane Austen"
+  ],
+  "Base.Heroes.hero.JapaneseShogun_Name": [
+    "Kondo Isami"
+  ],
+  "Base.Heroes.hero.Jester_Name": [
+    "Triboulet"
+  ],
+  "Base.Heroes.hero.JoanOfArc_Name": [
+    "Joan of Arc"
+  ],
+  "Base.Heroes.hero.JohnLocke_Name": [
+    "John Locke"
+  ],
+  "Base.Heroes.hero.JuliusCaesar_Name": [
+    "Julius Caesar"
+  ],
+  "Base.Heroes.hero.KarlMarx_Name": [
+    "Karl Marx"
+  ],
+  "Base.Heroes.hero.KingMinos_Name": [
+    "King Minos"
+  ],
+  "Base.Heroes.hero.Kiviuq_Name": [
+    "Kiviuq"
+  ],
+  "Base.Heroes.hero.LadyKasuga_Name": [
+    "Lady Kasuga"
+  ],
+  "Base.Heroes.hero.LadySixSky_Name": [
+    "Lady Six Sky"
+  ],
+  "Base.Heroes.hero.Lagertha_Name": [
+    "Lagertha"
+  ],
+  "Base.Heroes.hero.LeifErikson_Name": [
+    "Leif Erikson"
+  ],
+  "Base.Heroes.hero.LeonardoDaVinci_Name": [
+    "Leonardo da Vinci"
+  ],
+  "Base.Heroes.hero.Leonidas_Name": [
+    "Leonidas I"
+  ],
+  "Base.Heroes.hero.LouisPasteur_Name": [
+    "Louis Pasteur"
+  ],
+  "Base.Heroes.hero.LouisXIV_Name": [
+    "Louis XIV"
+  ],
+  "Base.Heroes.hero.LudwigII_Name": [
+    "Ludwig II of Bavaria"
+  ],
+  "Base.Heroes.hero.LudwigVanBeethoven_Name": [
+    "Ludwig van Beethoven"
+  ],
+  "Base.Heroes.hero.Maiherpri_Name": [
+    "Maiherpri"
+  ],
+  "Base.Heroes.hero.MansaMusa_Name": [
+    "Mansa Musa"
+  ],
+  "Base.Heroes.hero.MaoriChief_Name": [
+    "Te Wherowhero"
+  ],
+  "Base.Heroes.hero.MarcoPolo_Name": [
+    "Marco Polo"
+  ],
+  "Base.Heroes.hero.MargaretIOfDenmark_Name": [
+    "Margaret I of Denmark"
+  ],
+  "Base.Heroes.hero.MarieCurie_Name": [
+    "Marie Curie"
+  ],
+  "Base.Heroes.hero.MarieLaveau_Name": [
+    "Marie Laveau"
+  ],
+  "Base.Heroes.hero.MayanAstronomer_Name": [
+    "Itzamnaaj Bahlam III"
+  ],
+  "Base.Heroes.hero.Medusa_Name": [
+    "Medusa"
+  ],
+  "Base.Heroes.hero.Menelaus_Name": [
+    "Menelaus"
+  ],
+  "Base.Heroes.hero.Menes_Name": [
+    "Menes"
+  ],
+  "Base.Heroes.hero.MiyamotoMusashi_Name": [
+    "Miyamoto Musashi"
+  ],
+  "Base.Heroes.hero.MontezumaI_Name": [
+    "Montezuma I"
+  ],
+  "Base.Heroes.hero.Mozart_Name": [
+    "Wolfgang Amadeus Mozart"
+  ],
+  "Base.Heroes.hero.MrsHudson_Name": [
+    "Mrs. Hudson"
+  ],
+  "Base.Heroes.hero.MycroftHolmes_Name": [
+    "Mycroft Holmes"
+  ],
+  "Base.Heroes.hero.NapoleonBonaparte_Name": [
+    "Napoleon Bonaparte"
+  ],
+  "Base.Heroes.hero.Nefertiti_Name": [
+    "Nefertiti"
+  ],
+  "Base.Heroes.hero.Ninja_Name": [
+    "Mochizuki Chiyome"
+  ],
+  "Base.Heroes.hero.Nitocris_Name": [
+    "Nitocris"
+  ],
+  "Base.Heroes.hero.Nostradamus_Name": [
+    "Nostradamus"
+  ],
+  "Base.Heroes.hero.NubianMercenary_Name": [
+    "Kandake of Nubia"
+  ],
+  "Base.Heroes.hero.OdaNobunaga_Name": [
+    "Oda Nobunaga"
+  ],
+  "Base.Heroes.hero.Odysseus_Name": [
+    "Odysseus"
+  ],
+  "Base.Heroes.hero.OracleOfDephi_Name": [
+    "Oracle of Delphi"
+  ],
+  "Base.Heroes.hero.OttoVonBismarck_Name": [
+    "Otto von Bismarck"
+  ],
+  "Base.Heroes.hero.OttomanGeneral_Name": [
+    "Hasan Pasha"
+  ],
+  "Base.Heroes.hero.PakalTheGreat_Name": [
+    "Pakal the Great"
+  ],
+  "Base.Heroes.hero.Penelope_Name": [
+    "Penelope"
+  ],
+  "Base.Heroes.hero.PhilipIIOfMacedon_Name": [
+    "Philip II of Macedon"
+  ],
+  "Base.Heroes.hero.Plato_Name": [
+    "Plato"
+  ],
+  "Base.Heroes.hero.ProfessorJamesMoriarty_Name": [
+    "Prof. James Moriarty"
+  ],
+  "Base.Heroes.hero.Pythagoras_Name": [
+    "Pythagoras"
+  ],
+  "Base.Heroes.hero.QinShiHuang_Name": [
+    "Qin Shi Huang"
+  ],
+  "Base.Heroes.hero.QueenBoudicca_Name": [
+    "Queen Boudicca"
+  ],
+  "Base.Heroes.hero.QueenElizabethI_Name": [
+    "Queen Elizabeth I"
+  ],
+  "Base.Heroes.hero.QueenSeondeokOfSilla_Name": [
+    "Queen Seondeok of Silla"
+  ],
+  "Base.Heroes.hero.QueenVictoria_Name": [
+    "Queen Victoria"
+  ],
+  "Base.Heroes.hero.RagnarLodbrok_Name": [
+    "Ragnar Lodbrok"
+  ],
+  "Base.Heroes.hero.RamsesII_Name": [
+    "Ramses II"
+  ],
+  "Base.Heroes.hero.RobinHood_Name": [
+    "Robin Hood"
+  ],
+  "Base.Heroes.hero.RomanCenturion_Name": [
+    "Titus Pullo"
+  ],
+  "Base.Heroes.hero.RomanPraetor_Name": [
+    "Aemilia Tertia"
+  ],
+  "Base.Heroes.hero.Sacagawea_Name": [
+    "Sacagawea"
+  ],
+  "Base.Heroes.hero.SaintLucy_Name": [
+    "Saint Lucy"
+  ],
+  "Base.Heroes.hero.SaintNicholas_Name": [
+    "Saint Nicholas"
+  ],
+  "Base.Heroes.hero.Saladin_Name": [
+    "Saladin"
+  ],
+  "Base.Heroes.hero.Scheherazade_Name": [
+    "Scheherazade"
+  ],
+  "Base.Heroes.hero.ShakaZulu_Name": [
+    "Shaka Zulu"
+  ],
+  "Base.Heroes.hero.Shaolin_Name": [
+    "Xueting Fuyu"
+  ],
+  "Base.Heroes.hero.SherlockHolmes_Name": [
+    "Sherlock Holmes"
+  ],
+  "Base.Heroes.hero.SiouxShaman_Name": [
+    "Sitting Bull"
+  ],
+  "Base.Heroes.hero.SirLancelot_Name": [
+    "Sir Lancelot"
+  ],
+  "Base.Heroes.hero.Spartacus_Name": [
+    "Spartacus"
+  ],
+  "Base.Heroes.hero.SunTzu_Name": [
+    "Sun Tzu"
+  ],
+  "Base.Heroes.hero.Tansen_Name": [
+    "Mian Tansen"
+  ],
+  "Base.Heroes.hero.Telemachus_Name": [
+    "Telemachus"
+  ],
+  "Base.Heroes.hero.ThomasAlvaEdison_Name": [
+    "Thomas Alva Edison"
+  ],
+  "Base.Heroes.hero.ThomasJefferson_Name": [
+    "Thomas Jefferson"
+  ],
+  "Base.Heroes.hero.TigerLily_Name": [
+    "Tiger Lily"
+  ],
+  "Base.Heroes.hero.TomoeGozen_Name": [
+    "Tomoe Gozen"
+  ],
+  "Base.Heroes.hero.TribalHealer_Name": [
+    "Naya of the Cave Clan"
+  ],
+  "Base.Heroes.hero.Tutankhamun_Name": [
+    "Tutankhamun"
+  ],
+  "Base.Heroes.hero.UlyssesSGrant_Name": [
+    "Ulysses S. Grant"
+  ],
+  "Base.Heroes.hero.VanHelsing_Name": [
+    "Abraham Van Helsing"
+  ],
+  "Base.Heroes.hero.VascoDaGama_Desc": [
+    "Vasco Da Gama"
+  ],
+  "Base.Heroes.hero.VascoDaGama_Name": [
+    "Vasco Da Gama"
+  ],
+  "Base.Heroes.hero.VikingJarl_Name": [
+    "Erik the Red"
+  ],
+  "Base.Heroes.hero.VikingRaider_Name": [
+    "Freydís Eiríksdóttir"
+  ],
+  "Base.Heroes.hero.VincentVanGogh_Name": [
+    "Vincent van Gogh"
+  ],
+  "Base.Heroes.hero.WilliamTell_Name": [
+    "William Tell"
+  ],
+  "Base.Heroes.hero.WilliamWallace_Name": [
+    "William Wallace"
+  ],
+  "Base.Heroes.hero.WuZetian_Name": [
+    "Wu Zetian"
+  ],
+  "Base.Heroes.hero.YiSunSin_Name": [
+    "Yi Sun-sin"
+  ],
+  "Base.Heroes.hero.ZhengYiSao_Name": [
+    "Zheng Yi Sao"
+  ]
+}

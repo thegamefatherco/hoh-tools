@@ -1,0 +1,39 @@
+[
+  {
+    "definition_id": "equipment_rarity_pool.Equipment_Reward_Epic",
+    "weights_by_rarity_definition_id": {
+      "equipment_rarity.4": 1
+    },
+    "@type": "type.googleapis.com/EquipmentRarityPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_rarity_pool.Equipment_Reward_Rare",
+    "weights_by_rarity_definition_id": {
+      "equipment_rarity.3": 1
+    },
+    "@type": "type.googleapis.com/EquipmentRarityPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_rarity_pool.Equipment_Reward_Uncommon",
+    "weights_by_rarity_definition_id": {
+      "equipment_rarity.2": 1
+    },
+    "@type": "type.googleapis.com/EquipmentRarityPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_rarity_pool.mockRarityPool",
+    "weights_by_rarity_definition_id": {
+      "equipment_rarity.3": 10,
+      "equipment_rarity.2": 100,
+      "equipment_rarity.4": 1
+    },
+    "@type": "type.googleapis.com/EquipmentRarityPoolDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_rarity_pool.Equipment_Reward_Legendary",
+    "weights_by_rarity_definition_id": {
+      "equipment_rarity.5": 1
+    },
+    "@type": "type.googleapis.com/EquipmentRarityPoolDefinitionDTO"
+  }
+]
