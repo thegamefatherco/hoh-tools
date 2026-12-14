@@ -210,7 +210,7 @@ describe("set versus no set", () => {
 });
 
 describe("taking items from other heroes", () => {
-  test("lists the owner and the unequip embers", () => {
+  test("lists the owner of taken items", () => {
     const items = syntheticInventory(SEED).map((item, index) =>
       index % 3 === 0
         ? { ...item, heroId: "Leonidas", level: 4, rarity: 3 }
@@ -224,11 +224,12 @@ describe("taking items from other heroes", () => {
     expect(best?.taken.map((taken) => taken.itemId)).toEqual(
       fromLeonidas.map((item) => item.id)
     );
-    // Rare level 4 costs 45 embers to unequip.
     for (const taken of best?.taken ?? []) {
-      expect(taken).toMatchObject({ embers: 45, fromHeroId: "Leonidas" });
+      expect(taken).toEqual({
+        fromHeroId: "Leonidas",
+        itemId: taken.itemId,
+      });
     }
-    expect(best?.unequipEmbers).toBe(45 * fromLeonidas.length);
   });
 
   test("gain is measured against the hero's current gear", () => {

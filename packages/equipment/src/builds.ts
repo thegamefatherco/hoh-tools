@@ -9,14 +9,9 @@
  * item outside its slot's top-K is matched or beaten by K combos that swap in a top-K item, since
  * plain sums only grow and same-set combos are covered by each set's own top-K.
  */
-import {
-  GROUPS,
-  SLOT_IDS,
-  heroWeights,
-  setById,
-  unequipEmbers,
-} from "./data.ts";
+import { GROUPS, SETS, SLOT_IDS, heroWeights, setById } from "./data.ts";
 import type { Weights } from "./data.ts";
+import { MaxHeap } from "./heap.ts";
 import type { OwnedHero, OwnedItem } from "./model.ts";
 import { buildFit, buildScore, itemScore, setBonusScore } from "./score.ts";
 import { activeSets } from "./stats.ts";
@@ -48,8 +43,6 @@ export interface GroupCombo {
 
 /** An item worn by another hero that the build takes. */
 export interface TakenItem {
-  /** Embers it costs to unequip it from that hero. */
-  embers: number;
   fromHeroId: string;
   itemId: string;
 }
@@ -67,9 +60,8 @@ export interface Build {
   score: number;
   /** Sets whose bonus the build earns. */
   sets: string[];
+  /** Items the build takes from other heroes; unequipping is free. */
   taken: TakenItem[];
-  /** Sum of `taken[].embers`. */
-  unequipEmbers: number;
 }
 
 interface Scored {
@@ -176,6 +168,162 @@ export const topGroupCombos = (
   return [...combos.values()].toSorted(byComboScore).slice(0, k);
 };
 
+interface Pool {
+  bonus: number;
+  lists: Scored[][];
+  seen: Set<string>;
+}
+
+interface ComboState {
+  /** Ranked again at its true score; its neighbours are already queued. */
+  final: boolean;
+  /** Index into each slot's list of the pool. */
+  indices: number[];
+  key: number;
+  pool: Pool;
+}
+
+/** Ties within this distance count as equal scores. */
+const SCORE_EPSILON = 1e-9;
+
+const slotLists = (
+  items: readonly OwnedItem[],
+  weights: Weights,
+  slots: readonly string[],
+  mode: StatMode
+): Scored[][] =>
+  slots.map((slot) =>
+    items
+      .filter((item) => item.slot === slot)
+      .map((item): Scored => ({ item, score: itemScore(item, weights, mode) }))
+      .toSorted(byScore)
+  );
+
+/** The plain pool, then one pool per set of the group that has an item in every slot. */
+const groupPools = (
+  scoredBySlot: Scored[][],
+  weights: Weights,
+  group: string
+): Pool[] => {
+  const pools: Pool[] = [{ bonus: 0, lists: scoredBySlot, seen: new Set() }];
+  for (const set of SETS) {
+    if (set.group === group) {
+      const lists = scoredBySlot.map((scored) =>
+        scored.filter((entry) => entry.item.set === set.id)
+      );
+      if (lists.every((list) => list.length > 0)) {
+        pools.push({
+          bonus: setBonusScore(set.id, weights),
+          lists,
+          seen: new Set(),
+        });
+      }
+    }
+  }
+  return pools;
+};
+
+const entriesOf = (state: ComboState): Scored[] =>
+  state.indices.flatMap((index, slot) => {
+    const entry = state.pool.lists[slot]?.[index];
+    return entry === undefined ? [] : [entry];
+  });
+
+const sumOf = (entries: readonly Scored[]): number => {
+  let total = 0;
+  for (const entry of entries) {
+    total += entry.score;
+  }
+  return total;
+};
+
+const enqueue = (
+  heap: MaxHeap<ComboState>,
+  pool: Pool,
+  indices: number[]
+): void => {
+  const id = indices.join(",");
+  if (pool.seen.has(id)) {
+    return;
+  }
+  pool.seen.add(id);
+  const state: ComboState = { final: false, indices, key: 0, pool };
+  state.key = pool.bonus + sumOf(entriesOf(state));
+  heap.push(state);
+};
+
+/** Queues the states one step down a single slot's list. */
+const expand = (heap: MaxHeap<ComboState>, state: ComboState): void => {
+  for (const [slot, index] of state.indices.entries()) {
+    if (index + 1 < (state.pool.lists[slot]?.length ?? 0)) {
+      const next = [...state.indices];
+      next[slot] = index + 1;
+      enqueue(heap, state.pool, next);
+    }
+  }
+};
+
+/**
+ * The best `k` combos for one slot group, set bonuses included, enumerated best-first: one pool
+ * ranks plain item sums, one pool per set ranks that set's items plus its bonus, and a heap
+ * walks every pool in score order. Exact like `topGroupCombos`, without building every product,
+ * so it stays fast for the large `k` the team search needs.
+ */
+export const kBestGroupCombos = (
+  items: readonly OwnedItem[],
+  weights: Weights,
+  group: string,
+  { k = DEFAULT_TOP_K, mode = "current" }: SearchOptions = {}
+): GroupCombo[] => {
+  const scoredBySlot = slotLists(items, weights, GROUPS.get(group) ?? [], mode);
+  if (k <= 0 || scoredBySlot.some((scored) => scored.length === 0)) {
+    return [];
+  }
+  const pools = groupPools(scoredBySlot, weights, group);
+  const bonusBySet = new Map<string, number>();
+  const heap = new MaxHeap<ComboState>();
+  for (const pool of pools) {
+    enqueue(
+      heap,
+      pool,
+      scoredBySlot.map(() => 0)
+    );
+  }
+
+  const emitted = new Map<string, GroupCombo>();
+  let kthScore = Number.NEGATIVE_INFINITY;
+  let state = heap.pop();
+  while (
+    state !== undefined &&
+    (emitted.size < k || state.key >= kthScore - SCORE_EPSILON)
+  ) {
+    if (!state.final) {
+      expand(heap, state);
+    }
+    const entries = entriesOf(state);
+    const comboItems = entries.map((entry) => entry.item);
+    const key = comboKey(comboItems);
+    const set = comboSet(comboItems, group);
+    if (set !== null && !bonusBySet.has(set)) {
+      bonusBySet.set(set, setBonusScore(set, weights));
+    }
+    const score =
+      sumOf(entries) + (set === null ? 0 : (bonusBySet.get(set) ?? 0));
+    if (score < state.key - SCORE_EPSILON) {
+      // A whole set with a negative bonus: rank it again at its true score.
+      heap.push({ ...state, final: true, key: score });
+    } else if (score <= state.key + SCORE_EPSILON && !emitted.has(key)) {
+      // A whole set found by the plain pool scores above its key: its set pool ranks it.
+      emitted.set(key, { group, items: comboItems, score, set });
+      if (emitted.size === k) {
+        kthScore = score;
+      }
+    }
+    state = heap.pop();
+  }
+  return [...emitted.values()].toSorted(byComboScore).slice(0, k);
+};
+
 /** The items a hero wears now, in slot order. */
 export const currentBuild = (
   heroId: string,
@@ -192,26 +340,23 @@ const takenFrom = (heroId: string, items: readonly OwnedItem[]): TakenItem[] =>
   items
     .filter((item) => item.heroId !== null && item.heroId !== heroId)
     .map((item) => ({
-      embers: unequipEmbers(item.rarity, item.level),
       fromHeroId: item.heroId ?? "",
       itemId: item.id,
     }));
 
-/** Score, fit, gain and unequip costs of a full set of items for the hero. */
+/**
+ * Score, fit, gain and taken items of a full set of items for the hero, under the hero's own
+ * weights or the given ones (the team optimizer's encounter-tuned weights).
+ */
 export const describeBuild = (
   hero: OwnedHero,
   buildItems: readonly OwnedItem[],
   allItems: readonly OwnedItem[],
-  mode: StatMode = "current"
+  mode: StatMode = "current",
+  weights: Weights = heroWeights(hero)
 ): Build => {
-  const weights = heroWeights(hero);
   const score = buildScore(buildItems, weights, mode);
   const current = buildScore(currentBuild(hero.id, allItems), weights, mode);
-  const taken = takenFrom(hero.id, buildItems);
-  let embers = 0;
-  for (const entry of taken) {
-    embers += entry.embers;
-  }
   const gain = score - current;
   return {
     fit: buildFit(score, weights),
@@ -221,8 +366,7 @@ export const describeBuild = (
     items: [...buildItems],
     score,
     sets: activeSets(buildItems),
-    taken,
-    unequipEmbers: embers,
+    taken: takenFrom(hero.id, buildItems),
   };
 };
 

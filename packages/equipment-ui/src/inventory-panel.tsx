@@ -2,8 +2,6 @@ import {
   heroName,
   RARITIES,
   rarityName,
-  SETS,
-  setName,
   SLOT_IDS,
   slotName,
 } from "@hoh-tools/equipment/data";
@@ -16,35 +14,22 @@ import {
 } from "@hoh-tools/ui/components/native-select";
 import { cn } from "@hoh-tools/ui/lib/utils";
 import { ThumbsUp } from "lucide-react";
+import type { ReactNode } from "react";
 import { useMemo, useState } from "react";
 
-import { formatEmbers, formatFit } from "./format.ts";
-import { ItemSummary } from "./item-summary.tsx";
+import { matchesItem, NO_ITEM_FILTERS } from "./filters.ts";
+import type { ItemFilters, Ownership, Verdict } from "./filters.ts";
+import { formatFit } from "./format.ts";
+import { Embers, SlotIcon } from "./icons.tsx";
+import { ItemCard, rarityClass } from "./item-card.tsx";
+import { MultiToggle } from "./multi-toggle.tsx";
+import type { MultiToggleOption } from "./multi-toggle.tsx";
+import { SetPicker } from "./set-picker.tsx";
 
-const ALL = "all";
 const PAGE_SIZE = 100;
+const SLOT_ICON_SIZE = 18;
 
 type SortKey = "fit" | "level" | "rarity" | "sell";
-type Ownership = "all" | "equipped" | "free";
-type Verdict = "all" | "keeper" | "sell";
-
-interface Filters {
-  ownership: Ownership;
-  rarity: string;
-  set: string;
-  slot: string;
-  sort: SortKey;
-  verdict: Verdict;
-}
-
-const INITIAL_FILTERS: Filters = {
-  ownership: ALL,
-  rarity: ALL,
-  set: ALL,
-  slot: ALL,
-  sort: "fit",
-  verdict: ALL,
-};
 
 const SORTERS: Record<
   SortKey,
@@ -57,27 +42,22 @@ const SORTERS: Record<
   sell: (left, right) => right.sellEmbers - left.sellEmbers,
 };
 
-const matches = (review: ItemReview, filters: Filters): boolean => {
-  const { item } = review;
-  if (filters.slot !== ALL && item.slot !== filters.slot) {
-    return false;
-  }
-  if (filters.set !== ALL && item.set !== filters.set) {
-    return false;
-  }
-  if (filters.rarity !== ALL && String(item.rarity) !== filters.rarity) {
-    return false;
-  }
-  if (filters.ownership === "equipped" && item.heroId === null) {
-    return false;
-  }
-  if (filters.ownership === "free" && item.heroId !== null) {
-    return false;
-  }
-  return filters.verdict === ALL || review.verdict === filters.verdict;
-};
+const SLOT_OPTIONS: readonly MultiToggleOption<string>[] = SLOT_IDS.map(
+  (slot) => ({
+    icon: <SlotIcon size={SLOT_ICON_SIZE} slot={slot} />,
+    label: slotName(slot),
+    value: slot,
+  })
+);
+const RARITY_OPTIONS: readonly MultiToggleOption<number>[] = RARITIES.map(
+  (rarity) => ({
+    label: rarityName(rarity.id),
+    labelClassName: rarityClass(rarity.id),
+    value: rarity.id,
+  })
+).toReversed();
 
-const FilterSelect = ({
+const SelectFilter = ({
   label,
   onChange,
   options,
@@ -104,30 +84,13 @@ const FilterSelect = ({
   </NativeSelect>
 );
 
-const SLOT_OPTIONS = [
-  { label: "All slots", value: ALL },
-  ...SLOT_IDS.map((slot) => ({ label: slotName(slot), value: slot })),
-];
-const SET_OPTIONS = [
-  { label: "All sets", value: ALL },
-  ...SETS.map((set) => ({ label: setName(set.id), value: set.id })).toSorted(
-    (left, right) => left.label.localeCompare(right.label)
-  ),
-];
-const RARITY_OPTIONS = [
-  { label: "All rarities", value: ALL },
-  ...RARITIES.map((rarity) => ({
-    label: rarityName(rarity.id),
-    value: String(rarity.id),
-  })).toReversed(),
-];
 const OWNERSHIP_OPTIONS = [
-  { label: "Worn or free", value: ALL },
+  { label: "Worn or free", value: "all" },
   { label: "Worn", value: "equipped" },
   { label: "Free", value: "free" },
 ];
 const VERDICT_OPTIONS = [
-  { label: "Keep or sell", value: ALL },
+  { label: "Keep or sell", value: "all" },
   { label: "Keepers", value: "keeper" },
   { label: "Sell candidates", value: "sell" },
 ];
@@ -138,6 +101,43 @@ const SORT_OPTIONS = [
   { label: "Most embers", value: "sell" },
 ];
 
+const Field = ({ children, label }: { children: ReactNode; label: string }) => (
+  <div className="flex flex-col gap-1">
+    <span className="text-muted-foreground font-medium">{label}</span>
+    {children}
+  </div>
+);
+
+const InventoryFooter = ({ review }: { review: ItemReview }) => (
+  <>
+    {review.bestHeroId !== null && (
+      <span className="min-w-0 truncate">
+        Best for {heroName(review.bestHeroId)} · {formatFit(review.fit)}
+      </span>
+    )}
+    {review.thumbsUp && (
+      <span className="flex items-center gap-1 text-emerald-700 dark:text-emerald-400">
+        <ThumbsUp aria-hidden className="size-3" />
+        Good fit
+      </span>
+    )}
+    <span
+      className={cn(
+        "ml-auto flex items-center gap-1",
+        review.verdict === "sell" && "text-amber-700 dark:text-amber-400"
+      )}
+    >
+      {review.verdict === "sell" ? (
+        <>
+          Sell · <Embers embers={review.sellEmbers} />
+        </>
+      ) : (
+        "Keep"
+      )}
+    </span>
+  </>
+);
+
 /** Every item, filterable and sortable, with the hero it suits best. */
 export const InventoryPanel = ({
   mode,
@@ -146,123 +146,118 @@ export const InventoryPanel = ({
   mode: StatMode;
   reviews: readonly ItemReview[];
 }) => {
-  const [filters, setFilters] = useState<Filters>(INITIAL_FILTERS);
+  const [filters, setFilters] = useState<ItemFilters>(NO_ITEM_FILTERS);
+  const [sort, setSort] = useState<SortKey>("fit");
   const [shown, setShown] = useState(PAGE_SIZE);
 
   const visible = useMemo(
     () =>
       reviews
-        .filter((review) => matches(review, filters))
-        .toSorted(SORTERS[filters.sort]),
-    [filters, reviews]
+        .filter((review) => matchesItem(review, filters))
+        .toSorted(SORTERS[sort]),
+    [filters, reviews, sort]
   );
 
-  const update = (patch: Partial<Filters>): void => {
+  const update = (patch: Partial<ItemFilters>): void => {
     setFilters((previous) => ({ ...previous, ...patch }));
     setShown(PAGE_SIZE);
   };
 
   return (
-    <div className="flex flex-col gap-2">
-      <div className="flex flex-wrap gap-1.5">
-        <FilterSelect
-          label="Slot"
-          onChange={(slot) => {
-            update({ slot });
-          }}
-          options={SLOT_OPTIONS}
-          value={filters.slot}
-        />
-        <FilterSelect
-          label="Set"
-          onChange={(set) => {
-            update({ set });
-          }}
-          options={SET_OPTIONS}
-          value={filters.set}
-        />
-        <FilterSelect
-          label="Rarity"
-          onChange={(rarity) => {
-            update({ rarity });
-          }}
-          options={RARITY_OPTIONS}
-          value={filters.rarity}
-        />
-        <FilterSelect
-          label="Worn or free"
-          onChange={(ownership) => {
-            update({ ownership: ownership as Ownership });
-          }}
-          options={OWNERSHIP_OPTIONS}
-          value={filters.ownership}
-        />
-        <FilterSelect
-          label="Verdict"
-          onChange={(verdict) => {
-            update({ verdict: verdict as Verdict });
-          }}
-          options={VERDICT_OPTIONS}
-          value={filters.verdict}
-        />
-        <FilterSelect
-          label="Sort"
-          onChange={(sort) => {
-            update({ sort: sort as SortKey });
-          }}
-          options={SORT_OPTIONS}
-          value={filters.sort}
-        />
-      </div>
-      <p className="text-muted-foreground" role="status">
-        {visible.length} of {reviews.length} items
-      </p>
-      <ul aria-label="Items" className="flex flex-col">
-        {visible.slice(0, shown).map((review) => (
-          <li
-            className="border-border flex flex-col gap-0.5 border-b py-1.5 last:border-b-0"
-            key={review.item.id}
+    <div className="flex flex-col gap-3 @4xl:grid @4xl:grid-cols-[18rem_minmax(0,1fr)] @4xl:items-start @4xl:gap-4">
+      <aside
+        aria-label="Filters"
+        className="flex flex-col gap-2.5 @4xl:sticky @4xl:top-3"
+      >
+        <div className="flex flex-wrap gap-x-4 gap-y-2.5 @4xl:flex-col">
+          <Field label="Slot">
+            <MultiToggle
+              iconOnly
+              label="Slot"
+              onChange={(slots) => {
+                update({ slots });
+              }}
+              options={SLOT_OPTIONS}
+              value={filters.slots}
+            />
+          </Field>
+          <Field label="Rarity">
+            <MultiToggle
+              label="Rarity"
+              onChange={(rarities) => {
+                update({ rarities });
+              }}
+              options={RARITY_OPTIONS}
+              value={filters.rarities}
+            />
+          </Field>
+        </div>
+        <Field label="Set">
+          <SetPicker
+            onChange={(sets) => {
+              update({ sets });
+            }}
+            value={filters.sets}
+          />
+        </Field>
+        <div className="flex flex-wrap gap-1.5">
+          <SelectFilter
+            label="Worn or free"
+            onChange={(ownership) => {
+              update({ ownership: ownership as Ownership });
+            }}
+            options={OWNERSHIP_OPTIONS}
+            value={filters.ownership}
+          />
+          <SelectFilter
+            label="Verdict"
+            onChange={(verdict) => {
+              update({ verdict: verdict as Verdict });
+            }}
+            options={VERDICT_OPTIONS}
+            value={filters.verdict}
+          />
+          <SelectFilter
+            label="Sort"
+            onChange={(next) => {
+              setSort(next as SortKey);
+              setShown(PAGE_SIZE);
+            }}
+            options={SORT_OPTIONS}
+            value={sort}
+          />
+        </div>
+      </aside>
+      <section aria-label="Items" className="flex min-w-0 flex-col gap-2">
+        <p className="text-muted-foreground" role="status">
+          {visible.length} of {reviews.length} items
+        </p>
+        {visible.length === 0 && (
+          <p className="text-muted-foreground py-4 text-center">
+            No item matches these filters.
+          </p>
+        )}
+        <ul className="grid gap-2 @xl:grid-cols-2 @5xl:grid-cols-3 @7xl:grid-cols-4">
+          {visible.slice(0, shown).map((review) => (
+            <li className="flex" key={review.item.id}>
+              <ItemCard className="flex-1" item={review.item} mode={mode}>
+                <InventoryFooter review={review} />
+              </ItemCard>
+            </li>
+          ))}
+        </ul>
+        {visible.length > shown && (
+          <Button
+            onClick={() => {
+              setShown((count) => count + PAGE_SIZE);
+            }}
+            size="sm"
+            variant="outline"
           >
-            <ItemSummary item={review.item} mode={mode} />
-            <div className="text-muted-foreground flex flex-wrap items-center gap-x-3">
-              {review.bestHeroId !== null && (
-                <span>
-                  Best for {heroName(review.bestHeroId)} ·{" "}
-                  {formatFit(review.fit)}
-                </span>
-              )}
-              {review.thumbsUp && (
-                <span className="flex items-center gap-1 text-emerald-700 dark:text-emerald-400">
-                  <ThumbsUp aria-hidden className="size-3" />
-                  Good fit
-                </span>
-              )}
-              <span
-                className={cn(
-                  "ml-auto",
-                  review.verdict === "sell" &&
-                    "text-amber-700 dark:text-amber-400"
-                )}
-              >
-                {review.verdict === "sell"
-                  ? `Sell · ${formatEmbers(review.sellEmbers)} embers`
-                  : "Keep"}
-              </span>
-            </div>
-          </li>
-        ))}
-      </ul>
-      {visible.length > shown && (
-        <Button
-          onClick={() => {
-            setShown((count) => count + PAGE_SIZE);
-          }}
-          size="sm"
-          variant="outline"
-        >
-          Show {Math.min(PAGE_SIZE, visible.length - shown)} more
-        </Button>
-      )}
+            Show {Math.min(PAGE_SIZE, visible.length - shown)} more
+          </Button>
+        )}
+      </section>
     </div>
   );
 };

@@ -4,13 +4,15 @@
   "private": true,
   "type": "module",
   "exports": {
-    "./equipment-advisor": "./src/equipment-advisor.tsx"
+    "./equipment-advisor": "./src/equipment-advisor.tsx",
+    "./team-optimizer": "./src/team-optimizer.tsx"
   },
   "scripts": {
     "check-types": "tsc --noEmit",
     "test": "bun test"
   },
   "dependencies": {
+    "@hoh-tools/battles": "workspace:*",
     "@hoh-tools/equipment": "workspace:*",
     "@hoh-tools/ui": "workspace:*",
     "lucide-react": "^1.56.0",
@@ -22,6 +24,7 @@
     "@types/bun": "latest",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "vite": "^8.3.4"
   }
 }

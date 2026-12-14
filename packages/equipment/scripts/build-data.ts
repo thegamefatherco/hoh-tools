@@ -4,7 +4,11 @@
  * Inputs (input/exports, game data 1.60.2):
  *   Equipment*DefinitionDTO.json, EquipmentCapRequirementDTO.json   items, sets, values, embers
  *   UnitStatAttributeDefinitionDTO.json                              attribute -> unit stat, calc
- *   Hero{,StarUp,Unit,Class}DefinitionDTO.json                       hero class and rarity
+ *   Hero{,StarUp,Unit,Class}DefinitionDTO.json                       hero class, colour, rarity,
+ *                                                                    unit type, base stats
+ *   HeroUnitStatFormulaDefinitionDTO.json                            growth per level, ascension
+ *   HeroAwakeningComponentDTO.json                                   awakening boosts
+ *   HeroTierListDefinitionDTO.json                                   tiers per battle mode
  *   loca/Base.*.json                                                 display names
  *
  * Output: src/generated/gamedata.json (see src/gamedata-types.ts).
@@ -18,6 +22,9 @@ import type {
   AttributeDef,
   Calc,
   GameData,
+  GrowthDef,
+  GrowthStat,
+  HeroColor,
   HeroDef,
   RarityDef,
   SetBonus,
@@ -26,6 +33,10 @@ import type {
   SlotDef,
   Weights,
 } from "../src/gamedata-types.ts";
+import { GROWTH_STATS, HERO_COLORS } from "../src/gamedata-types.ts";
+
+const isHeroColor = (value: string): value is Exclude<HeroColor, ""> =>
+  (HERO_COLORS as readonly string[]).includes(value);
 
 interface Typed {
   "@type": string;
@@ -88,10 +99,6 @@ interface RawSale {
   by_equipment_level: Record<string, { rewards?: RawAmount[] }>;
   id: string;
 }
-interface RawUnequip {
-  by_equipment_level: Record<string, { costs?: RawAmount[] }>;
-  id: string;
-}
 interface RawRecommendation {
   attributes_by_slot_definition_id: Record<
     string,
@@ -119,9 +126,32 @@ interface RawHero {
   definition_id: string;
   unit_definition_id?: string;
 }
+interface RawUnitComponent extends Reference {
+  stat_definition_id?: string;
+  value?: RawFixedPoint;
+}
 interface RawUnit {
-  components?: Reference[];
+  components?: RawUnitComponent[];
   id: string;
+  unit_color?: string;
+  unit_type?: string;
+}
+interface RawFormula {
+  formula_by_rarity?: Record<
+    string,
+    { ascension_level_factor?: RawFixedPoint; level_factor?: RawFixedPoint }
+  >;
+  id: string;
+}
+interface RawAwakening {
+  definition_id: string;
+  levels: { boosts?: RawBoost[] }[];
+}
+interface RawTierList {
+  by_unit_id: Record<
+    string,
+    { quality_by_battlemode?: Record<string, string> }
+  >;
 }
 
 type Loca = Record<string, string[]>;
@@ -134,6 +164,8 @@ const OUT_FILE = path.join(PACKAGE_ROOT, "src", "generated", "gamedata.json");
 const VERSION = "1.60.2";
 const FIXED_POINT_ONE = 65_536;
 const EMBERS = "resource.embers";
+/** Base damage of units that set none (`unit_stat_fallbacks` of the battle constants). */
+const DEFAULT_BASE_DAMAGE = 90;
 const DESC_SEPARATOR = " and ";
 const PERCENT_SIGN = "%";
 
@@ -162,6 +194,7 @@ const LOCA_FILES = [
   "Base.Heroes",
   "Base.Rarities",
   "Base.UnitStats",
+  "Base.UnitTypes",
 ] as const;
 
 const RARITY_LOCA = ["Uncommon", "Rare", "Epic", "Legendary"] as const;
@@ -224,12 +257,14 @@ const [
   rawMainValues,
   rawSetups,
   rawSales,
-  rawUnequips,
   [rawRecommendation],
   [rawCap],
   rawHeroes,
   rawStarUps,
   rawUnits,
+  rawFormulas,
+  rawAwakenings,
+  [rawTierList],
 ] = await Promise.all([
   readExport<RawAttribute[]>("UnitStatAttributeDefinitionDTO.json"),
   readExport<RawSet[]>("EquipmentSetDefinitionDTO.json"),
@@ -240,20 +275,25 @@ const [
     "EquipmentProgressionSetupDefinitionDTO.json"
   ),
   readExport<RawSale[]>("EquipmentSaleDefinitionDTO.json"),
-  readExport<RawUnequip[]>("EquipmentUnequipDefinitionDTO.json"),
   readExport<RawRecommendation[]>("EquipmentRecommendationDefinitionDTO.json"),
   readExport<RawCap[]>("EquipmentCapRequirementDTO.json"),
   readExport<RawHero[]>("HeroDefinitionDTO.json"),
   readExport<RawHero[]>("HeroStarUpDefinitionDTO.json"),
   readExport<RawUnit[]>("HeroUnitDefinitionDTO.json"),
+  readExport<RawFormula[]>("HeroUnitStatFormulaDefinitionDTO.json"),
+  readExport<RawAwakening[]>("HeroAwakeningComponentDTO.json"),
+  readExport<RawTierList[]>("HeroTierListDefinitionDTO.json"),
 ]);
 
 if (
   rawConstants === undefined ||
   rawRecommendation === undefined ||
-  rawCap === undefined
+  rawCap === undefined ||
+  rawTierList === undefined
 ) {
-  throw new Error("Missing equipment constants, recommendation or cap export");
+  throw new Error(
+    "Missing equipment constants, recommendation, cap or tier list export"
+  );
 }
 
 const loca: Loca = Object.assign(
@@ -382,7 +422,6 @@ const rarities: RarityDef[] = Object.entries(
       throw new Error(`No sale definition for ${rarityId}`);
     }
     const sale = findById(rawSales, saleId);
-    const unequip = findById(rawUnequips, `equipment_unequip.rarity_${id}`);
     const main: Record<string, number[]> = {};
     for (const [attribute, { progression: levels }] of Object.entries(
       values.stat_values_by_unit_stat_attribute_definition_id
@@ -400,7 +439,6 @@ const rarities: RarityDef[] = Object.entries(
       maxLevel: setup.max_level,
       sale: byLevel(sale.by_equipment_level, setup.max_level),
       subUnlocks: setup.sub_attribute_unlocks ?? [],
-      unequip: byLevel(unequip.by_equipment_level, setup.max_level),
     };
   })
   .toSorted((left, right) => left.id - right.id);
@@ -437,17 +475,126 @@ const weightsFor = (key: string): Weights => {
 };
 
 const unitRarity = new Map<string, number>();
+const unitColor = new Map<string, string>();
 for (const unit of rawUnits) {
   const rarity = referenceId(unit.components, "unit_rarity.");
   if (rarity !== undefined) {
     unitRarity.set(unit.id, rarityNumber(rarity));
   }
+  if (unit.unit_color !== undefined) {
+    unitColor.set(unit.id, strip(unit.unit_color));
+  }
 }
 
+/** The element colour of a hero's unit; "" when it has none. */
+const heroColor = (unitId: string | undefined): HeroColor => {
+  const color = unitColor.get(unitId ?? "");
+  if (color === undefined) {
+    return "";
+  }
+  if (!isHeroColor(color)) {
+    throw new Error(`Unknown hero colour ${color} on ${unitId}`);
+  }
+  return color;
+};
+
+const unitById = new Map(rawUnits.map((unit) => [unit.id, unit]));
+
+const baseStats = (unit: RawUnit): Record<GrowthStat, number> => {
+  const stat = (id: GrowthStat): number | undefined => {
+    const found = unit.components?.find(
+      (component) => component.stat_definition_id === `unit_stat.${id}`
+    );
+    return found === undefined ? undefined : fixed(found.value);
+  };
+  const required = (id: GrowthStat): number => {
+    const value = stat(id);
+    if (value === undefined || value <= 0) {
+      throw new Error(`${unit.id} has no base ${id}`);
+    }
+    return value;
+  };
+  return {
+    Attack: required("Attack"),
+    BaseDamage: stat("BaseDamage") ?? DEFAULT_BASE_DAMAGE,
+    Defense: required("Defense"),
+    MaxHitPoints: required("MaxHitPoints"),
+  };
+};
+
+/** The boosts of each awakening level; none for the heroes that cannot be awakened. */
+const awakeningsOf = (raw: RawHero): SetBonus[][] => {
+  const id = referenceId(raw.components, "hero_awakening.");
+  if (id === undefined) {
+    return [];
+  }
+  return findById(rawAwakenings, id).levels.map((level) =>
+    (level.boosts ?? []).map((boost): SetBonus => ({
+      calc: calcOf(boost.calculation),
+      stat: strip(boost.unit_stat_definition_id),
+      value: fixed(boost.value),
+    }))
+  );
+};
+
+const tiersOf = (unitId: string): Record<string, string> =>
+  Object.fromEntries(
+    Object.entries(rawTierList.by_unit_id[unitId]?.quality_by_battlemode ?? {})
+      .map(([mode, quality]) => [strip(mode), strip(quality)] as const)
+      .toSorted(([left], [right]) => left.localeCompare(right))
+  );
+
+const FORMULA_IDS: Readonly<Record<GrowthStat, string>> = {
+  Attack: "unit_stat_formula.attack",
+  BaseDamage: "unit_stat_formula.baseDamage",
+  Defense: "unit_stat_formula.defense",
+  MaxHitPoints: "unit_stat_formula.hitPoints",
+};
+
+/** A stat's growth, the same for every hero rarity in this game version. */
+const growthOf = (stat: GrowthStat): GrowthDef => {
+  const formula = findById(rawFormulas, FORMULA_IDS[stat]);
+  const [first, ...rest] = Object.values(formula.formula_by_rarity ?? {}).map(
+    (entry): GrowthDef => ({
+      ascension: fixed(entry.ascension_level_factor),
+      level: fixed(entry.level_factor),
+    })
+  );
+  if (
+    first === undefined ||
+    rest.some(
+      (entry) =>
+        entry.ascension !== first.ascension || entry.level !== first.level
+    )
+  ) {
+    throw new Error(
+      `${formula.id} has no growth, or one that differs by rarity`
+    );
+  }
+  return first;
+};
+
+const growth = Object.fromEntries(
+  GROWTH_STATS.map((stat) => [stat, growthOf(stat)])
+) as Record<GrowthStat, GrowthDef>;
+
+const requireUnit = (raw: RawHero): RawUnit => {
+  const unit = unitById.get(raw.unit_definition_id ?? "");
+  if (unit?.unit_type === undefined) {
+    throw new Error(`${raw.definition_id} has no unit, or one without a type`);
+  }
+  return unit;
+};
+
 const heroDef = (raw: RawHero): HeroDef => ({
+  awakenings: awakeningsOf(raw),
+  base: baseStats(requireUnit(raw)),
   class: strip(referenceId(raw.components, "hero_class.") ?? "."),
+  color: heroColor(raw.unit_definition_id),
   id: strip(raw.definition_id),
   rarity: unitRarity.get(raw.unit_definition_id ?? "") ?? 0,
+  tiers: tiersOf(raw.unit_definition_id ?? ""),
+  unitType: strip(requireUnit(raw).unit_type ?? ""),
   weights: weightsFor(raw.definition_id),
 });
 
@@ -488,6 +635,7 @@ const nameKeys: string[] = [
     `Base.UnitStats.unit_stat.${stat}_Percent`,
   ]),
   ...RARITY_LOCA.map((rarity) => `Base.Rarities.${rarity}`),
+  ...heroes.map((hero) => `Base.UnitTypes.${hero.unitType}_Name`),
 ];
 
 const names: Record<string, string> = {};
@@ -502,6 +650,7 @@ const data: GameData = {
   attributes,
   autoEquipMinGain: rawRecommendation.auto_equip_min_gain,
   cap: rawCap.max_equipment_owned,
+  growth,
   heroes,
   names,
   rarities,

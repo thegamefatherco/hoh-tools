@@ -48,8 +48,6 @@ export interface RarityDef {
   sale: number[];
   /** Levels at which the sub attributes unlock, in order. */
   subUnlocks: number[];
-  /** Embers it costs to unequip, indexed by level - 1. */
-  unequip: number[];
 }
 
 export interface SlotAttributes {
@@ -60,11 +58,48 @@ export interface SlotAttributes {
 /** Recommendation points per unit stat. */
 export type Weights = Record<string, number>;
 
+/** Hero element colours, in the game's display order. */
+export const HERO_COLORS = [
+  "red",
+  "green",
+  "blue",
+  "purple",
+  "yellow",
+] as const;
+
+/** A hero's element colour (`unit_color.red` -> "red"); "" when unknown. */
+export type HeroColor = (typeof HERO_COLORS)[number] | "";
+
+/** The stats that grow with a hero's level and ascension. */
+export const GROWTH_STATS = [
+  "Attack",
+  "BaseDamage",
+  "Defense",
+  "MaxHitPoints",
+] as const;
+
+export type GrowthStat = (typeof GROWTH_STATS)[number];
+
+/** What a stat gains per level above 1 and per ascension, as a fraction of its base. */
+export interface GrowthDef {
+  ascension: number;
+  level: number;
+}
+
 export interface HeroDef {
+  /** The stat boosts each awakening level adds, first level first. */
+  awakenings: SetBonus[][];
+  /** Stats at level 1, before any ascension. */
+  base: Record<GrowthStat, number>;
   class: string;
+  color: HeroColor;
   id: string;
   /** Hero unit rarity (`unit_rarity.N`), 0 when unknown. */
   rarity: number;
+  /** The game's tier ("S" … "F") by battle mode ("Campaign", "TeslaStorm"); modes may lack it. */
+  tiers: Record<string, string>;
+  /** "Ranged", "Cavalry" … (`unit_type.`). */
+  unitType: string;
   /** Empty when the game has no recommendation for the hero. */
   weights: Weights;
 }
@@ -75,6 +110,7 @@ export interface GameData {
   /** Least relative gain for the game's auto-equip to swap a piece. */
   autoEquipMinGain: number;
   attributes: AttributeDef[];
+  growth: Record<GrowthStat, GrowthDef>;
   heroes: HeroDef[];
   /** Loca strings used by the package, keyed by their loca key. */
   names: Record<string, string>;

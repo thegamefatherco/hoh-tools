@@ -2,6 +2,8 @@ import type {
   AttributeDef,
   Calc,
   GameData,
+  GrowthDef,
+  GrowthStat,
   HeroDef,
   RarityDef,
   SetDef,
@@ -11,10 +13,14 @@ import type {
 } from "./gamedata-types.ts";
 import gamedataJson from "./generated/gamedata.json" with { type: "json" };
 
+export { GROWTH_STATS, HERO_COLORS } from "./gamedata-types.ts";
 export type {
   AttributeDef,
   Calc,
   GameData,
+  GrowthDef,
+  GrowthStat,
+  HeroColor,
   HeroDef,
   RarityDef,
   SetBonus,
@@ -33,6 +39,9 @@ export const HEROES: readonly HeroDef[] = GAME_DATA.heroes;
 export const STAR_UPS: readonly HeroDef[] = GAME_DATA.starUps;
 export const ATTRIBUTES: readonly AttributeDef[] = GAME_DATA.attributes;
 export const RARITIES: readonly RarityDef[] = GAME_DATA.rarities;
+
+/** How the hero stats grow with level and ascension. */
+export const GROWTH: Readonly<Record<GrowthStat, GrowthDef>> = GAME_DATA.growth;
 
 export const SLOT_IDS: readonly string[] = SLOTS.map((slot) => slot.id);
 
@@ -124,10 +133,6 @@ const atLevel = (values: readonly number[], level: number): number =>
 export const saleEmbers = (rarity: number, level: number): number =>
   atLevel(requireRarity(rarity).sale, level);
 
-/** Embers it costs to take an item off a hero. */
-export const unequipEmbers = (rarity: number, level: number): number =>
-  atLevel(requireRarity(rarity).unequip, level);
-
 // Display names --------------------------------------------------------------------------
 
 const LOWER_UPPER = /(?<lower>[a-z])(?<upper>[A-Z])/gu;
@@ -148,8 +153,31 @@ const name = (key: string, fallback: string): string =>
 export const heroName = (heroId: string): string =>
   name(`Base.Heroes.hero.${heroId}_Name`, splitCamel(heroId));
 
+const COLOR_NAMES: Readonly<Record<string, string>> = {
+  blue: "Blue",
+  green: "Green",
+  purple: "Purple",
+  red: "Red",
+  yellow: "Yellow",
+};
+
+/** "Red" for "red"; "Unknown" for "". */
+export const colorName = (color: string): string =>
+  COLOR_NAMES[color] ?? "Unknown";
+
 export const className = (classId: string): string =>
   name(`Base.HeroClass.${classId}`, splitCamel(classId));
+
+/** "Heavy Infantry" for "HeavyInfantry". */
+export const unitTypeName = (unitType: string): string =>
+  name(`Base.UnitTypes.${unitType}_Name`, splitCamel(unitType));
+
+/** Every hero class, sorted by display name. */
+export const CLASS_IDS: readonly string[] = [
+  ...new Set(HEROES.map((hero) => hero.class)),
+]
+  .filter((id) => id !== "")
+  .toSorted((left, right) => className(left).localeCompare(className(right)));
 
 export const setName = (setId: string): string =>
   name(`Base.EquipmentSets.equipment_set.${setId}_Name`, splitCamel(setId));

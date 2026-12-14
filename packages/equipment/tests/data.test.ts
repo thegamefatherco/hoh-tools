@@ -1,11 +1,15 @@
 import { describe, expect, test } from "bun:test";
 
 import {
+  CLASS_IDS,
   GROUPS,
+  HERO_COLORS,
+  HEROES,
   RARITIES,
   SETS,
   attributeName,
   className,
+  colorName,
   heroById,
   heroName,
   heroWeights,
@@ -17,7 +21,6 @@ import {
   setName,
   slotName,
   statName,
-  unequipEmbers,
 } from "../src/data.ts";
 
 const bonuses = (id: string): [string, string][] | undefined =>
@@ -64,8 +67,24 @@ describe("game data", () => {
     ]);
     expect(saleEmbers(2, 4)).toBe(47);
     expect(saleEmbers(5, 16)).toBe(18_000);
-    expect(unequipEmbers(2, 1)).toBe(0);
-    expect(unequipEmbers(3, 8)).toBe(110);
+  });
+
+  test("every hero has an element colour", () => {
+    for (const hero of HEROES) {
+      expect<readonly string[]>(HERO_COLORS).toContain(hero.color);
+    }
+    expect(heroById("WilliamTell")?.color).toBe("blue");
+    expect(heroById("Leonidas")?.color).toBe("red");
+    expect(colorName("purple")).toBe("Purple");
+  });
+
+  test("hero classes, by display name", () => {
+    expect(CLASS_IDS).toHaveLength(6);
+    expect(CLASS_IDS.map(className)).toEqual(
+      CLASS_IDS.map(className).toSorted((left, right) =>
+        left.localeCompare(right)
+      )
+    );
   });
 
   test("hero weights prefer the star-up's", () => {

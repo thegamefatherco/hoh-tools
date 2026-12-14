@@ -1,21 +1,11 @@
-import {
-  CITY_IDS,
-  cityLabel,
-  compareCategories,
-} from "@hoh-tools/city-layout/data";
+import { compareCategories } from "@hoh-tools/city-layout/data";
 import { weightOf } from "@hoh-tools/city-layout/input";
 import { Alert, AlertDescription } from "@hoh-tools/ui/components/alert";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@hoh-tools/ui/components/select";
 import { TooltipProvider } from "@hoh-tools/ui/components/tooltip";
 import { useId } from "react";
 
 import { BuildingsPanel } from "./buildings-panel";
+import { CityPicker } from "./city-picker";
 import { ModelNotesDialog, ResetDialog, SaveLoadDialog } from "./dialogs";
 import { ExpansionsPanel } from "./expansions-panel";
 import { GameSyncBanner } from "./game-sync-banner";
@@ -109,25 +99,13 @@ export const CityLayoutOptimizer = ({
                 >
                   City
                 </label>
-                <Select
-                  onValueChange={(next) => {
-                    if (next !== null && next !== city.id) {
-                      dispatchCancelling({ city: next, type: "city" });
-                    }
+                <CityPicker
+                  id={cityId}
+                  onChange={(next) => {
+                    dispatchCancelling({ city: next, type: "city" });
                   }}
                   value={city.id}
-                >
-                  <SelectTrigger className="min-w-48" id={cityId}>
-                    <SelectValue>{(id: string) => cityLabel(id)}</SelectValue>
-                  </SelectTrigger>
-                  <SelectContent>
-                    {CITY_IDS.map((id) => (
-                      <SelectItem key={id} value={id}>
-                        {cityLabel(id)}
-                      </SelectItem>
-                    ))}
-                  </SelectContent>
-                </Select>
+                />
               </div>
               <div className="ml-auto flex flex-wrap gap-2">
                 <ModelNotesDialog />

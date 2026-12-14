@@ -40,6 +40,15 @@ export const TOOLS: readonly Tool[] = [
     id: "equipment",
     label: "Equipment advisor",
   },
+  {
+    component: lazy(async () => {
+      const { TeamTool } = await import("./team-tool");
+      return { default: TeamTool };
+    }),
+    description: "Find and gear the best team for one battle.",
+    id: "team",
+    label: "Team optimizer",
+  },
 ];
 
 const [DEFAULT_TOOL] = TOOLS;

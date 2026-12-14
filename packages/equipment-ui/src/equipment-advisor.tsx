@@ -2,13 +2,6 @@ import type { OwnedHero, OwnedItem } from "@hoh-tools/equipment/model";
 import { reviewInventory } from "@hoh-tools/equipment/review";
 import type { EquipmentSnapshot } from "@hoh-tools/equipment/snapshot";
 import type { StatMode } from "@hoh-tools/equipment/stats";
-import { Button } from "@hoh-tools/ui/components/button";
-import {
-  Empty,
-  EmptyDescription,
-  EmptyHeader,
-  EmptyTitle,
-} from "@hoh-tools/ui/components/empty";
 import {
   NativeSelect,
   NativeSelectOption,
@@ -16,6 +9,7 @@ import {
 import type { ReactNode } from "react";
 import { useMemo, useState } from "react";
 
+import { latestServer, MODES, NoData, Segmented } from "./controls.tsx";
 import { timeAgo } from "./format.ts";
 import { HeroesPanel } from "./heroes-panel.tsx";
 import { InventoryPanel } from "./inventory-panel.tsx";
@@ -28,76 +22,6 @@ const VIEWS: readonly { id: View; label: string }[] = [
   { id: "inventory", label: "Inventory" },
   { id: "review", label: "Review" },
 ];
-
-const MODES: readonly { description: string; id: StatMode; label: string }[] = [
-  {
-    description: "Score items as they are now",
-    id: "current",
-    label: "As is",
-  },
-  {
-    description:
-      "Score items as if levelled to max, locked subs at an average roll",
-    id: "potential",
-    label: "Levelled",
-  },
-];
-
-const latestServer = (
-  snapshots: Readonly<Record<string, EquipmentSnapshot>>
-): string | null => {
-  let best: string | null = null;
-  let bestAt = -1;
-  for (const [server, snapshot] of Object.entries(snapshots)) {
-    if (snapshot.updatedAt > bestAt) {
-      best = server;
-      bestAt = snapshot.updatedAt;
-    }
-  }
-  return best;
-};
-
-const Segmented = <T extends string>({
-  label,
-  onChange,
-  options,
-  value,
-}: {
-  label: string;
-  onChange: (value: T) => void;
-  options: readonly { description?: string; id: T; label: string }[];
-  value: T;
-}) => (
-  <div aria-label={label} className="flex" role="group">
-    {options.map((option) => (
-      <Button
-        aria-pressed={option.id === value}
-        key={option.id}
-        onClick={() => {
-          onChange(option.id);
-        }}
-        size="sm"
-        title={option.description}
-        variant={option.id === value ? "secondary" : "ghost"}
-      >
-        {option.label}
-      </Button>
-    ))}
-  </div>
-);
-
-const NoData = () => (
-  <Empty>
-    <EmptyHeader>
-      <EmptyTitle>No equipment yet</EmptyTitle>
-      <EmptyDescription>
-        Open or reload the game in this browser: your equipment and heroes are
-        read when it loads, then kept up to date as you equip, sell and level
-        up.
-      </EmptyDescription>
-    </EmptyHeader>
-  </Empty>
-);
 
 /**
  * Lists the player's equipment and heroes as read from the game, recommends each hero's best
@@ -136,7 +60,7 @@ export const EquipmentAdvisor = ({
   );
 
   return (
-    <div className="flex flex-col gap-3 p-3 text-xs">
+    <div className="@container mx-auto flex w-full max-w-[96rem] flex-col gap-3 p-3 text-xs">
       {snapshot === undefined ? (
         <NoData />
       ) : (
