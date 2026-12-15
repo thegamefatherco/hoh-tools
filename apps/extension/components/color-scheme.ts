@@ -1,7 +1,4 @@
-/**
- * Follows the system colour scheme. The web app does this with an inline script, which
- * the extension's content security policy does not allow.
- */
+/** The web app uses an inline script for this, which the extension's CSP forbids. */
 export const followColorScheme = (): void => {
   const query = matchMedia("(prefers-color-scheme: dark)");
   const apply = (): void => {

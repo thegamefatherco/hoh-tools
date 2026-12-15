@@ -1,17 +1,8 @@
 /**
- * Gears a whole team at once: every hero gets a build, no item goes to two heroes, and the
- * team's total `priority × fit` is as high as it can be.
- *
- * Slot groups never share items and a build's score is the sum of its group scores, so each
- * group (Armament, Adornment) is solved on its own. Within a group each hero has a ranked list
- * of combos (`kBestGroupCombos`), and a branch-and-bound search picks one combo per hero (or
- * none) with no item twice.
- *
- * The lists are cut at `k`, so each cut list ends in a "wildcard": a stand-in worth the list's
- * k-th combo that uses no items. Any combo past the cut is worth no more than that, so the
- * search with wildcards is a relaxation whose optimum bounds the true one. When the optimum
- * picks no wildcard it is a real plan and therefore the true optimum; otherwise the lists of
- * the heroes that picked one grow, up to `MAX_K`.
+ * Groups never share items, so each is solved on its own by branch and bound over per-hero combo
+ * lists cut at `k`. A cut list ends in a "wildcard" worth its k-th combo and using no items, so
+ * the search is a relaxation: an optimum without wildcards is the true one; otherwise the lists
+ * of the heroes that picked one grow, up to `MAX_K`.
  */
 import { describeBuild, kBestGroupCombos } from "./builds.ts";
 import type { Build } from "./builds.ts";

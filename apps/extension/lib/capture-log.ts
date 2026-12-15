@@ -2,12 +2,7 @@ import { listPushTypes } from "@hoh-tools/protobufs/equipment-events";
 import { ProxyEvent, StorageKey } from "@hoh-tools/proxy/enums";
 import { proxyMessageSchema } from "@hoh-tools/proxy/types";
 
-/**
- * A debug recorder for game calls: while it is on, the background keeps every captured call
- * (request and response bodies, base64) so it can be exported and decoded offline with
- * `packages/protobufs/scripts/decode-capture.ts`. Used to learn what the game sends when the
- * player equips, sells or levels up equipment.
- */
+/** Exports decode offline with `packages/protobufs/scripts/decode-capture.ts`. */
 
 /** One recorded game call. */
 export interface CaptureLogEntry {

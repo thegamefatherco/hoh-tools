@@ -316,10 +316,6 @@ const Planner = ({
   );
 };
 
-/**
- * Plans a team for every battle of a Treasure Hunt tier, so that exhausted heroes are never needed
- * and the battles against enemy heroes get the best ones.
- */
 export const HuntPlanner = ({
   hunts,
   onOpenTeam,

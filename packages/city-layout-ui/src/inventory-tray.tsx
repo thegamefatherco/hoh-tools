@@ -136,10 +136,6 @@ const SelectionBar = ({
   );
 };
 
-/**
- * Buildings waiting off the map. Drag one onto the map, or click it and click a spot; Enter
- * puts it on the first free spot. Dropping a building here stashes it.
- */
 export const InventoryTray = ({
   editor,
   input,

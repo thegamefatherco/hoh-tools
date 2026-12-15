@@ -2,11 +2,8 @@ import { snapshotBody, snapshotFetchBody } from "./body.ts";
 import type { ExtractedData } from "./types.ts";
 
 /**
- * Patches the page's `fetch` and `XMLHttpRequest` so responses can be read as they arrive.
- * It runs in the page's own JavaScript world (an injected script), never in the extension.
- * Port of the tesla proxy: handlers all run, and only responses the filter accepts are read.
- * For those, the request body is copied too (equipment actions answer with an empty body, so
- * what was asked is only in the request).
+ * Runs in the page's own JavaScript world. Accepted responses also copy the request body:
+ * equipment actions answer with an empty body.
  */
 
 type Handler = (data: ExtractedData) => void;

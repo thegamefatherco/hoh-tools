@@ -1,7 +1,4 @@
-/**
- * The team optimizer's state and the plain logic behind it: which heroes sit where, how each is
- * tuned for the encounter, and the plan for the whole team. No React here, so it can be tested.
- */
+/** The team optimizer's state: hero placement, per-encounter tuning and the team plan. */
 import { laneOfSlot, stageBattle, stageById } from "@hoh-tools/battles/data";
 import type {
   Battle,

@@ -101,10 +101,7 @@ const subText = (sub: OwnedSub, mode: StatMode): string | null =>
     ? attributeValue(sub.attr, subValue(sub, mode))
     : null;
 
-/**
- * One item: picture, name, set, level and owner, then its main stat and sub stats one per line
- * in the item's own order. Locked subs keep their place, dimmed. `children` is the footer.
- */
+/** `children` is the footer. */
 export const ItemCard = ({
   children,
   className,

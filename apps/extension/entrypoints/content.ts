@@ -15,11 +15,6 @@ const forward = async (payload: unknown): Promise<void> => {
   }
 };
 
-/**
- * Injects the proxy into the game page before the game starts and forwards what it captures
- * to the background, which decodes and stores it (lib/save-startup.ts). Kept tiny on purpose:
- * it runs in the game page.
- */
 export default defineContentScript({
   main: async () => {
     window.addEventListener("message", (event: MessageEvent<unknown>) => {

@@ -1,8 +1,6 @@
 /**
- * Tunes a hero's equipment weights (the game's recommendation points per unit stat) for one
- * encounter. These are heuristics, not a battle simulation: each factor is a named multiplier
- * on groups of stats, so the optimizer can show and switch off every one of them. A stat the
- * game gives no weight stays at zero: tuning shifts emphasis, it never invents a need.
+ * Heuristics, not a simulation: each factor is a named multiplier the optimizer can show and
+ * switch off. A stat the game gives no weight stays at zero: tuning never invents a need.
  */
 import { colorFactor, unitByRef } from "./data.ts";
 import type { Battle, Objective } from "./data.ts";

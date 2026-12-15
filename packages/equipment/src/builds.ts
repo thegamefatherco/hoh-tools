@@ -1,13 +1,7 @@
 /**
- * Best full 5-slot builds for a hero from the whole item pool, items worn by other heroes
- * included.
- *
- * Groups are independent: a set bonus needs a whole group of one set (Armament = Hand + Garment,
- * Adornment = Hat + Neck + Ring), so a build's score is the sum of its two group scores. Within a
- * group the search keeps the top-K items per slot (no-set combos) plus the top-K per slot within
- * each set (those combos earn the bonus). This is exact for the top K combos: a combo using an
- * item outside its slot's top-K is matched or beaten by K combos that swap in a top-K item, since
- * plain sums only grow and same-set combos are covered by each set's own top-K.
+ * A set bonus needs a whole group of one set, so a build scores as the sum of its group scores.
+ * Keeping the top-K items per slot, plus the top-K per slot within each set, is exact for the
+ * top K combos: a combo using any other item is matched or beaten by K that swap in a top-K one.
  */
 import { GROUPS, SETS, SLOT_IDS, heroWeights, setById } from "./data.ts";
 import type { Weights } from "./data.ts";

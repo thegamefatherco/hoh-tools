@@ -57,10 +57,7 @@ const fillOf = (
   return expansion.w ? "var(--city-water)" : "var(--city-land)";
 };
 
-/**
- * The expansions picker: every expansion of the city in the display orientation (first
- * expansion at the top-right). Click or drag to toggle; starting expansions stay unlocked.
- */
+/** Display orientation puts the first expansion at the top-right; starting ones stay unlocked. */
 export const ExpansionsPanel = ({
   city,
   dispatch,

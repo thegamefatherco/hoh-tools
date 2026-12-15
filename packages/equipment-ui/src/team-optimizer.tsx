@@ -97,10 +97,6 @@ const OptionsBar = ({
   );
 };
 
-/**
- * Picks a battle, places heroes in its lanes (by hand or with the team finder), and finds the best gear for the whole team at once
- * (no item used twice), with each hero's weights tuned for what the battle throws at them.
- */
 export const TeamOptimizer = ({
   snapshots,
 }: {

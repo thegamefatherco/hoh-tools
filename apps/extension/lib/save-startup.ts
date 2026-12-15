@@ -5,11 +5,7 @@ import { proxyMessageSchema } from "@hoh-tools/proxy/types";
 import { asGameCities, GAME_CITIES_KEY } from "./game-cities";
 import type { StoredGameCities } from "./game-cities";
 
-/**
- * Saves the cities of a startup response the content script forwarded. Only the loaded cities
- * arrive (the Capital and the current allied city), so the ones read earlier are kept.
- * Runs in the background, so decoding the large response never slows the game page.
- */
+/** Startup only carries the loaded cities, so the ones read earlier are kept. */
 export const saveStartupCities = async (payload: unknown): Promise<void> => {
   const parsed = proxyMessageSchema.safeParse(payload);
   if (!parsed.success || parsed.data.event !== ProxyEvent.STARTUP) {

@@ -38,10 +38,7 @@ const update = async (
 // Game calls arrive in bursts (batches, loadouts); updates are chained so none is lost.
 let pending: Promise<void> = Promise.resolve();
 
-/**
- * Keeps the stored equipment current from a captured game response: startup replaces it, and
- * every other call's equipment pushes (equip, sell, level up…) update it. Runs in the background.
- */
+/** Startup replaces the stored equipment; every other call's pushes update it. */
 export const saveEquipment = async (payload: unknown): Promise<void> => {
   const parsed = proxyMessageSchema.safeParse(payload);
   if (!parsed.success) {

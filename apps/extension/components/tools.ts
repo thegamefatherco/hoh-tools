@@ -10,10 +10,6 @@ export interface Tool {
   label: string;
 }
 
-/**
- * Every tool in the menu. Each one loads on demand, so opening the panel doesn't load the
- * code and data of the others. Add a tool here to put it in the menu.
- */
 export const TOOLS: readonly Tool[] = [
   {
     component: lazy(async () => {

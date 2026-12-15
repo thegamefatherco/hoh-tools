@@ -1,8 +1,4 @@
-/**
- * What a Treasure Hunt tier asks for and what the player has for it: its battles in order, how
- * much each one demands, how strong every hero is in every battle, and when a hero may fight
- * again. No React here, so it can be tested.
- */
+/** A Treasure Hunt tier's battles and demands, hero strength per battle, and hero rest. */
 import {
   battleById,
   heroBoosts,

@@ -1,16 +1,10 @@
 /**
- * Plans a team for every battle of a Treasure Hunt tier at once, so that no hero fights again
- * before its rest is over and the hard battles get the strong heroes. No React here, so it can
- * be tested.
- *
- * The plan to find has the highest
+ * The plan maximises
  *
  *   Σ demand × log(team strength × 0.85 per missing role)
  *
- * The logarithm makes the last bit of strength worth most where a team is weak, so strength
- * spreads over the battles in proportion to what they demand. The search fills the battles in
- * order, then improves the plan by simulated annealing. Random numbers are seeded: the same
- * heroes always get the same plan. The result is the best plan found, not a proven best.
+ * so strength spreads over the battles in proportion to demand. Greedy fill, then seeded
+ * simulated annealing: the result is the best plan found, not a proven best.
  */
 import type { HuntTier } from "@hoh-tools/battles/data";
 import { heroById } from "@hoh-tools/equipment/data";

@@ -44,10 +44,6 @@ const update = async (
 // Game calls arrive in bursts; updates are chained so none is lost.
 let pending: Promise<void> = Promise.resolve();
 
-/**
- * Keeps the Treasure Hunt progress current from any captured game response that carries it, as
- * startup does. Runs in the background.
- */
 export const saveHunt = async (payload: unknown): Promise<void> => {
   const parsed = proxyMessageSchema.safeParse(payload);
   if (!parsed.success) {

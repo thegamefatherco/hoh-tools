@@ -23,11 +23,7 @@ const VIEWS: readonly { id: View; label: string }[] = [
   { id: "review", label: "Review" },
 ];
 
-/**
- * Lists the player's equipment and heroes as read from the game, recommends each hero's best
- * full builds (set bonuses included, any item even if another hero wears it) and flags what to
- * sell or level. `footer` holds host-specific extras (the extension's call recorder).
- */
+/** `footer` holds host-specific extras (the extension's call recorder). */
 export const EquipmentAdvisor = ({
   footer,
   snapshots,

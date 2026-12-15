@@ -1,11 +1,7 @@
 /**
- * Scores items and builds for a hero. Every unit choice lives here.
- *
- * A contribution is first turned into "rolls": its value over the potential of its attribute,
- * the value of one average sub roll (so an average sub = 1, a max-level legendary Attack main
- * = 45 / 13.9 ≈ 3.2). Rolls are then weighted by the game's recommendation points for the
- * contribution's unit stat. A score is the sum of weighted rolls; a fit is a score over the best
- * score the hero could get in the same place.
+ * A contribution counts in "rolls": its value over one average sub roll of its attribute (an
+ * average sub = 1, a max legendary Attack main ≈ 3.2), weighted by the game's recommendation
+ * points. A fit is a score over the hero's best possible score in the same place.
  */
 import {
   ATTRIBUTES,

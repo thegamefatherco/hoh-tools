@@ -38,10 +38,6 @@ const EntryRow = ({ entry }: { entry: CaptureLogEntry }) => (
   </li>
 );
 
-/**
- * Records the game's calls so the equipment actions (equip, unequip, sell, level up) can be
- * decoded offline; the equipment advisor builds on what they turn out to send.
- */
 const CaptureLogPanel = () => {
   const { clear, entries, exportFile, isRecording, setRecording } =
     useCaptureLog();

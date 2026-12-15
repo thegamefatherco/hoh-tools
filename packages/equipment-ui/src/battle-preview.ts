@@ -1,7 +1,4 @@
-/**
- * Plain summaries of a battle's enemies: per wave for the encounter panel, and one line per stage
- * for the battle picker. No React here, so it can be tested.
- */
+/** Enemy summaries: per wave for the encounter panel, one line per stage for the picker. */
 import { stageBattle, unitByRef } from "@hoh-tools/battles/data";
 import type { Battle, Objective, Stage } from "@hoh-tools/battles/data";
 import { heroById, heroName } from "@hoh-tools/equipment/data";

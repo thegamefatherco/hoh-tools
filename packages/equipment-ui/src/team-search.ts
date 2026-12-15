@@ -1,15 +1,7 @@
 /**
- * Finds the strongest teams for a battle from the heroes the player owns. No React here, so it
- * can be tested.
- *
- * A team's score is the sum of its heroes' strengths, each raised by how well the team's shared
- * items fit them. Alone with every item a hero can only do better than in a team, so those "solo"
- * scores bound any team from above. The search fills the slots strongest first and skips whatever
- * cannot beat the teams already found; when nothing is left the best team is proven.
- *
- * Full teams are geared with `planTeam`, like the plan shown once a team is placed, but with a
- * smaller solver budget: when heroes fight over few items a proven plan can take seconds, and a
- * capped one is within a percent or so. If any plan was capped the result is not called proven.
+ * A hero alone with every item does at least as well as in a team, so solo scores bound any team
+ * from above and let the search prune to a proven best. Teams are geared by `planTeam` on a
+ * smaller budget (within ~1%); if any plan was capped, the result is not called proven.
  */
 import { heroBoosts, stageById } from "@hoh-tools/battles/data";
 import type { Battle, HeroSlot } from "@hoh-tools/battles/data";

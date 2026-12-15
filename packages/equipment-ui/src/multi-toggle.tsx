@@ -13,10 +13,7 @@ export interface MultiToggleOption<T> {
   value: T;
 }
 
-/**
- * A row of toggle buttons where any number can be on; none on means "any". Icon-only options
- * keep their name as the accessible label and tooltip.
- */
+/** None on means "any". */
 export const MultiToggle = <T extends number | string>({
   className,
   iconOnly = false,

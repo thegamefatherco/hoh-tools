@@ -1,12 +1,6 @@
 /**
- * How strong a hero is in a battle, before equipment, so different heroes can be compared (a fit
- * cannot: it is relative to the hero's own perfect gear). An estimate, not a battle simulation:
- *
- *   strength = tier × growth × matchup
- *
- * The tier is the game's own rating of the hero's kit for the battle mode, the growth is how far
- * level, ascension, awakening and the battle's boosts raised the hero's stats, and the matchup is
- * the colour advantage.
+ * strength = tier × growth × matchup, before equipment. An estimate, not a battle simulation;
+ * unlike a fit, it compares different heroes.
  */
 import { GROWTH, heroById, starUpById } from "./data.ts";
 import type { GrowthStat, HeroDef, SetBonus } from "./data.ts";
