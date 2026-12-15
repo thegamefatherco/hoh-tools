@@ -2,6 +2,7 @@ import { recordCapture } from "@/lib/capture-log";
 import { CAPTURE_MESSAGE } from "@/lib/game-cities";
 import { saveEquipment } from "@/lib/save-equipment";
 import { saveHunt } from "@/lib/save-hunt";
+import { saveNegotiation } from "@/lib/save-negotiation";
 import { saveStartupCities } from "@/lib/save-startup";
 
 /** Game pages: the side panel and the toolbar button are enabled on these tabs only. */
@@ -59,6 +60,14 @@ const saveCapture = async (payload: unknown): Promise<void> => {
   } catch (error) {
     console.error(
       "[hoh-tools] Could not read the Treasure Hunt from the game",
+      error
+    );
+  }
+  try {
+    await saveNegotiation(payload);
+  } catch (error) {
+    console.error(
+      "[hoh-tools] Could not read the negotiation from the game",
       error
     );
   }

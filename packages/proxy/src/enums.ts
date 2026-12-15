@@ -22,4 +22,6 @@ export enum StorageKey {
   EQUIPMENT_SNAPSHOTS = "equipment-snapshots",
   /** Treasure Hunt progress read from the game: `Record<server, StoredHunt[]>`. */
   HUNT_PROGRESS = "hunt-progress",
+  /** The latest negotiation game read from the game: `StoredNegotiation`. */
+  NEGOTIATION_GAME = "negotiation-game",
 }

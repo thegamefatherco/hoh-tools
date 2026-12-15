@@ -37,18 +37,51 @@ export interface SolveRequest {
   input: SolveInput;
 }
 
+/** Where a Treasure Hunt negotiation is: 0-based difficulty, stage and encounter. */
+export interface LiveLocation {
+  difficulty: number;
+  encounter: number;
+  stage: number;
+}
+
+/**
+ * A negotiation as the game reports it (the extension reads it from the game's responses):
+ * every turn played so far, each slot with the gift offered and the feedback given.
+ */
+export interface LiveGame {
+  gameId: string;
+  /** Null when the negotiation is not a Treasure Hunt encounter. */
+  location: LiveLocation | null;
+  /** Turns played, in order; each has one result per slot, in slot order. */
+  turns: readonly {
+    results: readonly { color: Color; giftId: string }[];
+  }[];
+}
+
+/** Shown when the game's gifts are not in the selected pool. */
+export const SYNC_MISMATCH =
+  "The game's gifts aren't in this item pool: check the age and the encounter.";
+
 export interface Session {
   /** True while a solver request is outstanding. */
   busy: boolean;
   /** Colour marked on each slot for the current turn. */
   colors: (Color | null)[];
+  /** True when the current turn's items and colours were filled from the game. */
+  filledFromGame: boolean;
   history: Turn[];
+  /** The negotiation running in the game, when it can be read: the session follows it. */
+  liveGame: LiveGame | null;
   /** What the player placed this turn; null until a recommendation arrives. */
   placement: number[] | null;
   /** The latest solver request. Its generation identifies the only valid response. */
   request: SolveRequest;
   result: SolverOutcome | null;
   setup: Setup;
+  /** The live game the session follows; a different one starts a new game. */
+  syncedGameId: string | null;
+  /** Why the live game could not be applied, or null. */
+  syncNotice: string | null;
 }
 
 export type Action =
@@ -61,7 +94,8 @@ export type Action =
   | { type: "all-green" }
   | { type: "submit" }
   | { type: "undo" }
-  | { generation: number; result: SolverOutcome; type: "solved" };
+  | { generation: number; result: SolverOutcome; type: "solved" }
+  | { game: LiveGame; type: "sync" };
 
 export interface Game {
   difficulty: Difficulty;
@@ -157,27 +191,41 @@ const buildRequest = (
  * Starts a fresh game for a setup. The previous result is dropped right away: it may
  * reference items that do not exist in the new pool.
  */
-const restart = (setup: Setup, previousGeneration: number): Session => ({
+type Following = Pick<Session, "liveGame" | "syncedGameId">;
+
+const NOT_FOLLOWING: Following = { liveGame: null, syncedGameId: null };
+
+const restart = (
+  setup: Setup,
+  previousGeneration: number,
+  { liveGame, syncedGameId }: Following
+): Session => ({
   busy: true,
   colors: [],
+  filledFromGame: false,
   history: [],
+  liveGame,
   placement: null,
   request: buildRequest(setup, [], previousGeneration + 1),
   result: null,
   setup,
+  syncNotice: null,
+  syncedGameId,
 });
 
 export const createSession = (stored?: Partial<Setup>): Session =>
-  restart(normalizeSetup(stored), 0);
+  restart(normalizeSetup(stored), 0, NOT_FOLLOWING);
 
 /** Recomputes for a changed history, keeping the last analysis on screen meanwhile. */
 const replay = (session: Session, history: Turn[]): Session => ({
   ...session,
   busy: true,
   colors: [],
+  filledFromGame: false,
   history,
   placement: null,
   request: buildRequest(session.setup, history, session.request.generation + 1),
+  syncNotice: null,
 });
 
 const lockedSlots = (session: Session): readonly number[] => {
@@ -187,26 +235,6 @@ const lockedSlots = (session: Session): readonly number[] => {
 
 const isLocked = (session: Session, slot: number): boolean =>
   (lockedSlots(session)[slot] ?? OPEN_SLOT) !== OPEN_SLOT;
-
-const receive = (
-  session: Session,
-  generation: number,
-  result: SolverOutcome
-): Session => {
-  // A response to anything but the latest request is stale: drop it.
-  if (generation !== session.request.generation) {
-    return session;
-  }
-  const settled = { ...session, busy: false, result };
-  if (result.status !== "ok" || gameStatus(session) !== "playing") {
-    return { ...settled, colors: [], placement: null };
-  }
-  return {
-    ...settled,
-    colors: result.locked.map((item) => (item === OPEN_SLOT ? null : "G")),
-    placement: [...result.guess],
-  };
-};
 
 const submit = (session: Session): Session => {
   const { placement, colors } = session;
@@ -222,6 +250,120 @@ const submit = (session: Session): Session => {
     ...session.history,
     { colors: marked, guess: placement },
   ]);
+};
+
+/** The setup of a live game's encounter, or the current setup when it can't be found. */
+const setupAt = (setup: Setup, location: LiveLocation | null): Setup => {
+  if (location === null) {
+    return setup;
+  }
+  const difficulty = DIFFICULTIES.find(
+    (candidate) => candidate.difficulty === location.difficulty
+  );
+  const encounter =
+    difficulty === undefined
+      ? undefined
+      : encountersOf(difficulty).find(
+          (candidate) =>
+            candidate.stage === location.stage &&
+            candidate.encounterId === location.encounter
+        );
+  if (difficulty === undefined || encounter === undefined) {
+    return setup;
+  }
+  return normalizeSetup({
+    ...setup,
+    difficultyIndex: difficulty.index,
+    encounterKey: encounter.key,
+  });
+};
+
+const sameItems = <Item>(
+  left: readonly Item[],
+  right: readonly Item[]
+): boolean =>
+  left.length === right.length && left.every((item, at) => item === right[at]);
+
+/** Fills the current turn with what the game says was offered and what it answered. */
+const fillTurn = (session: Session, game: LiveGame): Session => {
+  const turn = game.turns[session.history.length];
+  const { placement } = session;
+  const canFill =
+    turn !== undefined &&
+    !session.busy &&
+    placement !== null &&
+    gameStatus(session) === "playing";
+  if (!canFill) {
+    return session;
+  }
+  const { pool } = describeGame(session.setup);
+  const items = turn.results.map(({ giftId }) =>
+    pool.findIndex((item) => item.giftId === giftId)
+  );
+  if (items.length !== placement.length || items.includes(-1)) {
+    return session.syncNotice === SYNC_MISMATCH
+      ? session
+      : { ...session, syncNotice: SYNC_MISMATCH };
+  }
+  const colors = turn.results.map(({ color }) => color);
+  const isFilled =
+    session.filledFromGame &&
+    sameItems(items, placement) &&
+    sameItems(colors, session.colors);
+  if (isFilled) {
+    return session;
+  }
+  return {
+    ...session,
+    colors,
+    filledFromGame: true,
+    placement: items,
+    syncNotice: null,
+  };
+};
+
+/**
+ * Follows the game: a new negotiation switches to its encounter and starts over; a played turn
+ * fills the current one, which the player still submits. A turn that can't be filled yet (the
+ * recommendation is still being worked out) is filled when it arrives. Applying the same game
+ * twice changes nothing.
+ */
+const sync = (session: Session, game: LiveGame): Session => {
+  if (game.gameId !== session.syncedGameId) {
+    return restart(
+      setupAt(session.setup, game.location),
+      session.request.generation,
+      {
+        liveGame: game,
+        syncedGameId: game.gameId,
+      }
+    );
+  }
+  const following =
+    session.liveGame === game ? session : { ...session, liveGame: game };
+  return fillTurn(following, game);
+};
+
+const receive = (
+  session: Session,
+  generation: number,
+  result: SolverOutcome
+): Session => {
+  // A response to anything but the latest request is stale: drop it.
+  if (generation !== session.request.generation) {
+    return session;
+  }
+  const settled = { ...session, busy: false, result };
+  if (result.status !== "ok" || gameStatus(session) !== "playing") {
+    return { ...settled, colors: [], placement: null };
+  }
+  const next: Session = {
+    ...settled,
+    colors: result.locked.map((item) => (item === OPEN_SLOT ? null : "G")),
+    placement: [...result.guess],
+  };
+  // The turn's recommendation is ready: fill it if the game already played it.
+  return next.liveGame === null ? next : fillTurn(next, next.liveGame);
 };
 
 const changeSetup = (session: Session, action: Action): Setup | null => {
@@ -284,7 +426,7 @@ const editTurn = (session: Session, action: Action): Session => {
 export const reduce = (session: Session, action: Action): Session => {
   const setup = changeSetup(session, action);
   if (setup !== null) {
-    return restart(setup, session.request.generation);
+    return restart(setup, session.request.generation, session);
   }
   switch (action.type) {
     case "solved": {
@@ -292,6 +434,9 @@ export const reduce = (session: Session, action: Action): Session => {
     }
     case "submit": {
       return submit(session);
+    }
+    case "sync": {
+      return sync(session, action.game);
     }
     case "undo": {
       return session.history.length === 0

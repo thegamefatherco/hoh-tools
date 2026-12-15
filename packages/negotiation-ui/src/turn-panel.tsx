@@ -133,7 +133,7 @@ export const TurnPanel = ({
   session: Session;
   status: GameStatus;
 }) => {
-  const { busy, colors, history, placement, result } = session;
+  const { busy, colors, filledFromGame, history, placement, result } = session;
   const stats = statsOf(session, status);
   const recommended = result?.status === "ok" ? result.guess : [];
   const locked = result !== null && "locked" in result ? result.locked : [];
@@ -230,7 +230,17 @@ export const TurnPanel = ({
               Mark a colour on every slot to submit.
             </span>
           )}
+          {filledFromGame && !isFinished ? (
+            <span className="text-muted-foreground text-xs">
+              Filled from the game: check it, then submit.
+            </span>
+          ) : null}
         </div>
+        {session.syncNotice === null ? null : (
+          <p className="text-destructive text-xs" role="status">
+            {session.syncNotice}
+          </p>
+        )}
 
         <section aria-labelledby="negotiation-history" className="grid gap-2">
           <h3
