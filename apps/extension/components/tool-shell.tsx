@@ -11,6 +11,7 @@ import {
 import { ChevronDown, ExternalLink, LoaderCircle } from "lucide-react";
 import { Suspense, useEffect, useState } from "react";
 
+import { ToolNavigation } from "./tool-navigation";
 import { TOOLS, toolById } from "./tools";
 
 const STORAGE_KEY = "hoh-tools.extension.tool";
@@ -134,9 +135,11 @@ export const ToolShell = ({ mode }: { mode: ShellMode }) => {
         ) : null}
       </header>
       <main>
-        <Suspense fallback={<Loading />}>
-          <Tool />
-        </Suspense>
+        <ToolNavigation value={setToolId}>
+          <Suspense fallback={<Loading />}>
+            <Tool />
+          </Suspense>
+        </ToolNavigation>
       </main>
     </>
   );

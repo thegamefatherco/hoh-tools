@@ -97,12 +97,35 @@ export interface Stage {
   tierMode: string;
 }
 
+/** One encounter of a Treasure Hunt stage. */
+export interface HuntEncounter {
+  /** The battle (and stage) id, or null for a negotiation (a healing shrine). */
+  battle: string | null;
+  /** 0-based within the stage; the game shows it plus one. */
+  id: number;
+}
+
+/** A Treasure Hunt difficulty: its stages are played in order, encounter by encounter. */
+export interface HuntTier {
+  /** Battles a hero is exhausted for after a battle. */
+  exhaustion: number;
+  /** "Rookie I". */
+  name: string;
+  recommendedPower: number;
+  /** Encounters per stage, in order. */
+  stages: HuntEncounter[][];
+  /** 0-based difficulty, as the game counts it. */
+  tier: number;
+}
+
 export interface BattleData {
   battles: Battle[];
   /** Damage factor of an attacker colour on a defender colour; missing pairs are 1. */
   colorFactors: Record<string, Record<string, number>>;
   /** Seconds a battle lasts when its preset sets none. */
   defaultMaxDuration: number;
+  /** Treasure Hunt difficulties, easiest first. */
+  huntTiers: HuntTier[];
   stages: Stage[];
   units: UnitDef[];
   version: string;

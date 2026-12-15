@@ -20,4 +20,6 @@ export enum StorageKey {
   CAPTURE_LOG_ENABLED = "capture-log-enabled",
   /** Equipment and heroes read from the game: `Record<server, EquipmentSnapshot>`. */
   EQUIPMENT_SNAPSHOTS = "equipment-snapshots",
+  /** Treasure Hunt progress read from the game: `Record<server, StoredHunt[]>`. */
+  HUNT_PROGRESS = "hunt-progress",
 }

@@ -1,6 +1,8 @@
 import { lazy } from "react";
 import type { ComponentType, LazyExoticComponent } from "react";
 
+import { TEAM_TOOL_ID } from "./tool-navigation";
+
 export interface Tool {
   component: LazyExoticComponent<ComponentType>;
   description: string;
@@ -46,8 +48,17 @@ export const TOOLS: readonly Tool[] = [
       return { default: TeamTool };
     }),
     description: "Find and gear the best team for one battle.",
-    id: "team",
+    id: TEAM_TOOL_ID,
     label: "Team optimizer",
+  },
+  {
+    component: lazy(async () => {
+      const { HuntTool } = await import("./hunt-tool");
+      return { default: HuntTool };
+    }),
+    description: "A team for every Treasure Hunt battle, around Exhaustion.",
+    id: "treasure-hunt",
+    label: "Treasure Hunt planner",
   },
 ];
 

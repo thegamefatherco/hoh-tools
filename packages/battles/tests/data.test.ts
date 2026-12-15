@@ -2,10 +2,12 @@ import { describe, expect, test } from "bun:test";
 
 import {
   BATTLES,
+  HUNT_TIERS,
   STAGES,
   battleById,
   colorFactor,
   heroBoosts,
+  huntTier,
   laneOfSlot,
   stageBattle,
   stageById,
@@ -105,7 +107,7 @@ describe("battle data", () => {
       "Fall of Troy · Stage 3"
     );
     expect(stageLabel(requireStage("Encounter_0_2_7"))).toBe(
-      "Treasure Hunt · Rookie I · Stage 3 · 7"
+      "Treasure Hunt · Rookie I · Stage 3 · 5"
     );
     expect(stageLabel(requireStage("AncientEgyptDungeon_1_Encounter_8"))).toBe(
       "Ancient Egypt dungeon · Encounter 8"
@@ -156,6 +158,31 @@ describe("battle data", () => {
       expect(battle.lanes.flatMap((lane) => lane.slots).length).toBeGreaterThan(
         0
       );
+    }
+  });
+
+  test("Treasure Hunt tiers", () => {
+    expect(HUNT_TIERS.map((tier) => tier.exhaustion)).toEqual([
+      1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6,
+    ]);
+    expect(huntTier(10)?.name).toBe("Legend I");
+    for (const tier of HUNT_TIERS) {
+      const encounters = tier.stages.flat();
+      const battles = encounters.flatMap((encounter) => encounter.battle ?? []);
+      expect(tier.stages).toHaveLength(4);
+      expect(battles).toHaveLength(80);
+      expect(encounters.length - battles.length).toBe(19);
+      for (const id of battles) {
+        expect(
+          battleById(id)?.lanes.flatMap((lane) => lane.slots)
+        ).toHaveLength(5);
+        expect(stageById(id)?.group).toBe(`Treasure Hunt · ${tier.name}`);
+      }
+      for (const stage of tier.stages) {
+        expect(stage.map((encounter) => encounter.id)).toEqual([
+          ...stage.keys(),
+        ]);
+      }
     }
   });
 });

@@ -30,7 +30,7 @@ import {
 } from "./team-model.ts";
 import type { SlotPick, TeamSetup } from "./team-model.ts";
 import { TeamResults } from "./team-results.tsx";
-import { useTeamSetup } from "./use-team-setup.ts";
+import { handedOverServer, useTeamSetup } from "./use-team-setup.ts";
 
 const FACTOR_HINTS: Readonly<Record<FactorId, string>> = {
   color:
@@ -106,7 +106,7 @@ export const TeamOptimizer = ({
 }: {
   snapshots: Readonly<Record<string, EquipmentSnapshot>>;
 }) => {
-  const [chosenServer, setChosenServer] = useState<string | null>(null);
+  const [chosenServer, setChosenServer] = useState(handedOverServer);
   const servers = Object.keys(snapshots).toSorted();
   const server =
     chosenServer !== null && Object.hasOwn(snapshots, chosenServer)

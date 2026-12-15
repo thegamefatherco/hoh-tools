@@ -25,6 +25,8 @@ import {
 } from "@hoh-tools/equipment/strength";
 import { allocateTeam } from "@hoh-tools/equipment/team";
 
+import { runInSlices } from "./run-search.ts";
+import type { RunOptions } from "./run-search.ts";
 import {
   DEFAULT_PRIORITY,
   allowedIn,
@@ -46,8 +48,6 @@ export const TOP_TEAMS = 5;
 export const SEARCH_BUDGET_MS = 2000;
 /** Solver nodes per team and slot group while searching. */
 export const SEARCH_NODE_BUDGET = 10_000;
-/** Work in one go before the page gets a turn. */
-const SLICE_MS = 12;
 /** Search nodes between two chances to pause. */
 const NODES_PER_STEP = 1024;
 const EPSILON = 1e-9;
@@ -474,48 +474,16 @@ export function* searchTeams(
   };
 }
 
-/** Resolves on the next turn of the event loop, so the page can paint and react. */
-const nextTurn = (): Promise<void> =>
-  // oxlint-disable-next-line promise/avoid-new -- setTimeout has no promise form in browsers
-  new Promise((resolve) => {
-    setTimeout(resolve, 0);
-  });
-
-export interface RunOptions {
-  /** Milliseconds of work before settling for the best teams so far. */
-  budgetMs?: number;
-  now?: () => number;
-  /** Stops the search early; it still resolves with the best teams so far. */
-  signal?: AbortSignal;
-}
-
 /** Runs a search in short slices on this thread until it is done, stopped or out of budget. */
 export const runTeamSearch = async (
   search: Generator<SearchState, SearchResult>,
-  {
-    budgetMs = SEARCH_BUDGET_MS,
-    now = () => performance.now(),
-    signal,
-  }: RunOptions = {}
+  { budgetMs = SEARCH_BUDGET_MS, ...options }: RunOptions = {}
 ): Promise<SearchResult> => {
-  let state = EMPTY_STATE;
-  let worked = 0;
-  const isStopped = (): boolean => signal?.aborted === true;
-  while (worked < budgetMs && !isStopped()) {
-    const started = now();
-    let spent = 0;
-    while (spent < SLICE_MS) {
-      const step = search.next();
-      if (step.done === true) {
-        return step.value;
-      }
-      state = step.value;
-      spent = now() - started;
-    }
-    worked += spent;
-    // oxlint-disable-next-line no-await-in-loop -- the turns between slices are the point
-    await nextTurn();
+  const outcome = await runInSlices(search, { budgetMs, ...options });
+  if (outcome.isDone) {
+    return outcome.result;
   }
+  const state = outcome.state ?? EMPTY_STATE;
   return {
     ...state,
     exact: false,

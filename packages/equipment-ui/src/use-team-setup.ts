@@ -22,6 +22,29 @@ const load = (server: string | null): TeamSetup => {
   }
 };
 
+const save = (server: string, setup: TeamSetup): void => {
+  try {
+    globalThis.localStorage?.setItem(storageKey(server), JSON.stringify(setup));
+  } catch {
+    // Storage full or blocked: the setup still works for this session.
+  }
+};
+
+/** The server of the last team another tool handed over, until the optimizer opens on it. */
+let handedOver: string | null = null;
+
+/** Places a team in a battle for the team optimizer to show when it opens next. */
+export const handOverTeam = (
+  server: string,
+  team: Pick<TeamSetup, "slots" | "stageId">
+): void => {
+  save(server, { ...load(server), ...team, difficulty: "Normal" });
+  handedOver = server;
+};
+
+/** The server the optimizer should open on, if a team was just handed over. */
+export const handedOverServer = (): string | null => handedOver;
+
 /**
  * The team optimizer's setup for a server, kept in `localStorage` so the last battle and team
  * are back when the panel reopens.
@@ -43,14 +66,7 @@ export const useTeamSetup = (
         const base = previous.server === server ? previous.setup : load(server);
         const next = change(base);
         if (server !== null) {
-          try {
-            globalThis.localStorage?.setItem(
-              storageKey(server),
-              JSON.stringify(next)
-            );
-          } catch {
-            // Storage full or blocked: the setup still works for this session.
-          }
+          save(server, next);
         }
         return { server, setup: next };
       });

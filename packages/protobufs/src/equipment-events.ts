@@ -61,7 +61,7 @@ export const collectPushes = (wrapped: WrappedResponse): Any[] => {
 };
 
 /** The wrapped response of a captured body, or null when it isn't one. */
-const readWrapped = (base64: string): WrappedResponse | null => {
+export const readWrapped = (base64: string): WrappedResponse | null => {
   try {
     return WrappedResponse.fromBinary(base64decode(base64));
   } catch {

@@ -4,6 +4,7 @@ import type {
   BattleData,
   BattleKind,
   Difficulty,
+  HuntTier,
   Lane,
   Stage,
   UnitDef,
@@ -18,6 +19,8 @@ export type {
   Difficulty,
   EnemyTuple,
   HeroSlot,
+  HuntEncounter,
+  HuntTier,
   Lane,
   Objective,
   Stage,
@@ -31,6 +34,8 @@ export const BATTLE_DATA = battlesJson as unknown as BattleData;
 export const BATTLES: readonly Battle[] = BATTLE_DATA.battles;
 export const STAGES: readonly Stage[] = BATTLE_DATA.stages;
 export const UNITS: readonly UnitDef[] = BATTLE_DATA.units;
+/** Treasure Hunt difficulties, easiest first. */
+export const HUNT_TIERS: readonly HuntTier[] = BATTLE_DATA.huntTiers;
 
 const BATTLE_INDEX = new Map(BATTLES.map((battle) => [battle.id, battle]));
 const STAGE_INDEX = new Map(STAGES.map((stage) => [stage.id, stage]));
@@ -38,6 +43,9 @@ const STAGE_INDEX = new Map(STAGES.map((stage) => [stage.id, stage]));
 export const battleById = (id: string): Battle | undefined =>
   BATTLE_INDEX.get(id);
 export const stageById = (id: string): Stage | undefined => STAGE_INDEX.get(id);
+
+export const huntTier = (tier: number): HuntTier | undefined =>
+  HUNT_TIERS.find((entry) => entry.tier === tier);
 
 export const unitByRef = (ref: number): UnitDef | undefined => UNITS[ref];
 

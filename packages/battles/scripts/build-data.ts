@@ -10,6 +10,10 @@
  *   gamedesign/HeroTierListBattleModeDefinitionDTO.json               hero tier lists
  *   loca/by_prefix/Base.{Continents,World,TreasureHuntDifficulties,Ages}.json   display names
  *
+ * Treasure Hunt tiers (encounter order, exhaustion) come with the startup response, not the game
+ * design; they are read from the negotiation package's copy:
+ *   ../negotiation/input/exports/TreasureHuntDifficultiesDTO.json
+ *
  * Output: src/generated/battles.json (see src/gamedata-types.ts).
  *
  * Usage: bun scripts/build-data.ts [--gamedesign <dir with gamedesign/ and loca/>]
@@ -26,6 +30,7 @@ import type {
   BattleKind,
   Difficulty,
   EnemyTuple,
+  HuntTier,
   Lane,
   Objective,
   Stage,
@@ -134,6 +139,15 @@ interface RawColor {
 interface RawConstants {
   max_battle_duration?: string;
 }
+interface RawHuntTier {
+  difficulty?: number;
+  exhaustion?: number;
+  recommended_power: number;
+  stages: {
+    encounters: { battle_definition_id?: string; encounter_id?: number }[];
+    stage?: number;
+  }[];
+}
 
 type Loca = Record<string, string[]>;
 
@@ -147,6 +161,14 @@ const DEFAULT_SOURCE = path.join(
   "zz0",
   "1.60.2"
 );
+const HUNT_FILE = path.join(
+  REPO_ROOT,
+  "packages",
+  "negotiation",
+  "input",
+  "exports",
+  "TreasureHuntDifficultiesDTO.json"
+);
 const OUT_FILE = path.join(PACKAGE_ROOT, "src", "generated", "battles.json");
 
 const VERSION = "1.60.2";
@@ -156,7 +178,7 @@ const NO_RARITY = 0;
 
 const STARTER_WORLD = "world.Starter";
 const TREASURE_HUNT =
-  /^Encounter_(?<tier>\d+)_(?<stage>\d+)_(?<number>\d+)(?<isNew>_New)?$/u;
+  /^Encounter_(?<tier>\d+)_(?<stage>\d+)_(?<number>\d+)(?:_New)?$/u;
 const DUNGEON = /^(?<name>\w+?)Dungeon_\d+_Encounter_(?<number>\d+)$/u;
 const CAMPAIGN = /^(?<continent>[A-Za-z]+)_(?<region>\d+)_(?<number>\d+)$/u;
 const TESLA = /^TeslaStorm(?<color>[A-Za-z]+)_(?<number>\d+)$/u;
@@ -211,6 +233,7 @@ const [
   rawColors,
   [rawConstants],
   rawTierModes,
+  rawHuntTiers,
   loca,
 ] = await Promise.all([
   readExport<RawEncounter[]>("EncounterDefinitionDTO.json"),
@@ -224,6 +247,7 @@ const [
   readExport<RawColor[]>("HeroUnitColorDefinitionDTO.json"),
   readExport<RawConstants[]>("HeroBattleConstantsDefinitionDTO.json"),
   readExport<{ id: string }[]>("HeroTierListBattleModeDefinitionDTO.json"),
+  readJson<RawHuntTier[]>(HUNT_FILE),
   Promise.all(
     [
       "Base.Ages",
@@ -578,23 +602,68 @@ for (const encounter of rawEncounters) {
   });
 }
 
+const huntTierName = (tier: number): string =>
+  text(
+    `Base.TreasureHuntDifficulties.Difficulty_${tier}_Name`,
+    `Tier ${tier + 1}`
+  );
+
+const byNumber =
+  <T>(key: (entry: T) => number) =>
+  (left: T, right: T): number =>
+    key(left) - key(right);
+
+const huntTiers = rawHuntTiers
+  .map((raw): HuntTier => ({
+    exhaustion: raw.exhaustion ?? 0,
+    name: huntTierName(raw.difficulty ?? 0),
+    recommendedPower: raw.recommended_power,
+    stages: raw.stages
+      .toSorted(byNumber((stage) => stage.stage ?? 0))
+      .map((stage) =>
+        stage.encounters
+          .map((encounter) => ({
+            battle:
+              encounter.battle_definition_id === undefined
+                ? null
+                : strip(encounter.battle_definition_id),
+            id: encounter.encounter_id ?? 0,
+          }))
+          .toSorted(byNumber((encounter) => encounter.id))
+      ),
+    tier: raw.difficulty ?? 0,
+  }))
+  .toSorted(byNumber((entry) => entry.tier));
+
+/** The number the game shows for each Treasure Hunt battle: ids count something else. */
+const huntNumbers = new Map(
+  huntTiers.flatMap((tier) =>
+    tier.stages
+      .flat()
+      .flatMap((encounter): [string, number][] =>
+        encounter.battle === null ? [] : [[encounter.battle, encounter.id + 1]]
+      )
+  )
+);
+
 const otherStage = (battleId: string): Stage | undefined => {
   const id = strip(battleId);
   const treasure = TREASURE_HUNT.exec(id)?.groups;
   if (treasure !== undefined) {
     const tier = Number(treasure.tier);
     const stage = Number(treasure.stage) + 1;
-    const isNew = treasure.isNew !== undefined;
+    const number = huntNumbers.get(id);
+    if (number === undefined) {
+      // A leftover battle no tier plays.
+      return undefined;
+    }
     return {
       battles: { Normal: battleId },
-      group: `Treasure Hunt · ${text(
-        `Base.TreasureHuntDifficulties.Difficulty_${tier}_Name`,
-        `Tier ${tier + 1}`
-      )}`,
+      group: `Treasure Hunt · ${huntTierName(tier)}`,
       id,
       kind: "treasureHunt",
-      label: `Stage ${stage} · ${treasure.number}${isNew ? " (new)" : ""}`,
-      order: stage * ORDER_STEP + Number(treasure.number) * 2 + (isNew ? 1 : 0),
+      label: `Stage ${stage} · ${number}`,
+      order: stage * ORDER_STEP + number,
       tierMode: tierMode("ATH"),
     };
   }
@@ -659,6 +728,12 @@ for (const stage of keptStages) {
   }
 }
 
+for (const id of huntNumbers.keys()) {
+  if (!kept.has(id)) {
+    throw new Error(`Treasure Hunt battle ${id} is missing`);
+  }
+}
+
 const colorFactors: Record<string, Record<string, number>> = {};
 for (const color of rawColors) {
   const factors: Record<string, number> = {};
@@ -672,6 +747,7 @@ const data: BattleData = {
   battles,
   colorFactors,
   defaultMaxDuration: DEFAULT_MAX_DURATION,
+  huntTiers,
   stages: keptStages,
   units,
   version: VERSION,

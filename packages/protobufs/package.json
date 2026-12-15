@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     "./equipment-events": "./src/equipment-events.ts",
+    "./hunt-events": "./src/hunt-events.ts",
     "./startup": "./src/startup.ts",
     "./google/*": "./src/generated/ts/google/protobuf/*.ts",
     "./*": "./src/generated/ts/*.ts"

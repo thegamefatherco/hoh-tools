@@ -1,9 +1,4 @@
 import type { Battle } from "@hoh-tools/battles/data";
-import {
-  className as classLabel,
-  heroById,
-  heroName,
-} from "@hoh-tools/equipment/data";
 import type { OwnedHero, OwnedItem } from "@hoh-tools/equipment/model";
 import { Button } from "@hoh-tools/ui/components/button";
 import { Checkbox } from "@hoh-tools/ui/components/checkbox";
@@ -11,13 +6,11 @@ import { Label } from "@hoh-tools/ui/components/label";
 import { Check, Square, Wand2 } from "lucide-react";
 import { useId } from "react";
 
-import { formatFit } from "./format.ts";
-import { ClassIcon, ElementIcon } from "./icons.tsx";
+import { HeroEntry } from "./hero-entry.tsx";
 import type { SlotPick, TeamSetup } from "./team-model.ts";
-import type { FoundHero, FoundTeam, SearchResult } from "./team-search.ts";
+import type { FoundTeam, SearchResult } from "./team-search.ts";
 import { useTeamFinder } from "./use-team-finder.ts";
 
-const ICON_SIZE = 16;
 const PERCENT = 100;
 
 /** "100%", "98.4%": a team's score next to the best one's. */
@@ -41,25 +34,6 @@ const Option = ({
       <Checkbox checked={checked} id={id} onCheckedChange={onChange} />
       <Label htmlFor={id}>{label}</Label>
     </span>
-  );
-};
-
-const HeroEntry = ({ entry }: { entry: FoundHero }) => {
-  const { fit, hero, tier } = entry;
-  const def = heroById(hero.id);
-  return (
-    <li className="flex items-center gap-1">
-      <ElementIcon color={def?.color ?? ""} size={ICON_SIZE} />
-      <ClassIcon classId={def?.class ?? ""} size={ICON_SIZE} />
-      <span className="sr-only">{classLabel(def?.class ?? "")}</span>
-      <span className="font-medium">{heroName(hero.id)}</span>
-      <span
-        className="text-muted-foreground tabular-nums"
-        title={`Level ${hero.level}, tier ${tier} in the game's list for this battle, gear fit ${formatFit(fit)}`}
-      >
-        Lv {hero.level} · {tier}
-      </span>
-    </li>
   );
 };
 
@@ -90,7 +64,12 @@ const TeamHeroes = ({ battle, team }: { battle: Battle; team: FoundTeam }) => {
               {team.heroes
                 .filter((entry) => slotIds.has(entry.slotId))
                 .map((entry) => (
-                  <HeroEntry entry={entry} key={entry.slotId} />
+                  <HeroEntry
+                    fit={entry.fit}
+                    hero={entry.hero}
+                    key={entry.slotId}
+                    tier={entry.tier}
+                  />
                 ))}
             </ul>
           </div>
