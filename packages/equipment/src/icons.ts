@@ -1,8 +1,4 @@
-/**
- * Names of the game icons the equipment UI shows, shared by `scripts/build-icons.ts` (which
- * converts them) and the UI (which looks them up). Output names are stable ids; source names
- * are the game's file names under `input/icons/`.
- */
+/** Icon names shared by `scripts/build-icons.ts` and the UI. */
 import type { Calc } from "./gamedata-types.ts";
 
 /** Output name of a stat icon: "Attack-mul". */

@@ -144,7 +144,6 @@ const patchFetch = (): void => {
     void captureFetch(method, response, request);
     return response;
   }
-  // Bun's types add `preconnect`; the page's fetch is what gets replaced here.
   globalThis.fetch = patchedFetch as typeof globalThis.fetch;
 };
 

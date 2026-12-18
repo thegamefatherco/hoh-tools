@@ -4,11 +4,7 @@ import { Timestamp } from "./generated/ts/google/protobuf/timestamp.ts";
 import { HeroTreasureHuntEventStateDTO } from "./generated/ts/hero_treasure_hunt.ts";
 import { InGameEventPush } from "./generated/ts/ingame_event.ts";
 
-/**
- * Reads the player's Treasure Hunt progress from a game response. The startup response lists
- * every event, each Treasure Hunt with the player's state in it: the last one and the next one
- * can both be there.
- */
+/** The player's Treasure Hunt progress in a game response (startup may list two hunts). */
 
 const UNIT_PREFIX = "unit.Unit_";
 const HIT_POINTS = "unit_stat.HitPoints";

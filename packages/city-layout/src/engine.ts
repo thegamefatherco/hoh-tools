@@ -1,10 +1,8 @@
 import type { EngineInput, Layout } from "./input.ts";
 import { mulberry32 } from "./random.ts";
 /**
- * Layout optimizer: greedy construction + simulated annealing with ruin-and-recreate (§6).
- * A port of the reference `engine.js`, with the same constants and move mix. All state is
- * kept incrementally (§6.1); a full re-evaluation per move would be far too slow.
- * Coordinates are local grid coordinates.
+ * Greedy construction + simulated annealing with ruin-and-recreate (§6), ported from the
+ * reference `engine.js`. State is incremental (§6.1); coordinates are local.
  */
 import { rectsOverlap } from "./rect.ts";
 import {
@@ -104,9 +102,8 @@ const RELOAD_AT = 0.75;
 const RESTORE_EPSILON = 1e-12;
 
 /**
- * The move mix. Ruin-and-recreate costs ~200 cheap moves, so it gets a small share: in
- * benchmarks 1–3 % beat the reference's 10 % on loose and tight cities alike, and an
- * adaptive (ALNS) mix starved it and greedy on tight ones.
+ * The move mix. Ruin-and-recreate costs ~200 cheap moves: 1–3 % beat the reference's 10 % in
+ * benchmarks, and an adaptive (ALNS) mix starved it on tight cities.
  */
 const PLACE_UNPLACED = 0.05;
 const P_SWAP = PLACE_UNPLACED + 0.365;

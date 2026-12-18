@@ -1,9 +1,6 @@
 /**
- * Compact game data extracted from the raw exports by `scripts/build-data.ts`.
- * Ids are stripped of their prefixes: slots "Hand", groups "Armament", sets "Maori",
- * attributes "AttackBonus" (`stat_attribute.`), stats "Attack" (`unit_stat.`), heroes "Menes"
- * (`hero.`), star-ups "WilliamTellLegendary" (`hero_star_up.`), classes "Healer" (`hero_class.`).
- * Rarities are numbers: 2 Uncommon, 3 Rare, 4 Epic, 5 Legendary.
+ * Game data written by `scripts/build-data.ts`. Ids drop their type prefix ("Menes", "Maori");
+ * rarities are 2 Uncommon … 5 Legendary.
  */
 
 /** How a boost applies to its unit stat: added flat, or as a percentage multiplier. */

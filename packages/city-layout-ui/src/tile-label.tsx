@@ -148,9 +148,8 @@ const frameOf = (
 };
 
 /**
- * The largest font size at which content `width`×`height` (per unit of font size) fits.
- * In a diamond, a centred box fits when its half-sizes over the half-diagonals sum to at
- * most 1; when that box would reach the face, it moves left instead.
+ * Largest font size at which `width`×`height` (per unit of font size) fits in the diamond:
+ * the half-sizes over the half-diagonals must sum to at most 1.
  */
 const fitBox = (
   width: number,

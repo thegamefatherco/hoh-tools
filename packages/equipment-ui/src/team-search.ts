@@ -1,7 +1,6 @@
 /**
- * A hero alone with every item does at least as well as in a team, so solo scores bound any team
- * from above and let the search prune to a proven best. Teams are geared by `planTeam` on a
- * smaller budget (within ~1%); if any plan was capped, the result is not called proven.
+ * Solo scores (a hero with every item) bound any team from above, so the search prunes to a
+ * proven best. A capped `planTeam` makes the result unproven.
  */
 import { heroBoosts, stageById } from "@hoh-tools/battles/data";
 import type { Battle, HeroSlot } from "@hoh-tools/battles/data";
@@ -143,9 +142,8 @@ const strengthIn = (
   });
 
 /**
- * Upper bounds for filling the free slots from an index on while covering the roles of a mask:
- * each slot takes its best hero, or its best hero of a missing role. -Infinity when the roles
- * cannot be covered. `bounds[index][mask]`.
+ * `bounds[index][mask]`: the most the free slots from `index` on can add while covering the
+ * roles of `mask`; -Infinity when they can't.
  */
 const roleBounds = (free: readonly FreeSlot[]): number[][] => {
   const masks = [...Array.from({ length: ALL_ROLES + 1 }).keys()];
@@ -236,10 +234,7 @@ const fullest = (teams: readonly FoundTeam[]): FoundTeam[] => {
 };
 
 /**
- * The search, as a generator that yields its state every few milliseconds of work so the caller
- * can pause or stop it, and returns the result when nothing better is left.
- *
- * `heroes` are the heroes to pick from: owned ones with equipment weights (`pickableHeroes`).
+ * The search as a generator, so the caller can pause or stop it. `heroes`: `pickableHeroes`.
  *
  * @yields {SearchState} The best teams so far.
  */
@@ -423,12 +418,14 @@ export function* searchTeams(
       return;
     }
     const { options, sameAsPrevious, slot } = entry;
-    // One past the last option leaves the slot empty: the player may own too few heroes for it.
-    for (
-      let position = sameAsPrevious ? from : 0;
-      position <= options.length;
-      position += 1
-    ) {
+    const first = sameAsPrevious ? from : 0;
+    // One past the last option leaves the slot empty, but only when no hero is left for it:
+    // a partial team can outscore a full one, since plans weigh fit, not strength.
+    const hasFreeHero = options
+      .slice(first)
+      .some((option) => !used.has(option.tuned.hero.id));
+    const end = hasFreeHero ? options.length - 1 : options.length;
+    for (let position = first; position <= end; position += 1) {
       const option = options[position];
       const total = sum + (option?.bound ?? 0);
       const after = Math.min(position + 1, options.length);

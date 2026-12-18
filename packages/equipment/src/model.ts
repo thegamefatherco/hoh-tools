@@ -1,7 +1,6 @@
 /**
- * The player's items and heroes in a serialisable form (plain JSON, no bigint), with ids stripped
- * of their prefixes like the game data. Converters accept both the protobuf-ts messages from
- * `@hoh-tools/protobufs` (int64 as bigint) and their proto JSON form (int64 as string).
+ * The player's items and heroes as plain JSON. Converters take protobuf-ts messages or proto
+ * JSON (int64 as bigint or string).
  */
 
 /** One sub attribute; locked ones are already known by attribute, with no roll yet. */

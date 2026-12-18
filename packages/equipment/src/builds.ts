@@ -1,7 +1,6 @@
 /**
- * A set bonus needs a whole group of one set, so a build scores as the sum of its group scores.
- * Keeping the top-K items per slot, plus the top-K per slot within each set, is exact for the
- * top K combos: a combo using any other item is matched or beaten by K that swap in a top-K one.
+ * A build scores as the sum of its group scores (a set bonus needs a whole group). The top-K
+ * items per slot, and per slot within each set, are enough for the exact top K combos.
  */
 import { GROUPS, SETS, SLOT_IDS, heroWeights, setById } from "./data.ts";
 import type { Weights } from "./data.ts";
@@ -258,10 +257,8 @@ const expand = (heap: MaxHeap<ComboState>, state: ComboState): void => {
 };
 
 /**
- * The best `k` combos for one slot group, set bonuses included, enumerated best-first: one pool
- * ranks plain item sums, one pool per set ranks that set's items plus its bonus, and a heap
- * walks every pool in score order. Exact like `topGroupCombos`, without building every product,
- * so it stays fast for the large `k` the team search needs.
+ * The best `k` combos of a slot group, best-first: a heap walks one plain pool and one pool per
+ * set. Exact like `topGroupCombos`, but fast for large `k`.
  */
 export const kBestGroupCombos = (
   items: readonly OwnedItem[],

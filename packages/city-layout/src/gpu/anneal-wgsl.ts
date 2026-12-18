@@ -1,8 +1,6 @@
 /**
- * The annealing kernel: one GPU thread runs one independent chain. It mirrors the CPU
- * engine's incremental state (occupancy, happiness, Σ value, Σ linear, unplaced) and move
- * mix, minus greedy and ruin-and-recreate, which scan whole windows. Tables are laid out by
- * `pack.ts`; the per-chain buffers and modes by `gpu-engine.ts`.
+ * The annealing kernel: one thread per chain, mirroring the CPU engine's state and moves
+ * except greedy and ruin-and-recreate. Tables come from `pack.ts`.
  */
 export const ANNEAL_WGSL = `
 struct Params {

@@ -288,9 +288,8 @@ export interface LevelChange {
 }
 
 /**
- * Swaps a row's building for another level of it. Pins survive only when the footprint is the
- * same; a level already in the inventory absorbs the row. With the same footprint and no merge
- * the stored layout stays valid, so its signature is rewritten and the map is kept.
+ * Swaps a row's building for another level. Same footprint keeps pins and the map; a level
+ * already in the inventory absorbs the row.
  */
 export const changeLevel = (
   setup: CitySetup,

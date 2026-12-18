@@ -10,11 +10,7 @@ import {
 } from "./generated/ts/negotiation_game.ts";
 import type { UUID } from "./generated/ts/uuid.ts";
 
-/**
- * Reads the negotiation game a response carries. `/game/negotiation-game/start` and
- * `/game/negotiation-game/turn` answer with the whole game: every turn played so far, each slot
- * with the gift offered and the feedback the game gave.
- */
+/** The negotiation game in a start or turn response: every turn played, with feedback. */
 
 /** Feedback on one slot: green (correct), orange (in the solution elsewhere), red (not in it). */
 export type SlotColor = "G" | "O" | "R";

@@ -4,10 +4,8 @@ const copyView = (view: ArrayBufferView): ArrayBuffer =>
   new Uint8Array(view.buffer, view.byteOffset, view.byteLength).slice().buffer;
 
 /**
- * Copies a request body the page is sending. Buffers are copied before the first `await`, so
- * synchronously: the page reusing its buffer afterwards can't change what was captured.
- * Bodies that can't be read without consuming them (streams, form data) give `undefined`.
- * Never rejects.
+ * Copies a request body synchronously, so the page reusing its buffer can't change it. Streams
+ * and form data give `undefined`. Never rejects.
  */
 export const snapshotBody = async (
   body?: unknown
@@ -43,9 +41,8 @@ const readRequest = async (
 };
 
 /**
- * The body of a fetch call, read without touching what the page sends: `init.body` wins, as it
- * does in fetch itself, otherwise a clone of the `Request`. Call it before the original fetch,
- * which consumes the request; the clone is taken synchronously.
+ * A fetch call's body (`init.body`, else a clone of the `Request`). Call it before the original
+ * fetch, which consumes the request.
  */
 export const snapshotFetchBody = async (
   input: unknown,

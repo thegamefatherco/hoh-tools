@@ -1,7 +1,6 @@
 /**
- * Compact game data extracted from the raw exports by `scripts/build-data.ts`.
- * The shape matches the reference implementation's `data.json`; ids are stripped of their
- * `building.Building_`, `city.City_`, `expansion.Expansion_`, `resource.` and `age.` prefixes.
+ * Game data written by `scripts/build-data.ts`, shaped like the reference `data.json`.
+ * Ids drop their type prefix (`building.Building_`, `city.City_`, …).
  */
 
 /** Expansion kind: "" normal, "B" blocker, "C" connector, "L" linked, "D" detached connector. */

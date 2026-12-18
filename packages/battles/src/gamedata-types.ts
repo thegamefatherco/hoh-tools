@@ -1,8 +1,6 @@
 /**
- * Compact battle data extracted from the raw exports by `scripts/build-data.ts`.
- * Ids are stripped of their prefixes: battles "VolcanicJungle_5_7" (`hero_battle.`), heroes
- * "Odysseus" (`hero.`), classes "Healer" (`hero_class.`), stats "Attack" (`unit_stat.`),
- * colours "red" (`unit_color.`), units "Unit_Leonidas" (`unit.`).
+ * Battle data written by `scripts/build-data.ts`. Ids drop their type prefix
+ * (`hero_battle.`, `hero.`, `hero_class.`, `unit_stat.`, `unit_color.`, `unit.`).
  */
 
 export type BattleKind =

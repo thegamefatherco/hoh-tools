@@ -6,11 +6,7 @@ import type {
   OwnedItem,
 } from "./model.ts";
 
-/**
- * The player's equipment and heroes on one server, kept current from the game's pushes: every
- * equipment action answers with the changed items' whole state, so applying pushes in order is
- * enough (no need to interpret the requests).
- */
+/** Equipment and heroes on one server, kept current by applying the game's pushes in order. */
 export interface EquipmentSnapshot {
   /** When the last full list (startup) was read. */
   capturedAt: number;
@@ -95,9 +91,8 @@ const applyOne = (
 };
 
 /**
- * Applies a response's events in order. Returns the same object when nothing changed, so callers
- * can skip writing. Without a snapshot only a full list can start one: partial updates before the
- * first startup are dropped (they would describe a handful of items out of hundreds).
+ * Applies a response's events; the same object when nothing changed. Partial updates before
+ * the first full list are dropped.
  */
 export const applyEquipmentEvents = (
   snapshot: EquipmentSnapshot | undefined,

@@ -137,9 +137,8 @@ const pinsHonoured = (input: EngineInput, layout: Layout): boolean =>
   });
 
 /**
- * The stored result fitted to the current building list and expansions: pins first, then
- * every old position that is still valid, matched by building id in order. Buildings left
- * over (new ones, or ones that no longer fit) are unplaced: they wait in the inventory.
+ * Fits a stored result to the current buildings: pins first, then still-valid old positions
+ * by building id. The rest wait in the inventory.
  */
 export const reconcileLayout = (
   input: EngineInput,

@@ -7,11 +7,7 @@ import { formatEmbers } from "./format.ts";
 
 const FILE_NAME = /\/(?<name>[^/]+)\.webp$/u;
 
-/**
- * Icon URLs by name, per folder. The bundler of whichever app renders the advisor emits the
- * files and hands back their final URLs, so no app has to copy them into `public/`.
- * `scripts/build-icons.ts` in `@hoh-tools/equipment` writes these files.
- */
+/** Icon URLs by name, per folder, emitted by the app's bundler (no copying into `public/`). */
 const byName = (files: Record<string, string>): ReadonlyMap<string, string> =>
   new Map(
     Object.entries(files).map(([file, url]) => [

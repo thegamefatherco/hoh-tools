@@ -93,9 +93,8 @@ export const pickBest = (
 };
 
 /**
- * Runs `config.workers` independent seeded searches in parallel workers (§6.5). Run 1 starts
- * from `input.init` when given (Continue). Stop keeps the best layouts received so far; the
- * final pick re-scores every candidate with the evaluator.
+ * Runs `config.workers` seeded searches in parallel (§6.5); run 1 starts from `input.init`.
+ * The final pick re-scores every candidate.
  */
 export const startOptimizer = (
   createWorker: () => OptimizerWorker,

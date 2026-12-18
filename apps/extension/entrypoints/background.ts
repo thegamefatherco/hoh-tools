@@ -6,8 +6,12 @@ import { saveNegotiation } from "@/lib/save-negotiation";
 import { saveStartupCities } from "@/lib/save-startup";
 
 /** Game pages: the side panel and the toolbar button are enabled on these tabs only. */
-const GAME_URL = /^https?:\/\/(?:[^/]+\.)?heroesgame\.com\//u;
-const GAME_URL_PATTERN = "*://*.heroesgame.com/*";
+const GAME_URL =
+  /^https?:\/\/(?:[^/]+\.)?(?:heroesgame|heroesofhistorygame)\.com\//u;
+const GAME_URL_PATTERNS = [
+  "*://*.heroesgame.com/*",
+  "*://*.heroesofhistorygame.com/*",
+];
 const PANEL_PATH = "sidepanel.html";
 
 /** Enables the panel and the button on game tabs, and disables (and closes) them elsewhere. */
@@ -36,7 +40,7 @@ const configure = async (): Promise<void> => {
     browser.sidePanel.setPanelBehavior({ openPanelOnActionClick: true }),
     browser.action.disable(),
   ]);
-  const gameTabs = await browser.tabs.query({ url: GAME_URL_PATTERN });
+  const gameTabs = await browser.tabs.query({ url: GAME_URL_PATTERNS });
   await Promise.all(
     gameTabs.map((tab) =>
       tab.id === undefined ? Promise.resolve() : syncTab(tab.id, tab.url)

@@ -22,9 +22,8 @@ import { usePresets } from "./use-presets";
 const PERCENT = 100;
 
 /**
- * The city layout optimizer page. Client-only: it reads local storage and runs web workers.
- * `createWorker` must be a stable (module-level) function; it starts one search worker.
- * `gameCities` are the cities the extension read from the game; the web page has none.
+ * The optimizer page (client-only). `createWorker` must be module-level; `gameCities` comes
+ * from the extension only.
  */
 export const CityLayoutOptimizer = ({
   createWorker,

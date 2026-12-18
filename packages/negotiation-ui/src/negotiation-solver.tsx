@@ -13,10 +13,8 @@ import { useNegotiation } from "./use-negotiation";
 const NO_ITEMS: readonly number[] = [];
 
 /**
- * The solver page. Client-only: it reads local storage and runs a web worker.
- * `createWorker` must be a stable (module-level) function; it starts the solver worker.
- * `liveGame` is the negotiation running in the game, when it can be read (the extension): the
- * solver switches to its encounter and fills each played turn.
+ * The solver page (client-only). `createWorker` must be module-level; `liveGame` (extension
+ * only) switches to the game's encounter and fills played turns.
  */
 export const NegotiationSolver = ({
   createWorker,

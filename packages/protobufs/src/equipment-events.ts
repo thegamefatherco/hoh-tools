@@ -18,11 +18,7 @@ import {
 } from "./generated/ts/hero.ts";
 import type { HeroDTO } from "./generated/ts/hero.ts";
 
-/**
- * Reads the equipment and hero pushes of any game response. Every equipment action (equip,
- * unequip, apply-loadout, level-up, sell) answers with the changed items' full state as pushes in
- * the root context; `/game/batch` nests one wrapped response per batched call.
- */
+/** Equipment and hero pushes of any game response, batched responses included. */
 
 /** What a response changes, in the order the game sent it. */
 export type EquipmentEvent =

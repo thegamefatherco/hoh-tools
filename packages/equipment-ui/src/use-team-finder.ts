@@ -22,9 +22,8 @@ export interface TeamFinder {
 }
 
 /**
- * Runs the team search for a battle. Results belong to the battle, items and options they were
- * found with and go away when one of those changes; placing heroes keeps them, so several teams
- * can be tried in turn.
+ * Runs the team search for a battle. Results reset when the battle, items or options change,
+ * not when heroes are placed.
  */
 export const useTeamFinder = (
   battle: Battle,

@@ -1,8 +1,6 @@
 /**
- * Groups never share items, so each is solved on its own by branch and bound over per-hero combo
- * lists cut at `k`. A cut list ends in a "wildcard" worth its k-th combo and using no items, so
- * the search is a relaxation: an optimum without wildcards is the true one; otherwise the lists
- * of the heroes that picked one grow, up to `MAX_K`.
+ * Each group is solved by branch and bound over per-hero combo lists cut at `k`, ending in a
+ * no-item "wildcard". An optimum without wildcards is exact; otherwise lists grow to `MAX_K`.
  */
 import { describeBuild, kBestGroupCombos } from "./builds.ts";
 import type { Build } from "./builds.ts";

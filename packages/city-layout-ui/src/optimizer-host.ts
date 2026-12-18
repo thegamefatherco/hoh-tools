@@ -58,11 +58,7 @@ const runRequest = async (request: OptimizerRequest): Promise<Layout> => {
   return runCpu(request);
 };
 
-/**
- * Runs one optimizer search per message posted to the current worker, streaming progress
- * and the best layout so far. Each app starts it from a worker script its own bundler
- * emits, so the script always shares the page's origin.
- */
+/** Runs one search per message to this worker, streaming progress and the best layout. */
 export const serveOptimizerRequests = (): void => {
   globalThis.addEventListener(
     "message",

@@ -323,10 +323,8 @@ const fillTurn = (session: Session, game: LiveGame): Session => {
 };
 
 /**
- * Follows the game: a new negotiation switches to its encounter and starts over; a played turn
- * fills the current one, which the player still submits. A turn that can't be filled yet (the
- * recommendation is still being worked out) is filled when it arrives. Applying the same game
- * twice changes nothing.
+ * Follows the game: a new negotiation starts over at its encounter; a played turn fills the
+ * current one (once its recommendation arrives) for the player to submit. Idempotent.
  */
 const sync = (session: Session, game: LiveGame): Session => {
   if (game.gameId !== session.syncedGameId) {

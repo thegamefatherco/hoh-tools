@@ -3,11 +3,7 @@ import type { RawBuilding, RawCity } from "./gamedata-types.ts";
 import { inventorySignature } from "./setup.ts";
 import type { CitySetup, InventoryRow, Pin } from "./setup.ts";
 
-/**
- * Turns a city as the game reports it (the `CityDTO` of `/game/startup`, read by the extension)
- * into a city setup: the buildings list, the unlocked expansions and the current layout.
- * Ids are stripped like the game data; coordinates are game coordinates.
- */
+/** Turns a `/game/startup` city into a city setup: buildings, expansions and layout. */
 
 /** A placed building. `x`/`y` are the min corner; `rot` 1 swaps width and height. */
 export interface GameBuilding {

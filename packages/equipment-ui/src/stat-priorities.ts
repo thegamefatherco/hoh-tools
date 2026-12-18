@@ -1,7 +1,6 @@
 /**
- * The player's say in what a hero's gear should go for. The game recommends points per stat for
- * every hero (`heroWeights`); a level per stat scales them. Only levels that differ from the
- * game's recommendation are kept, so everything else follows the game data.
+ * Per-stat levels that scale the game's recommended weights (`heroWeights`). Only levels that
+ * differ from the game's are kept.
  */
 import { heroById, heroWeights } from "@hoh-tools/equipment/data";
 import type { Weights } from "@hoh-tools/equipment/data";

@@ -1,10 +1,6 @@
 /**
- * The plan maximises
- *
- *   Σ demand × log(team strength × 0.85 per missing role)
- *
- * so strength spreads over the battles in proportion to demand. Greedy fill, then seeded
- * simulated annealing: the result is the best plan found, not a proven best.
+ * Maximises Σ demand × log(team strength × 0.85 per missing role), spreading strength by
+ * demand. Greedy fill, then seeded annealing: a good plan, not a proven best.
  */
 import type { HuntTier } from "@hoh-tools/battles/data";
 import { heroById } from "@hoh-tools/equipment/data";
@@ -333,10 +329,9 @@ const createMoves = (
 };
 
 /**
- * The search, as a generator that yields every few milliseconds of work so the caller can pause
- * or stop it. `heroes` are the ones to pick from (`pickableHeroes`).
+ * The search as a generator, so the caller can pause or stop it.
  *
- * @yields {HuntSearchState} How far it is, and the best plan so far.
+ * @yields {HuntSearchState} Progress and the best plan so far.
  */
 export function* searchHunt({
   heroes,

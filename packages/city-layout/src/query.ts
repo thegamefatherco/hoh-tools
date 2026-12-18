@@ -8,10 +8,8 @@ import {
 import type { RawBuilding } from "./data.ts";
 
 /**
- * A small filter language for building lists:
- * `level:>=12 level:<30 type:farm,home -era:byz size:3x3 is:water premium`.
- * Clauses are AND'd, comma values are OR'd, a leading `-` negates a token, and the colon is
- * optional before an operator (`level<30`). Anything else is a plain word matched on the name.
+ * Building filter: `level:>=12 type:farm,home -era:byz size:3x3 is:water premium`. Clauses AND,
+ * commas OR, `-` negates; other words match the name.
  */
 
 export type QueryOp = "=" | "<" | "<=" | ">" | ">=";

@@ -37,9 +37,8 @@ export interface ProblemCounts {
 }
 
 /**
- * The problem as two flat tables the kernel reads. Integer table: items, terrain (0 where
- * nothing may stand, fixed buildings included), then the culture, producer and movable
- * item lists, then each item's swap signature id. Float table: items, then static sources.
+ * The problem as two flat tables for the kernel. Ints: items, terrain, culture/producer/movable
+ * lists, swap signatures. Floats: items, then static sources.
  */
 export interface PackedProblem {
   counts: ProblemCounts;

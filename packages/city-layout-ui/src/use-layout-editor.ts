@@ -121,9 +121,8 @@ const plural = (count: number): string =>
   `${count} building${count === 1 ? "" : "s"}`;
 
 /**
- * Edit mode: drag buildings on the map, stash them in the inventory, rotate and pin them,
- * with keyboard shortcuts (E, R, S, P, arrows, Esc, ⌘/Ctrl+Z). Every edit is stored at once
- * as the city's result, so Continue starts from it.
+ * Edit mode: drag, stash, rotate and pin buildings (E, R, S, P, arrows, Esc, ⌘/Ctrl+Z).
+ * Every edit is stored as the city's result, so Continue starts from it.
  */
 // oxlint-disable-next-line max-lines-per-function, max-statements -- one hook keeps the drag, keyboard and undo state together
 export const useLayoutEditor = (props: EditorProps): LayoutEditor => {

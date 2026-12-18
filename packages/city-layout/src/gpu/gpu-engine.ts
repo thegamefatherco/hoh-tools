@@ -54,10 +54,8 @@ const TEMPERATURE_RATIO = 2000;
 const MIN_TEMPERATURE = 1e-6;
 const RELOAD_AT = 0.75;
 /**
- * Population annealing (Hukushima & Iba 2003): this often, the worst quarter of the chains
- * take over the best quarter's best layouts, so the effort gathers where the layouts are good.
- * In a CPU check with 16 short chains it beat independent chains; with only a few long
- * chains (the CPU workers) the loss of variety cost more than it gave.
+ * Population annealing: this often, the worst quarter of the chains take the best quarter's
+ * layouts. It only pays off with many chains, so the CPU workers don't use it.
  */
 const RESAMPLE_EVERY = 0.1;
 const RESAMPLE_SHARE = 0.25;

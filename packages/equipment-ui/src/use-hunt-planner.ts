@@ -73,8 +73,10 @@ export const useHuntPlanner = (
 
   // Stop a search whose tier is gone, or whose panel is.
   useEffect(() => {
-    if (running.current?.scope !== scope) {
-      running.current?.controller.abort();
+    if (running.current !== null && running.current.scope !== scope) {
+      running.current.controller.abort();
+      // Its partial plan belongs to the old tier: don't keep it as the last plan.
+      running.current = null;
     }
   }, [scope]);
   useEffect(

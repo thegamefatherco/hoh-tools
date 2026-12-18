@@ -320,6 +320,19 @@ describe("searchTeams", () => {
     expect(none.teams).toEqual([]);
     expect(none.exact).toBe(true);
   });
+
+  test("fills every slot when there are enough heroes, even with few items", async () => {
+    const battle = requireBattle("SiegeOfOrleans_1");
+    const slotCount = battle.lanes.flatMap((lane) => lane.slots).length;
+    const few = FIXTURE_ITEMS.filter((_, index) => index % 8 === 0);
+    const result = await runTeamSearch(
+      searchTeams(battle, setupFor("SiegeOfOrleans_1"), HEROES, few)
+    );
+    expect(result.teams.length).toBeGreaterThan(0);
+    for (const team of result.teams) {
+      expect(team.heroes.length).toBe(slotCount);
+    }
+  });
 });
 
 describe("runTeamSearch", () => {

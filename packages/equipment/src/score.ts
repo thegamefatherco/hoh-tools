@@ -1,7 +1,6 @@
 /**
- * A contribution counts in "rolls": its value over one average sub roll of its attribute (an
- * average sub = 1, a max legendary Attack main ≈ 3.2), weighted by the game's recommendation
- * points. A fit is a score over the hero's best possible score in the same place.
+ * Scores count in "rolls" (value over one average sub roll), weighted by the game's
+ * recommendation. A fit is a score over the hero's best possible one.
  */
 import {
   ATTRIBUTES,
@@ -17,9 +16,8 @@ import { activeSets, itemContributions, setContributions } from "./stats.ts";
 import type { Contribution, StatMode } from "./stats.ts";
 
 /**
- * One roll of a stat no item attribute rolls (set-only stats: the damage amps, HealGivenAmp,
- * HealTakenAmp, Evasion, ShieldTakenAmp, BasicAttackDamageTakenAmp): counted like a percentage
- * attribute, at the potential of AttackBonus / DefenseBonus (≈ 2.78%). A 5% amp ≈ 1.8 rolls.
+ * One roll of a set-only stat (amps, Evasion…): like a percentage attribute at AttackBonus's
+ * potential (≈ 2.78%).
  */
 export const UNRATED_STAT_ROLL = 0.0278;
 
@@ -37,9 +35,8 @@ for (const attribute of ATTRIBUTES) {
 }
 
 /**
- * Value of one roll of a stat boost: the potential of its own attribute, else of the attribute
- * that boosts the same stat the same way (a MULTIPLY Attack set bonus ↔ AttackBonus), else
- * `UNRATED_STAT_ROLL`.
+ * One roll of a stat boost: its attribute's potential, else that of the attribute boosting the
+ * same stat the same way, else `UNRATED_STAT_ROLL`.
  */
 export const rollUnit = (
   stat: string,
