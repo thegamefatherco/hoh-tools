@@ -1,0 +1,12 @@
+{
+  "Base.StarRatingInfoPopup.WinBattle": [
+    "Win the battle."
+  ],
+  "Base.StarRatingInfoPopup.WinBattleWithLosses": [
+    "Win the battle while not losing more than {0} heroes.",
+    "Win the battle while not losing more than {0} heroes. "
+  ],
+  "Base.StarRatingInfoPopup.WinBattleWithoutLosses": [
+    "Win the battle without losing any hero. This will allow you to use Victory Tickets to instantly receive a reward from this encounter."
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "Base.BuildPanel.AbilityTrainingDescr": [
+    "Allows you to train Hero Abilities of {0} Heroes"
+  ],
+  "Base.BuildPanel.BoostRange": [
+    "Boost Distance"
+  ],
+  "Base.BuildPanel.BuildButtonWithLimit": [
+    "{0} ({1}/{2})"
+  ],
+  "Base.BuildPanel.BuildButtonWithoutLimit": [
+    "{0}"
+  ],
+  "Base.BuildPanel.BuildLabel": [
+    "Build"
+  ],
+  "Base.BuildPanel.BuildRequirements": [
+    "Build Requirements"
+  ],
+  "Base.BuildPanel.BuildingCardUpgradeTitle": [
+    "UPGRADE COST LVL. {0}"
+  ],
+  "Base.BuildPanel.CollectDescr": [
+    "• <indent=4%>Collect every {0} to maximise output"
+  ],
+  "Base.BuildPanel.Converts": [
+    "Converts"
+  ],
+  "Base.BuildPanel.ExpansionCategory": [
+    "Expansion"
+  ],
+  "Base.BuildPanel.ExpansionDescription": [
+    "Expands the building area of your city"
+  ],
+  "Base.BuildPanel.Grants": [
+    "Grants"
+  ],
+  "Base.BuildPanel.Header": [
+    "Build Menu"
+  ],
+  "Base.BuildPanel.LockedTabMessage": [
+    "Research is required to unlock buildings in this category."
+  ],
+  "Base.BuildPanel.Needs": [
+    "Needs"
+  ],
+  "Base.BuildPanel.NotEnoughResources": [
+    "You are missing the resources to build this."
+  ],
+  "Base.BuildPanel.OutputDescr": [
+    "• <indent=4%>Output per <sprite name=building_tile> tile: {0}"
+  ],
+  "Base.BuildPanel.Produces": [
+    "Produces"
+  ],
+  "Base.BuildPanel.ProductionRate": [
+    "Production Rate"
+  ],
+  "Base.BuildPanel.Provides": [
+    "Provides"
+  ],
+  "Base.BuildPanel.Requirements": [
+    "Requirements"
+  ],
+  "Base.BuildPanel.ResearchToBuild": [
+    "Research {0} to build this"
+  ],
+  "Base.BuildPanel.ResearchToBuildMore": [
+    "Research {0} to build more"
+  ],
+  "Base.BuildPanel.StorageCapacity": [
+    "Storage Capacity"
+  ],
+  "Base.BuildPanel.USPLuxuriousProductionBuilding": [
+    "Highest Output, most Efficient"
+  ],
+  "Base.BuildPanel.USPProductionCycle": [
+    "{0} Production Cycle"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "Base.CommunitySocialTab.Banderole": [
+    "Your Bonus"
+  ],
+  "Base.CommunitySocialTab.Collected": [
+    "{0}/{1} collected"
+  ],
+  "Base.CommunitySocialTab.Copy": [
+    "Visit and connect our Social Media and earn a free antimatter!"
+  ],
+  "Base.CommunitySocialTab.GrandReward": [
+    "Grand Reward"
+  ],
+  "Base.CommunitySocialTab.PanelCaption": [
+    "Connect with our Social Media to receive rewards!"
+  ]
+}

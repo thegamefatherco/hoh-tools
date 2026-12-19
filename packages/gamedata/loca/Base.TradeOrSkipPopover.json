@@ -1,0 +1,17 @@
+{
+  "Base.TradeOrSkipPopover.ButtonAOrButtonB": [
+    "or"
+  ],
+  "Base.TradeOrSkipPopover.FlavourText": [
+    "Allied Culture Goods cannot be traded"
+  ],
+  "Base.TradeOrSkipPopover.GoToPartnerCity": [
+    "Produce in {0}"
+  ],
+  "Base.TradeOrSkipPopover.ProduceInCity": [
+    "Produce"
+  ],
+  "Base.TradeOrSkipPopover.Trade": [
+    "Trade"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "Base.Calendar_rows.AllianceTreasureHunt_Name": [
+    "Alliance Treasure Hunt"
+  ],
+  "Base.Calendar_rows.AlliedCultures_Name": [
+    "Allied Cultures"
+  ],
+  "Base.Calendar_rows.Arena_Name": [
+    "Arena"
+  ],
+  "Base.Calendar_rows.GlobalEvent_Name": [
+    "Global Event"
+  ],
+  "Base.Calendar_rows.HeroPromotion_Name": [
+    "Hero Promotion"
+  ],
+  "Base.Calendar_rows.LeaderboardEvent_Name": [
+    "Leaderboard Event"
+  ],
+  "Base.Calendar_rows.MilestoneEvent_Name": [
+    "Milestone Event"
+  ],
+  "Base.Calendar_rows.SeasonPass_Name": [
+    "Season Pass"
+  ],
+  "Base.Calendar_rows.SeasonalEventLeaderboard_Name": [
+    "Seasonal Event Leaderboard"
+  ],
+  "Base.Calendar_rows.SeasonalEventMilestone_Name": [
+    "Seasonal Event Milestone"
+  ],
+  "Base.Calendar_rows.SeasonalEvent_Name": [
+    "Seasonal Event"
+  ]
+}

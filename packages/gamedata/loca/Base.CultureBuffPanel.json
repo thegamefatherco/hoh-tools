@@ -1,0 +1,11 @@
+{
+  "Base.CultureBuffPanel.BuffActive": [
+    "<sprite name=clock_blue>Buff active"
+  ],
+  "Base.CultureBuffPanel.NoBuffActive": [
+    "No buff active"
+  ],
+  "Base.CultureBuffPanel.Queue": [
+    "Queue"
+  ]
+}

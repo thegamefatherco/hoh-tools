@@ -1,0 +1,468 @@
+{
+  "Base.BuildingGroups.BearShrine": [
+    "Bear Shrine"
+  ],
+  "Base.BuildingGroups.BronzeStatue": [
+    "Bronze Effigy"
+  ],
+  "Base.BuildingGroups.CavalryBarrack": [
+    "Cavalry Barracks"
+  ],
+  "Base.BuildingGroups.GarmentMaker": [
+    "Tailor"
+  ],
+  "Base.BuildingGroups.InfantryBarrack": [
+    "Infantry Barracks"
+  ],
+  "Base.BuildingGroups.Marketplace": [
+    "Marketplace"
+  ],
+  "Base.BuildingGroups.MediumFarm": [
+    "Domestic Farm"
+  ],
+  "Base.BuildingGroups.MediumResidence": [
+    "Average Home"
+  ],
+  "Base.BuildingGroups.PremiumFarm": [
+    "Premium Farm"
+  ],
+  "Base.BuildingGroups.PremiumResidence": [
+    "Premium Home"
+  ],
+  "Base.BuildingGroups.RangedBarrack": [
+    "Ranged Barracks"
+  ],
+  "Base.BuildingGroups.SacredRock": [
+    "Sacred Rock"
+  ],
+  "Base.BuildingGroups.SkyDisk": [
+    "Solar Altar"
+  ],
+  "Base.BuildingGroups.SmallFarm": [
+    "Rural Farm"
+  ],
+  "Base.BuildingGroups.SmallOak": [
+    "Ancient Oak"
+  ],
+  "Base.BuildingGroups.SmallResidence": [
+    "Small Home"
+  ],
+  "Base.BuildingGroups.StoneCircle": [
+    "Stone Circle"
+  ],
+  "Base.BuildingGroups.StoneCutter": [
+    "Stone Mason"
+  ],
+  "Base.BuildingGroups.Stonehenge": [
+    "Stone Henge"
+  ],
+  "Base.BuildingGroups.Townhall": [
+    "City Hall"
+  ],
+  "Base.BuildingGroups.TrinketMaker": [
+    "Artisan"
+  ],
+  "Base.BuildingGroups.TurtleGrove": [
+    "Turtle Sanctum"
+  ],
+  "Base.BuildingGroups.alchemist_Name": [
+    "Alchemist",
+    "Alchemists"
+  ],
+  "Base.BuildingGroups.artisan_Name": [
+    "Artisan",
+    "Artisans"
+  ],
+  "Base.BuildingGroups.averageAviary_Name": [
+    "Aviary",
+    "Aviaries"
+  ],
+  "Base.BuildingGroups.averageBeehive_Name": [
+    "Beehive",
+    "Beehives"
+  ],
+  "Base.BuildingGroups.averageCamelFarm_Name": [
+    "Camel Farm",
+    "Camel Farms"
+  ],
+  "Base.BuildingGroups.averageGoldMine_Name": [
+    "Gold Mine",
+    "Gold Mines"
+  ],
+  "Base.BuildingGroups.averageHome_Name": [
+    "Medium Home",
+    "Medium Homes"
+  ],
+  "Base.BuildingGroups.averageMasticGrove_Name": [
+    "Mastic Grove",
+    "Mastic Groves"
+  ],
+  "Base.BuildingGroups.averageMerchant_Name": [
+    "Merchant",
+    "Merchants"
+  ],
+  "Base.BuildingGroups.averageOliveGrove_Name": [
+    "Olive Grove",
+    "Olive Groves"
+  ],
+  "Base.BuildingGroups.averagePapyrusField_Name": [
+    "Papyrus Field",
+    "Papyrus Fields"
+  ],
+  "Base.BuildingGroups.averagePier_Name": [
+    "Fishing Pier",
+    "Fishing Piers"
+  ],
+  "Base.BuildingGroups.averageRiceFarm_Name": [
+    "Rice Farm",
+    "Rice Farms"
+  ],
+  "Base.BuildingGroups.averageRitualSite_Name": [
+    "Crystal Spring",
+    "Crystal Springs"
+  ],
+  "Base.BuildingGroups.averageVineyard_Name": [
+    "Vineyard",
+    "Vineyards"
+  ],
+  "Base.BuildingGroups.carpenter_Name": [
+    "Carpenter",
+    "Carpenters"
+  ],
+  "Base.BuildingGroups.carpetMaker_Name": [
+    "Carpet Maker",
+    "Carpet Makers"
+  ],
+  "Base.BuildingGroups.cavalryBarracks_Name": [
+    "Cavalry Barracks",
+    "Cavalry Barracks"
+  ],
+  "Base.BuildingGroups.ceremonyOutfitter_Name": [
+    "Ceremony Outfitter",
+    "Ceremony Outfitters"
+  ],
+  "Base.BuildingGroups.channel_Name": [
+    "Channel",
+    "Channels"
+  ],
+  "Base.BuildingGroups.chronicler_Name": [
+    "Chronicler",
+    "Chroniclers"
+  ],
+  "Base.BuildingGroups.cityHall_Name": [
+    "City Hall",
+    "City Halls"
+  ],
+  "Base.BuildingGroups.clayProcessor_Name": [
+    "Clay Processor",
+    "Clay Processors"
+  ],
+  "Base.BuildingGroups.coffeeBrewer_Name": [
+    "Coffee Brewer",
+    "Coffee Brewers"
+  ],
+  "Base.BuildingGroups.collectableAmphitheatre_Name": [
+    "Amphitheatre",
+    "Amphitheatres"
+  ],
+  "Base.BuildingGroups.collectableArchitectsStudioV2_Name": [
+    "Scholars Lyceum",
+    "Scholars Lyceums"
+  ],
+  "Base.BuildingGroups.collectableMinoanWatchtowerV2_Name": [
+    "Minoan Watchtower",
+    "Minoan Watchtowers"
+  ],
+  "Base.BuildingGroups.collectableSchoolV2_Name": [
+    "School",
+    "Schools"
+  ],
+  "Base.BuildingGroups.compactCulture_Name": [
+    "Compact Culture Site",
+    "Compact Culture Sites"
+  ],
+  "Base.BuildingGroups.default_Name": [
+    "Building",
+    "Buildings"
+  ],
+  "Base.BuildingGroups.domesticFarm_Name": [
+    "Domestic Farm",
+    "Domestic Farms"
+  ],
+  "Base.BuildingGroups.dryingRacks_Name": [
+    "Drying Racks",
+    "Drying Racks"
+  ],
+  "Base.BuildingGroups.evolvingFountainOfYouth_Name": [
+    "Fountain of Youth",
+    "Fountains of Youth"
+  ],
+  "Base.BuildingGroups.evolvingGarden_Name": [
+    "Great Garden",
+    "Great Gardens"
+  ],
+  "Base.BuildingGroups.expeditionPier_Name": [
+    "Expedition Pier",
+    "Expedition Piers"
+  ],
+  "Base.BuildingGroups.fisherHome_Name": [
+    "Fisher's Home",
+    "Fisher's Homes"
+  ],
+  "Base.BuildingGroups.fountain_Name": [
+    "Fountain",
+    "Fountains"
+  ],
+  "Base.BuildingGroups.furnace_Name": [
+    "Furnace",
+    "Furnaces"
+  ],
+  "Base.BuildingGroups.glassblower_Name": [
+    "Glassblower",
+    "Glassblowers"
+  ],
+  "Base.BuildingGroups.goldsmith_Name": [
+    "Goldsmith",
+    "Goldsmiths"
+  ],
+  "Base.BuildingGroups.heavyInfantryBarracks_Name": [
+    "Heavy Infantry Barracks",
+    "Heavy Infantry Barracks"
+  ],
+  "Base.BuildingGroups.heroAcademy_Name": [
+    "Hero Academy",
+    "Hero Academies"
+  ],
+  "Base.BuildingGroups.incenseMaker_Name": [
+    "Incense Maker",
+    "Incense Makers"
+  ],
+  "Base.BuildingGroups.infantryBarracks_Name": [
+    "Infantry Barracks",
+    "Infantry Barracks"
+  ],
+  "Base.BuildingGroups.irrigationStation_Name": [
+    "Irrigation Station",
+    "Irrigation Stations"
+  ],
+  "Base.BuildingGroups.jadeQuarry_Name": [
+    "Jade Quarry",
+    "Jade Quarries"
+  ],
+  "Base.BuildingGroups.jeweler_Name": [
+    "Jeweler",
+    "Jewelers"
+  ],
+  "Base.BuildingGroups.kaolinQuarry_Name": [
+    "Kaolin Quarry",
+    "Kaolin Quarries"
+  ],
+  "Base.BuildingGroups.largeCulture_Name": [
+    "Large Culture Site",
+    "Large Culture Sites"
+  ],
+  "Base.BuildingGroups.littleCulture_Name": [
+    "Little Culture Site",
+    "Little Culture Sites"
+  ],
+  "Base.BuildingGroups.maskSculptor_Name": [
+    "Mask Sculptor",
+    "Mask Sculptors"
+  ],
+  "Base.BuildingGroups.mediumHome_Name": [
+    "Medium Home",
+    "Medium Homes"
+  ],
+  "Base.BuildingGroups.mediumIrrigation_Name": [
+    "Channel",
+    "Channels"
+  ],
+  "Base.BuildingGroups.moderateCulture_Name": [
+    "Moderate Culture Site",
+    "Moderate Culture Sites"
+  ],
+  "Base.BuildingGroups.mothGlade_Name": [
+    "Moth Glade",
+    "Moth Glades"
+  ],
+  "Base.BuildingGroups.noriaIrrigation_Name": [
+    "Noria",
+    "Norias"
+  ],
+  "Base.BuildingGroups.oasisIrrigation_Name": [
+    "Oasis",
+    "Oasis"
+  ],
+  "Base.BuildingGroups.oasis_Name": [
+    "Oasis",
+    "Oasis"
+  ],
+  "Base.BuildingGroups.obsidianQuarry_Name": [
+    "Obsidian Quarry",
+    "Obsidian Quarries"
+  ],
+  "Base.BuildingGroups.oilLampMaker_Name": [
+    "Oil Lamp Maker",
+    "Oil Lamp Makers"
+  ],
+  "Base.BuildingGroups.oilPress_Name": [
+    "Oil Press",
+    "Oil Presses"
+  ],
+  "Base.BuildingGroups.papyrusPress_Name": [
+    "Papyrus Press",
+    "Papyrus Presses"
+  ],
+  "Base.BuildingGroups.porcelainWorkshop_Name": [
+    "Porcelain Workshop",
+    "Porcelain Workshops"
+  ],
+  "Base.BuildingGroups.premiumAviary_Name": [
+    "Luxurious Aviary",
+    "Luxurious Aviaries"
+  ],
+  "Base.BuildingGroups.premiumCulture_Name": [
+    "Luxurious Culture Site",
+    "Luxurious Culture Sites"
+  ],
+  "Base.BuildingGroups.premiumFarm_Name": [
+    "Luxurious Farm",
+    "Luxurious Farms"
+  ],
+  "Base.BuildingGroups.premiumGoldMine_Name": [
+    "Luxurious Gold Mine",
+    "Luxurious Gold Mines"
+  ],
+  "Base.BuildingGroups.premiumHome_Name": [
+    "Luxurious Home",
+    "Luxurious Homes"
+  ],
+  "Base.BuildingGroups.premiumIrrigation_Name": [
+    "Luxurious Canal",
+    "Luxurious Canals"
+  ],
+  "Base.BuildingGroups.premiumMerchant_Name": [
+    "Luxurious Merchant",
+    "Luxurious Merchants"
+  ],
+  "Base.BuildingGroups.premiumPapyrusField_Name": [
+    "Luxurious Papyrus Field",
+    "Luxurious Papyrus Fields"
+  ],
+  "Base.BuildingGroups.premiumPier_Name": [
+    "Luxurious Fishing Pier",
+    "Luxurious Fishing Piers"
+  ],
+  "Base.BuildingGroups.premiumPlantation_Name": [
+    "Luxurious Plantation",
+    "Luxurious Plantations"
+  ],
+  "Base.BuildingGroups.premiumQuarry_Name": [
+    "Luxurious Quarry",
+    "Luxurious Quarries"
+  ],
+  "Base.BuildingGroups.premiumRiceFarm_Name": [
+    "Luxurious Rice Farm",
+    "Luxurious Rice Farms"
+  ],
+  "Base.BuildingGroups.premiumRitualSite_Name": [
+    "Magma Temple",
+    "Magma Temples"
+  ],
+  "Base.BuildingGroups.premiumSailorPort_Name": [
+    "Luxurious Sailor Port",
+    "Luxurious Sailor Ports"
+  ],
+  "Base.BuildingGroups.premiumWorkshop_Name": [
+    "Luxurious Workshop",
+    "Luxurious Workshops"
+  ],
+  "Base.BuildingGroups.presetFountain_Name": [
+    "Reclaimed Fountain",
+    "Reclaimed Fountains"
+  ],
+  "Base.BuildingGroups.presetOasis_Name": [
+    "Natural Oasis",
+    "Natural Oases"
+  ],
+  "Base.BuildingGroups.priestHome_Name": [
+    "Craftsman Home",
+    "Craftsman Homes"
+  ],
+  "Base.BuildingGroups.rangedBarracks_Name": [
+    "Ranged Barracks",
+    "Ranged Barracks"
+  ],
+  "Base.BuildingGroups.ritualCarver_Name": [
+    "Ritual Carver",
+    "Ritual Carvers"
+  ],
+  "Base.BuildingGroups.ruralFarm_Name": [
+    "Rural Farm",
+    "Rural Farms"
+  ],
+  "Base.BuildingGroups.sailorHome_Name": [
+    "Sailor's Home",
+    "Sailors Homes"
+  ],
+  "Base.BuildingGroups.sailorPort_Name": [
+    "Sailor Port",
+    "Sailor Ports"
+  ],
+  "Base.BuildingGroups.scribe_Name": [
+    "Scribe",
+    "Scribes"
+  ],
+  "Base.BuildingGroups.siegeBarracks_Name": [
+    "Siege Barracks",
+    "Siege Barracks"
+  ],
+  "Base.BuildingGroups.silkWorkshop_Name": [
+    "Silk Workshop",
+    "Silk Workshops"
+  ],
+  "Base.BuildingGroups.smallHome_Name": [
+    "Small Home",
+    "Small Homes"
+  ],
+  "Base.BuildingGroups.smallIrrigation_Name": [
+    "Small Well",
+    "Small Wells"
+  ],
+  "Base.BuildingGroups.smallWell_Name": [
+    "Small Well",
+    "Small Wells"
+  ],
+  "Base.BuildingGroups.spiceMerchant_Name": [
+    "Spice Merchant",
+    "Spice Merchants"
+  ],
+  "Base.BuildingGroups.stoneMason_Name": [
+    "Stone Mason",
+    "Stone Masons"
+  ],
+  "Base.BuildingGroups.tailor_Name": [
+    "Tailor",
+    "Tailors"
+  ],
+  "Base.BuildingGroups.tavern_Name": [
+    "Tavern",
+    "Taverns"
+  ],
+  "Base.BuildingGroups.threadProcessor_Name": [
+    "Thread Processor",
+    "Thread Processors"
+  ],
+  "Base.BuildingGroups.vintner_Name": [
+    "Vintner",
+    "Vintners"
+  ],
+  "Base.BuildingGroups.waterPump_Name": [
+    "Water Pump",
+    "Water Pumps"
+  ],
+  "Base.BuildingGroups.workerHome_Name": [
+    "Worker Home",
+    "Worker Homes"
+  ]
+}

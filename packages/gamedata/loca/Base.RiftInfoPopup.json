@@ -1,0 +1,53 @@
+{
+  "Base.RiftInfoPopup.DropChancesHeadline": [
+    "{0} Drop Chances"
+  ],
+  "Base.RiftInfoPopup.DropChancesTab": [
+    "Droprates"
+  ],
+  "Base.RiftInfoPopup.DropChancesText": [
+    "Probability of obtaining a particular star rating from this portal."
+  ],
+  "Base.RiftInfoPopup.GuaranteedHeadline": [
+    "Guaranteed Drop"
+  ],
+  "Base.RiftInfoPopup.GuaranteedInfo": [
+    "Several {0} drops can be marked as guaranteed at once. Your next {0} at this star rating from this portal is guaranteed to be one of them."
+  ],
+  "Base.RiftInfoPopup.GuaranteedLabel": [
+    "Guaranteed!"
+  ],
+  "Base.RiftInfoPopup.NoPityText": [
+    "This portal has no pity mechanic."
+  ],
+  "Base.RiftInfoPopup.PityHeadline": [
+    "The Pity Mechanic"
+  ],
+  "Base.RiftInfoPopup.PityPersistenceAddition": [
+    "<br>The pity mechanic progress and the guarantee carries over to future runs of this specific event type."
+  ],
+  "Base.RiftInfoPopup.PityPersistenceAdditionNoPromotedHeroes": [
+    "<br>The pity mechanic progress carries over to future runs of this specific event type."
+  ],
+  "Base.RiftInfoPopup.PityTab": [
+    "Pity Mechanic"
+  ],
+  "Base.RiftInfoPopup.PityText": [
+    "Every {0} activations guarantees a 5-star {1}. Pulling a 5-star {1} resets the pity counter."
+  ],
+  "Base.RiftInfoPopup.PityTextGuaranteedPromoted": [
+    "<br><br>If the first 5-star {0} you obtain in a {0} promotion event is not a promoted {0}, then the next 5-star {0} you obtain in this event is guaranteed to be one of the promoted {0}."
+  ],
+  "Base.RiftInfoPopup.PrefaceCommonSpecialHeadline": [
+    "Special Conditions"
+  ],
+  "Base.RiftInfoPopup.PrefaceCommonSpecialPoolHeadline": [
+    "Special Conditions"
+  ],
+  "Base.RiftInfoPopup.PrefaceCommonSpecialPoolText": [
+    "This Portal will be replaced by the normal Time Portal once you pull a 5-Star Hero from it the first time."
+  ],
+  "Base.RiftInfoPopup.PrefaceCommonSpecialText": [
+    "This Portal will be replaced by the normal Time Portal once you pull a 5-Star Hero from it the first time."
+  ]
+}

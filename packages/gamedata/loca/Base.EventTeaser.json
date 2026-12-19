@@ -1,0 +1,20 @@
+{
+  "Base.EventTeaser.BattleEvent_AncientEgyptEvent_AnubisDungeon_Tutorial_Headline": [
+    "King Tutankhamun"
+  ],
+  "Base.EventTeaser.BattleEvent_AncientEgyptEvent_AnubisDungeon_Tutorial_Subtitle": [
+    "Unlocked after the tutorial."
+  ],
+  "Base.EventTeaser.BattleEvent_AncientEgyptEvent_AnubisDungeon_Tutorial_Toast": [
+    "Complete the tutorial to unlock Tutankhamun and face Anubis!"
+  ],
+  "Base.EventTeaser.BattleEvent_OdysseyEvent_ScyllaDungeon_Tutorial_Headline": [
+    "Son of Laertes, Odysseus"
+  ],
+  "Base.EventTeaser.BattleEvent_OdysseyEvent_ScyllaDungeon_Tutorial_Subtitle": [
+    "Unlocked after the tutorial."
+  ],
+  "Base.EventTeaser.BattleEvent_OdysseyEvent_ScyllaDungeon_Tutorial_Toast": [
+    "Complete the tutorial to unlock Odysseus and face Scylla!"
+  ]
+}

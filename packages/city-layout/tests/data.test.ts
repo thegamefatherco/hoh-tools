@@ -1,7 +1,6 @@
 import { describe, expect, test } from "bun:test";
 
 import golden from "../fixtures/golden.json" with { type: "json" };
-import referenceData from "../fixtures/reference_data.json" with { type: "json" };
 import {
   BUILDINGS,
   CITIES,
@@ -13,17 +12,12 @@ import {
   termsOf,
   workshopProduct,
 } from "../src/data.ts";
-import gamedata from "../src/generated/gamedata.json" with { type: "json" };
 
 const PREFIX = "building.Building_";
 const RATE_DIGITS = 6;
 const BASE_DIGITS = 3;
 
 describe("data build", () => {
-  test("generated data equals the reference extract", () => {
-    expect(gamedata).toEqual(referenceData as typeof gamedata);
-  });
-
   test("12 cities", () => {
     expect(CITIES.length).toBe(12);
   });

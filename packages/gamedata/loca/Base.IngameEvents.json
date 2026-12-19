@@ -1,0 +1,1019 @@
+{
+  "Base.IngameEvents.BattleEvent_AncientEgyptEvent_AnubisDungeon_Name": [
+    "Anubis' Awakening"
+  ],
+  "Base.IngameEvents.BattleEvent_OdysseyEvent_ScyllaDungeon_Name": [
+    "Scylla's Ambush"
+  ],
+  "Base.IngameEvents.EliteArena1_RotationMechanic_Desc": [
+    "Damage Over Time effects deal 100% more damage."
+  ],
+  "Base.IngameEvents.EliteArena1_RotationMechanic_Name": [
+    "Damage Over Time Boost"
+  ],
+  "Base.IngameEvents.EliteArena2_RotationMechanic_Desc": [
+    "Area Damage effects deal 100% more damage."
+  ],
+  "Base.IngameEvents.EliteArena2_RotationMechanic_Name": [
+    "Area Damage Boost"
+  ],
+  "Base.IngameEvents.EliteArena3_RotationMechanic_Desc": [
+    "Max Hit Points are increased by 100%."
+  ],
+  "Base.IngameEvents.EliteArena3_RotationMechanic_Name": [
+    "Health Boost"
+  ],
+  "Base.IngameEvents.EliteArena4_RotationMechanic_Desc": [
+    "All healing taken is reduced by 50%."
+  ],
+  "Base.IngameEvents.EliteArena4_RotationMechanic_Name": [
+    "Heal Curse"
+  ],
+  "Base.IngameEvents.EventCity_AncientEgyptEvent_HorusTemple_Name": [
+    "Anubis' Awakening"
+  ],
+  "Base.IngameEvents.EventCity_Arabia_Petra_Name": [
+    "The Desert Trail Gambit"
+  ],
+  "Base.IngameEvents.EventCity_China_ForbiddenCity_Name": [
+    "The Festival of Lights"
+  ],
+  "Base.IngameEvents.EventCity_China_GreatWall_Name": [
+    "Guardian of Heritage"
+  ],
+  "Base.IngameEvents.EventCity_China_TerracottaArmy_Name": [
+    "The Festival of Warriors"
+  ],
+  "Base.IngameEvents.EventCity_Egypt_AbuSimbel_Name": [
+    "The visionary invitation"
+  ],
+  "Base.IngameEvents.EventCity_Egypt_CheopsPyramid_Name": [
+    "The grand celebration"
+  ],
+  "Base.IngameEvents.EventCity_Egypt_GreatSphinx_Name": [
+    "The trade exhibition"
+  ],
+  "Base.IngameEvents.EventCity_Ithaka_PenelopesHearth_Name": [
+    "Penelope's Hearth"
+  ],
+  "Base.IngameEvents.EventCity_Mayas_ChichenItza_Name": [
+    "The Fading Cenote of Chaac"
+  ],
+  "Base.IngameEvents.EventCity_Mayas_SayilPalace_Name": [
+    "Rivals at the Threshold"
+  ],
+  "Base.IngameEvents.EventCity_Mayas_Tikal_Name": [
+    "The Divine Convergence"
+  ],
+  "Base.IngameEvents.EventCity_Vikings_DragonshipEllida_Name": [
+    "Ellida's Wake"
+  ],
+  "Base.IngameEvents.EventCity_Vikings_Valhalla_Name": [
+    "Bravery's Call"
+  ],
+  "Base.IngameEvents.EventCity_Vikings_Yggdrasil_Name": [
+    "Leaves of Fate"
+  ],
+  "Base.IngameEvents.Event_ForgeOfVulcan_1_Name": [
+    "Forge of Vulcan"
+  ],
+  "Base.IngameEvents.Event_ForgeOfVulcan_2_Name": [
+    "Forge of Vulcan"
+  ],
+  "Base.IngameEvents.Event_ForgeOfVulcan_3_Name": [
+    "Forge of Vulcan"
+  ],
+  "Base.IngameEvents.Event_ForgeOfVulcan_4_Name": [
+    "Forge of Vulcan"
+  ],
+  "Base.IngameEvents.Event_ForgeOfVulcan_5_Name": [
+    "Musashi’s Crucible of Steel"
+  ],
+  "Base.IngameEvents.Event_ForgeOfVulcan_6_Name": [
+    "Forge of Vulcan"
+  ],
+  "Base.IngameEvents.Event_GoldenSpike_1_Name": [
+    "Grant's Iron Road"
+  ],
+  "Base.IngameEvents.Event_JourneyOfTheTitanic_1_Name": [
+    "Journey of the Titanic"
+  ],
+  "Base.IngameEvents.Event_JourneyOfTheTitanic_2_Name": [
+    "Journey of the Titanic"
+  ],
+  "Base.IngameEvents.Event_JourneyOfTheTitanic_3_Name": [
+    "Ashoka’s Titanic Adventure"
+  ],
+  "Base.IngameEvents.Event_JourneyOfTheTitanic_4_Name": [
+    "Ada's Coded Crossing"
+  ],
+  "Base.IngameEvents.Event_JourneyThroughSahara_1_Name": [
+    "Journey through Sahara"
+  ],
+  "Base.IngameEvents.Event_JourneyThroughSahara_2_Name": [
+    "Journey through Sahara"
+  ],
+  "Base.IngameEvents.Event_JourneyThroughSahara_3_Name": [
+    "Journey through Sahara"
+  ],
+  "Base.IngameEvents.Event_JourneyThroughSahara_4_Name": [
+    "Path of the Desert Jackal"
+  ],
+  "Base.IngameEvents.Event_JourneyThroughSahara_5_Name": [
+    "Hatshepsut's Sands of Punt"
+  ],
+  "Base.IngameEvents.Event_Moonlanding_1_Name": [
+    "The Moon Landing"
+  ],
+  "Base.IngameEvents.Event_Moonlanding_2_Name": [
+    "The Moon Landing"
+  ],
+  "Base.IngameEvents.Event_Moonlanding_3_Name": [
+    "The Moon Landing"
+  ],
+  "Base.IngameEvents.Event_Moonlanding_4_Name": [
+    "The Moon Landing"
+  ],
+  "Base.IngameEvents.Event_Odyssey_1_Name": [
+    "Odyssey of the Wine-Dark Sea"
+  ],
+  "Base.IngameEvents.Event_Odyssey_2_Name": [
+    "Tides Of Knossos"
+  ],
+  "Base.IngameEvents.Event_Questline_BrowserLogin_Name": [
+    "Stay in the game!"
+  ],
+  "Base.IngameEvents.Event_Questline_LegendaryPull_Name": [
+    "Rise to the stars"
+  ],
+  "Base.IngameEvents.Event_VictorianSherlock_1_Name": [
+    "Mycroft's Secret Line"
+  ],
+  "Base.IngameEvents.Event_Winter_2_Name": [
+    "Tell's Winter Tale"
+  ],
+  "Base.IngameEvents.Event_Winter_3_Name": [
+    "Winter Wonderland"
+  ],
+  "Base.IngameEvents.Event_Winter_Name": [
+    "Winter Event"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_AncientEgyptEvent_AnubisDungeon_1_Name": [
+    "Wrath of Duat"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Name": [
+    "The Bernoulli Revelation"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Anniversary_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_1_1_Name": [
+    "Triskele Token Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_1_3_Name": [
+    "Triskele Token Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_2_1_Name": [
+    "Triskele token competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_2_3_Name": [
+    "Triskele token competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_3_1_Name": [
+    "Triskele Token Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_3_3_Name": [
+    "Triskele Token Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_4_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_4_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_4_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_4_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_5_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_5_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_5_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_5_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_6_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_6_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_6_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_ForgeOfVulcan_6_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Name": [
+    "Grant's Victory Smoke"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_GoldenSpike_1_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_GoldenSpike_1_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_GoldenSpike_1_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_GoldenSpike_1_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Halloween2026_ExcavationRally_1_Name": [
+    "Rite of the Voodoo Queens"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyOfTheTitanic_1_1_Name": [
+    "Nautical Token Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyOfTheTitanic_1_3_Name": [
+    "Nautical Token Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyOfTheTitanic_2_1_Name": [
+    "Nautical Token Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyOfTheTitanic_2_3_Name": [
+    "Nautical Token Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyOfTheTitanic_3_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyOfTheTitanic_3_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyOfTheTitanic_3_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyOfTheTitanic_3_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyOfTheTitanic_4_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyOfTheTitanic_4_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyOfTheTitanic_4_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyOfTheTitanic_4_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_1_1_Name": [
+    "Gold dinar competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_1_3_Name": [
+    "Gold dinar competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_2_1_Name": [
+    "Gold Dinar Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_2_3_Name": [
+    "Gold Dinar Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_3_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_3_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_3_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_3_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_4_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_4_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_4_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_4_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_5_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_5_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_5_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_JourneyThroughSahara_5_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_1_1_Name": [
+    "Circuit Board Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_1_3_Name": [
+    "Circuit Board Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_2_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_2_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_2_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_2_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_3_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_3_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_3_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_3_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_4_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_4_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_4_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Moonlanding_4_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_OdysseyEvent_ScyllaDungeon_1_Name": [
+    "Trial of the Strait"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Odyssey_1_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Odyssey_1_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Odyssey_1_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Odyssey_1_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Odyssey_2_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Odyssey_2_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Odyssey_2_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Odyssey_2_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Onboarding_StaminaRush_Name": [
+    "Tesla's Time Tempest"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_QuantumFlux_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_QuantumFlux_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_SherlockHolmes2027_Labyrinth_1_Name": [
+    "Sherlock Holmes vs. Moriarty"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_VictorianSherlock_1_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_VictorianSherlock_1_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_VictorianSherlock_1_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_VictorianSherlock_1_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Winter_1_Name": [
+    "Snowflake Competition"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Winter_2_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Winter_2_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Winter_2_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Winter_2_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Winter_3_GladiatorsGlory_1_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Winter_3_HistoricSpoils_1_Name": [
+    "Historic Spoils"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Winter_3_StaminaRush_1_Name": [
+    "Stamina Rush"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Winter_3_SummonOfTheStars_1_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.IngameEvents.LeaderboardEvent_Winter_4_Name": [
+    "Snowflake Competition"
+  ],
+  "Base.IngameEvents.LegendaryRateUp_1_Name": [
+    "Double Legendary Chance"
+  ],
+  "Base.IngameEvents.LoginEvent_Anniversary_2026_Name": [
+    "Anniversary Bonus"
+  ],
+  "Base.IngameEvents.LoginEvent_BigBeat_Odysseus_Name": [
+    "The Great Odyssey"
+  ],
+  "Base.IngameEvents.LoginEvent_BigBeat_SherlockHolmes_Name": [
+    "The Game Is Afoot"
+  ],
+  "Base.IngameEvents.LoginEvent_BigBeat_Tutankhamun_Name": [
+    "Anubis' Awakening"
+  ],
+  "Base.IngameEvents.LoginEvent_Handout_QueenBoudicca_Name": [
+    "Royal Hero Rewards"
+  ],
+  "Base.IngameEvents.LoginEvent_Starter_AnneBonny_Name": [
+    "Welcome Bonus"
+  ],
+  "Base.IngameEvents.LoginEvent_Starter_FollowUp_30Days_Name": [
+    "30-Day Login Bonus"
+  ],
+  "Base.IngameEvents.LoginEvent_Starter_ThomasAlvaEdison_Name": [
+    "Welcome Bonus"
+  ],
+  "Base.IngameEvents.MilestoneEvent_AncientEgypt2026_Tutankhamun_Name": [
+    "Tut's Rise to Power"
+  ],
+  "Base.IngameEvents.MilestoneEvent_AncientEgyptEvent_AnubisDungeon_1_Name": [
+    "Wrath of Duat"
+  ],
+  "Base.IngameEvents.MilestoneEvent_AncientEgyptOpening2026_RallyOfHeroes_1_Name": [
+    "Opening of the Duat"
+  ],
+  "Base.IngameEvents.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Name": [
+    "2 Years of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Anniversary_RallyOfHeroes_1_Name": [
+    "Anniversary Countdown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_BlackFriday_2025_1_Name": [
+    "Black Friday Event"
+  ],
+  "Base.IngameEvents.MilestoneEvent_BlackFriday_2026_1_Name": [
+    "Black Friday Event"
+  ],
+  "Base.IngameEvents.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Name": [
+    "A Celebration Through Time"
+  ],
+  "Base.IngameEvents.MilestoneEvent_CincoDeMayo2026_RallyOfHeroes_1_Name": [
+    "Fiesta of the Fearless"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_4_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_4_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_4_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_4_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_4_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_4_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_4_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_5_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_5_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_5_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_5_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_5_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_5_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_5_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_6_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_6_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_6_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_6_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_6_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_6_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_ForgeOfVulcan_6_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_GoldenSpike_1_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_GoldenSpike_1_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_GoldenSpike_1_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_GoldenSpike_1_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_GoldenSpike_1_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_GoldenSpike_1_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_GoldenSpike_1_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Halloween2025_RallyOfHeroes_1_Name": [
+    "All Hallows' Eve Encounter"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_3_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_3_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_3_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_3_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_3_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_3_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_3_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_4_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_4_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_4_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_4_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_4_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_4_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyOfTheTitanic_4_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_3_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_3_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_3_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_3_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_3_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_3_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_3_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_4_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_4_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_4_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_4_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_4_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_4_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_4_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_5_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_5_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_5_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_5_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_5_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_5_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_JourneyThroughSahara_5_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_LunarNewYear2026_RallyOfHeroes_1_Name": [
+    "Lunar New Year Celebration"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_2_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_2_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_2_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_2_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_2_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_2_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_2_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_3_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_3_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_3_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_3_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_3_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_3_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_3_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_4_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_4_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_4_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_4_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_4_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_4_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Moonlanding_4_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey2026_Odysseus_Name": [
+    "Odysseus' Homecoming"
+  ],
+  "Base.IngameEvents.MilestoneEvent_OdysseyOpening2026_RallyOfHeroes_1_Name": [
+    "Scylla's Arrival"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_1_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_1_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_1_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_1_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_1_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_1_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_1_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_2_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_2_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_2_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_2_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_2_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_2_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Odyssey_2_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_QuantumFlux_TeslaTakedown_1_Name": [
+    "Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_SherlockHolmes2027_Sherlock_Name": [
+    "The Scarlet Thread"
+  ],
+  "Base.IngameEvents.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Name": [
+    "The Game Is Afoot"
+  ],
+  "Base.IngameEvents.MilestoneEvent_VictorianSherlock_1_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_VictorianSherlock_1_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_VictorianSherlock_1_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_VictorianSherlock_1_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_VictorianSherlock_1_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_VictorianSherlock_1_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_VictorianSherlock_1_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_2_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_2_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_2_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_2_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_2_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_2_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_2_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_3_AnvilStrike_1_Name": [
+    "Anvil Strike"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_3_BlueTeslaTakedown_1_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_3_GreenTeslaTakedown_1_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_3_PurpleTeslaTakedown_1_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_3_RallyOfHeroes_1_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_3_RedTeslaTakedown_1_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.IngameEvents.MilestoneEvent_Winter_3_YellowTeslaTakedown_1_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.IngameEvents.PvP_Name": [
+    "Arena (PvP)"
+  ],
+  "Base.IngameEvents.QuantumAnniversary2026_1_Name": [
+    "Quantum Flux Anniversary"
+  ],
+  "Base.IngameEvents.QuantumAnniversary2026_2_Name": [
+    "Quantum Flux Anniversary"
+  ],
+  "Base.IngameEvents.QuantumOdyssey_Name": [
+    "Quantum Flux"
+  ],
+  "Base.IngameEvents.QuantumSherlockHolmes2027_1_Name": [
+    "Quantum Flux"
+  ],
+  "Base.IngameEvents.SeasonPass_01_2024_Name": [
+    "Ethereal Minds"
+  ],
+  "Base.IngameEvents.SeasonPass_01_2025_Name": [
+    "Pirate's Paradise"
+  ],
+  "Base.IngameEvents.SeasonPass_02_2024_Name": [
+    "Mythical Mayhem"
+  ],
+  "Base.IngameEvents.SeasonPass_03_2024_Name": [
+    "Rome's Titans"
+  ],
+  "Base.IngameEvents.SeasonPass_04_2024_Name": [
+    "Eternal Rivals"
+  ],
+  "Base.IngameEvents.SeasonPass_05_2024_Name": [
+    "Skyward Pioneers"
+  ],
+  "Base.IngameEvents.SeasonPass_07_Name": [
+    "Masters of Melody"
+  ],
+  "Base.IngameEvents.SeasonPass_08_Name": [
+    "Legendary Lineage"
+  ],
+  "Base.IngameEvents.SeasonPass_09_Name": [
+    "Healing Horizons"
+  ],
+  "Base.IngameEvents.SeasonPass_10_Name": [
+    "Waves of Wisdom"
+  ],
+  "Base.IngameEvents.SeasonPass_11_Name": [
+    "Foundation of Freedom"
+  ],
+  "Base.IngameEvents.SeasonPass_12_Name": [
+    "Champions of Castile"
+  ],
+  "Base.IngameEvents.SeasonPass_13_Name": [
+    "Shogun’s Shadow"
+  ],
+  "Base.IngameEvents.SeasonPass_14_Name": [
+    "Anniversary Celebration"
+  ],
+  "Base.IngameEvents.SeasonPass_15_Name": [
+    "Phantoms of Prophecy"
+  ],
+  "Base.IngameEvents.SeasonPass_16_Name": [
+    "Lionhearts of the Land"
+  ],
+  "Base.IngameEvents.SeasonPass_17_Name": [
+    "Arctic Odyssey"
+  ],
+  "Base.IngameEvents.SeasonPass_18_Name": [
+    "Trojan Tales"
+  ],
+  "Base.IngameEvents.SeasonPass_19_Name": [
+    "Masked Intrigues"
+  ],
+  "Base.IngameEvents.SeasonPass_20_Name": [
+    "Tombs of Time"
+  ],
+  "Base.IngameEvents.SeasonPass_21_Name": [
+    "Shadows of the Nile"
+  ],
+  "Base.IngameEvents.SeasonPass_22_Name": [
+    "Dynastic Dreamers"
+  ],
+  "Base.IngameEvents.SeasonPass_23_Name": [
+    "Voyages Of Discovery"
+  ],
+  "Base.IngameEvents.SeasonPass_24_Name": [
+    "Oaths of Odyssey"
+  ],
+  "Base.IngameEvents.SeasonPass_25_Name": [
+    "Sons of the Sea"
+  ],
+  "Base.IngameEvents.SeasonPass_26_Name": [
+    "Fleets of Fortune"
+  ],
+  "Base.IngameEvents.SeasonPass_27_Anniversary_2_Name": [
+    "2nd Anniversary Celebration"
+  ],
+  "Base.IngameEvents.SeasonPass_28_Name": [
+    "Mystic Matriarchs"
+  ],
+  "Base.IngameEvents.SeasonPass_29_Name": [
+    "Divine Dominion"
+  ],
+  "Base.IngameEvents.SeasonPass_30_Name": [
+    "Winter Wonders"
+  ],
+  "Base.IngameEvents.SeasonPass_31_Name": [
+    "Secrets of Scotland Yard"
+  ],
+  "Base.IngameEvents.SeasonPass_32_Name": [
+    "Clues of the Crown"
+  ],
+  "Base.IngameEvents.SeasonPass_33_Name": [
+    "Tusks of Triumph"
+  ],
+  "Base.IngameEvents.TreasureHuntLeague_Name": [
+    "Treasure Hunt"
+  ],
+  "Base.IngameEvents.TreasureHunt_Name": [
+    "Treasure Hunt"
+  ],
+  "Base.IngameEvents.WelcomeBack_BonusPass_Name": [
+    "Bonus Pass"
+  ],
+  "Base.IngameEvents.WelcomeBack_LoginEvent_Name": [
+    "7-Day Bonus"
+  ],
+  "Base.IngameEvents.WelcomeBack_Name": [
+    "Welcome Back"
+  ],
+  "Base.IngameEvents.WorldFair_2024_Name": [
+    "World Fair Event"
+  ],
+  "Base.IngameEvents.sherlockholmes_labyrinth_event_Name": [
+    "Sherlock Holmes vs. Moriarty"
+  ]
+}

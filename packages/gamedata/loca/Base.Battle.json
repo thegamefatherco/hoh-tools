@@ -1,0 +1,20 @@
+{
+  "Base.Battle.Buff": [
+    "buff"
+  ],
+  "Base.Battle.Crit": [
+    "Crit!"
+  ],
+  "Base.Battle.Debuff": [
+    "debuff"
+  ],
+  "Base.Battle.Dodge": [
+    "Dodge!"
+  ],
+  "Base.Battle.Immune": [
+    "Immune"
+  ],
+  "Base.Battle.Miss": [
+    "miss"
+  ]
+}

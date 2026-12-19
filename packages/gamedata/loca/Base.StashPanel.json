@@ -1,0 +1,14 @@
+{
+  "Base.StashPanel.NoFreePosition": [
+    "Couldn't find a free position for the building"
+  ],
+  "Base.StashPanel.Stash": [
+    "Stash"
+  ],
+  "Base.StashPanel.StashAll": [
+    "Stash all"
+  ],
+  "Base.StashPanel.TapToStash": [
+    "Tap to stash"
+  ]
+}

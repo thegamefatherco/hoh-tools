@@ -1,0 +1,29 @@
+{
+  "Base.BattleInfoPanel.Battle": [
+    "Battle"
+  ],
+  "Base.BattleInfoPanel.BattleEnd": [
+    "Battle End"
+  ],
+  "Base.BattleInfoPanel.BattleOfSpartaBottomLaneHeader": [
+    "Protect Leonidas!"
+  ],
+  "Base.BattleInfoPanel.BattleOfSpartaTopLaneHeader": [
+    "Protect the 300!"
+  ],
+  "Base.BattleInfoPanel.Commander": [
+    "Commander"
+  ],
+  "Base.BattleInfoPanel.LeftLane": [
+    "Left Lane"
+  ],
+  "Base.BattleInfoPanel.RightLane": [
+    "Right Lane"
+  ],
+  "Base.BattleInfoPanel.TheThreehundred": [
+    "»The 300«"
+  ],
+  "Base.BattleInfoPanel.Weakness": [
+    "Weakness:"
+  ]
+}

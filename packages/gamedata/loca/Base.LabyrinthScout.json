@@ -1,0 +1,53 @@
+{
+  "Base.LabyrinthScout.ChancePercent": [
+    "{0}%"
+  ],
+  "Base.LabyrinthScout.FitInfo": [
+    "Choose who approaches the tipster. A hero of the requested class or colour has a better chance to find something."
+  ],
+  "Base.LabyrinthScout.FitInfoTitle": [
+    "Who to send"
+  ],
+  "Base.LabyrinthScout.HeroKnockedOut": [
+    "This hero is currently knocked out."
+  ],
+  "Base.LabyrinthScout.OddsBothRequests": [
+    "both match {0}% · one {1}% · neither {2}%"
+  ],
+  "Base.LabyrinthScout.OddsNoRequest": [
+    "{0}% for anyone"
+  ],
+  "Base.LabyrinthScout.OddsOneRequest": [
+    "match {0}% · no match {1}%"
+  ],
+  "Base.LabyrinthScout.PickHero": [
+    "Pick a Detective"
+  ],
+  "Base.LabyrinthScout.Request": [
+    "They will only talk to {0}"
+  ],
+  "Base.LabyrinthScout.RequestAnyone": [
+    "They will talk to anyone."
+  ],
+  "Base.LabyrinthScout.RequiredHero": [
+    "They will only talk to {0}."
+  ],
+  "Base.LabyrinthScout.RequiredHeroMissing": [
+    "{0} isn't with you."
+  ],
+  "Base.LabyrinthScout.RevealInfo": [
+    "A tip shows you where one place of your choice is on the map: a Mini-Boss, a Character Story or a Hospital."
+  ],
+  "Base.LabyrinthScout.RevealInfoTitle": [
+    "Hidden places"
+  ],
+  "Base.LabyrinthScout.RevealSubline": [
+    "Your Detective made them talk!"
+  ],
+  "Base.LabyrinthScout.RevealTitle": [
+    "Choose which hidden location the tipster reveals"
+  ],
+  "Base.LabyrinthScout.Send": [
+    "Send {0}"
+  ]
+}

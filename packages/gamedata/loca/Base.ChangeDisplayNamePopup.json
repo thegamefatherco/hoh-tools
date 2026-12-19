@@ -1,0 +1,20 @@
+{
+  "Base.ChangeDisplayNamePopup.CharacterLimit": [
+    "Character Limit: {0}/{1}"
+  ],
+  "Base.ChangeDisplayNamePopup.DetailDescription": [
+    "The first name change is free. Further changes will cost <size=80%><sprite name=\"resource.premium\"></size>."
+  ],
+  "Base.ChangeDisplayNamePopup.ErrorSameName": [
+    "This is your current name"
+  ],
+  "Base.ChangeDisplayNamePopup.Header": [
+    "Choose a Display Name!"
+  ],
+  "Base.ChangeDisplayNamePopup.InitialHint": [
+    "How should we call you?"
+  ],
+  "Base.ChangeDisplayNamePopup.NameInput": [
+    "Enter here..."
+  ]
+}

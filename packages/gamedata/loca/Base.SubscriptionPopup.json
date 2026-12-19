@@ -1,0 +1,17 @@
+{
+  "Base.SubscriptionPopup.BuySubscriptionOnMobile": [
+    "Subscriptions can be purchased only through our mobile app.<br>Once subscribed, you can enjoy premium features across all available platforms, <b>including your browser.</b>"
+  ],
+  "Base.SubscriptionPopup.Headline": [
+    "Grand Architect's Favor"
+  ],
+  "Base.SubscriptionPopup.PurchasePrice": [
+    "{0} monthly"
+  ],
+  "Base.SubscriptionPopup.SubscriptionBoostActive": [
+    "Grand Architect's Favor active"
+  ],
+  "Base.SubscriptionPopup.TrialUnlock": [
+    "Try {0}"
+  ]
+}

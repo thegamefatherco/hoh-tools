@@ -1,0 +1,11 @@
+{
+  "Base.LabyrinthBattleResult.Defeat": [
+    "Defeat"
+  ],
+  "Base.LabyrinthBattleResult.Rewards": [
+    "Rewards"
+  ],
+  "Base.LabyrinthBattleResult.Victory": [
+    "Victory"
+  ]
+}

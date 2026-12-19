@@ -1,0 +1,764 @@
+{
+  "Base.ShopPopup.AskUseOfGems": [
+    "Use {0} Gems?"
+  ],
+  "Base.ShopPopup.BestDeal": [
+    "Best Deal"
+  ],
+  "Base.ShopPopup.Bonus100Percentage": [
+    "100% bonus"
+  ],
+  "Base.ShopPopup.BonusDynamic": [
+    "{0} Bonus"
+  ],
+  "Base.ShopPopup.BonusFormat": [
+    "+{0}%<br>Value"
+  ],
+  "Base.ShopPopup.BonusFormatInline": [
+    "+{0}% Value"
+  ],
+  "Base.ShopPopup.BonusNegativeFormat": [
+    "-{0}%<br>Value"
+  ],
+  "Base.ShopPopup.BonusNegativeFormatInline": [
+    "-{0}% Value"
+  ],
+  "Base.ShopPopup.BonusSale": [
+    "Bonus Sale"
+  ],
+  "Base.ShopPopup.BundleSale": [
+    "Bundle Sale"
+  ],
+  "Base.ShopPopup.Bundles": [
+    "Bundles"
+  ],
+  "Base.ShopPopup.ChainOfferBonus": [
+    "{0}% Value"
+  ],
+  "Base.ShopPopup.ChainOfferBuyPreviousOffer": [
+    "Buy previous offer to unlock this offer."
+  ],
+  "Base.ShopPopup.ChainOfferDesc": [
+    "Fast lane your progress and get these rare ascension materials. The final offer holds something special for you!"
+  ],
+  "Base.ShopPopup.ChainOfferHeader": [
+    "Road to ascension {0}"
+  ],
+  "Base.ShopPopup.ChainOfferRulesDesc": [
+    "Purchase the first offer before it expires to unlock the second offer. Purchase the second offer to unlock the third offer, and so on. All offers in the chain share the same expiration timer."
+  ],
+  "Base.ShopPopup.ChainOfferRulesHeader": [
+    "Chain offer rules"
+  ],
+  "Base.ShopPopup.CityStarterPack1Desc": [
+    "Give your empire a boost with these essential research and upgrading resources."
+  ],
+  "Base.ShopPopup.CityStarterPack1Header": [
+    "Empire foundations"
+  ],
+  "Base.ShopPopup.Claimed": [
+    "Claimed"
+  ],
+  "Base.ShopPopup.ConfirmationButtonText": [
+    "Close"
+  ],
+  "Base.ShopPopup.DailyBonus": [
+    "Daily Bonus"
+  ],
+  "Base.ShopPopup.DailyDealAscensionDesc": [
+    "Elevate your heroes to new heights with breakthrough materials for epic ascensions!"
+  ],
+  "Base.ShopPopup.DailyDealAscensionHeader": [
+    "Ascension advance"
+  ],
+  "Base.ShopPopup.DailyDealCityDesc": [
+    "Stock up on essential materials and watch your city flourish through the ages!"
+  ],
+  "Base.ShopPopup.DailyDealCityHeader": [
+    "Builder's bonanza"
+  ],
+  "Base.ShopPopup.DailyDealGachaDesc": [
+    "Join the hunt for legendary heroes and forge an unstoppable team that will change the course of history!"
+  ],
+  "Base.ShopPopup.DailyDealGachaHeader": [
+    "Heroic hunt"
+  ],
+  "Base.ShopPopup.DailyDealLevelUpDesc": [
+    "Unleash your heroes' full potential with essential upgrade resources and transform them into legends!"
+  ],
+  "Base.ShopPopup.DailyDealLevelUpHeader": [
+    "Powerful progression"
+  ],
+  "Base.ShopPopup.DailyDealMiscDesc": [
+    "Equip yourself with vital resources to support every adventure and enhance your gameplay experience!"
+  ],
+  "Base.ShopPopup.DailyDealMiscHeader": [
+    "Everyday essentials"
+  ],
+  "Base.ShopPopup.DailyRewardAnchorGemPacks": [
+    "Gem Packs"
+  ],
+  "Base.ShopPopup.DailyRewardAnchorThisPack": [
+    "This Pack"
+  ],
+  "Base.ShopPopup.DailyRewardAnchorWithGems": [
+    "With Gems"
+  ],
+  "Base.ShopPopup.DailyRewardClaimsToExtend": [
+    "Claim {0} more time to extend",
+    "Claim {0} more times to extend"
+  ],
+  "Base.ShopPopup.DailyRewardNextClaim": [
+    "Next claim in\n{0}\n"
+  ],
+  "Base.ShopPopup.DailyRewardNextClaimToast": [
+    "Already claimed. Your next claim is ready in {0}."
+  ],
+  "Base.ShopPopup.DailyRewardPurchaseCapReached": [
+    "Limit reached"
+  ],
+  "Base.ShopPopup.DailyRewardRemaining": [
+    "{0} over <color=#fb9f00>{1}</color> claim",
+    "{0} over <color=#fb9f00>{1}</color> claims"
+  ],
+  "Base.ShopPopup.DailyRewardRemainingAmount": [
+    "<color=#fb9f00>{0}</color> {1}"
+  ],
+  "Base.ShopPopup.DailyRewardRemainingLabel": [
+    "Remaining:"
+  ],
+  "Base.ShopPopup.DegressionFormat": [
+    "+{0}%"
+  ],
+  "Base.ShopPopup.DoNotShowThisPopup": [
+    "Don't show this popup again"
+  ],
+  "Base.ShopPopup.EpicEventChainOfferDesc": [
+    "Get an ultimate event boost and strengthen your hero roster! The final offer includes a level 10 Excalibur Legendary Relic."
+  ],
+  "Base.ShopPopup.EpicEventChainOfferHeader": [
+    "Epic Event Chain {0}"
+  ],
+  "Base.ShopPopup.EquipmentSaleDesc": [
+    "Grab powerful equipment upgrades for your heroes and forge your path to even more power!"
+  ],
+  "Base.ShopPopup.EquipmentSaleHeader": [
+    "Gear Up Galore"
+  ],
+  "Base.ShopPopup.FirstPurchaseRewards": [
+    "Purchase Rewards"
+  ],
+  "Base.ShopPopup.FirstTimeGemPurchase": [
+    "Get 100% additional Gems with your first purchase. Offer ends in:"
+  ],
+  "Base.ShopPopup.ForgeOfVulcanThrivingEnergyDesc": [
+    "Full speed ahead - fuel your journey with extra stamina, victory tickets, and event currency to conquer challenges and rise to victory!"
+  ],
+  "Base.ShopPopup.ForgeOfVulcanThrivingEnergyHeader": [
+    "Thriving energy"
+  ],
+  "Base.ShopPopup.Gems": [
+    "Gems"
+  ],
+  "Base.ShopPopup.GrowthFund": [
+    "Growth Fund"
+  ],
+  "Base.ShopPopup.Headline": [
+    "Shop"
+  ],
+  "Base.ShopPopup.HeroRosterBoostChainOfferDesc": [
+    "Reinforce your hero roster step by step. The final offer holds something special for you!"
+  ],
+  "Base.ShopPopup.HeroRosterBoostChainOfferHeader": [
+    "Battle Brilliance Bundle {0}"
+  ],
+  "Base.ShopPopup.Heroes": [
+    "Heroes"
+  ],
+  "Base.ShopPopup.JourneyOfTheTitanicThrivingEnergyDesc": [
+    "Full speed ahead - fuel your journey with extra stamina, victory tickets, and event currency to conquer challenges and rise to victory!"
+  ],
+  "Base.ShopPopup.JourneyOfTheTitanicThrivingEnergyHeader": [
+    "Thriving Energy"
+  ],
+  "Base.ShopPopup.JourneyThroughSaharaThrivingEnergyDesc": [
+    "Full speed ahead - fuel your journey with extra stamina, victory tickets, and event currency to conquer challenges and rise to victory!"
+  ],
+  "Base.ShopPopup.JourneyThroughSaharaThrivingEnergyHeader": [
+    "Thriving Energy"
+  ],
+  "Base.ShopPopup.LegendaryHeroDrawHeader": [
+    "Ascend to Greatness"
+  ],
+  "Base.ShopPopup.LegendaryHeroDrawMessage": [
+    "Congratulations on your new hero! Unlock their potential with these essential upgrading materials."
+  ],
+  "Base.ShopPopup.LegendaryPullFollowUpDesc": [
+    "Feeling lucky? Dive into Einstein's Time Portal for some new heroes with these amazing packages!"
+  ],
+  "Base.ShopPopup.LegendaryPullFollowUpHeader": [
+    "Relativity's second chance"
+  ],
+  "Base.ShopPopup.LimitedOffer": [
+    "Limited offer: {0}"
+  ],
+  "Base.ShopPopup.MonthlyGemInfo": [
+    "Purchase again to extend, up to 60 claims in total."
+  ],
+  "Base.ShopPopup.MonthlyGemPerClaim": [
+    "Per claim, <color=#1AFF86>{0}</color> time",
+    "Per claim, <color=#1AFF86>{0}</color> times"
+  ],
+  "Base.ShopPopup.MultiplicationFormat": [
+    "x{0}"
+  ],
+  "Base.ShopPopup.MultiplicationFullFormat": [
+    "{0}x{1}"
+  ],
+  "Base.ShopPopup.NewYearPackageSaleDesc": [
+    "Celebrate the new year with exciting summons! Grab these deals while they last!"
+  ],
+  "Base.ShopPopup.NewYearPackageSaleHeader": [
+    "New year hero fest!"
+  ],
+  "Base.ShopPopup.OfferEndsIn": [
+    "*Offer ends in :"
+  ],
+  "Base.ShopPopup.OfferInfoText.MonthlyGemCard_1_Info": [
+    "You can purchase this offer again when 30 or fewer claims remain, up to a total of 60 claims. Each purchase grants the instant payout again and adds 30 claims to the ones you have left. The amount per claim does not change."
+  ],
+  "Base.ShopPopup.OfferInfoText.TimelineGrowthFund_1_Info": [
+    "Purchase once, then claim powerful rewards each time your city reaches a new Age, from the Bronze Age through the Roman Empire! Don’t miss out: This offer expires once you enter the Byzantine Era. But once purchased, your Timeline Growth Fund stays active until you’ve collected all 5 rewards."
+  ],
+  "Base.ShopPopup.OfferInfoText.WeeklyPullCard_1_Info": [
+    "You can purchase this offer again at any time. Each purchase grants the instant payout again and adds 7 claims to the ones you have left. The amount per claim does not change."
+  ],
+  "Base.ShopPopup.OfferInfoText.WeeklyStaminaCard_1_Info": [
+    "You can purchase this offer again at any time. Each purchase grants the instant payout again and adds 7 claims to the ones you have left. The amount per claim does not change."
+  ],
+  "Base.ShopPopup.OfferInfoText.WelcomeBack_WelcomeBonus_1_Info": [
+    "A gift to welcome you back. Claim it once, free of charge, for as long as the Welcome Back event is running."
+  ],
+  "Base.ShopPopup.OfferInfoText.diy_offer_infotext": [
+    "This offer lets you choose 4 items out of the presented selection. Once you have chosen 4 items, the offer can be purchased for the price indicated. You can purchase the offer up to 3 times. You can choose new items each time."
+  ],
+  "Base.ShopPopup.OfferInfoText.modular_diy_offer_infotext": [
+    "This offer lets you choose 4 items out of the presented selection. Once you have chosen 4 items, the offer can be purchased for the price indicated. Each time you purchase this offer, you will be able to select a new set of items."
+  ],
+  "Base.ShopPopup.OneTimeBonus": [
+    "Limited Offer!"
+  ],
+  "Base.ShopPopup.PackageSale": [
+    "Special"
+  ],
+  "Base.ShopPopup.Packages": [
+    "Packages"
+  ],
+  "Base.ShopPopup.Pages.ancientegyptevent_pull_offer": [
+    "Allies Await"
+  ],
+  "Base.ShopPopup.Pages.ancientegyptevent_starter_pack": [
+    "Ancient Egypt Starter Pack"
+  ],
+  "Base.ShopPopup.Pages.arabia_pull_offer": [
+    "Allies Await"
+  ],
+  "Base.ShopPopup.Pages.arabia_starter_pack": [
+    "Arabia Starter Pack"
+  ],
+  "Base.ShopPopup.Pages.arcane_antimatter_offer": [
+    "Arcane summon pack"
+  ],
+  "Base.ShopPopup.Pages.arcane_antimatter_offer2": [
+    "Arcane antimatter sale"
+  ],
+  "Base.ShopPopup.Pages.ascension_deal": [
+    "Ascension advance"
+  ],
+  "Base.ShopPopup.Pages.battle_ready_boost": [
+    "Battle ready boost"
+  ],
+  "Base.ShopPopup.Pages.boudicca_offer_1": [
+    "Boudicca"
+  ],
+  "Base.ShopPopup.Pages.campaign_energy": [
+    "More stamina"
+  ],
+  "Base.ShopPopup.Pages.chest_event": [
+    "Winter event sale"
+  ],
+  "Base.ShopPopup.Pages.china_pull_offer": [
+    "Allies await"
+  ],
+  "Base.ShopPopup.Pages.china_starter_pack": [
+    "China starter pack"
+  ],
+  "Base.ShopPopup.Pages.city_bundle": [
+    "City bundle"
+  ],
+  "Base.ShopPopup.Pages.city_conversion": [
+    "Age boost bundle"
+  ],
+  "Base.ShopPopup.Pages.city_conversion_offer": [
+    "City booster"
+  ],
+  "Base.ShopPopup.Pages.city_deal": [
+    "Builder's bonanza"
+  ],
+  "Base.ShopPopup.Pages.city_starter_pack": [
+    "City starter pack"
+  ],
+  "Base.ShopPopup.Pages.city_starterpack_buyall": [
+    "City Starter Pack"
+  ],
+  "Base.ShopPopup.Pages.diy_offer_1": [
+    "Your Research Boost"
+  ],
+  "Base.ShopPopup.Pages.diy_offer_2": [
+    "Your Hero Ascension"
+  ],
+  "Base.ShopPopup.Pages.diy_offer_3": [
+    "Your Hero Roster Boost"
+  ],
+  "Base.ShopPopup.Pages.diy_offer_description": [
+    "Get your preferred items, that you really need!"
+  ],
+  "Base.ShopPopup.Pages.diy_offer_hint": [
+    "Choose {0} items:"
+  ],
+  "Base.ShopPopup.Pages.diy_offer_hintCompleted": [
+    "Ready. You can purchase your custom offer now!"
+  ],
+  "Base.ShopPopup.Pages.early_hero_progress_pack": [
+    "Ascension pack"
+  ],
+  "Base.ShopPopup.Pages.egypt_pull_offer": [
+    "Allies await"
+  ],
+  "Base.ShopPopup.Pages.egypt_starter_pack": [
+    "Egypt starter pack"
+  ],
+  "Base.ShopPopup.Pages.equipment_generic_sale": [
+    "Gear up Galore"
+  ],
+  "Base.ShopPopup.Pages.era_milestones_offer": [
+    "New era bundle"
+  ],
+  "Base.ShopPopup.Pages.event_hero_promo": [
+    "Parallel prosperity"
+  ],
+  "Base.ShopPopup.Pages.first_purchase_rewards_offer": [
+    "Helen's Purchase Rewards"
+  ],
+  "Base.ShopPopup.Pages.forge_of_vulcan_budget_pack": [
+    "Forge of Vulcan budget pack"
+  ],
+  "Base.ShopPopup.Pages.forge_of_vulcan_bundle": [
+    "Forge of Vulcan bundle"
+  ],
+  "Base.ShopPopup.Pages.forge_of_vulcan_event": [
+    "Forge of Vulcan sale"
+  ],
+  "Base.ShopPopup.Pages.forge_of_vulcan_thriving_energy": [
+    "Thriving energy"
+  ],
+  "Base.ShopPopup.Pages.gacha_deal": [
+    "Heroic hunt"
+  ],
+  "Base.ShopPopup.Pages.gem_shop": [
+    "Gems"
+  ],
+  "Base.ShopPopup.Pages.golden_spike_budget_pack": [
+    "Grant's Iron Road Budget Pack"
+  ],
+  "Base.ShopPopup.Pages.golden_spike_hero_promo": [
+    "Parallel Prosperity"
+  ],
+  "Base.ShopPopup.Pages.golden_spike_thriving_energy": [
+    "Thriving Energy"
+  ],
+  "Base.ShopPopup.Pages.hero_ascension_chain_offer": [
+    "Road to ascension"
+  ],
+  "Base.ShopPopup.Pages.hero_ascension_pack": [
+    "Ascension pack"
+  ],
+  "Base.ShopPopup.Pages.hero_conversion_offer": [
+    "Hero booster"
+  ],
+  "Base.ShopPopup.Pages.hero_roster_chain_offer": [
+    "Battle Brilliance Bundle"
+  ],
+  "Base.ShopPopup.Pages.ithaka_pull_offer": [
+    "Allies Await"
+  ],
+  "Base.ShopPopup.Pages.ithaka_starter_pack": [
+    "Ithaca Starter Pack"
+  ],
+  "Base.ShopPopup.Pages.journey_of_the_titanic_budget_pack": [
+    "Journey of the Titanic Budget Pack"
+  ],
+  "Base.ShopPopup.Pages.journey_of_the_titanic_bundle": [
+    "Journey of the Titanic Bundle"
+  ],
+  "Base.ShopPopup.Pages.journey_of_the_titanic_hero_chain_1": [
+    "Epic Event Chain"
+  ],
+  "Base.ShopPopup.Pages.journey_of_the_titanic_hero_promo": [
+    "Parallel Prosperity"
+  ],
+  "Base.ShopPopup.Pages.journey_of_the_titanic_hero_single_1": [
+    "Parallel Prosperity"
+  ],
+  "Base.ShopPopup.Pages.journey_of_the_titanic_thriving_energy": [
+    "Thriving Energy"
+  ],
+  "Base.ShopPopup.Pages.journey_through_sahara_budget_pack": [
+    "Journey through Sahara budget pack"
+  ],
+  "Base.ShopPopup.Pages.journey_through_sahara_bundle": [
+    "Journey through Sahara bundle"
+  ],
+  "Base.ShopPopup.Pages.journey_through_sahara_hero_promo": [
+    "Parallel prosperity"
+  ],
+  "Base.ShopPopup.Pages.journey_through_sahara_hero_single_1": [
+    "Parallel Prosperity"
+  ],
+  "Base.ShopPopup.Pages.journey_through_sahara_thriving_energy": [
+    "Thriving energy"
+  ],
+  "Base.ShopPopup.Pages.legendary_hero_draw": [
+    "Hero ascension"
+  ],
+  "Base.ShopPopup.Pages.legendary_herodraw_followup": [
+    "Ascend to greatness"
+  ],
+  "Base.ShopPopup.Pages.legendary_herodraw_followup1": [
+    "Ascend to Greatness"
+  ],
+  "Base.ShopPopup.Pages.legendary_herodraw_followup2": [
+    "Ascend to Greatness"
+  ],
+  "Base.ShopPopup.Pages.legendary_pull": [
+    "Legendary Antimatter"
+  ],
+  "Base.ShopPopup.Pages.legendary_pull_2": [
+    "Legendary Antimatter"
+  ],
+  "Base.ShopPopup.Pages.legendary_pull_followup": [
+    "Get more pulls"
+  ],
+  "Base.ShopPopup.Pages.levelup_deal": [
+    "Powerful progression"
+  ],
+  "Base.ShopPopup.Pages.maya_pull_offer": [
+    "Allies Await"
+  ],
+  "Base.ShopPopup.Pages.mayas_starter_pack": [
+    "Maya Empire Starter Pack"
+  ],
+  "Base.ShopPopup.Pages.merge_event": [
+    "World Fair"
+  ],
+  "Base.ShopPopup.Pages.misc_deal": [
+    "Everyday essentials"
+  ],
+  "Base.ShopPopup.Pages.monthly_gem": [
+    "<size=80%><sprite name=\"resource.premium\"></size> 30-Day Gem Pack"
+  ],
+  "Base.ShopPopup.Pages.naya_offer_1": [
+    "Naya Wildwalker"
+  ],
+  "Base.ShopPopup.Pages.newyear_package_sale": [
+    "New year offer"
+  ],
+  "Base.ShopPopup.Pages.one_time_buyer_1": [
+    "Budget bundle"
+  ],
+  "Base.ShopPopup.Pages.piggy_bank": [
+    "Gem vault"
+  ],
+  "Base.ShopPopup.Pages.rate_up_offer": [
+    "Double Up Sale"
+  ],
+  "Base.ShopPopup.Pages.rate_up_offer_follow_up": [
+    "Elite Double Up Sale"
+  ],
+  "Base.ShopPopup.Pages.relic_dust_gems_sale": [
+    "Relic riches"
+  ],
+  "Base.ShopPopup.Pages.seasonal_event_world_fair_event_bundles": [
+    "Event bundles"
+  ],
+  "Base.ShopPopup.Pages.seasonal_event_world_fair_event_pack": [
+    "Event pack"
+  ],
+  "Base.ShopPopup.Pages.stamina_bundle": [
+    "Stamina bundle"
+  ],
+  "Base.ShopPopup.Pages.starter_pack_1": [
+    "Get Tomoe Gozen"
+  ],
+  "Base.ShopPopup.Pages.starter_pack_2": [
+    "Get Jane Austen"
+  ],
+  "Base.ShopPopup.Pages.starter_pack_3": [
+    "Get Vincent van Gogh"
+  ],
+  "Base.ShopPopup.Pages.story_map_progression_chain_offer": [
+    "Fourfold Fighting Fuel"
+  ],
+  "Base.ShopPopup.Pages.subscription": [
+    "Subscription"
+  ],
+  "Base.ShopPopup.Pages.subscription_gem_trial": [
+    "Subscription"
+  ],
+  "Base.ShopPopup.Pages.the_moon_landing_budget_pack": [
+    "The Moon Landing Budget Pack"
+  ],
+  "Base.ShopPopup.Pages.the_moon_landing_bundle": [
+    "The Moon Landing Bundle"
+  ],
+  "Base.ShopPopup.Pages.the_moon_landing_hero_promo": [
+    "Parallel Prosperity"
+  ],
+  "Base.ShopPopup.Pages.the_moon_landing_thriving_energy": [
+    "Thriving Energy"
+  ],
+  "Base.ShopPopup.Pages.timeline_growth_fund_offer": [
+    "Growth Fund"
+  ],
+  "Base.ShopPopup.Pages.victorian_sherlock_budget_pack": [
+    "Mycroft's Secret Line Budget Pack"
+  ],
+  "Base.ShopPopup.Pages.victorian_sherlock_hero_promo": [
+    "Parallel Prosperity"
+  ],
+  "Base.ShopPopup.Pages.victorian_sherlock_thriving_energy": [
+    "Thriving Energy"
+  ],
+  "Base.ShopPopup.Pages.viking_pull_offer": [
+    "Allies await"
+  ],
+  "Base.ShopPopup.Pages.vikings_starter_pack": [
+    "Vikings starter pack"
+  ],
+  "Base.ShopPopup.Pages.weekly_pull": [
+    "<size=80%><sprite name=\"icon_rift_token_common\"></size> 7-Day Antimatter Pack"
+  ],
+  "Base.ShopPopup.Pages.weekly_stamina": [
+    "<sprite name=\"resource.campaign_energy\"> 7-Day Battle Pack"
+  ],
+  "Base.ShopPopup.Pages.winter_event_budget_pack": [
+    "Winter budget pack"
+  ],
+  "Base.ShopPopup.Pages.winter_event_bundle": [
+    "Winter bundle"
+  ],
+  "Base.ShopPopup.Pages.winter_hero_promo": [
+    "Parallel Prosperity"
+  ],
+  "Base.ShopPopup.Pages.winter_thriving_energy": [
+    "Thriving Energy"
+  ],
+  "Base.ShopPopup.Pages.world_fair_budget_pack": [
+    "World Fair budget pack"
+  ],
+  "Base.ShopPopup.Pages.world_fair_bundle": [
+    "World Fair bundle"
+  ],
+  "Base.ShopPopup.PayReactivationGemPurchase": [
+    "Get 100% additional gems with your next purchase. Offer ends in:"
+  ],
+  "Base.ShopPopup.PayReactivationGemPurchaseDynamic": [
+    "Get {0} additional Gems with your next purchase. Offer Ends in:"
+  ],
+  "Base.ShopPopup.PendingConfirmationMessage": [
+    "Your order is still in the process of being confirmed."
+  ],
+  "Base.ShopPopup.PendingPurchaseHeader": [
+    "Pending Purchase(s)"
+  ],
+  "Base.ShopPopup.PendingPurchaseMessage": [
+    "You had pending purchases that have now been resolved. Thanks again for your support!"
+  ],
+  "Base.ShopPopup.PiggyBank": [
+    "Gem vault"
+  ],
+  "Base.ShopPopup.PiggyBankUnlock": [
+    "Unlock"
+  ],
+  "Base.ShopPopup.Popular": [
+    "Popular"
+  ],
+  "Base.ShopPopup.PullOfferDesc": [
+    "Increase your chances at getting the exclusive heroes you have been eyeing for so long!"
+  ],
+  "Base.ShopPopup.PullOfferHeader": [
+    "Allies await"
+  ],
+  "Base.ShopPopup.Purchase": [
+    "Purchase"
+  ],
+  "Base.ShopPopup.PurchaseCancelledHeader": [
+    "Purchase cancelled"
+  ],
+  "Base.ShopPopup.PurchaseCancelledMessage": [
+    "The purchase of the product was cancelled."
+  ],
+  "Base.ShopPopup.PurchaseLimit": [
+    "Purchase limit: {0}"
+  ],
+  "Base.ShopPopup.RelicRichesDesc": [
+    "Strike while the iron is hot - seize this opportunity to get relic dust and elevate your relics, empowering your heroes to new heights!"
+  ],
+  "Base.ShopPopup.RelicRichesHeader": [
+    "Relic riches"
+  ],
+  "Base.ShopPopup.RemainingPackages": [
+    "Remaining package: {0}",
+    "Remaining packages: {0}"
+  ],
+  "Base.ShopPopup.RemainingPurchases": [
+    "Remaining: {0}"
+  ],
+  "Base.ShopPopup.Sale": [
+    "Sale"
+  ],
+  "Base.ShopPopup.SeasonSaleOfferDesc_01_2024": [
+    "Elevate your squad with arcane antimatter — get easier access to the newest and most powerful heroes!"
+  ],
+  "Base.ShopPopup.SeasonSaleOfferHeader_01_2024": [
+    "Arcane summon pack"
+  ],
+  "Base.ShopPopup.SeasonalEventForgeOfVulcanBundlesDesc": [
+    "Obtain triskele tokens and forge yourself many rewards including unique <style=legendary>Relics</style> to boost your heroes!"
+  ],
+  "Base.ShopPopup.SeasonalEventForgeOfVulcanBundlesHeader": [
+    "Craft at the Forge of Vulcan!"
+  ],
+  "Base.ShopPopup.SeasonalEventHeroPromoDesc": [
+    "Accelerate your event journey and power up for a promoted hero with extra antimatter - double the gains, double the glory!"
+  ],
+  "Base.ShopPopup.SeasonalEventHeroPromoHeader": [
+    "Parallel prosperity"
+  ],
+  "Base.ShopPopup.SeasonalEventJourneyOfTheTitanicBundlesDesc": [
+    "Get Nautical Tokens and dive into new adventures to discover plenty of rewards, like <style=legendary>Relics</style> to boost your heroes!"
+  ],
+  "Base.ShopPopup.SeasonalEventJourneyOfTheTitanicBundlesHeader": [
+    "Lead the Titanic into the deep seas!"
+  ],
+  "Base.ShopPopup.SeasonalEventJourneyThroughSaharaBundlesDesc": [
+    "Stock up on gold dinars and uncover many rewards including unique <style=legendary>Relics</style> to boost your heroes!"
+  ],
+  "Base.ShopPopup.SeasonalEventJourneyThroughSaharaBundlesHeader": [
+    "Discover the Treasures of Sahara!"
+  ],
+  "Base.ShopPopup.SeasonalEventMoonlandingBundlesDesc": [
+    "Get Circuit Boards and blast off into new adventures to discover plenty of rewards, like <style=legendary>Relics</style> to boost your heroes!"
+  ],
+  "Base.ShopPopup.SeasonalEventMoonlandingBundlesHeader": [
+    "Launch your rocket to the lunar surface!"
+  ],
+  "Base.ShopPopup.SeasonalEventWinterEventBundlesDesc": [
+    "Stock up on snowflakes and unwrap gifts all season long!"
+  ],
+  "Base.ShopPopup.SeasonalEventWinterEventBundlesHeader": [
+    "Explore the Winter Wonderland!"
+  ],
+  "Base.ShopPopup.SeasonalEventWorldFairEventBundlesDesc": [
+    "Stock up on discovery books and keep on merging!"
+  ],
+  "Base.ShopPopup.SeasonalEventWorldFairEventBundlesHeader": [
+    "Experience the World Fair!"
+  ],
+  "Base.ShopPopup.ShopErrorHeader": [
+    "Shop Error"
+  ],
+  "Base.ShopPopup.ShopErrorMessage": [
+    "A shop error occurred, try again later."
+  ],
+  "Base.ShopPopup.ShopInfoBusy": [
+    "Shop is busy please wait..."
+  ],
+  "Base.ShopPopup.ShopInfoConnecting": [
+    "Shop is connecting..."
+  ],
+  "Base.ShopPopup.ShopInfoNotInitialized": [
+    "Preparing Shop Offers, please come back in a few minutes."
+  ],
+  "Base.ShopPopup.ShopInfoOpened": [
+    "Shop already open"
+  ],
+  "Base.ShopPopup.ShopInfoOpening": [
+    "Shop opening..."
+  ],
+  "Base.ShopPopup.SpecialBonus": [
+    "<size=70><b>+{0}%</b></size><br>Bonus"
+  ],
+  "Base.ShopPopup.SpecialBonusScaling": [
+    "Up to<br><size=70><b>+{0}%</b></size><br>Bonus"
+  ],
+  "Base.ShopPopup.SpecialOffer": [
+    "Special Offer!"
+  ],
+  "Base.ShopPopup.StoryMapProgressionChainOfferDesc": [
+    "Boost your fights with Stamina, Victory Tickets and Gems. The final offer holds something special for you!"
+  ],
+  "Base.ShopPopup.StoryMapProgressionChainOfferHeader": [
+    "Fourfold Fighting Fuel {0}"
+  ],
+  "Base.ShopPopup.Subscription": [
+    "Subscription"
+  ],
+  "Base.ShopPopup.SubscriptionActive": [
+    "Active"
+  ],
+  "Base.ShopPopup.TimeLeft": [
+    "{0} left"
+  ],
+  "Base.ShopPopup.TimedDeals": [
+    "Hot deals"
+  ],
+  "Base.ShopPopup.TrialActive": [
+    "Trial Active"
+  ],
+  "Base.ShopPopup.UseGems": [
+    "Use Gems"
+  ],
+  "Base.ShopPopup.WeeklyOffers": [
+    "Calendar Offers"
+  ],
+  "Base.ShopPopup.WeeklyPullInfo": [
+    "Purchase this offer as often as you like to extend it."
+  ],
+  "Base.ShopPopup.WeeklyPullPerClaim": [
+    "Per claim, <color=#fb9f00>{0}</color> time",
+    "Per claim, <color=#fb9f00>{0}</color> times"
+  ],
+  "Base.ShopPopup.WeeklyRewardClaimNow": [
+    "Claim now"
+  ],
+  "Base.ShopPopup.WeeklyRewardClaimedToday": [
+    "Claimed today"
+  ],
+  "Base.ShopPopup.WeeklyRewardInstant": [
+    "Instantly"
+  ],
+  "Base.ShopPopup.WeeklyRewardTotal": [
+    "Total"
+  ],
+  "Base.ShopPopup.WeeklyRewardsLeft": [
+    "You have <color=\"orange\">{0}</color> collections left."
+  ],
+  "Base.ShopPopup.WeeklyStaminaInfo": [
+    "Purchase this offer as often as you like to extend it."
+  ],
+  "Base.ShopPopup.WeeklyStaminaPerClaim": [
+    "Per claim, <color=#FF4F59>{0}</color> time",
+    "Per claim, <color=#FF4F59>{0}</color> times"
+  ]
+}

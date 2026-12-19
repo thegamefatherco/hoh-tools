@@ -1,0 +1,11 @@
+{
+  "Base.SeasonPassUpsellPopup.FreeLaneRewards": [
+    "Free lane rewards"
+  ],
+  "Base.SeasonPassUpsellPopup.GoldTicketLaneRewards": [
+    "Legendary Ticket lane rewards"
+  ],
+  "Base.SeasonPassUpsellPopup.GoldenTicketRewards": [
+    "Legendary Ticket rewards"
+  ]
+}

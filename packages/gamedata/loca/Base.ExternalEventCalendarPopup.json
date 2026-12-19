@@ -1,0 +1,8 @@
+{
+  "Base.ExternalEventCalendarPopup.Headline": [
+    "View Event Calendar"
+  ],
+  "Base.ExternalEventCalendarPopup.Message": [
+    "This will open the event calendar overview. Do you want to continue?"
+  ]
+}

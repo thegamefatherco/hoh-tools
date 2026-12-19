@@ -1,13 +1,13 @@
 /**
  * Turns the source icon PNGs into small WebP files for the layout map.
  *
- * Map icons: `input/icons/{food,embers}.png` and `input/icons/icon_<product>.png` for the
+ * Map icons: `{food,embers}.png` and `icon_<product>.png` of packages/gamedata/icons/city-layout for the
  * good each workshop level adds (derived from the game data). Each is trimmed to its
  * visible pixels, fitted into a transparent 96x96 square and saved as
  * `<out>/icons/<name>.webp`. Products without a source icon are listed, not fatal: the
  * map shows the workshop's name instead.
  *
- * Happiness icons: `input/icons/happiness_<tier>.png` for tiers 0..3, saved as
+ * Happiness icons: `happiness_<tier>.png` for tiers 0..3, saved as
  * `<out>/happiness/<tier>.webp`.
  *
  * Usage: bun scripts/build-icons.ts [--out <dir>]
@@ -16,12 +16,13 @@
 import { access, mkdir } from "node:fs/promises";
 import path from "node:path";
 
+import { iconsDir } from "@hoh-tools/gamedata/icons";
 import sharp from "sharp";
 
 import { BUILDINGS, workshopProduct } from "../src/data.ts";
 
 const PACKAGE_ROOT = path.join(import.meta.dirname, "..");
-const ICONS_DIR = path.join(PACKAGE_ROOT, "input", "icons");
+const ICONS_DIR = iconsDir("city-layout");
 const DEFAULT_OUT = path.join(
   PACKAGE_ROOT,
   "..",

@@ -1,0 +1,20 @@
+{
+  "Base.AllianceSetBannerPanel.Banner": [
+    "Banner"
+  ],
+  "Base.AllianceSetBannerPanel.Color": [
+    "Color"
+  ],
+  "Base.AllianceSetBannerPanel.CreateAlliance": [
+    "Create Alliance"
+  ],
+  "Base.AllianceSetBannerPanel.Crest": [
+    "Crest"
+  ],
+  "Base.AllianceSetBannerPanel.Symbol": [
+    "Symbol"
+  ],
+  "Base.AllianceSetBannerPanel.UpdateAlliance": [
+    "Update Alliance"
+  ]
+}

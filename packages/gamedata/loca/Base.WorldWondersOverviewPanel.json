@@ -1,0 +1,176 @@
+{
+  "Base.WorldWondersOverviewPanel.ActiveTab": [
+    "Active"
+  ],
+  "Base.WorldWondersOverviewPanel.ActiveWondersAddWonder": [
+    "Add Wonder"
+  ],
+  "Base.WorldWondersOverviewPanel.ActiveWondersInAlliedCulture": [
+    "Active Wonders in the Allied Cultures"
+  ],
+  "Base.WorldWondersOverviewPanel.ActiveWondersInCapitalCity": [
+    "Active Wonders in the Capital City"
+  ],
+  "Base.WorldWondersOverviewPanel.AllianceRequestsOnly": [
+    "Alliance requests only"
+  ],
+  "Base.WorldWondersOverviewPanel.AllianceResourceHeader": [
+    "Alliance Goods"
+  ],
+  "Base.WorldWondersOverviewPanel.AscensionCrests": [
+    "Ascension crests"
+  ],
+  "Base.WorldWondersOverviewPanel.AscensionMaterials": [
+    "Ascension Materials"
+  ],
+  "Base.WorldWondersOverviewPanel.AssignToSlot": [
+    "Assign Wonder to slot."
+  ],
+  "Base.WorldWondersOverviewPanel.BuildingLimit": [
+    "Building Limit:"
+  ],
+  "Base.WorldWondersOverviewPanel.CantAccessWonder": [
+    "You can't access this Wonder here!"
+  ],
+  "Base.WorldWondersOverviewPanel.ContributionsCollectReward": [
+    "Collect"
+  ],
+  "Base.WorldWondersOverviewPanel.ContributionsEmptyListButton": [
+    "Choose a wonder"
+  ],
+  "Base.WorldWondersOverviewPanel.ContributionsEmptyListHeader": [
+    "You are not contributing to any wonders yet."
+  ],
+  "Base.WorldWondersOverviewPanel.ContributionsEmptyListText": [
+    "Earn Blueprints by donating <sprite=6> to the wonders of your allies.."
+  ],
+  "Base.WorldWondersOverviewPanel.ContributionsHeader": [
+    "List of wonders that you are contributing to"
+  ],
+  "Base.WorldWondersOverviewPanel.ContributionsListHeaderContribution": [
+    "Your contribution"
+  ],
+  "Base.WorldWondersOverviewPanel.ContributionsListHeaderReward": [
+    "Reward"
+  ],
+  "Base.WorldWondersOverviewPanel.ContributionsTab": [
+    "Contributions"
+  ],
+  "Base.WorldWondersOverviewPanel.DefaultResultHeader": [
+    "Suggested wonders from other players"
+  ],
+  "Base.WorldWondersOverviewPanel.EventCityGoods": [
+    "Allied culture goods"
+  ],
+  "Base.WorldWondersOverviewPanel.FavoritesOnly": [
+    "Favorites"
+  ],
+  "Base.WorldWondersOverviewPanel.FilterRequests": [
+    "Filter Requests"
+  ],
+  "Base.WorldWondersOverviewPanel.FindRequestsButton": [
+    "Find Requests"
+  ],
+  "Base.WorldWondersOverviewPanel.FindWondersTab": [
+    "Help Others"
+  ],
+  "Base.WorldWondersOverviewPanel.GoodsTabHeader": [
+    "Goods"
+  ],
+  "Base.WorldWondersOverviewPanel.GrantsMoreWorkersThanAvailable": [
+    "Not enough {0} free to deactivate {1}"
+  ],
+  "Base.WorldWondersOverviewPanel.Header": [
+    "World Wonders"
+  ],
+  "Base.WorldWondersOverviewPanel.HelpActionsTooltipText": [
+    "Shows how often you can help other players' Wonders for today."
+  ],
+  "Base.WorldWondersOverviewPanel.InventionTab": [
+    "Invent"
+  ],
+  "Base.WorldWondersOverviewPanel.InvestInRequestButton": [
+    "Invest"
+  ],
+  "Base.WorldWondersOverviewPanel.MaterialsTabHeader": [
+    "Wonder Materials"
+  ],
+  "Base.WorldWondersOverviewPanel.MaximumRewardLabel": [
+    "Max Reward"
+  ],
+  "Base.WorldWondersOverviewPanel.NoOtherWondersAvailable": [
+    "You don't have any wonders available to add here."
+  ],
+  "Base.WorldWondersOverviewPanel.NoResultsFoundText": [
+    "No help requests found."
+  ],
+  "Base.WorldWondersOverviewPanel.NoReward": [
+    "none"
+  ],
+  "Base.WorldWondersOverviewPanel.OutOfHelpActionsText": [
+    "You have used all your daily Wonder help actions! Please come back tomorrow!"
+  ],
+  "Base.WorldWondersOverviewPanel.OverviewTab": [
+    "Overview"
+  ],
+  "Base.WorldWondersOverviewPanel.PlayerRequestDescription": [
+    "{0} requests {1} {2}."
+  ],
+  "Base.WorldWondersOverviewPanel.PlayerRequestTitle": [
+    "Help Request"
+  ],
+  "Base.WorldWondersOverviewPanel.Rebuild": [
+    "Rebuild"
+  ],
+  "Base.WorldWondersOverviewPanel.RemoveWonderCancelProductionText": [
+    "This Wonder is currently running a production. The production is cancelled when the Wonder is not active anymore. Are you sure you want to deactivate this Wonder?"
+  ],
+  "Base.WorldWondersOverviewPanel.RemoveWonderCancelProductionTitle": [
+    "Deactivate Wonder"
+  ],
+  "Base.WorldWondersOverviewPanel.RequestsTab": [
+    "Requests"
+  ],
+  "Base.WorldWondersOverviewPanel.RequestsTitle": [
+    "Requests"
+  ],
+  "Base.WorldWondersOverviewPanel.ResearchMaterialsHeader": [
+    "Research materials"
+  ],
+  "Base.WorldWondersOverviewPanel.ResourcesTabHeader": [
+    "Resources"
+  ],
+  "Base.WorldWondersOverviewPanel.Reward": [
+    "Reward"
+  ],
+  "Base.WorldWondersOverviewPanel.SearchButtonLabel": [
+    "Search wonders"
+  ],
+  "Base.WorldWondersOverviewPanel.SearchResultHeader": [
+    "Search results"
+  ],
+  "Base.WorldWondersOverviewPanel.SearchResultPlayerIsMissingBlueprint": [
+    "Find Blueprints for this Wonder to search for these help requests."
+  ],
+  "Base.WorldWondersOverviewPanel.SearchResultPlayerIsMissingWonder": [
+    "Unlock this Wonder and find Blueprints to search for these help requests."
+  ],
+  "Base.WorldWondersOverviewPanel.SlotNotUnlocked": [
+    "Research {0} to unlock this slot."
+  ],
+  "Base.WorldWondersOverviewPanel.UseOrbButton": [
+    "Invent"
+  ],
+  "Base.WorldWondersOverviewPanel.WonderCityNotUnlockedYet": [
+    "Unlock the following Allied Culture to place this wonder: {0}"
+  ],
+  "Base.WorldWondersOverviewPanel.WonderFindBlueprintsToUnlock": [
+    "Find to Unlock"
+  ],
+  "Base.WorldWondersOverviewPanel.WonderNotUnlocked": [
+    "This wonder has not been found yet."
+  ],
+  "Base.WorldWondersOverviewPanel.WonderPullMechanicNote": [
+    "Every {0} orbs are guaranteed to include at least one Blueprint."
+  ]
+}

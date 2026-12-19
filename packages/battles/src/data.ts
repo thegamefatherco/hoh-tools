@@ -1,15 +1,14 @@
 import type {
   Battle,
   BattleBoost,
-  BattleData,
   BattleKind,
   Difficulty,
   HuntTier,
   Lane,
   Stage,
   UnitDef,
-} from "./gamedata-types.ts";
-import battlesJson from "./generated/battles.json" with { type: "json" };
+} from "@hoh-tools/gamedata/battles";
+import { BATTLE_DATA } from "@hoh-tools/gamedata/battles";
 
 export type {
   Battle,
@@ -26,10 +25,9 @@ export type {
   Stage,
   UnitDef,
   Weakness,
-} from "./gamedata-types.ts";
+} from "@hoh-tools/gamedata/battles";
 
-// The JSON import widens the literal unions; `scripts/build-data.ts` guarantees the shape.
-export const BATTLE_DATA = battlesJson as unknown as BattleData;
+export { BATTLE_DATA };
 
 export const BATTLES: readonly Battle[] = BATTLE_DATA.battles;
 export const STAGES: readonly Stage[] = BATTLE_DATA.stages;

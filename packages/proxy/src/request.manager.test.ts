@@ -16,12 +16,16 @@ describe("toBase64", () => {
 
 describe("findWatchedEvent", () => {
   const rules = {
-    paths: { "/game/startup": { event: ProxyEvent.STARTUP } },
+    paths: {
+      "/game/startup": { event: ProxyEvent.STARTUP },
+      "/game/wakeup": { event: ProxyEvent.WAKEUP },
+    },
     prefixes: [{ event: ProxyEvent.GAME, prefix: "/game/" }],
   };
 
   test("an exact path wins over a prefix", () => {
     expect(findWatchedEvent(rules, "/game/startup")).toBe(ProxyEvent.STARTUP);
+    expect(findWatchedEvent(rules, "/game/wakeup")).toBe(ProxyEvent.WAKEUP);
   });
 
   test("other game calls match the prefix", () => {

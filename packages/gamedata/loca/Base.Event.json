@@ -1,0 +1,77 @@
+{
+  "Base.Event.DailySpecial": [
+    "Daily Special"
+  ],
+  "Base.Event.DailySpecialInfoText": [
+    "The daily special changes every 24 hours and each opened chest provides a chance to obtain it.<br>The special meter fills as you open chests, and is filled at a faster pace with the costlier chests. When the special meter is fully filled, you are guaranteed to get the daily special with the next opened chest.<br>Every time you get a daily special, the progress on the special meter resets."
+  ],
+  "Base.Event.EarnEventCurrency": [
+    "Earn Event Currency"
+  ],
+  "Base.Event.EventConcluded": [
+    "The event has concluded, yet a new chance will come along."
+  ],
+  "Base.Event.EventEndsIn": [
+    "Event ends in {0}"
+  ],
+  "Base.Event.EventHasEnded": [
+    "{0} has ended"
+  ],
+  "Base.Event.EventStartsIn": [
+    "Event starts in {0}"
+  ],
+  "Base.Event.FastForwardAnimation": [
+    "Tap anywhere to fast forward"
+  ],
+  "Base.Event.GrandPrizeLabel": [
+    "Grand Prize"
+  ],
+  "Base.Event.HighlightRewards": [
+    "Highlight rewards"
+  ],
+  "Base.Event.IntroductionVideo": [
+    "Introduction"
+  ],
+  "Base.Event.ItemGridFull": [
+    "No space left to spawn items!"
+  ],
+  "Base.Event.ItemGridOutOfSyncText": [
+    "We’ve recognized an out of sync error with your event. Please reload the game to sync and safely continue playing."
+  ],
+  "Base.Event.ItemGridOutOfSyncTitle": [
+    "Sync Error"
+  ],
+  "Base.Event.MergeOrderRewards": [
+    "Rewards"
+  ],
+  "Base.Event.NewOrderAvailableInText": [
+    "New Order in\n{0}\n"
+  ],
+  "Base.Event.NextLabel": [
+    "Next:"
+  ],
+  "Base.Event.NoActiveEvent": [
+    "No active event yet."
+  ],
+  "Base.Event.Persian2022TravelDistance": [
+    "Choose your caravan"
+  ],
+  "Base.Event.PlayEvent": [
+    "Play Event Now"
+  ],
+  "Base.Event.PromotedLegendaryRelic": [
+    "Promoted Legendary Relic"
+  ],
+  "Base.Event.RelicRewardLabel": [
+    "Main Reward"
+  ],
+  "Base.Event.SeePrizes": [
+    "See Prizes"
+  ],
+  "Base.Event.ThisEventHasEnded": [
+    "This event has ended."
+  ],
+  "Base.Event.Unranked": [
+    "Unranked"
+  ]
+}

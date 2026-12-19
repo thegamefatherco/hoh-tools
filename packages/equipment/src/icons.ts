@@ -1,5 +1,5 @@
 /** Icon names shared by `scripts/build-icons.ts` and the UI. */
-import type { Calc } from "./gamedata-types.ts";
+import type { Calc } from "@hoh-tools/gamedata/equipment";
 
 /** Output name of a stat icon: "Attack-mul". */
 export const statIconName = (stat: string, calc: Calc): string =>

@@ -1,0 +1,14 @@
+{
+  "Base.WoAPhase.Conflict": [
+    "Conflict Phase"
+  ],
+  "Base.WoAPhase.Preparation": [
+    "Preparation Phase"
+  ],
+  "Base.WoAPhase.Resolution": [
+    "Resolution Phase"
+  ],
+  "Base.WoAPhase.Waiting": [
+    "Waiting Phase"
+  ]
+}

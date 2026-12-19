@@ -1,0 +1,80 @@
+{
+  "Base.PvpTiers.EliteArena_Tier_Bronze_1_Name": [
+    "Bronze I"
+  ],
+  "Base.PvpTiers.EliteArena_Tier_Bronze_2_Name": [
+    "Bronze II"
+  ],
+  "Base.PvpTiers.EliteArena_Tier_Bronze_3_Name": [
+    "Bronze III"
+  ],
+  "Base.PvpTiers.EliteArena_Tier_Gold_1_Name": [
+    "Gold I"
+  ],
+  "Base.PvpTiers.EliteArena_Tier_Gold_2_Name": [
+    "Gold II"
+  ],
+  "Base.PvpTiers.EliteArena_Tier_Gold_3_Name": [
+    "Gold III"
+  ],
+  "Base.PvpTiers.EliteArena_Tier_Overlord_1_Name": [
+    "Overlord"
+  ],
+  "Base.PvpTiers.EliteArena_Tier_Platinum_1_Name": [
+    "Platinum I"
+  ],
+  "Base.PvpTiers.EliteArena_Tier_Platinum_2_Name": [
+    "Platinum II"
+  ],
+  "Base.PvpTiers.EliteArena_Tier_Platinum_3_Name": [
+    "Platinum III"
+  ],
+  "Base.PvpTiers.EliteArena_Tier_Silver_1_Name": [
+    "Silver I"
+  ],
+  "Base.PvpTiers.EliteArena_Tier_Silver_2_Name": [
+    "Silver II"
+  ],
+  "Base.PvpTiers.EliteArena_Tier_Silver_3_Name": [
+    "Silver III"
+  ],
+  "Base.PvpTiers.PvP_Tier_Bronze_1_Name": [
+    "Bronze I"
+  ],
+  "Base.PvpTiers.PvP_Tier_Bronze_2_Name": [
+    "Bronze II"
+  ],
+  "Base.PvpTiers.PvP_Tier_Bronze_3_Name": [
+    "Bronze III"
+  ],
+  "Base.PvpTiers.PvP_Tier_Gold_1_Name": [
+    "Gold I"
+  ],
+  "Base.PvpTiers.PvP_Tier_Gold_2_Name": [
+    "Gold II"
+  ],
+  "Base.PvpTiers.PvP_Tier_Gold_3_Name": [
+    "Gold III"
+  ],
+  "Base.PvpTiers.PvP_Tier_Overlord_1_Name": [
+    "Overlord"
+  ],
+  "Base.PvpTiers.PvP_Tier_Platinum_1_Name": [
+    "Platinum I"
+  ],
+  "Base.PvpTiers.PvP_Tier_Platinum_2_Name": [
+    "Platinum II"
+  ],
+  "Base.PvpTiers.PvP_Tier_Platinum_3_Name": [
+    "Platinum III"
+  ],
+  "Base.PvpTiers.PvP_Tier_Silver_1_Name": [
+    "Silver I"
+  ],
+  "Base.PvpTiers.PvP_Tier_Silver_2_Name": [
+    "Silver II"
+  ],
+  "Base.PvpTiers.PvP_Tier_Silver_3_Name": [
+    "Silver III"
+  ]
+}

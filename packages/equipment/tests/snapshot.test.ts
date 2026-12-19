@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
 
-import { readEquipmentEvents } from "@hoh-tools/protobufs/equipment-events";
+import { readEquipmentEvents } from "@hoh-tools/gamedata/proto/equipment-events";
 
 import captureJson from "../fixtures/equipment-actions.json" with { type: "json" };
 import type { EquipmentDtoLike } from "../src/model.ts";

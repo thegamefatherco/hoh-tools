@@ -1,0 +1,20 @@
+{
+  "Base.WoAPreparationPhasePanel.ManageRoster": [
+    "Manage Roster"
+  ],
+  "Base.WoAPreparationPhasePanel.MatchmakingHint": [
+    "We're setting up this season's matches. Your alliance is now locked. Leaving your alliance means you can't take part in this season anymore."
+  ],
+  "Base.WoAPreparationPhasePanel.MatchmakingPending": [
+    "Matchmaking pending"
+  ],
+  "Base.WoAPreparationPhasePanel.PreviewMap": [
+    "War Map"
+  ],
+  "Base.WoAPreparationPhasePanel.RosterNotAvailable": [
+    "Roster management unlocks once matchmaking is complete."
+  ],
+  "Base.WoAPreparationPhasePanel.Title": [
+    "Preparation Phase"
+  ]
+}

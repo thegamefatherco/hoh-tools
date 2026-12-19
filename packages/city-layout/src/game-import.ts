@@ -1,5 +1,6 @@
+import type { RawBuilding, RawCity } from "@hoh-tools/gamedata/city-layout";
+
 import { AUTO_TYPES, buildingById, cityById } from "./data.ts";
-import type { RawBuilding, RawCity } from "./gamedata-types.ts";
 import { inventorySignature } from "./setup.ts";
 import type { CitySetup, InventoryRow, Pin } from "./setup.ts";
 

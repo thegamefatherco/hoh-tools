@@ -1,0 +1,8 @@
+{
+  "Base.WoARepairPopup.RepairInfo": [
+    "Support this repair to shorten Repair Time by {0}. No heroes required."
+  ],
+  "Base.WoARepairPopup.RepairInfoStart": [
+    "Assign 5 heroes to start repairing."
+  ]
+}

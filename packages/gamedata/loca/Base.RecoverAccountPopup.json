@@ -1,0 +1,14 @@
+{
+  "Base.RecoverAccountPopup.Header": [
+    "Recover Account"
+  ],
+  "Base.RecoverAccountPopup.Hint": [
+    "Please enter the recovery token that you received from support."
+  ],
+  "Base.RecoverAccountPopup.Input": [
+    "Enter token here..."
+  ],
+  "Base.RecoverAccountPopup.InvalidToken": [
+    "The given token is invalid."
+  ]
+}

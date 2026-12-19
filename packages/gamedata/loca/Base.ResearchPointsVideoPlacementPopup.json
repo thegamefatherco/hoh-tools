@@ -1,0 +1,8 @@
+{
+  "Base.ResearchPointsVideoPlacementPopup.Description": [
+    "Watch this short video to skip {0} of the research point timer"
+  ],
+  "Base.ResearchPointsVideoPlacementPopup.Header": [
+    "Research points time skip!"
+  ]
+}

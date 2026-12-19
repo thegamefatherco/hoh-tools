@@ -1,8 +1,8 @@
-import { listPushTypes } from "@hoh-tools/protobufs/equipment-events";
+import { listPushTypes } from "@hoh-tools/gamedata/proto/equipment-events";
 import { ProxyEvent, StorageKey } from "@hoh-tools/proxy/enums";
 import { proxyMessageSchema } from "@hoh-tools/proxy/types";
 
-/** Exports decode offline with `packages/protobufs/scripts/decode-capture.ts`. */
+/** Exports decode offline with `packages/gamedata/scripts/decode-capture.ts`. */
 
 /** One recorded game call. */
 export interface CaptureLogEntry {

@@ -1,0 +1,12 @@
+{
+  "Base.WoaBuyHealingItemPopup.MissingItems": [
+    "You are missing {0} Medkit",
+    "You are missing {0} Medkits"
+  ],
+  "Base.WoaBuyHealingItemPopup.Price": [
+    "<sprite name=\"resource.premium\">{0}"
+  ],
+  "Base.WoaBuyHealingItemPopup.Title": [
+    "Get more Medkits"
+  ]
+}

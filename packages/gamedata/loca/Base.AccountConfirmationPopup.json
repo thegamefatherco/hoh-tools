@@ -1,0 +1,8 @@
+{
+  "Base.AccountConfirmationPopup.ConfirmationMessage": [
+    "Please confirm your account following the instructions we sent to <style=Link>{0}</style>.\n\nIf you can't find the confirmation mail please check your spam folder.\n"
+  ],
+  "Base.AccountConfirmationPopup.Headline": [
+    "Please check your E-mail"
+  ]
+}

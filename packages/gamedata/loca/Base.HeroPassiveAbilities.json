@@ -1,0 +1,128 @@
+{
+  "Base.HeroPassiveAbilities.hero_battle_ability.Achilles_Passive_Desc": [
+    "<style=ability_desc>In <color=#FFCF2B>Fall of Troy</color>: Increases his <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> by <style=basestat>25%</style> and speeds up his <nobr><sprite name=unit_stat_charge> <style=ability_link><link=Tooltip:AbilityCharge>Ability Charge</link></style></nobr> by <style=basestat>2s</style></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.Achilles_Passive_Name": [
+    "Trojan Warpath"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.AdaLovelaceLegendary_Passive_2_Desc": [
+    "<style=ability_label>Burn</style><style=ability_desc>Deals her <nobr><sprite name=unit_stat_dmg> <style=ability_link><link=\"Tooltip:BasicAttackDMG\">Basic Attack DMG</link></style></nobr> in the form of <nobr><sprite name=unit_stat_burndmg> <style=ability_link><link=\"Tooltip:BurnDMG\">Burn DMG</link></style></nobr></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.AdaLovelaceLegendary_Passive_2_Name": [
+    "Incendiary Algorithm"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.AdaLovelaceLegendary_Passive_Desc": [
+    "<style=ability_desc>Ada Lovelace's eternalized weapon reduces her <nobr><sprite name=unit_stat_basedmg> <style=ability_link><link=Tooltip:BaseDMG>Base DMG</link></style></nobr>, but massively increases her <nobr><sprite name=unit_stat_atkspd> <style=ability_link><link=Tooltip:ATKSPD>ATK SPD</link></style></nobr></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.AdaLovelaceLegendary_Passive_Name": [
+    "Punchcard Gatling"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.AhmadIbnMajid_Passive_Desc": [
+    "<style=ability_desc>In <color=#FFCF2B>Battle for Atlantis</color>: Increases his <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> by <style=basestat>20%</style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.AhmadIbnMajid_Passive_Name": [
+    "Lion of the Sea"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.AlexanderTheGreat_Passive_Desc": [
+    "<style=ability_desc>In <color=#FFCF2B>Sparta’s Last Stand</color>: Increases his <nobr><sprite name=unit_stat_def> <style=ability_link><link=Tooltip:DEF>DEF</link></style></nobr> by <style=basestat>50%</style> and speeds up his <nobr><sprite name=unit_stat_charge> <style=ability_link><link=Tooltip:AbilityCharge>Ability Charge</link></style></nobr> by <style=basestat>2s</style></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.AlexanderTheGreat_Passive_Name": [
+    "Heir of Leonidas"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.HarryHoudini_Passive_Desc": [
+    "<style=ability_desc>If he would be defeated while being <style=ability_link><link=Tooltip:Trapped>trapped</link></style>, instead teleports to a safe location and heals himself for <style=basestat>5%</style> of his <nobr><sprite name=unit_stat_hp> <style=ability_link><link=Tooltip:MAXHP>Max. HP</link></style></nobr></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.HarryHoudini_Passive_Name": [
+    "Vanishing Act"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.Hector_Passive_Desc": [
+    "<style=ability_desc>In <color=#FFCF2B>Fall of Troy</color>: Increases his <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> by <style=basestat>20%</style></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.Hector_Passive_Name": [
+    "Heart of Troy"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.HelenOfTroy_Passive_Desc": [
+    "<style=ability_desc>In <color=#FFCF2B>Fall of Troy</color>: Increases her <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> by <style=basestat>50%</style></style><style=ability_desc>In <color=#FFCF2B>Siege of Orléans</color>: Increases her <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> by <style=basestat>25%</style></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.HelenOfTroy_Passive_Name": [
+    "Apple of Discord"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.IreneAdler_Passive_Desc": [
+    "<style=ability_label>Debuff</style><style=ability_desc>Whenever she defeats an enemy Hero, transfers all <style=ability_link><link=\"Tooltip:Clue\">Clues</link></style> on it to the nearest enemy, prioritizing Heroes</style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.IreneAdler_Passive_Name": [
+    "The Woman"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.JoanOfArc_Passive_Desc": [
+    "<style=ability_desc>In <color=#FFCF2B>Siege of Orléans</color>: Increases her <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> by <style=basestat>100%</style> and speeds up her <nobr><sprite name=unit_stat_charge> <style=ability_link><link=Tooltip:AbilityCharge>Ability Charge</link></style></nobr> by <style=basestat>2s</style></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.JoanOfArc_Passive_Name": [
+    "Savior of Orléans"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.NayaWildwalker_Passive_Desc": [
+    "<style=ability_desc>At the start of the wave, summons Blizzardclaw with <nobr><sprite name=unit_stat_hp> <style=ability_link><link=Tooltip:MAXHP>Max. HP</link></style></nobr> equal to <style=basestat>50%</style> of her current <nobr><sprite name=unit_stat_hp> <style=ability_link><link=Tooltip:HP>HP</link></style></nobr>, <nobr><sprite name=unit_stat_def> <style=ability_link><link=Tooltip:DEF>DEF</link></style></nobr> equal to her <nobr><sprite name=unit_stat_def> <style=ability_link><link=Tooltip:DEF>DEF</link></style></nobr> and <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> equal to her <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> at her location</style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.NayaWildwalker_Passive_Name": [
+    "Caller of the Wild"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.Nefertiti_Passive_Desc": [
+    "<style=ability_desc>In <color=#FFCF2B>Siege of Orléans</color>: Increases her <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> by <style=basestat>25%</style> and speeds up her <nobr><sprite name=unit_stat_charge> <style=ability_link><link=Tooltip:AbilityCharge>Ability Charge</link></style></nobr> by <style=basestat>2s</style></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.Nefertiti_Passive_Name": [
+    "Ally of Orléans"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.Odysseus_Passive_2_Desc": [
+    "<style=ability_desc>In <color=#FFCF2B>Scylla's Ambush</color>: Increases his <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> by <style=basestat>50%</style> and speeds up his <nobr><sprite name=unit_stat_charge> <style=ability_link><link=Tooltip:AbilityCharge>Ability Charge</link></style></nobr> by <style=basestat>2s</style></style><style=ability_desc>In <color=#FFCF2B>Fall of Troy</color>: Increases his <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> by <style=basestat>25%</style> and speeds up his <nobr><sprite name=unit_stat_charge> <style=ability_link><link=Tooltip:AbilityCharge>Ability Charge</link></style></nobr> by <style=basestat>2s</style></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.Odysseus_Passive_2_Name": [
+    "Wiles of Ithaca"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.Odysseus_Passive_Desc": [
+    "<style=ability_desc>Deals his <nobr><sprite name=unit_stat_dmg> <style=ability_link><link=Tooltip:BasicAttackDMG>Basic Attack DMG</link></style></nobr> in the form of <nobr><sprite name=unit_stat_lightningdmg> <style=ability_link><link=Tooltip:LightningDMG>Lightning DMG</link></style></nobr></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.Odysseus_Passive_Name": [
+    "Iphitos's Gift"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.SherlockHolmesEpic_Passive_Desc": [
+    "<style=ability_desc>Immune to <style=ability_link><link=\"Tooltip:MindControl\">Mind Control</link></style>, <style=ability_link><link=\"Tooltip:Charm\">Charm</link></style> and <style=ability_link><link=\"Tooltip:Repel\">Repel</link></style></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.SherlockHolmesEpic_Passive_Name": [
+    "Mind Palace"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.SherlockHolmesLegendary_Passive_Desc": [
+    "<style=ability_desc>Immune to <style=ability_link><link=\"Tooltip:MindControl\">Mind Control</link></style>, <style=ability_link><link=\"Tooltip:Charm\">Charm</link></style>, <style=ability_link><link=\"Tooltip:Repel\">Repel</link></style> and <nobr><sprite name=unit_stat_poisondmg> <style=ability_link><link=\"Tooltip:PoisonDMG\">Poison DMG</link></style></nobr></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.SherlockHolmesLegendary_Passive_Name": [
+    "Mind Palace"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.Tutankhamun_Passive_Desc": [
+    "<style=ability_desc>In <color=#FFCF2B>Anubis' Awakening</color>: Increases his <nobr><sprite name=unit_stat_def> <style=ability_link><link=Tooltip:DEF>DEF</link></style></nobr> by <style=basestat>75%</style></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.Tutankhamun_Passive_Name": [
+    "Nemesis of Anubis"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.VascoDaGama_Passive_Desc": [
+    "<style=ability_desc>In <color=#FFCF2B>Battle for Atlantis</color>: Increases his <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> by <style=basestat>25%</style> and speeds up his <nobr><sprite name=unit_stat_charge> <style=ability_link><link=Tooltip:AbilityCharge>Ability Charge</link></style></nobr> by <style=basestat>2s</style></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.VascoDaGama_Passive_Name": [
+    "Navigator's Instinct"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.WilliamTellLegendary_Passive_Desc": [
+    "<style=ability_desc>In <color=#FFCF2B>Fall of Troy</color>: Increases his <nobr><sprite name=unit_stat_atk> <style=ability_link><link=Tooltip:ATK>ATK</link></style></nobr> by <style=basestat>10%</style> and speeds up his <nobr><sprite name=unit_stat_charge> <style=ability_link><link=Tooltip:AbilityCharge>Ability Charge</link></style></nobr> by <style=basestat>2s</style></style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.WilliamTellLegendary_Passive_Name": [
+    "Harbinger of the Fall"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.WuZetian_Passive_Desc": [
+    "<style=ability_desc>Empress's Crackdown deals <style=basestat>30%</style> more <nobr><sprite name=unit_stat_dmg> <style=ability_link><link=Tooltip:DMG>DMG</link></style></nobr> against Healers, Manipulators, and Supporters</style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.WuZetian_Passive_Name": [
+    "Court Purge"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.ZhengYiSao_Passive_Desc": [
+    "<style=ability_desc>At the start of the wave, summon Qianliyan and Shunfeng'er, each with <nobr><sprite name=unit_stat_hp> <style=ability_link><link=\"Tooltip:MAXHP\">Max. HP</link></style></nobr> equal to <style=basestat>35%</style> of her current <nobr><sprite name=unit_stat_hp> <style=ability_link><link=\"Tooltip:HP\">HP</link></style></nobr>, <nobr><sprite name=unit_stat_def> <style=ability_link><link=\"Tooltip:DEF\">DEF</link></style></nobr> equal to her <nobr><sprite name=unit_stat_def> <style=ability_link><link=\"Tooltip:DEF\">DEF</link></style></nobr> and <nobr><sprite name=unit_stat_atk> <style=ability_link><link=\"Tooltip:ATK\">ATK</link></style></nobr> equal to her <nobr><sprite name=unit_stat_atk> <style=ability_link><link=\"Tooltip:ATK\">ATK</link></style></nobr> at her location</style>"
+  ],
+  "Base.HeroPassiveAbilities.hero_battle_ability.ZhengYiSao_Passive_Name": [
+    "Guardians of the Seas"
+  ]
+}

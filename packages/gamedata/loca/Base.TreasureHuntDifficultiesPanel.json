@@ -1,0 +1,56 @@
+{
+  "Base.TreasureHuntDifficultiesPanel.Completed": [
+    "Completed!"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.CurrentlyPlaying": [
+    "You are currently playing level {0}!"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.Difficulty": [
+    "Difficulty"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.DifficultySelectionHint": [
+    "You can choose to play any unlocked difficulty. The choice is locked once you complete the first encounter and resets every week."
+  ],
+  "Base.TreasureHuntDifficultiesPanel.DifficultyUnlockInfo": [
+    "Finish previous difficulty or reach {0}!"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.ExhaustionDuration": [
+    "Exhaustion duration {0}"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.FinishPreviousDifficulty": [
+    "Finish previous difficulty!"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.FirstCompletionReward": [
+    "1st Completion Reward"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.FullyCompleted": [
+    "Fully completed this week."
+  ],
+  "Base.TreasureHuntDifficultiesPanel.Header": [
+    "Treasure Hunt difficulty"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.HighlightRewards": [
+    "Highlight rewards"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.OwnPower": [
+    "Your total power"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.PossibleRewards": [
+    "Possible Rewards"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.PossibleRewardsTooltip": [
+    "These are some of the valuable rewards you have a chance to find in this difficulty."
+  ],
+  "Base.TreasureHuntDifficultiesPanel.RankingPointsPerEncounter": [
+    "Progress Per Encounter"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.RecommendedPower": [
+    "Recommended power"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.Stage": [
+    "Stage"
+  ],
+  "Base.TreasureHuntDifficultiesPanel.UnlockTeaser": [
+    "Unlocked! Play it next week."
+  ]
+}

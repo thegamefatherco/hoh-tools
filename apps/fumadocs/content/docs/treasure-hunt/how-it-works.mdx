@@ -62,12 +62,11 @@ The UI state lives in a reducer in `session.ts` (setup, history, current placeme
 
 ## Game data and assets
 
-Generated files are committed; rebuild them when the game data changes. Run these from `packages/negotiation`:
+Generated files are committed; rebuild them when the game data changes. The game data itself lives in `packages/gamedata`: `bun run gamedata:update` from the repository root rebuilds `packages/gamedata/src/negotiation/data.json` from the copied negotiation games, gifts, resources and Treasure Hunt difficulties. Run these from `packages/negotiation`:
 
 | Script | Input | Output |
 | --- | --- | --- |
-| `bun run build:data` | Game exports in `input/exports` (negotiation games, gifts, resources, Treasure Hunt difficulties) | `src/generated/gamedata.json` |
-| `bun run build:icons` | PNGs in `input/icons` and `input/feedback-icons` | WebP icons in `packages/negotiation-ui/src/assets` |
+| `bun run build:icons` | PNGs in `packages/gamedata/icons/negotiation/{resources,feedback}` | WebP icons in `packages/negotiation-ui/src/assets` |
 | `bun run build:openings` | — | `src/generated/openings.json` (a minute or two; `--check` compares instead of writing) |
 
 `build:icons` fails and lists the names if an icon needed by any reachable negotiation is missing.

@@ -1,7 +1,6 @@
 import type {
   AttributeDef,
   Calc,
-  GameData,
   GrowthDef,
   GrowthStat,
   HeroDef,
@@ -10,10 +9,10 @@ import type {
   SlotAttributes,
   SlotDef,
   Weights,
-} from "./gamedata-types.ts";
-import gamedataJson from "./generated/gamedata.json" with { type: "json" };
+} from "@hoh-tools/gamedata/equipment";
+import { GAME_DATA } from "@hoh-tools/gamedata/equipment";
 
-export { GROWTH_STATS, HERO_COLORS } from "./gamedata-types.ts";
+export { GROWTH_STATS, HERO_COLORS } from "@hoh-tools/gamedata/equipment";
 export type {
   AttributeDef,
   Calc,
@@ -28,10 +27,9 @@ export type {
   SlotAttributes,
   SlotDef,
   Weights,
-} from "./gamedata-types.ts";
+} from "@hoh-tools/gamedata/equipment";
 
-// The JSON import widens the literal unions; `scripts/build-data.ts` guarantees the shape.
-export const GAME_DATA = gamedataJson as unknown as GameData;
+export { GAME_DATA };
 
 export const SLOTS: readonly SlotDef[] = GAME_DATA.slots;
 export const SETS: readonly SetDef[] = GAME_DATA.sets;

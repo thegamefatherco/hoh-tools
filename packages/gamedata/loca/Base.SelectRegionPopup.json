@@ -1,0 +1,14 @@
+{
+  "Base.SelectRegionPopup.AM": [
+    "America (AM)"
+  ],
+  "Base.SelectRegionPopup.Confirm": [
+    "Confirm"
+  ],
+  "Base.SelectRegionPopup.EU": [
+    "Europe (EU)"
+  ],
+  "Base.SelectRegionPopup.Header": [
+    "Select Region"
+  ]
+}

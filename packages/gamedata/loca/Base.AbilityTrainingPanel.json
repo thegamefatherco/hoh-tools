@@ -1,0 +1,56 @@
+{
+  "Base.AbilityTrainingPanel.AbilityTrainingLabel": [
+    "Ability training"
+  ],
+  "Base.AbilityTrainingPanel.LevelUp": [
+    "Level up ability"
+  ],
+  "Base.AbilityTrainingPanel.LevelUpButton": [
+    "Level Up"
+  ],
+  "Base.AbilityTrainingPanel.Locked": [
+    "Upgrade {0} to LVL 2 to train your heroes ability."
+  ],
+  "Base.AbilityTrainingPanel.MaxLevelReached": [
+    "{0} reached the max ability level"
+  ],
+  "Base.AbilityTrainingPanel.MaxedOutHeroAbilityWarning": [
+    "This hero already reached max ability level!"
+  ],
+  "Base.AbilityTrainingPanel.MaxedOutHeroes": [
+    "Heroes with maxed out abilities"
+  ],
+  "Base.AbilityTrainingPanel.NextLevel": [
+    "Next Level"
+  ],
+  "Base.AbilityTrainingPanel.NextLevelInRemainingTimeLabel": [
+    "Next level in"
+  ],
+  "Base.AbilityTrainingPanel.NoBarracks": [
+    "No {0} built"
+  ],
+  "Base.AbilityTrainingPanel.NoHeroesToTrain": [
+    "You currently have no heroes who can be trained in these barracks."
+  ],
+  "Base.AbilityTrainingPanel.SelectAHero": [
+    "Select a hero"
+  ],
+  "Base.AbilityTrainingPanel.SelectAHeroToTrain": [
+    "Select a hero to train."
+  ],
+  "Base.AbilityTrainingPanel.Start": [
+    "Start ability training"
+  ],
+  "Base.AbilityTrainingPanel.Stop": [
+    "Stop training"
+  ],
+  "Base.AbilityTrainingPanel.Train": [
+    "Train"
+  ],
+  "Base.AbilityTrainingPanel.UpgradeTo": [
+    "Upgrade to:"
+  ],
+  "Base.AbilityTrainingPanel.Upgrading": [
+    "{0} are currently upgrading"
+  ]
+}

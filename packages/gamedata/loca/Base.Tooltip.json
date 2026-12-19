@@ -1,0 +1,236 @@
+{
+  "Base.Tooltip.ATKSPD_Desc": [
+    "Determines how often a unit attacks with their <nobr><sprite name=unit_stat_dmg> <style=ability_link><link=\"Tooltip:BasicAttackDMG\">Basic Attack</link></style></nobr> per minute."
+  ],
+  "Base.Tooltip.ATKSPD_Name": [
+    "Attack Speed"
+  ],
+  "Base.Tooltip.ATK_Desc": [
+    "Offensive stat that determines how much <style=ability_link><link=\"Tooltip:DMG\">damage</link></style> a unit deals. The higher the <nobr><sprite name=unit_stat_atk> <style=ability_link><link=\"Tooltip:ATK\">ATK</link></style></nobr> compared to the enemy's <nobr><sprite name=unit_stat_def> <style=ability_link><link=\"Tooltip:DEF\">DEF</link></style></nobr>, the more <style=ability_link><link=\"Tooltip:DMG\">damage</link></style> is dealt."
+  ],
+  "Base.Tooltip.ATK_Name": [
+    "Attack"
+  ],
+  "Base.Tooltip.AbilityCharge_Desc": [
+    "Determines when a unit can activate their ability. <nobr><sprite name=unit_stat_charge> <style=ability_link><link=\"Tooltip:AbilityCharge\">Ability Charge</link></style></nobr> replenishes over time, and resets to 0 once an ability has been used."
+  ],
+  "Base.Tooltip.AbilityCharge_Name": [
+    "Ability Charge"
+  ],
+  "Base.Tooltip.Accuracy_Desc": [
+    "Determines chance for attacks to hit."
+  ],
+  "Base.Tooltip.Accuracy_Name": [
+    "Accuracy"
+  ],
+  "Base.Tooltip.AreaDMG_Desc": [
+    "Special ability <style=ability_link><link=\"Tooltip:DMG\">damage</link></style> that is dealt to multiple targets."
+  ],
+  "Base.Tooltip.AreaDMG_Name": [
+    "Area Damage"
+  ],
+  "Base.Tooltip.Aura_Desc": [
+    "Aura effects affect all targets in a close area around the caster, even if the caster is moving."
+  ],
+  "Base.Tooltip.Aura_Name": [
+    "Aura"
+  ],
+  "Base.Tooltip.BaseDMG_Desc": [
+    "Scaling stat that increases with level. Multiplies all <nobr><sprite name=unit_stat_dmg> <style=ability_link><link=\"Tooltip:DMG\">damage</link></style></nobr> output and serves as the base value for certain abilities like <style=ability_link><link=\"Tooltip:Heal\">heals</link></style>."
+  ],
+  "Base.Tooltip.BaseDMG_Name": [
+    "Base Damage"
+  ],
+  "Base.Tooltip.BasicAttackDMG_Desc": [
+    "<nobr><style=ability_link><link=\"Tooltip:DMG\">Damage</link></style></nobr> that is dealt by basic attacks. Basic attacks are all attacks that are not performed as part of an ability."
+  ],
+  "Base.Tooltip.BasicAttackDMG_Name": [
+    "Basic Attack Damage"
+  ],
+  "Base.Tooltip.BleedDMG_Desc": [
+    "Special ability <style=ability_link><link=\"Tooltip:DMGOverTime\">DMG-Over-Time</link></style> <style=ability_link><link=\"Tooltip:DMG\">damage</link></style>. Multiple stacks of <nobr><sprite name=unit_stat_bleeddmg> <style=ability_link><link=\"Tooltip:BleedDMG\">Bleed DMG</link></style></nobr> can be applied by the same source."
+  ],
+  "Base.Tooltip.BleedDMG_Name": [
+    "Bleed Damage"
+  ],
+  "Base.Tooltip.BurnDMG_Desc": [
+    "Special ability <style=ability_link><link=\"Tooltip:DMGOverTime\">DMG-Over-Time</link></style> <style=ability_link><link=\"Tooltip:DMG\">damage</link></style>. Only one stack of <nobr><sprite name=unit_stat_burndmg> <style=ability_link><link=\"Tooltip:BurnDMG\">Burn DMG</link></style></nobr> can be applied by the same source."
+  ],
+  "Base.Tooltip.BurnDMG_Name": [
+    "Burn Damage"
+  ],
+  "Base.Tooltip.Charm_Desc": [
+    "Charmed units move towards their charmer and are unable to attack or use their ability."
+  ],
+  "Base.Tooltip.Charm_Name": [
+    "Charm"
+  ],
+  "Base.Tooltip.Cleanse_Desc": [
+    "If a unit is cleansed from a certain effect, the effect is removed from it."
+  ],
+  "Base.Tooltip.Cleanse_Name": [
+    "Cleanse"
+  ],
+  "Base.Tooltip.Clue_Desc": [
+    "<style=ability_link><link=\"Tooltip:Clue\">Clues</link></style> mark units. Each time a Clue is placed on a unit that already carries one, the Clues stack, up to a maximum of 10 per unit."
+  ],
+  "Base.Tooltip.Clue_Name": [
+    "Clue"
+  ],
+  "Base.Tooltip.CritChance_Desc": [
+    "Chance to deal a critical hit."
+  ],
+  "Base.Tooltip.CritChance_Name": [
+    "Crit Chance"
+  ],
+  "Base.Tooltip.CritDMG_Desc": [
+    "Multiplier for critical hit <nobr><sprite name=unit_stat_dmg> <style=ability_link><link=\"Tooltip:DMG\">DMG</link></style></nobr>."
+  ],
+  "Base.Tooltip.CritDMG_Name": [
+    "Crit Damage"
+  ],
+  "Base.Tooltip.CrowdControlEffects_Desc": [
+    "<style=ability_link><link=\"Tooltip:CrowdControlEffects\">Crowd Control effects</link></style> include <style=ability_link><link=\"Tooltip:Taunt\">Taunt</link></style>, <style=ability_link><link=\"Tooltip:MindControl\">Mind Control</link></style>, <style=ability_link><link=\"Tooltip:Stun\">Stuns</link></style>, Ability Blocks, as well as <nobr><sprite name=unit_stat_atkspd> <style=ability_link><link=\"Tooltip:ATKSPD\">Attack SPD</link></style></nobr>, <nobr><sprite name=unit_stat_movespd> <style=ability_link><link=\"Tooltip:MoveSPD\">Move SPD</link></style></nobr> and <nobr><sprite name=unit_stat_accuracy> <style=ability_link><link=\"Tooltip:Accuracy\">Accuracy</link></style></nobr> reductions."
+  ],
+  "Base.Tooltip.CrowdControlEffects_Name": [
+    "Crowd Control Effects"
+  ],
+  "Base.Tooltip.DEF_Desc": [
+    "Defensive stat that determines how much <style=ability_link><link=\"Tooltip:DMG\">damage</link></style> a unit receives. The higher the <nobr><sprite name=unit_stat_def> <style=ability_link><link=\"Tooltip:DEF\">DEF</link></style></nobr> compared to the enemy's <nobr><sprite name=unit_stat_atk> <style=ability_link><link=\"Tooltip:ATK\">ATK</link></style></nobr>, the less <style=ability_link><link=\"Tooltip:DMG\">damage</link></style> is received."
+  ],
+  "Base.Tooltip.DEF_Name": [
+    "Defense"
+  ],
+  "Base.Tooltip.DMGOverTime_Desc": [
+    "Represents all <style=ability_link><link=\"Tooltip:DMG\">damage</link></style> over time effects, including <nobr><sprite name=unit_stat_burndmg> <style=ability_link><link=\"Tooltip:BurnDMG\">Burn DMG</link></style></nobr>, <nobr><sprite name=unit_stat_poisondmg> <style=ability_link><link=\"Tooltip:PoisonDMG\">Poison DMG</link></style></nobr> and <nobr><sprite name=unit_stat_bleeddmg> <style=ability_link><link=\"Tooltip:BleedDMG\">Bleed DMG</link></style></nobr>."
+  ],
+  "Base.Tooltip.DMGOverTime_Name": [
+    "Damage-Over-Time"
+  ],
+  "Base.Tooltip.DMG_Desc": [
+    "<nobr><style=ability_link><link=\"Tooltip:DMG\">Damage</link></style></nobr> is calculated based on the <nobr><sprite name=unit_stat_basedmg> <style=ability_link><link=\"Tooltip:BaseDMG\">Base DMG</link></style></nobr> and <nobr><sprite name=unit_stat_atk> <style=ability_link><link=\"Tooltip:ATK\">ATK</link></style></nobr> of the attacker and the <nobr><sprite name=unit_stat_def> <style=ability_link><link=\"Tooltip:DEF\">DEF</link></style></nobr> of the defender.<br><br><nobr><sprite name=unit_stat_dmg> <style=ability_link><link=\"Tooltip:DMG\">Damage</link></style></nobr> can come in different types, including <nobr><sprite name=unit_stat_dmg> <style=ability_link><link=\"Tooltip:BasicAttackDMG\">Basic Attack DMG</link></style></nobr>, <nobr><sprite name=unit_stat_singledmg> <style=ability_link><link=\"Tooltip:SingleDMG\">Single DMG</link></style></nobr>, <nobr><sprite name=unit_stat_areadmg> <style=ability_link><link=\"Tooltip:AreaDMG\">Area DMG</link></style></nobr> and <style=ability_link><link=\"Tooltip:DMGOverTime\">DMG-Over-Time</link></style> effects."
+  ],
+  "Base.Tooltip.DMG_Name": [
+    "Damage"
+  ],
+  "Base.Tooltip.Douse_Desc": [
+    "<style=ability_link><link=\"Tooltip:Douse\">Doused</link></style> units spread <nobr><sprite name=unit_stat_burndmg> <style=ability_link><link=\"Tooltip:BurnDMG\">Burn DMG</link></style></nobr> they receive to enemies within a radius of 0.75 around themselves and lose their <style=ability_link><link=\"Tooltip:Douse\">Doused</link></style> status afterwards."
+  ],
+  "Base.Tooltip.Douse_Name": [
+    "Doused"
+  ],
+  "Base.Tooltip.Evasion_Desc": [
+    "Chance to avoid <nobr><sprite name=unit_stat_dmg> <style=ability_link><link=\"Tooltip:BasicAttackDMG\">Basic Attacks</link></style></nobr>, <nobr><sprite name=unit_stat_singledmg> <style=ability_link><link=\"Tooltip:SingleDMG\">Single DMG</link></style></nobr> and <nobr><sprite name=unit_stat_areadmg> <style=ability_link><link=\"Tooltip:AreaDMG\">Area DMG</link></style></nobr>."
+  ],
+  "Base.Tooltip.Evasion_Name": [
+    "Evasion"
+  ],
+  "Base.Tooltip.FrostDMG_Desc": [
+    "Special ability <style=ability_link><link=\"Tooltip:DMG\">damage</link></style> that can be delivered as either Single DMG or Area DMG."
+  ],
+  "Base.Tooltip.FrostDMG_Name": [
+    "Frost Damage"
+  ],
+  "Base.Tooltip.HP_Desc": [
+    "Current health of the unit. When <nobr><sprite name=unit_stat_hp> <style=ability_link><link=\"Tooltip:HP\">HP</link></style></nobr> reaches zero, the unit is defeated."
+  ],
+  "Base.Tooltip.HP_Name": [
+    "Hit Points"
+  ],
+  "Base.Tooltip.Heal_Desc": [
+    "If a unit is healed, it restores a certain portion of their <nobr><sprite name=unit_stat_hp> <style=ability_link><link=\"Tooltip:HP\">HP</link></style></nobr>."
+  ],
+  "Base.Tooltip.Heal_Name": [
+    "Heal"
+  ],
+  "Base.Tooltip.Immunity_Desc": [
+    "If a unit is immune to a certain effect, it cannot be targeted by it."
+  ],
+  "Base.Tooltip.Immunity_Name": [
+    "Immunity"
+  ],
+  "Base.Tooltip.Invincibility_Desc": [
+    "<style=ability_link><link=\"Tooltip:Invincibility\">Invincible</link></style> units don't receive any <style=ability_link><link=\"Tooltip:DMG\">damage</link></style> for a certain time."
+  ],
+  "Base.Tooltip.Invincibility_Name": [
+    "Invincibility"
+  ],
+  "Base.Tooltip.LightningDMG_Desc": [
+    "Special ability <style=ability_link><link=\"Tooltip:DMG\">damage</link></style> that can be delivered as either Single DMG or Area DMG."
+  ],
+  "Base.Tooltip.LightningDMG_Name": [
+    "Lightning Damage"
+  ],
+  "Base.Tooltip.MAXHP_Desc": [
+    "Maximum health capacity. Determines how much <style=ability_link><link=\"Tooltip:DMG\">damage</link></style> the unit can receive before being defeated."
+  ],
+  "Base.Tooltip.MAXHP_Name": [
+    "Max. Hit Points"
+  ],
+  "Base.Tooltip.MindControl_Desc": [
+    "<style=ability_link><link=\"Tooltip:MindControl\">Mind Controlled</link></style> units attack their allies and their abilities don't <nobr><sprite name=unit_stat_charge> <style=ability_link><link=\"Tooltip:AbilityCharge\">charge</link></style></nobr> for a certain time."
+  ],
+  "Base.Tooltip.MindControl_Name": [
+    "Mind Control"
+  ],
+  "Base.Tooltip.MoveSPD_Desc": [
+    "Determines how fast a unit moves on the battlefield."
+  ],
+  "Base.Tooltip.MoveSPD_Name": [
+    "Move Speed"
+  ],
+  "Base.Tooltip.PiercingDMG_Desc": [
+    "<sprite name=unit_stat_dmg><style=ability_link><link=\"Tooltip:DMG\">Damage</link></style> that pierces goes through shields, cannot miss or be evaded, and cannot critically strike."
+  ],
+  "Base.Tooltip.PiercingDMG_Name": [
+    "Piercing"
+  ],
+  "Base.Tooltip.PoisonDMG_Desc": [
+    "Special ability <style=ability_link><link=\"Tooltip:DMGOverTime\">DMG-Over-Time</link></style> <style=ability_link><link=\"Tooltip:DMG\">damage</link></style>. Only one stack of <nobr><sprite name=unit_stat_poisondmg> <style=ability_link><link=\"Tooltip:PoisonDMG\">Poison DMG</link></style></nobr> can be applied by the same source."
+  ],
+  "Base.Tooltip.PoisonDMG_Name": [
+    "Poison Damage"
+  ],
+  "Base.Tooltip.Repel_Desc": [
+    "Repelled units flee from the repeller and are unable to attack or use their ability."
+  ],
+  "Base.Tooltip.Repel_Name": [
+    "Repel"
+  ],
+  "Base.Tooltip.Shield_Desc": [
+    "<style=ability_link><link=\"Tooltip:Shield\">Shielded</link></style> units receive extra <nobr><sprite name=unit_stat_hp> <style=ability_link><link=\"Tooltip:HP\">HP</link></style></nobr> in the form of Shield Points, which are independent of their current <nobr><sprite name=unit_stat_hp> <style=ability_link><link=\"Tooltip:HP\">HP</link></style></nobr>. Shield Points are always deduced first when a unit receives <style=ability_link><link=\"Tooltip:DMG\">damage</link></style>."
+  ],
+  "Base.Tooltip.Shield_Name": [
+    "Shield"
+  ],
+  "Base.Tooltip.SingleDMG_Desc": [
+    "Special ability <style=ability_link><link=\"Tooltip:DMG\">damage</link></style> that is dealt to single targets."
+  ],
+  "Base.Tooltip.SingleDMG_Name": [
+    "Single Damage"
+  ],
+  "Base.Tooltip.SpiritLinks_Desc": [
+    "<style=ability_link><link=\"Tooltip:SpiritLinks\">Spirit Linked</link></style> units share all incoming <style=ability_link><link=\"Tooltip:DMG\">damage</link></style> for a certain time."
+  ],
+  "Base.Tooltip.SpiritLinks_Name": [
+    "Spirit Link"
+  ],
+  "Base.Tooltip.Stun_Desc": [
+    "<style=ability_link><link=\"Tooltip:Stun\">Stunned</link></style> units don't attack or move and their abilities don't <nobr><sprite name=unit_stat_charge> <style=ability_link><link=\"Tooltip:AbilityCharge\">charge</link></style></nobr> for a certain time."
+  ],
+  "Base.Tooltip.Stun_Name": [
+    "Stun"
+  ],
+  "Base.Tooltip.Taunt_Desc": [
+    "<style=ability_link><link=\"Tooltip:Taunt\">Taunted</link></style> units attack only the Taunter for a certain time. Does not apply to ability targeting."
+  ],
+  "Base.Tooltip.Taunt_Name": [
+    "Taunt"
+  ],
+  "Base.Tooltip.Trapped_Desc": [
+    "<style=ability_link><link=\"Tooltip:Trapped\">Trapped</link></style> units are <style=ability_link><link=\"Tooltip:Stun\">stunned</link></style>, can't attack or move and their abilities don't <nobr><sprite name=unit_stat_charge> <style=ability_link><link=\"Tooltip:AbilityCharge\">charge</link></style></nobr>. If a trapped unit is defeated or teleported, other units trapped with it are released."
+  ],
+  "Base.Tooltip.Trapped_Name": [
+    "Trapped"
+  ]
+}

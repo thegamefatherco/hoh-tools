@@ -1,0 +1,11 @@
+{
+  "Base.InventoryCustomizationInfoPopup.ApplyTo": [
+    "Apply to"
+  ],
+  "Base.InventoryCustomizationInfoPopup.BuffDuration": [
+    "Buff duration"
+  ],
+  "Base.InventoryCustomizationInfoPopup.CultureBonus": [
+    "Culture Bonus"
+  ]
+}

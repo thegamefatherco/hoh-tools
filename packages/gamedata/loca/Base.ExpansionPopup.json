@@ -1,0 +1,36 @@
+{
+  "Base.ExpansionPopup.AvailableCount": [
+    "{0} Available",
+    "{0} Available"
+  ],
+  "Base.ExpansionPopup.Expansion": [
+    "Expansion"
+  ],
+  "Base.ExpansionPopup.Header": [
+    "Unlock Expansion"
+  ],
+  "Base.ExpansionPopup.NoMoreExpansions": [
+    "No more expansions"
+  ],
+  "Base.ExpansionPopup.PremiumHeader": [
+    "Premium Expansion"
+  ],
+  "Base.ExpansionPopup.PremiumOrFree": [
+    "or"
+  ],
+  "Base.ExpansionPopup.ProgressOnMap": [
+    "Progress on the map to get more expansions"
+  ],
+  "Base.ExpansionPopup.ProgressOnWonder": [
+    "Unlock expansions by upgrading your wonder"
+  ],
+  "Base.ExpansionPopup.RegularHeader": [
+    "Reward Expansion"
+  ],
+  "Base.ExpansionPopup.ResearchRequired": [
+    "Age required: {0}"
+  ],
+  "Base.ExpansionPopup.UnlockButton": [
+    "Unlock"
+  ]
+}

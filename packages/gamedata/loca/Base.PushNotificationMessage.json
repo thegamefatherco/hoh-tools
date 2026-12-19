@@ -1,0 +1,11 @@
+{
+  "Base.PushNotificationMessage.Alliance.Broadcast.Body": [
+    "{0}: {1}"
+  ],
+  "Base.PushNotificationMessage.Alliance.Broadcast.BodyTruncated": [
+    "{0}: {1}..."
+  ],
+  "Base.PushNotificationMessage.Alliance.Broadcast.Title": [
+    "Alliance Broadcast"
+  ]
+}

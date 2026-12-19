@@ -1,0 +1,14 @@
+{
+  "Base.OfferwallSalePopup.Content": [
+    "Earn extra free Gems by completing offers on our offerwall today. Don't miss out on this limited-time offer!"
+  ],
+  "Base.OfferwallSalePopup.ExpirationDate": [
+    "Expires in {0}"
+  ],
+  "Base.OfferwallSalePopup.OfferButton": [
+    "Go To Offers"
+  ],
+  "Base.OfferwallSalePopup.Title": [
+    "{0}x Free Gems!"
+  ]
+}

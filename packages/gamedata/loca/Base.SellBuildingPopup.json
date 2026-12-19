@@ -1,0 +1,20 @@
+{
+  "Base.SellBuildingPopup.Header": [
+    "Sell Building?"
+  ],
+  "Base.SellBuildingPopup.KeepLevelWarning": [
+    "<sprite name=info><indent=60px>You will be able to rebuild this building on the same level!</indent>"
+  ],
+  "Base.SellBuildingPopup.SellButton": [
+    "Sell"
+  ],
+  "Base.SellBuildingPopup.SellCustomizationWarning": [
+    "<sprite name=warning><indent=60px>You will lose the active customization!</indent>"
+  ],
+  "Base.SellBuildingPopup.SellWonderWarning": [
+    "<sprite name=warning><indent=60px>You can rebuild {0} Level {1} for the initial building costs. Contributions made for Level {2} are lost.</indent>"
+  ],
+  "Base.SellBuildingPopup.SubHeader": [
+    "Refunded Costs"
+  ]
+}

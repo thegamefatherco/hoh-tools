@@ -1,0 +1,47 @@
+{
+  "Base.Locales.AllLanguages": [
+    "All Languages"
+  ],
+  "Base.Locales.cs_CZ": [
+    "Česky"
+  ],
+  "Base.Locales.de_DE": [
+    "Deutsch"
+  ],
+  "Base.Locales.en_DK": [
+    "English"
+  ],
+  "Base.Locales.es_ES": [
+    "Español"
+  ],
+  "Base.Locales.fr_FR": [
+    "Français"
+  ],
+  "Base.Locales.hu_HU": [
+    "Magyar"
+  ],
+  "Base.Locales.it_IT": [
+    "Italiano"
+  ],
+  "Base.Locales.ja_JP": [
+    "日本語"
+  ],
+  "Base.Locales.ko_KR": [
+    "한국인"
+  ],
+  "Base.Locales.nl_NL": [
+    "Nederlands"
+  ],
+  "Base.Locales.pl_PL": [
+    "Polski"
+  ],
+  "Base.Locales.pt_BR": [
+    "Português"
+  ],
+  "Base.Locales.ru_RU": [
+    "Русский"
+  ],
+  "Base.Locales.zh_TW": [
+    "中文"
+  ]
+}

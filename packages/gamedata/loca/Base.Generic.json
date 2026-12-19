@@ -1,0 +1,486 @@
+{
+  "Base.Generic.Accept": [
+    "Accept"
+  ],
+  "Base.Generic.AccountId": [
+    "Account id: {0}"
+  ],
+  "Base.Generic.Activate": [
+    "Activate"
+  ],
+  "Base.Generic.Add": [
+    "Add"
+  ],
+  "Base.Generic.Age": [
+    "Age"
+  ],
+  "Base.Generic.AllianceUnknownName": [
+    "Unknown Alliance"
+  ],
+  "Base.Generic.ApplyChange": [
+    "Apply"
+  ],
+  "Base.Generic.Back": [
+    "Back"
+  ],
+  "Base.Generic.Blue": [
+    "Blue"
+  ],
+  "Base.Generic.BrandNew": [
+    "Brand New!"
+  ],
+  "Base.Generic.BuildingLimitReached": [
+    "Building limit reached"
+  ],
+  "Base.Generic.BuildingTypeLimitReachedCulture": [
+    "Culture building limit reached"
+  ],
+  "Base.Generic.BuildingTypeLimitReachedIrrigation": [
+    "Irrigation building limit reached"
+  ],
+  "Base.Generic.Buy": [
+    "Buy"
+  ],
+  "Base.Generic.CanNotSellEquippedEquipment": [
+    "You need to unequip the item before you can sell it."
+  ],
+  "Base.Generic.CanNotSellLockedEquipment": [
+    "Equipment is locked, please unlock it to sell"
+  ],
+  "Base.Generic.Cancel": [
+    "Cancel"
+  ],
+  "Base.Generic.CancelProductionFullStorageWarning_Body": [
+    "To continue the production will be collected.\nYour city storage has room left for: {0}.\nIf you choose to collect, {1} will be discarded.\n"
+  ],
+  "Base.Generic.CancelProductionFullStorageWarning_Title": [
+    "Stop production to continue"
+  ],
+  "Base.Generic.CapacityReached": [
+    "Capacity of {0} reached. Spend some!"
+  ],
+  "Base.Generic.Choose": [
+    "Choose"
+  ],
+  "Base.Generic.ChooseAnAmount": [
+    "Choose an amount"
+  ],
+  "Base.Generic.Claim": [
+    "Claim"
+  ],
+  "Base.Generic.CollectAnyway": [
+    "Collect anyway"
+  ],
+  "Base.Generic.CollectStorageFullWarning_Body": [
+    "Your city storage has room left for: {0}.\nIf you chose to collect, {1} will be discarded.\n"
+  ],
+  "Base.Generic.CollectStorageFullWarning_Title": [
+    "Your city storage is full"
+  ],
+  "Base.Generic.ComingSoon": [
+    "Coming Soon!"
+  ],
+  "Base.Generic.ComingSoonNextUpdate": [
+    "Coming soon with the next game update!"
+  ],
+  "Base.Generic.Confirm": [
+    "Confirm"
+  ],
+  "Base.Generic.Continue": [
+    "Continue"
+  ],
+  "Base.Generic.CopiedToClipboard": [
+    "Copied to clipboard"
+  ],
+  "Base.Generic.Costs": [
+    "Costs"
+  ],
+  "Base.Generic.Days": [
+    "{0:%d}d"
+  ],
+  "Base.Generic.DaysHours": [
+    "{0:d\\:hh}d"
+  ],
+  "Base.Generic.DaysHoursMinutesSeconds": [
+    "{0:d\\:hh\\:mm\\:ss}d"
+  ],
+  "Base.Generic.DaysHoursStatic": [
+    "{0:%d}d {0:%h}h"
+  ],
+  "Base.Generic.DaysHoursVerbose": [
+    "{0:%d}d {0:hh}h"
+  ],
+  "Base.Generic.DaysMinutesStatic": [
+    "{0:%d}d {0:%m}m"
+  ],
+  "Base.Generic.Description": [
+    "Description"
+  ],
+  "Base.Generic.Discard": [
+    "Discard"
+  ],
+  "Base.Generic.Email": [
+    "Email"
+  ],
+  "Base.Generic.EmptyAllianceSearchFilterHeader": [
+    "No alliances match your current filters"
+  ],
+  "Base.Generic.EmptyPlayerSearchFilterHeader": [
+    "No players match your current filters"
+  ],
+  "Base.Generic.EmptySearchFilterHeader": [
+    "No items match your current filters"
+  ],
+  "Base.Generic.EmptySearchHeader": [
+    "No results found"
+  ],
+  "Base.Generic.Error": [
+    "Error"
+  ],
+  "Base.Generic.ErrorBlacklisted": [
+    "This name is not allowed"
+  ],
+  "Base.Generic.ErrorDoubleWhitespace": [
+    "Should only contain one consecutive space"
+  ],
+  "Base.Generic.ErrorEmailFormat": [
+    "This mail is in an incorrect format"
+  ],
+  "Base.Generic.ErrorNotAllowedChars": [
+    "Contains disallowed characters"
+  ],
+  "Base.Generic.ErrorTooLong": [
+    "Text is too long"
+  ],
+  "Base.Generic.ErrorTooShort": [
+    "Text is too short"
+  ],
+  "Base.Generic.ErrorUnavailable": [
+    "Changing name is currently not possible. Please try again later."
+  ],
+  "Base.Generic.ErrorWhitespace": [
+    "No spaces allowed"
+  ],
+  "Base.Generic.EventCannotBeOpened": [
+    "The event cannot be opened"
+  ],
+  "Base.Generic.EventLockedByEncounterRequirement": [
+    "Complete the 1st {0} to unlock this event"
+  ],
+  "Base.Generic.EventWillBeReadySoon": [
+    "The event will be ready soon"
+  ],
+  "Base.Generic.Extend": [
+    "Extend"
+  ],
+  "Base.Generic.FatalError": [
+    "Fatal Error"
+  ],
+  "Base.Generic.Free": [
+    "Free"
+  ],
+  "Base.Generic.FullIn": [
+    "Full in:"
+  ],
+  "Base.Generic.GameCenter": [
+    "Game Center"
+  ],
+  "Base.Generic.Get": [
+    "Get"
+  ],
+  "Base.Generic.Good": [
+    "Good",
+    "Goods"
+  ],
+  "Base.Generic.Google": [
+    "Google"
+  ],
+  "Base.Generic.GooglePlayGames": [
+    "Google Play"
+  ],
+  "Base.Generic.Green": [
+    "Green"
+  ],
+  "Base.Generic.Hours": [
+    "{0:%h}h"
+  ],
+  "Base.Generic.HoursMinutes": [
+    "{0:h\\:mm}h"
+  ],
+  "Base.Generic.HoursMinutesSeconds": [
+    "{0:h\\:mm\\:ss}h"
+  ],
+  "Base.Generic.HoursMinutesStatic": [
+    "{0:%h}h {0:%m}m"
+  ],
+  "Base.Generic.HoursMinutesVerbose": [
+    "{0:%h}h {0:mm}m"
+  ],
+  "Base.Generic.Info": [
+    "Info"
+  ],
+  "Base.Generic.Instant": [
+    "Instant"
+  ],
+  "Base.Generic.Invest": [
+    "Invest"
+  ],
+  "Base.Generic.Item": [
+    "Item"
+  ],
+  "Base.Generic.Join": [
+    "Join"
+  ],
+  "Base.Generic.Legend": [
+    "Legend"
+  ],
+  "Base.Generic.Level": [
+    "Level {0}"
+  ],
+  "Base.Generic.LevelAbbreviated": [
+    "LVL"
+  ],
+  "Base.Generic.LevelAbbreviatedWithCapParam": [
+    "LVL {0}<style=alpha66>/{1}</style>"
+  ],
+  "Base.Generic.LevelAbbreviatedWithNameAndParam": [
+    "{0} - LVL {1}"
+  ],
+  "Base.Generic.LevelAbbreviatedWithParam": [
+    "LVL {0}"
+  ],
+  "Base.Generic.Locked": [
+    "Locked"
+  ],
+  "Base.Generic.MainCity": [
+    "City"
+  ],
+  "Base.Generic.Members": [
+    "Members"
+  ],
+  "Base.Generic.Minutes": [
+    "{0:%m}m"
+  ],
+  "Base.Generic.MinutesSeconds": [
+    "{0:m\\:ss}m"
+  ],
+  "Base.Generic.MinutesSecondsFraction": [
+    "{0:m\\:ss\\.ff}m"
+  ],
+  "Base.Generic.MinutesSecondsFractionSingle": [
+    "{0:m\\:ss\\.f}m"
+  ],
+  "Base.Generic.MinutesSecondsFractionVerbose": [
+    "{0:%m}m {0:ss\\.ff}s"
+  ],
+  "Base.Generic.MinutesSecondsStatic": [
+    "{0:%m}m {0:%s}s"
+  ],
+  "Base.Generic.MinutesSecondsVerbose": [
+    "{0:%m}m {0:ss}s"
+  ],
+  "Base.Generic.MoreSpecificResourceRequired": [
+    "{0} more {1} required"
+  ],
+  "Base.Generic.Move": [
+    "Move"
+  ],
+  "Base.Generic.Name": [
+    "Name"
+  ],
+  "Base.Generic.NewAbilityComingSoonDescription": [
+    "New ability coming soon! Check back after updating the game to the next version."
+  ],
+  "Base.Generic.NextIn": [
+    "Next {0} in {1}"
+  ],
+  "Base.Generic.No": [
+    "No"
+  ],
+  "Base.Generic.NoAvailableExpansionRight": [
+    "Progress on the Campaign Map to earn Expansions"
+  ],
+  "Base.Generic.NoAvailableSpace": [
+    "No space available"
+  ],
+  "Base.Generic.NoAvailableSpaceForHeroClass": [
+    "No free slot for this hero class."
+  ],
+  "Base.Generic.NotEnoughResources": [
+    "Not enough resources"
+  ],
+  "Base.Generic.NotEnoughSpecificResource": [
+    "{0} {1} required"
+  ],
+  "Base.Generic.NotEnoughUnitsOfType": [
+    "{0} {1} unit required",
+    "{0} {1} units required"
+  ],
+  "Base.Generic.NotEnoughWorkersOfType": [
+    "{0} {1} required"
+  ],
+  "Base.Generic.NotUnlocked": [
+    "{0} is not unlocked yet!"
+  ],
+  "Base.Generic.Off": [
+    "Off"
+  ],
+  "Base.Generic.Ok": [
+    "Ok"
+  ],
+  "Base.Generic.On": [
+    "On"
+  ],
+  "Base.Generic.Or": [
+    "or"
+  ],
+  "Base.Generic.OrWithParameters": [
+    "{0} or {1}"
+  ],
+  "Base.Generic.OwnPlayerName": [
+    "{0} (you)"
+  ],
+  "Base.Generic.Owned": [
+    "Owned: {0}"
+  ],
+  "Base.Generic.Password": [
+    "Password"
+  ],
+  "Base.Generic.PerHour": [
+    "{0}/h"
+  ],
+  "Base.Generic.PlariumPlay": [
+    "Plarium Play"
+  ],
+  "Base.Generic.PlayNow": [
+    "Play now!"
+  ],
+  "Base.Generic.Player": [
+    "Player"
+  ],
+  "Base.Generic.PlayerUnknown": [
+    "Unknown user {0}"
+  ],
+  "Base.Generic.PlayerUnknownName": [
+    "Unknown User"
+  ],
+  "Base.Generic.Points": [
+    "<sprite name=ranking> Points"
+  ],
+  "Base.Generic.Produces": [
+    "Produces <b>{0}</b>."
+  ],
+  "Base.Generic.Purple": [
+    "Purple"
+  ],
+  "Base.Generic.QuitAppText": [
+    "Do you really want to quit the game?"
+  ],
+  "Base.Generic.QuitAppTitle": [
+    "Quit game?"
+  ],
+  "Base.Generic.QuitNo": [
+    "Not yet"
+  ],
+  "Base.Generic.QuitYes": [
+    "Quit"
+  ],
+  "Base.Generic.Rank": [
+    "Rank"
+  ],
+  "Base.Generic.Red": [
+    "Red"
+  ],
+  "Base.Generic.Reload": [
+    "Reload"
+  ],
+  "Base.Generic.Remove": [
+    "Remove"
+  ],
+  "Base.Generic.Repair": [
+    "Repair"
+  ],
+  "Base.Generic.Requires": [
+    "Requires"
+  ],
+  "Base.Generic.Resource": [
+    "Resource",
+    "Resources"
+  ],
+  "Base.Generic.Retry": [
+    "Retry"
+  ],
+  "Base.Generic.Reward": [
+    "Reward",
+    "Rewards"
+  ],
+  "Base.Generic.Save": [
+    "Save"
+  ],
+  "Base.Generic.Seconds": [
+    "{0:%s}s"
+  ],
+  "Base.Generic.SecondsFraction": [
+    "{0:s\\.ff}s"
+  ],
+  "Base.Generic.SecondsFractionThreeDigits": [
+    "{0:s\\.fff}s"
+  ],
+  "Base.Generic.Send": [
+    "Send"
+  ],
+  "Base.Generic.SevereWarning": [
+    "<sprite name=warning><color=#EC411E> Warning!</color>"
+  ],
+  "Base.Generic.ShowMe": [
+    "Show me"
+  ],
+  "Base.Generic.Skip": [
+    "Skip"
+  ],
+  "Base.Generic.SkipItem": [
+    "Skip Item\n"
+  ],
+  "Base.Generic.Stop": [
+    "Stop"
+  ],
+  "Base.Generic.TimesEach": [
+    "{0}x each"
+  ],
+  "Base.Generic.Unavailable": [
+    "Unavailable"
+  ],
+  "Base.Generic.UnlockAdjacentExpansionFirst": [
+    "You need to unlock an adjacent expansion first!"
+  ],
+  "Base.Generic.Unlocks": [
+    "Unlocks"
+  ],
+  "Base.Generic.UpgradeAvailable": [
+    "{0} upgrade available!"
+  ],
+  "Base.Generic.UsedInOtherStage": [
+    "The hero was already used in another round of this battle"
+  ],
+  "Base.Generic.Username": [
+    "Username"
+  ],
+  "Base.Generic.Wait": [
+    "Wait"
+  ],
+  "Base.Generic.Warning": [
+    "Warning"
+  ],
+  "Base.Generic.Yellow": [
+    "Yellow"
+  ],
+  "Base.Generic.Yes": [
+    "Yes"
+  ],
+  "Base.Generic.and": [
+    "and"
+  ],
+  "Base.Generic.or": [
+    "or"
+  ]
+}

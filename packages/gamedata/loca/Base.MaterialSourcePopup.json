@@ -1,0 +1,14 @@
+{
+  "Base.MaterialSourcePopup.EncounterQuickjump": [
+    "Win encounter <b>{0}</b>."
+  ],
+  "Base.MaterialSourcePopup.FeatureLocked": [
+    "Progress in the game to unlock the feature."
+  ],
+  "Base.MaterialSourcePopup.MultiVictoryLabel": [
+    "Multi Victory"
+  ],
+  "Base.MaterialSourcePopup.StarRequirementLabel": [
+    "required for unlocking Auto Victories."
+  ]
+}

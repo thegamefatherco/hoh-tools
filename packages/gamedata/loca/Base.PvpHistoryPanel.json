@@ -1,0 +1,17 @@
+{
+  "Base.PvpHistoryPanel.Description": [
+    "Your defense team will be recorded when you update it in your Defense Team tab.\nOpponents will fight against your latest recorded defense team.\n"
+  ],
+  "Base.PvpHistoryPanel.Headline": [
+    "Battle History"
+  ],
+  "Base.PvpHistoryPanel.LastPlayed": [
+    "Last {0} played"
+  ],
+  "Base.PvpHistoryPanel.Revenge": [
+    "Revenge"
+  ],
+  "Base.PvpHistoryPanel.WinRate": [
+    "Win Rate"
+  ]
+}

@@ -1,0 +1,2312 @@
+{
+  "Base.Technologies.Technology_AgeOfTheFranks_AdvancedFodder_Name": [
+    "Advanced Fodder"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_Aristocracy_Name": [
+    "Aristocracy"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_ArmorAdaptation_Name": [
+    "Armor Adaptation"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_BallisticInnovation_Name": [
+    "Ballistic Innovation"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_BannerStandardization_Name": [
+    "Banner Standardization"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_BattleAxeMastery_Name": [
+    "Battle Axe Mastery"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_Caballarii_Name": [
+    "Caballarii"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_CarolingianCatapult_Name": [
+    "Carolingian Catapult"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_Cartwheel_Name": [
+    "Cartwheel"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_EliteRiderTraining_Name": [
+    "Elite Rider Training"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_FrancArchers_Name": [
+    "Franc Axe Throwers"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_Goatherds_Name": [
+    "Goat Herds"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_Halberds_Name": [
+    "Halberds"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_ImprovedReins_Name": [
+    "Improved Reins"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_Ink_Name": [
+    "Ink"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_LegesSalica_Name": [
+    "Leges Salica"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_LinguaFranca_Name": [
+    "Lingua Franca"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_Patrimony_Name": [
+    "Patrimony"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_PotteryWheel_Name": [
+    "Pottery Wheel"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_ProductionBoom_Name": [
+    "Production Boom"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_RegnumFrancorum_Name": [
+    "Regnum Francorum"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_ReinforcedHandles_Name": [
+    "Reinforced Handles"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_Salt_Name": [
+    "Salt"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_Scythes_Name": [
+    "Scythes"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_SiegeEngineTactics_Name": [
+    "Siege Engine Tactics"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_Skirmishers_Name": [
+    "Skirmishers"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_Spades_Name": [
+    "Spades"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_TacticalHurling_Name": [
+    "Tactical Hurling"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_UrbanCombatProwess_Name": [
+    "Urban Combat Prowess"
+  ],
+  "Base.Technologies.Technology_AgeOfTheFranks_Villers_Name": [
+    "Villers"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Alloys_Name": [
+    "Alloys"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Ankh_Name": [
+    "Ankh"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Astrology_Name": [
+    "Astrology"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Astronomy_Name": [
+    "Astronomy"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_BurialRites_Name": [
+    "Burial Rites"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_CeremonialDress_Name": [
+    "Ceremonial Dress"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Channel_Name": [
+    "Channel"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_CulturalExchange_Name": [
+    "Cultural Exchange"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_EgyptianConsensus_Name": [
+    "Egyptian Consensus"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_EgyptianDiplomacy_Name": [
+    "Egyptian Diplomacy"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_ExtractionMethods_Name": [
+    "Extraction Methods"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_FinePapyrus_Name": [
+    "Fine Papyrus"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Geography_Name": [
+    "Geography"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Geometry_Name": [
+    "Geometry"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_GoldenMask_Name": [
+    "Golden Mask"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Hieroglyphs_Name": [
+    "Hieroglyphs"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Joists_Name": [
+    "Joists"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Library_Name": [
+    "Library"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_MakeUp_Name": [
+    "Make Up"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Mummification_Name": [
+    "Mummification"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_PapyrusScroll_Name": [
+    "Papyrus Scroll"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Preservation_Name": [
+    "Preservation"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_RiseOfAncientEgypt_Name": [
+    "Rise of Ancient Egypt"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Scaffolding_Name": [
+    "Scaffolding"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_Storage_Name": [
+    "Storage"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_WaterPump_Name": [
+    "Water Pump"
+  ],
+  "Base.Technologies.Technology_AncientEgyptEvent_WaterWheel_Name": [
+    "Water Wheel"
+  ],
+  "Base.Technologies.Technology_Arabia_AstronomicalInstruments_Name": [
+    "Astronomical Instruments"
+  ],
+  "Base.Technologies.Technology_Arabia_AutomaticControls_Name": [
+    "Automatic Controls"
+  ],
+  "Base.Technologies.Technology_Arabia_Banks_Name": [
+    "Banks"
+  ],
+  "Base.Technologies.Technology_Arabia_BasicIrrigationNetwork_Name": [
+    "Basic Irrigation Network"
+  ],
+  "Base.Technologies.Technology_Arabia_Bazaar_Name": [
+    "Bazaar"
+  ],
+  "Base.Technologies.Technology_Arabia_BookkeepingSystems_Name": [
+    "Bookkeeping Systems"
+  ],
+  "Base.Technologies.Technology_Arabia_BridgeMills_Name": [
+    "Bridge Mills"
+  ],
+  "Base.Technologies.Technology_Arabia_BuildingExtensions_Name": [
+    "Building Extensions"
+  ],
+  "Base.Technologies.Technology_Arabia_CamelHusbandry_Name": [
+    "Camel Husbandry"
+  ],
+  "Base.Technologies.Technology_Arabia_Carpets_Name": [
+    "Carpets"
+  ],
+  "Base.Technologies.Technology_Arabia_CentralBazaars_Name": [
+    "Central Bazaars"
+  ],
+  "Base.Technologies.Technology_Arabia_Channels_Name": [
+    "Channels"
+  ],
+  "Base.Technologies.Technology_Arabia_Coffee_Name": [
+    "Coffee"
+  ],
+  "Base.Technologies.Technology_Arabia_CombinationLocks_Name": [
+    "Combination Locks"
+  ],
+  "Base.Technologies.Technology_Arabia_Disinfectants_Name": [
+    "Disinfectants"
+  ],
+  "Base.Technologies.Technology_Arabia_EarlyMedicine_Name": [
+    "Early Medicine"
+  ],
+  "Base.Technologies.Technology_Arabia_ExperimentalScience_Name": [
+    "Experimental Science"
+  ],
+  "Base.Technologies.Technology_Arabia_FlyingContraption_Name": [
+    "Flying Contraption"
+  ],
+  "Base.Technologies.Technology_Arabia_FountainPen_Name": [
+    "Fountain Pen"
+  ],
+  "Base.Technologies.Technology_Arabia_HardSoap_Name": [
+    "Hard Soap"
+  ],
+  "Base.Technologies.Technology_Arabia_HyperbolicGeometry_Name": [
+    "Hyperbolic Geometry"
+  ],
+  "Base.Technologies.Technology_Arabia_ImprovedIrrigation_Name": [
+    "Improved Irrigation"
+  ],
+  "Base.Technologies.Technology_Arabia_ImprovedMarketStands_Name": [
+    "Improved Market Stands"
+  ],
+  "Base.Technologies.Technology_Arabia_Incense_Name": [
+    "Incense"
+  ],
+  "Base.Technologies.Technology_Arabia_KerosineDestillation_Name": [
+    "Kerosine Distillation"
+  ],
+  "Base.Technologies.Technology_Arabia_LawOfCotangents_Name": [
+    "Law Of Cotangents"
+  ],
+  "Base.Technologies.Technology_Arabia_Lusterware_Name": [
+    "Lusterware"
+  ],
+  "Base.Technologies.Technology_Arabia_MagnifyingGlass_Name": [
+    "Magnifying Glass"
+  ],
+  "Base.Technologies.Technology_Arabia_MarketEconomics_Name": [
+    "Market Economics"
+  ],
+  "Base.Technologies.Technology_Arabia_MaskanHouse_Name": [
+    "Maskan House"
+  ],
+  "Base.Technologies.Technology_Arabia_MetabolismTheory_Name": [
+    "Metabolism Theory"
+  ],
+  "Base.Technologies.Technology_Arabia_OilLamps_Name": [
+    "Oil Lamps"
+  ],
+  "Base.Technologies.Technology_Arabia_OrnamentedVaulting_Name": [
+    "Ornamented Vaulting"
+  ],
+  "Base.Technologies.Technology_Arabia_PaperPackaging_Name": [
+    "Paper Packaging"
+  ],
+  "Base.Technologies.Technology_Arabia_RiseOfArabia_Name": [
+    "Rise of Arabia"
+  ],
+  "Base.Technologies.Technology_Arabia_RomanticPoetry_Name": [
+    "Romantic Poetry"
+  ],
+  "Base.Technologies.Technology_Arabia_ShaleOil_Name": [
+    "Shale Oil"
+  ],
+  "Base.Technologies.Technology_Arabia_SineQuadrant_Name": [
+    "Sine Quadrant"
+  ],
+  "Base.Technologies.Technology_Arabia_SurgicalInstruments_Name": [
+    "Surgical Instruments"
+  ],
+  "Base.Technologies.Technology_Arabia_Tesselation_Name": [
+    "Tesselation"
+  ],
+  "Base.Technologies.Technology_Arabia_WaterClock_Name": [
+    "Water Clock"
+  ],
+  "Base.Technologies.Technology_Arabia_WeavingTechniques_Name": [
+    "Weaving Techniques"
+  ],
+  "Base.Technologies.Technology_Arabia_WeightDrivenClocks_Name": [
+    "Weight Driven Clocks"
+  ],
+  "Base.Technologies.Technology_Arabia_Windpump_Name": [
+    "Windpump"
+  ],
+  "Base.Technologies.Technology_BronzeAge_AbilityTraining_Name": [
+    "Ability Training"
+  ],
+  "Base.Technologies.Technology_BronzeAge_Alliances_Name": [
+    "Alliances"
+  ],
+  "Base.Technologies.Technology_BronzeAge_AncestralValor_Name": [
+    "Ancestral Valor"
+  ],
+  "Base.Technologies.Technology_BronzeAge_Archery_Name": [
+    "Archery"
+  ],
+  "Base.Technologies.Technology_BronzeAge_Artisan_Name": [
+    "Artisan"
+  ],
+  "Base.Technologies.Technology_BronzeAge_Barn_Name": [
+    "Barn"
+  ],
+  "Base.Technologies.Technology_BronzeAge_BronzeArtilleryGears_Name": [
+    "Bronze Artillery Gears"
+  ],
+  "Base.Technologies.Technology_BronzeAge_BronzeEffigy_Name": [
+    "Bronze Effigy"
+  ],
+  "Base.Technologies.Technology_BronzeAge_BronzePlating_Name": [
+    "Bronze Plating"
+  ],
+  "Base.Technologies.Technology_BronzeAge_BronzeTippedSpears_Name": [
+    "Bronze Tipped Spears"
+  ],
+  "Base.Technologies.Technology_BronzeAge_BuildingTools_Name": [
+    "Building Knowledge"
+  ],
+  "Base.Technologies.Technology_BronzeAge_CavalrySpearmen_Name": [
+    "Mounted Spearmen"
+  ],
+  "Base.Technologies.Technology_BronzeAge_Chariot_Name": [
+    "Chariot"
+  ],
+  "Base.Technologies.Technology_BronzeAge_EventCities_Name": [
+    "Allied Culture Events"
+  ],
+  "Base.Technologies.Technology_BronzeAge_FarmUtensils_Name": [
+    "Farm Utensils"
+  ],
+  "Base.Technologies.Technology_BronzeAge_FeedTrough_Name": [
+    "Feed Trough"
+  ],
+  "Base.Technologies.Technology_BronzeAge_HeavyInfantry_Name": [
+    "Bronze Sentinel"
+  ],
+  "Base.Technologies.Technology_BronzeAge_MantletShields_Name": [
+    "Mantlet Shields"
+  ],
+  "Base.Technologies.Technology_BronzeAge_Plough_Name": [
+    "Plough"
+  ],
+  "Base.Technologies.Technology_BronzeAge_Prosperity_Name": [
+    "Prosperity"
+  ],
+  "Base.Technologies.Technology_BronzeAge_PvP_Name": [
+    "Proving Grounds"
+  ],
+  "Base.Technologies.Technology_BronzeAge_ReinforcedFootwear_Name": [
+    "Reinforced Footwear"
+  ],
+  "Base.Technologies.Technology_BronzeAge_SacredGroves_Name": [
+    "Sacred Groves"
+  ],
+  "Base.Technologies.Technology_BronzeAge_SacredStones_Name": [
+    "Sacred Stones"
+  ],
+  "Base.Technologies.Technology_BronzeAge_Siege_Name": [
+    "Slingstone Catapult"
+  ],
+  "Base.Technologies.Technology_BronzeAge_SilentDraw_Name": [
+    "Silent Draw"
+  ],
+  "Base.Technologies.Technology_BronzeAge_SmallHolding_Name": [
+    "Small Holding"
+  ],
+  "Base.Technologies.Technology_BronzeAge_SocialChange_Name": [
+    "Social Change"
+  ],
+  "Base.Technologies.Technology_BronzeAge_Stakes_Name": [
+    "Stakes"
+  ],
+  "Base.Technologies.Technology_BronzeAge_StoneMason_Name": [
+    "Stone Mason"
+  ],
+  "Base.Technologies.Technology_BronzeAge_StrongerFrames_Name": [
+    "Stronger Frames"
+  ],
+  "Base.Technologies.Technology_BronzeAge_Tailor_Name": [
+    "Tailor"
+  ],
+  "Base.Technologies.Technology_BronzeAge_ThunderingGallop_Name": [
+    "Thundering Gallop"
+  ],
+  "Base.Technologies.Technology_BronzeAge_TribalMarksmanship_Name": [
+    "Tribal Marksmanship"
+  ],
+  "Base.Technologies.Technology_BronzeAge_Village_Name": [
+    "Village"
+  ],
+  "Base.Technologies.Technology_BronzeAge_WarPaint_Name": [
+    "War Paint"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_AdvancedCounterweights_Name": [
+    "Advanced Counterweights"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_Architekton_Name": [
+    "Architekton"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_Bucellarii_Name": [
+    "Bucellarii"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_ByzantineSteeds_Name": [
+    "Byzantine Steeds"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_Byzantium_Name": [
+    "Byzantium"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_Carpenter_Name": [
+    "Carpenter"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_Catapult_Name": [
+    "Catapult"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_ChainmailReinforcement_Name": [
+    "Chainmail Reinforcement"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_CounterCavalryTactics_Name": [
+    "Counter Cavalry Tactics"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_CrossgroinedVault_Name": [
+    "Crossgroined Vault"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_DomicalVault_Name": [
+    "Domical Vault"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_FlightPathAnalysis_Name": [
+    "Flight Path Analysis"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_Forquier_Name": [
+    "Forquier"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_GregorianCalendar_Name": [
+    "Gregorian Calendar"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_ImprovedLorica_Name": [
+    "Improved Lorica"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_Jovians_Name": [
+    "Jovians"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_MobilityInnovations_Name": [
+    "Mobility Innovations"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_Mortar_Name": [
+    "Mortar"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_PendentiveDome_Name": [
+    "Pendentive Dome"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_Polyculture_Name": [
+    "Polyculture"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_PrecisionArmguards_Name": [
+    "Precision Armguards"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_SaracenArchers_Name": [
+    "Saracen Archers"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_Scribe_Name": [
+    "Scribe"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_ShieldedSaddles_Name": [
+    "Shielded Saddles"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_SpiceMerchant_Name": [
+    "Spice Merchant"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_TheodosianWalls_Name": [
+    "Theodosian Walls"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_Tillage_Name": [
+    "Tillage"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_Trapezites_Name": [
+    "Trapezites"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_TrenchWarfare_Name": [
+    "Trench Warfare"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_WaterCistern_Name": [
+    "Water Cistern"
+  ],
+  "Base.Technologies.Technology_ByzantineEra_WheeledPlough_Name": [
+    "Wheeled Plough"
+  ],
+  "Base.Technologies.Technology_China_AdvancedClayworks_Name": [
+    "Advanced Clayworks"
+  ],
+  "Base.Technologies.Technology_China_BakedBricks_Name": [
+    "Baked Bricks"
+  ],
+  "Base.Technologies.Technology_China_Calligraphy_Name": [
+    "Calligraphy"
+  ],
+  "Base.Technologies.Technology_China_ChineseConsensus_Name": [
+    "Chinese Consensus"
+  ],
+  "Base.Technologies.Technology_China_DedicatedWorkforce_Name": [
+    "Dedicated Workforce"
+  ],
+  "Base.Technologies.Technology_China_DeepFoundations_Name": [
+    "Deep Foundations"
+  ],
+  "Base.Technologies.Technology_China_DrylandFarming_Name": [
+    "Dryland Farming"
+  ],
+  "Base.Technologies.Technology_China_DynasticLaw_Name": [
+    "Dynastic Law"
+  ],
+  "Base.Technologies.Technology_China_EnhancedPaddyFields_Name": [
+    "Enhanced Paddy Fields"
+  ],
+  "Base.Technologies.Technology_China_FloorPlans_Name": [
+    "Floor Plans"
+  ],
+  "Base.Technologies.Technology_China_InkAndBrush_Name": [
+    "Ink and Brush"
+  ],
+  "Base.Technologies.Technology_China_IronPlough_Name": [
+    "Iron Plough"
+  ],
+  "Base.Technologies.Technology_China_KaolinProcessing_Name": [
+    "Kaolin Processing"
+  ],
+  "Base.Technologies.Technology_China_LaborDuties_Name": [
+    "Labor Duties"
+  ],
+  "Base.Technologies.Technology_China_PaddyFields_Name": [
+    "Paddy Fields"
+  ],
+  "Base.Technologies.Technology_China_PorcelainMastery_Name": [
+    "Porcelain Mastery"
+  ],
+  "Base.Technologies.Technology_China_PorcelainProduction_Name": [
+    "Porcelain Production"
+  ],
+  "Base.Technologies.Technology_China_RammedEarthHouses_Name": [
+    "Rammed Earth Houses"
+  ],
+  "Base.Technologies.Technology_China_RefinedSilk_Name": [
+    "Refined Silk"
+  ],
+  "Base.Technologies.Technology_China_RiseOfChina_Name": [
+    "Rise of China"
+  ],
+  "Base.Technologies.Technology_China_Sericulture_Name": [
+    "Sericulture"
+  ],
+  "Base.Technologies.Technology_China_SilkManufacture_Name": [
+    "Silk Manufacture"
+  ],
+  "Base.Technologies.Technology_China_SilkMastery_Name": [
+    "Silk Mastery"
+  ],
+  "Base.Technologies.Technology_China_Terracing_Name": [
+    "Terracing"
+  ],
+  "Base.Technologies.Technology_China_UrbanManagement_Name": [
+    "Urban Management"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_AdvancedProjectiles_Name": [
+    "Advanced Projectiles"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Agora_Name": [
+    "Agora"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_AmbushTechniques_Name": [
+    "Ambush Techniques"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_BulwarkFormation_Name": [
+    "Bulwark Formation"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Carpentry_Name": [
+    "Carpentry"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Cataphract_Name": [
+    "Cataphract"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Column_Name": [
+    "Column"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Concrete_Name": [
+    "Concrete"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_CropRotation_Name": [
+    "Crop Rotation"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_DomesticPigs_Name": [
+    "Domestic Pigs"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Education_Name": [
+    "Education"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Equipment_Name": [
+    "Equipment"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_FlankAssault_Name": [
+    "Flank Assault"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_HerbalAromas_Name": [
+    "Herbal Aromas"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Hoplites_Name": [
+    "Hoplites"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_ImprovedFletching_Name": [
+    "Improved Fletching"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_ImprovedSaddles_Name": [
+    "Improved Saddles"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_IntimidatingPresence_Name": [
+    "Intimidating Presence"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Math_Name": [
+    "Math"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_PhilosophicalDebates_Name": [
+    "Philosophical Debates"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Philosophy_Name": [
+    "Philosophy"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Psiloi_Name": [
+    "Psiloi"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_ReinforcedShields_Name": [
+    "Reinforced Shields"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Siege_Name": [
+    "Hellenic Bolt Thrower"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_SilverRing_Name": [
+    "Silver Ring"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_SwiftReload_Name": [
+    "Swift Reload"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Temples_Name": [
+    "Temples"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Toga_Name": [
+    "Toga"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_Toxotai_Name": [
+    "Toxotai"
+  ],
+  "Base.Technologies.Technology_ClassicGreece_WindPrediction_Name": [
+    "Wind Prediction"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_BankingHouses_Name": [
+    "Banking Houses"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_BaronialHallDesign_Name": [
+    "Baronial Hall Design"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_Carrucas_Name": [
+    "Carrucas"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_CivicSelfGovernment_Name": [
+    "Civic Self Government"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_ConcussiveCombat_Name": [
+    "Concussive Combat"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_CurrencyStandardization_Name": [
+    "Currency Standardization"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_DestierCombat_Name": [
+    "Destrier Combat"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_EarlyGothicDecorations_Name": [
+    "Early Gothic Decorations"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_ElevationMechanism_Name": [
+    "Elevation Mechanism"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_FlyingButtresses_Name": [
+    "Flying Buttresses"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_GargoyleDrainageSystems_Name": [
+    "Gargoyle Drainage Systems"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_GauntletWinding_Name": [
+    "Gauntlet Winding"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_GothicBridgeBuilding_Name": [
+    "Gothic Bridge Building"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_HalfSwording_Name": [
+    "Half Swording"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_IlluminatedLocket_Name": [
+    "Illuminated Locket"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_KnightlyCondition_Name": [
+    "Knightly Condition"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_LeadGlass_Name": [
+    "Lead Glass"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_MagnaCartaPrinciples_Name": [
+    "Magna Carta Principles"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_MangonelCrew_Name": [
+    "Mangonel Crew"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_Mangonel_Name": [
+    "Mangonel"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_MarketCharters_Name": [
+    "Market Charters"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_MasonryTechniques_Name": [
+    "Masonry Techniques"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_MechanicalClock_Name": [
+    "Mechanical Clock"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_NobleCrossbowmen_Name": [
+    "Noble Crossbowmen"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_NobleHorsemen_Name": [
+    "Noble Horsemen"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_NobleKnights_Name": [
+    "Noble Knights"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_PointedArchs_Name": [
+    "Pointed Arches"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_PommelStrike_Name": [
+    "Pommel Strike"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_ReignAndBlade_Name": [
+    "Reign And Blade"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_Retort_Name": [
+    "Retort"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_RibVaulting_Name": [
+    "Rib Vaulting"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_Routiers_Name": [
+    "Routiers"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_Universities_Name": [
+    "Universities"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_VeterinaryScience_Name": [
+    "Veterinary Science"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_VolleyFireTactics_Name": [
+    "Volley Fire Tactics"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_WindmillExpansions_Name": [
+    "Windmill Expansions"
+  ],
+  "Base.Technologies.Technology_EarlyGothicEra_WineViticulture_Name": [
+    "Wine Viticulture"
+  ],
+  "Base.Technologies.Technology_EarlyRome_AuxillaRiders_Name": [
+    "Auxilia Riders"
+  ],
+  "Base.Technologies.Technology_EarlyRome_Compost_Name": [
+    "Compost"
+  ],
+  "Base.Technologies.Technology_EarlyRome_Domus_Name": [
+    "Domus"
+  ],
+  "Base.Technologies.Technology_EarlyRome_FormationDrill_Name": [
+    "Formation Drill"
+  ],
+  "Base.Technologies.Technology_EarlyRome_GoldLaurel_Name": [
+    "Gold Laurel"
+  ],
+  "Base.Technologies.Technology_EarlyRome_Hastati_Name": [
+    "Hastati"
+  ],
+  "Base.Technologies.Technology_EarlyRome_Insulae_Name": [
+    "Insulae"
+  ],
+  "Base.Technologies.Technology_EarlyRome_LanceMastery_Name": [
+    "Lance Mastery"
+  ],
+  "Base.Technologies.Technology_EarlyRome_Marketplaces_Name": [
+    "Marketplaces"
+  ],
+  "Base.Technologies.Technology_EarlyRome_MarksOfHistory_Name": [
+    "Marks of History"
+  ],
+  "Base.Technologies.Technology_EarlyRome_Municipium_Name": [
+    "Municipium"
+  ],
+  "Base.Technologies.Technology_EarlyRome_PilumPrecision_Name": [
+    "Pilum Precision"
+  ],
+  "Base.Technologies.Technology_EarlyRome_RationsEfficiency_Name": [
+    "Rations Efficiency"
+  ],
+  "Base.Technologies.Technology_EarlyRome_RearLivestock_Name": [
+    "Rear Livestock"
+  ],
+  "Base.Technologies.Technology_EarlyRome_RomanProvidence_Name": [
+    "Roman Providence"
+  ],
+  "Base.Technologies.Technology_EarlyRome_Sewerage_Name": [
+    "Sewerage"
+  ],
+  "Base.Technologies.Technology_EarlyRome_SiegeEngineering_Name": [
+    "Siege Engineering"
+  ],
+  "Base.Technologies.Technology_EarlyRome_Siege_Name": [
+    "Javelin Catapult"
+  ],
+  "Base.Technologies.Technology_EarlyRome_SoilConservation_Name": [
+    "Soil Conservation"
+  ],
+  "Base.Technologies.Technology_EarlyRome_SpearThrowMastery_Name": [
+    "Spear Throw Mastery"
+  ],
+  "Base.Technologies.Technology_EarlyRome_StoneTablet_Name": [
+    "Stone Tablet"
+  ],
+  "Base.Technologies.Technology_EarlyRome_SwordMastery_Name": [
+    "Sword Mastery"
+  ],
+  "Base.Technologies.Technology_EarlyRome_TacticalCharge_Name": [
+    "Tactical Charge"
+  ],
+  "Base.Technologies.Technology_EarlyRome_TerrainMapping_Name": [
+    "Terrain Mapping"
+  ],
+  "Base.Technologies.Technology_EarlyRome_Triarii_Name": [
+    "Triarii"
+  ],
+  "Base.Technologies.Technology_EarlyRome_TributumCapitis_Name": [
+    "Tributum Capitis"
+  ],
+  "Base.Technologies.Technology_EarlyRome_Tunic_Name": [
+    "Tunic"
+  ],
+  "Base.Technologies.Technology_EarlyRome_Velites_Name": [
+    "Velites"
+  ],
+  "Base.Technologies.Technology_EarlyRome_WarMachines_Name": [
+    "War Machines"
+  ],
+  "Base.Technologies.Technology_EarlyRome_Watchtowers_Name": [
+    "Watchtowers"
+  ],
+  "Base.Technologies.Technology_Egypt_Alloys_Name": [
+    "Alloys"
+  ],
+  "Base.Technologies.Technology_Egypt_Ankh_Name": [
+    "Ankh"
+  ],
+  "Base.Technologies.Technology_Egypt_Astrology_Name": [
+    "Astrology"
+  ],
+  "Base.Technologies.Technology_Egypt_Astronomy_Name": [
+    "Astronomy"
+  ],
+  "Base.Technologies.Technology_Egypt_BurialRites_Name": [
+    "Burial Rites"
+  ],
+  "Base.Technologies.Technology_Egypt_CeremonialDress_Name": [
+    "Ceremonial Dress"
+  ],
+  "Base.Technologies.Technology_Egypt_Channel_Name": [
+    "Channel"
+  ],
+  "Base.Technologies.Technology_Egypt_CulturalExchange_Name": [
+    "Cultural Exchange"
+  ],
+  "Base.Technologies.Technology_Egypt_EgyptianConsensus_Name": [
+    "Egyptian Consensus"
+  ],
+  "Base.Technologies.Technology_Egypt_EgyptianDiplomacy_Name": [
+    "Egyptian Diplomacy"
+  ],
+  "Base.Technologies.Technology_Egypt_ExtractionMethods_Name": [
+    "Extraction Methods"
+  ],
+  "Base.Technologies.Technology_Egypt_FinePapyrus_Name": [
+    "Fine Papyrus"
+  ],
+  "Base.Technologies.Technology_Egypt_Geography_Name": [
+    "Geography"
+  ],
+  "Base.Technologies.Technology_Egypt_Geometry_Name": [
+    "Geometry"
+  ],
+  "Base.Technologies.Technology_Egypt_GoldenMask_Name": [
+    "Golden Mask"
+  ],
+  "Base.Technologies.Technology_Egypt_Hieroglyphs_Name": [
+    "Hieroglyphs"
+  ],
+  "Base.Technologies.Technology_Egypt_Joists_Name": [
+    "Joists"
+  ],
+  "Base.Technologies.Technology_Egypt_Library_Name": [
+    "Library"
+  ],
+  "Base.Technologies.Technology_Egypt_MakeUp_Name": [
+    "Makeup"
+  ],
+  "Base.Technologies.Technology_Egypt_Mummification_Name": [
+    "Mummification"
+  ],
+  "Base.Technologies.Technology_Egypt_PapyrusScroll_Name": [
+    "Papyrus Scroll"
+  ],
+  "Base.Technologies.Technology_Egypt_Preservation_Name": [
+    "Preservation"
+  ],
+  "Base.Technologies.Technology_Egypt_RiseOfEgypt_Name": [
+    "Rise of Egypt"
+  ],
+  "Base.Technologies.Technology_Egypt_Scaffolding_Name": [
+    "Scaffolding"
+  ],
+  "Base.Technologies.Technology_Egypt_Storage_Name": [
+    "Storage"
+  ],
+  "Base.Technologies.Technology_Egypt_WaterPump_Name": [
+    "Water Pump"
+  ],
+  "Base.Technologies.Technology_Egypt_WaterWheel_Name": [
+    "Water Wheel"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Axemen_Name": [
+    "Axemen"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Barrel_Name": [
+    "Barrel"
+  ],
+  "Base.Technologies.Technology_FeudalAge_BattlefieldArtillery_Name": [
+    "Battlefield Artillery"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Beekeeping_Name": [
+    "Beekeeping"
+  ],
+  "Base.Technologies.Technology_FeudalAge_BurialSites_Name": [
+    "Burial Sites"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Castle_Name": [
+    "Castle"
+  ],
+  "Base.Technologies.Technology_FeudalAge_DomesticSheep_Name": [
+    "Domestic Sheep"
+  ],
+  "Base.Technologies.Technology_FeudalAge_FaeringMastery_Name": [
+    "Faering Mastery"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Feudalism_Name": [
+    "Feudalism"
+  ],
+  "Base.Technologies.Technology_FeudalAge_FishingNets_Name": [
+    "Fishing Nets"
+  ],
+  "Base.Technologies.Technology_FeudalAge_FuneralAtSea_Name": [
+    "Funeral at Sea"
+  ],
+  "Base.Technologies.Technology_FeudalAge_HalberdMastery_Name": [
+    "Halberd Mastery"
+  ],
+  "Base.Technologies.Technology_FeudalAge_HealingMead_Name": [
+    "Healing Mead"
+  ],
+  "Base.Technologies.Technology_FeudalAge_HeavyDrawWeight_Name": [
+    "Heavy Draw Weight"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Herbs_Name": [
+    "Herbs"
+  ],
+  "Base.Technologies.Technology_FeudalAge_ImprovedBeekeeping_Name": [
+    "Improved Beekeeping"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Jarldom_Name": [
+    "Jarldom"
+  ],
+  "Base.Technologies.Technology_FeudalAge_KingsGuard_Name": [
+    "Kings Guard"
+  ],
+  "Base.Technologies.Technology_FeudalAge_KnightTraining_Name": [
+    "Knight Training"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Knights_Name": [
+    "Knights"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Longbowmen_Name": [
+    "Longbowmen"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Manorialism_Name": [
+    "Manorialism"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Manuscript_Name": [
+    "Manuscript"
+  ],
+  "Base.Technologies.Technology_FeudalAge_MeadBrewery_Name": [
+    "Mead Brewery"
+  ],
+  "Base.Technologies.Technology_FeudalAge_MythsAndLegends_Name": [
+    "Myths and Legends"
+  ],
+  "Base.Technologies.Technology_FeudalAge_OpenFieldSystem_Name": [
+    "Open Field System"
+  ],
+  "Base.Technologies.Technology_FeudalAge_PeakedRoofs_Name": [
+    "Peaked Roofs"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Pictograms_Name": [
+    "Pictograms"
+  ],
+  "Base.Technologies.Technology_FeudalAge_PlateBarding_Name": [
+    "Plate Barding"
+  ],
+  "Base.Technologies.Technology_FeudalAge_PlunderingRaids_Name": [
+    "Plundering Raids"
+  ],
+  "Base.Technologies.Technology_FeudalAge_PolearmManeuvers_Name": [
+    "Polearm Maneuvers"
+  ],
+  "Base.Technologies.Technology_FeudalAge_RepurposedRuins_Name": [
+    "Repurposed Ruins"
+  ],
+  "Base.Technologies.Technology_FeudalAge_RidgeAndFurrow_Name": [
+    "Ridge and Furrow"
+  ],
+  "Base.Technologies.Technology_FeudalAge_RiseOfTheVikings_Name": [
+    "Rise of the Vikings"
+  ],
+  "Base.Technologies.Technology_FeudalAge_RunicWriting_Name": [
+    "Runic Writing"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Sagas_Name": [
+    "Sagas"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Seafaring_Name": [
+    "Seafaring"
+  ],
+  "Base.Technologies.Technology_FeudalAge_SheepHerds_Name": [
+    "Sheep Herds"
+  ],
+  "Base.Technologies.Technology_FeudalAge_SinewBacking_Name": [
+    "Sinew Backing"
+  ],
+  "Base.Technologies.Technology_FeudalAge_SkaldicPoetry_Name": [
+    "Skaldic Poetry"
+  ],
+  "Base.Technologies.Technology_FeudalAge_SocketLangets_Name": [
+    "Socket Langets"
+  ],
+  "Base.Technologies.Technology_FeudalAge_TaflGames_Name": [
+    "Tafl Games"
+  ],
+  "Base.Technologies.Technology_FeudalAge_TarOvens_Name": [
+    "Tar Ovens"
+  ],
+  "Base.Technologies.Technology_FeudalAge_ThrallsAndKarls_Name": [
+    "Thralls and Jarls"
+  ],
+  "Base.Technologies.Technology_FeudalAge_TimberFraming_Name": [
+    "Timber Framing"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Transhumance_Name": [
+    "Transhumance"
+  ],
+  "Base.Technologies.Technology_FeudalAge_TrebuchetCommand_Name": [
+    "Trebuchet Command"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Trebuchets_Name": [
+    "Trebuchets"
+  ],
+  "Base.Technologies.Technology_FeudalAge_Wingguards_Name": [
+    "Wing Guards"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_AlleyDwellings_Name": [
+    "Alley Dwellings"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_Almshouses_Name": [
+    "Almshouses"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_BrinePans_Name": [
+    "Brine Pans"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_CarpRearing_Name": [
+    "Carp Rearing"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_CitizenOaths_Name": [
+    "Citizen Oaths"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_CloakBrooch_Name": [
+    "Cloak Brooch"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_DormerWindows_Name": [
+    "Dormer Windows"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_EelTraps_Name": [
+    "Eel Traps"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_ElbePolders_Name": [
+    "Elbe Polders"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_FlowerBarrows_Name": [
+    "Flower Barrows"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_FruitBarges_Name": [
+    "Fruit Barges"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_Gorgets_Name": [
+    "Gorgets"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_Grafting_Name": [
+    "Grafting"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_GunCarriages_Name": [
+    "Gun Carriages"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_Gunstones_Name": [
+    "Gunstones"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_HanseCannon_Name": [
+    "Hanse Cannon"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_HanseFootmen_Name": [
+    "Hanse Footmen"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_HanseLancers_Name": [
+    "Hanse Lancers"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_HanseMarksmen_Name": [
+    "Hanse Marksmen"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_KontorGuards_Name": [
+    "Kontor Guards"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_LeagueOfTowns_Name": [
+    "League of Towns"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_LindenPonds_Name": [
+    "Linden Ponds"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_MarineSandglass_Name": [
+    "Marine Sandglass"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_MercantileEmbassies_Name": [
+    "Mercantile Embassies"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_MusterRolls_Name": [
+    "Muster Rolls"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_Pauldrons_Name": [
+    "Pauldrons"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_PopinjayContests_Name": [
+    "Popinjay Contests"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_ReedThatch_Name": [
+    "Reed Thatch"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_RowelSpurs_Name": [
+    "Rowel Spurs"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_SafeConduct_Name": [
+    "Safe Conduct"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_ShadeTrees_Name": [
+    "Shade Trees"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_ShootingBrotherhoods_Name": [
+    "Shooting Brotherhoods"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_SluiceGates_Name": [
+    "Sluice Gates"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_StreetPaving_Name": [
+    "Street Paving"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_SwingSeats_Name": [
+    "Swing Seats"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_TiledStoves_Name": [
+    "Tiled Stoves"
+  ],
+  "Base.Technologies.Technology_HanseaticEra_Vermilion_Name": [
+    "Vermilion"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_AcademicDegrees_Name": [
+    "Academic Degrees"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_ArbalestWeapons_Name": [
+    "Arbalists"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_BaldachinCanopies_Name": [
+    "Baldachin Canopies"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_Billmen_Name": [
+    "Billmen"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_Bodkin_Name": [
+    "Bodkin"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_Catapults_Name": [
+    "Large Ballista"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_CharterOfLiberties_Name": [
+    "Charter of Liberties"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_ChivalricCodes_Name": [
+    "Chivalric Codes"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_Cinnamon_Name": [
+    "Cinnamon"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_Clearing_Name": [
+    "Clearing"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_CompoundArbalest_Name": [
+    "Compound Arbalest"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_CropSheds_Name": [
+    "Crop Sheds"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_GambersonReinforcement_Name": [
+    "Gamberson Reinforcement"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_GreatHelm_Name": [
+    "Great Helm"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_Grimoire_Name": [
+    "Grimoire"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_GuildFeasts_Name": [
+    "Guild Feasts"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_Guilds_Name": [
+    "Guilds"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_GunpowderWeaponry_Name": [
+    "Gunpowder Weaponry"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_HeraldryPost_Name": [
+    "Heraldry Post"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_Infantrymen_Name": [
+    "Infantrymen"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_Knighthood_Name": [
+    "Knightly Cavalry"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_LivestockFairage_Name": [
+    "Livestock Fairage"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_MailBarding_Name": [
+    "Mail Barding"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_PikeformationTactics_Name": [
+    "Pikeformation Tactics"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_Precautions_Name": [
+    "Precautions"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_QualityProducts_Name": [
+    "Quality Products"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_SaltglazeTiling_Name": [
+    "Saltglaze Tiling"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_SandstoneFoundations_Name": [
+    "Sandstone Foundations"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_Secretary_Name": [
+    "Secretary"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_SimpleSpinningWheels_Name": [
+    "Simple Spinning Wheels"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_SpringaldEngines_Name": [
+    "Springald Engines"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_StauferArchitecture_Name": [
+    "Staufer Architecture"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_ThreeFieldRotation_Name": [
+    "Three Field Rotation"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_TimberFraming_Name": [
+    "Timber Framing"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_TournamentJousting_Name": [
+    "Tournament Jousting"
+  ],
+  "Base.Technologies.Technology_HighMiddleAges_WinterStabling_Name": [
+    "Winter Stabling"
+  ],
+  "Base.Technologies.Technology_IberianEra_AdvancedTrebuchet_Name": [
+    "Advanced Trebuchet"
+  ],
+  "Base.Technologies.Technology_IberianEra_Almogavars_Name": [
+    "Almogavars"
+  ],
+  "Base.Technologies.Technology_IberianEra_BeekeepingMastery_Name": [
+    "Beekeeping Mastery"
+  ],
+  "Base.Technologies.Technology_IberianEra_Botany_Name": [
+    "Botany"
+  ],
+  "Base.Technologies.Technology_IberianEra_BraceMechanism_Name": [
+    "Brace Mechanism"
+  ],
+  "Base.Technologies.Technology_IberianEra_Castillos_Name": [
+    "Castillos"
+  ],
+  "Base.Technologies.Technology_IberianEra_Crossbowmen_Name": [
+    "Crossbowmen"
+  ],
+  "Base.Technologies.Technology_IberianEra_Destillation_Name": [
+    "Distillation"
+  ],
+  "Base.Technologies.Technology_IberianEra_DomesticatedDonkeys_Name": [
+    "Domesticated Donkeys"
+  ],
+  "Base.Technologies.Technology_IberianEra_DonkeyFarms_Name": [
+    "Donkey Farms"
+  ],
+  "Base.Technologies.Technology_IberianEra_DonkeyHerds_Name": [
+    "Donkey Herds"
+  ],
+  "Base.Technologies.Technology_IberianEra_Door_Name": [
+    "Door"
+  ],
+  "Base.Technologies.Technology_IberianEra_DragonBoats_Name": [
+    "Dragon Boats"
+  ],
+  "Base.Technologies.Technology_IberianEra_DriftNets_Name": [
+    "Drift Nets"
+  ],
+  "Base.Technologies.Technology_IberianEra_EquestrianExcellence_Name": [
+    "Equestrian Excellence"
+  ],
+  "Base.Technologies.Technology_IberianEra_Eyeglasses_Name": [
+    "Eyeglasses"
+  ],
+  "Base.Technologies.Technology_IberianEra_FelagPartnerships_Name": [
+    "Félag Partnerships"
+  ],
+  "Base.Technologies.Technology_IberianEra_FishingMastery_Name": [
+    "Fishing Mastery"
+  ],
+  "Base.Technologies.Technology_IberianEra_FjordDominion_Name": [
+    "Fjord Dominion"
+  ],
+  "Base.Technologies.Technology_IberianEra_GambesonPadding_Name": [
+    "Gambeson Padding"
+  ],
+  "Base.Technologies.Technology_IberianEra_GlacierMastery_Name": [
+    "Glacier Mastery"
+  ],
+  "Base.Technologies.Technology_IberianEra_GlimaFighting_Name": [
+    "Glima Fighting"
+  ],
+  "Base.Technologies.Technology_IberianEra_HarbourEconomics_Name": [
+    "Harbor Economics"
+  ],
+  "Base.Technologies.Technology_IberianEra_HorseshoeArches_Name": [
+    "Horseshoe Arches"
+  ],
+  "Base.Technologies.Technology_IberianEra_ImprovedCrewArrangement_Name": [
+    "Improved Crew Arrangement"
+  ],
+  "Base.Technologies.Technology_IberianEra_ImprovedFishing_Name": [
+    "Improved Fishing"
+  ],
+  "Base.Technologies.Technology_IberianEra_Jinete_Name": [
+    "Jinete"
+  ],
+  "Base.Technologies.Technology_IberianEra_LatchMechanism_Name": [
+    "Latch Mechanism"
+  ],
+  "Base.Technologies.Technology_IberianEra_LeatherLappets_Name": [
+    "Leather Lappets"
+  ],
+  "Base.Technologies.Technology_IberianEra_LightweightShields_Name": [
+    "Lightweight Shields"
+  ],
+  "Base.Technologies.Technology_IberianEra_LongDistanceSeafaring_Name": [
+    "Long-Distance Seafaring"
+  ],
+  "Base.Technologies.Technology_IberianEra_MagneticCompass_Name": [
+    "Magnetic Compass"
+  ],
+  "Base.Technologies.Technology_IberianEra_Masia_Name": [
+    "Masia"
+  ],
+  "Base.Technologies.Technology_IberianEra_MeadHalls_Name": [
+    "Mead Halls"
+  ],
+  "Base.Technologies.Technology_IberianEra_MeadMastery_Name": [
+    "Mead Mastery"
+  ],
+  "Base.Technologies.Technology_IberianEra_NorseHamlets_Name": [
+    "Norse Hamlets"
+  ],
+  "Base.Technologies.Technology_IberianEra_OrangePlantation_Name": [
+    "Orange Plantation"
+  ],
+  "Base.Technologies.Technology_IberianEra_OrderOfCalatrava_Name": [
+    "Order of Calatrava"
+  ],
+  "Base.Technologies.Technology_IberianEra_Patios_Name": [
+    "Patios"
+  ],
+  "Base.Technologies.Technology_IberianEra_PerfectedHoney_Name": [
+    "Perfected Honey"
+  ],
+  "Base.Technologies.Technology_IberianEra_SafetyMechanisms_Name": [
+    "Safety Mechanisms"
+  ],
+  "Base.Technologies.Technology_IberianEra_Saffron_Name": [
+    "Saffron"
+  ],
+  "Base.Technologies.Technology_IberianEra_ShieldBoss_Name": [
+    "Shield Boss"
+  ],
+  "Base.Technologies.Technology_IberianEra_ShockCharges_Name": [
+    "Shock Charges"
+  ],
+  "Base.Technologies.Technology_IberianEra_SunCompass_Name": [
+    "Sun Compass"
+  ],
+  "Base.Technologies.Technology_IberianEra_SuperiorBeekeeping_Name": [
+    "Superior Beekeeping"
+  ],
+  "Base.Technologies.Technology_IberianEra_Tattoos_Name": [
+    "Tattoos"
+  ],
+  "Base.Technologies.Technology_IberianEra_TavernBrawls_Name": [
+    "Tavern Brawls"
+  ],
+  "Base.Technologies.Technology_IberianEra_ToledoSteel_Name": [
+    "Toledo Steel"
+  ],
+  "Base.Technologies.Technology_IberianEra_VikingConsensus_Name": [
+    "Viking Consensus"
+  ],
+  "Base.Technologies.Technology_IberianEra_VikingHomesteads_Name": [
+    "Viking Homesteads"
+  ],
+  "Base.Technologies.Technology_IberianEra_WaxSeal_Name": [
+    "Wax Seal"
+  ],
+  "Base.Technologies.Technology_Ithaka_AdjustableRackFrames_Name": [
+    "Adjustable Rack Frames"
+  ],
+  "Base.Technologies.Technology_Ithaka_AmphoraFunnels_Name": [
+    "Amphora Funnels"
+  ],
+  "Base.Technologies.Technology_Ithaka_BlendingTables_Name": [
+    "Blending Tables"
+  ],
+  "Base.Technologies.Technology_Ithaka_CarvedMooringPosts_Name": [
+    "Carved Mooring Posts"
+  ],
+  "Base.Technologies.Technology_Ithaka_ChrismMixingVats_Name": [
+    "Chrism Mixing Vats"
+  ],
+  "Base.Technologies.Technology_Ithaka_ClayTileRoofs_Name": [
+    "Clay Tile Roofs"
+  ],
+  "Base.Technologies.Technology_Ithaka_DryingMats_Name": [
+    "Drying Mats"
+  ],
+  "Base.Technologies.Technology_Ithaka_DryingRacks_Name": [
+    "Drying Racks"
+  ],
+  "Base.Technologies.Technology_Ithaka_FeastPreparationTables_Name": [
+    "Feast Preparation Tables"
+  ],
+  "Base.Technologies.Technology_Ithaka_FermentationJars_Name": [
+    "Fermentation Jars"
+  ],
+  "Base.Technologies.Technology_Ithaka_FilteringCloths_Name": [
+    "Filtering Cloths"
+  ],
+  "Base.Technologies.Technology_Ithaka_FishersHome_Name": [
+    "Fishers Home"
+  ],
+  "Base.Technologies.Technology_Ithaka_GrapeSortingTables_Name": [
+    "Grape Sorting Tables"
+  ],
+  "Base.Technologies.Technology_Ithaka_GrindingStone_Name": [
+    "Grinding Stone"
+  ],
+  "Base.Technologies.Technology_Ithaka_HarborStorageCrates_Name": [
+    "Harbor Storage Crates"
+  ],
+  "Base.Technologies.Technology_Ithaka_HarvestBaskets_Name": [
+    "Harvest Baskets"
+  ],
+  "Base.Technologies.Technology_Ithaka_IthacanPier_Name": [
+    "Ithacan Pier"
+  ],
+  "Base.Technologies.Technology_Ithaka_MasticGrove_Name": [
+    "Mastic Grove"
+  ],
+  "Base.Technologies.Technology_Ithaka_MasticInfusionJars_Name": [
+    "Mastic Infusion Jars"
+  ],
+  "Base.Technologies.Technology_Ithaka_NettedPorches_Name": [
+    "Netted Porches"
+  ],
+  "Base.Technologies.Technology_Ithaka_OilPress_Name": [
+    "Oil Press"
+  ],
+  "Base.Technologies.Technology_Ithaka_OliveGrove_Name": [
+    "Olive Grove"
+  ],
+  "Base.Technologies.Technology_Ithaka_PaintedHousefronts_Name": [
+    "Painted Housefronts"
+  ],
+  "Base.Technologies.Technology_Ithaka_PressBeams_Name": [
+    "Press Beams"
+  ],
+  "Base.Technologies.Technology_Ithaka_PressReadySorting_Name": [
+    "Press Ready Sorting"
+  ],
+  "Base.Technologies.Technology_Ithaka_PrivateCourtyards_Name": [
+    "Private Courtyards"
+  ],
+  "Base.Technologies.Technology_Ithaka_PruningFrames_Name": [
+    "Pruning Frames"
+  ],
+  "Base.Technologies.Technology_Ithaka_PruningHooks_Name": [
+    "Pruning Hooks"
+  ],
+  "Base.Technologies.Technology_Ithaka_RaisedSleepingLofts_Name": [
+    "Raised Sleeping Lofts"
+  ],
+  "Base.Technologies.Technology_Ithaka_ReinforcedPilings_Name": [
+    "Reinforced Pilings"
+  ],
+  "Base.Technologies.Technology_Ithaka_ResinSortingSieves_Name": [
+    "Resin Sorting Sieves"
+  ],
+  "Base.Technologies.Technology_Ithaka_RopeMoorings_Name": [
+    "Rope Moorings"
+  ],
+  "Base.Technologies.Technology_Ithaka_SaltingBasins_Name": [
+    "Salting Basins"
+  ],
+  "Base.Technologies.Technology_Ithaka_SealedResinJars_Name": [
+    "Sealed Resin Jars"
+  ],
+  "Base.Technologies.Technology_Ithaka_SealedWineAmphorae_Name": [
+    "Sealed Wine Amphorae"
+  ],
+  "Base.Technologies.Technology_Ithaka_ShadedCuringAwnings_Name": [
+    "Shaded Curing Awnings"
+  ],
+  "Base.Technologies.Technology_Ithaka_ShadedHarvestBaskets_Name": [
+    "Shaded Harvest Baskets"
+  ],
+  "Base.Technologies.Technology_Ithaka_SharedCleaningYards_Name": [
+    "Shared Cleaning Yards"
+  ],
+  "Base.Technologies.Technology_Ithaka_SmokeCuringPits_Name": [
+    "Smoke Curing Pits"
+  ],
+  "Base.Technologies.Technology_Ithaka_StoneThresholds_Name": [
+    "Stone Thresholds"
+  ],
+  "Base.Technologies.Technology_Ithaka_StoneTreeRings_Name": [
+    "Stone Tree Rings"
+  ],
+  "Base.Technologies.Technology_Ithaka_TackleSheds_Name": [
+    "Tackle Sheds"
+  ],
+  "Base.Technologies.Technology_Ithaka_TerraceDrainage_Name": [
+    "Terrace Drainage"
+  ],
+  "Base.Technologies.Technology_Ithaka_TerracedPlanting_Name": [
+    "Terraced Planting"
+  ],
+  "Base.Technologies.Technology_Ithaka_TideMarkers_Name": [
+    "Tide Markers"
+  ],
+  "Base.Technologies.Technology_Ithaka_TreadingVat_Name": [
+    "Treading Vat"
+  ],
+  "Base.Technologies.Technology_Ithaka_VineTrellises_Name": [
+    "Vine Trellises"
+  ],
+  "Base.Technologies.Technology_Ithaka_Vineyard_Name": [
+    "Vineyard"
+  ],
+  "Base.Technologies.Technology_Ithaka_Vintner_Name": [
+    "Vintner"
+  ],
+  "Base.Technologies.Technology_Ithaka_WeatherproofShutters_Name": [
+    "Weatherproof Shutters"
+  ],
+  "Base.Technologies.Technology_Ithaka_WhitewashedWalls_Name": [
+    "Whitewashed Walls"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_ArmoredCrossbowmen_Name": [
+    "Armored Crossbowmen"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_ArmoredPanels_Name": [
+    "Armored Panels"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_Chili_Name": [
+    "Chili"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_CloseFormationTactics_Name": [
+    "Close Formation Tactics"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_Conservation_Name": [
+    "Conservation"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_CouchedSpearTechnique_Name": [
+    "Couched Spear Technique"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_DomedSanctuary_Name": [
+    "Domed Sanctuary"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_FamiliaRegis_Name": [
+    "Familia Regis"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_HeavyCrossbowDesigns_Name": [
+    "Heavy Crossbow Designs"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_ImprovedHeaterShield_Name": [
+    "Improved Heater Shield"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_ImprovedRoofTiles_Name": [
+    "Improved Roof Tiles"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_ImprovedSails_Name": [
+    "Improved Sails"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_MarbleDecorations_Name": [
+    "Marble Decorations"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_Melites_Name": [
+    "Melites"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_Monastries_Name": [
+    "Monasteries"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_Orchards_Name": [
+    "Orchards"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_Pavillons_Name": [
+    "Pavilions"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_Pedites_Name": [
+    "Pedites"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_Piazza_Name": [
+    "Piazza"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_PolychromeInlays_Name": [
+    "Polychrome Inlays"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_RefinedChainmailCoifs_Name": [
+    "Refined Chainmail Coifs"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_RefinedTools_Name": [
+    "Refined Tools"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_ReinforcedKiteShield_Name": [
+    "Reinforced Kite Shield"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_ReinforcedNasalGuards_Name": [
+    "Reinforced Nasal Guards"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_SicilianVilletta_Name": [
+    "Sicilian Villetta"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_SiegeTower_Name": [
+    "Siege Tower"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_TacticalChambers_Name": [
+    "Tactical Chambers"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_TerrainMastery_Name": [
+    "Terrain Mastery"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_Tome_Name": [
+    "Tome"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_VegetableGardens_Name": [
+    "Vegetable Gardens"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_Wardrobe_Name": [
+    "Wardrobe"
+  ],
+  "Base.Technologies.Technology_KingdomOfSicily_Windmill_Name": [
+    "Windmill"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_AdmiraltyCourts_Name": [
+    "Admiralty Courts"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_Arbalists_Name": [
+    "Arbalists"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_ArmorPiercing_Name": [
+    "Armor Piercing"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_BascinetHelms_Name": [
+    "Bascinet Helms"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_Billmen_Name": [
+    "Billmen"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_Bombard_Name": [
+    "Bombard"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_CannonFounding_Name": [
+    "Cannon Founding"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_CapstanAndWindlass_Name": [
+    "Capstan and Windlass"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_CeramicCrucible_Name": [
+    "Ceramic Crucible"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_ChamfronArmor_Name": [
+    "Chamfron Armor"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_CityWatch_Name": [
+    "City Watch"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_CounterweightCranes_Name": [
+    "Counterweight Cranes"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_CoveredSewers_Name": [
+    "Covered Sewers"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_CrannequinMechanism_Name": [
+    "Crannequin Mechanism"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_EnclosedFields_Name": [
+    "Enclosed Fields"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_FalchionMastery_Name": [
+    "Falchion Mastery"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_FullingMills_Name": [
+    "Fulling Mills"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_GelatinSizing_Name": [
+    "Gelatin Sizing"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_HopsCultivation_Name": [
+    "Hops Cultivation"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_Infantrymen_Name": [
+    "Infantrymen"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_KnightlyCavalry_Name": [
+    "Knightly Cavalry"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_LettersOfCredit_Name": [
+    "Letters of Credit"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_LierneAndFanVaults_Name": [
+    "Lierne and Fan Vaults"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_LighthouseDesign_Name": [
+    "Lighthouse Design"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_MonteDiPieta_Name": [
+    "Monte Di Pieta"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_NielloEmbellishment_Name": [
+    "Niello Embellishment"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_PaddedJacks_Name": [
+    "Padded Jacks"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_PerpendicularTracery_Name": [
+    "Perpendicular Tracery"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_PlateCoats_Name": [
+    "Plate Coats"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_PortDuesAdministration_Name": [
+    "Port Dues Administration"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_PowderCharges_Name": [
+    "Powder Charges"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_PruntedBeaker_Name": [
+    "Prunted Beaker"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_SabbatonProtection_Name": [
+    "Sabbaton Protection"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_SoundingLeadPractices_Name": [
+    "Sounding Lead Practices"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_SternpostRudder_Name": [
+    "Sternpost Rudder"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_TreadleLooms_Name": [
+    "Treadle Looms"
+  ],
+  "Base.Technologies.Technology_LateGothicEra_WaterPoweredHammers_Name": [
+    "Water Powered Hammers"
+  ],
+  "Base.Technologies.Technology_Mayas_AdvancedJadeMining_Name": [
+    "Advanced Jade Mining"
+  ],
+  "Base.Technologies.Technology_Mayas_AdvancedObsidianMining_Name": [
+    "Advanced Obsidian Mining"
+  ],
+  "Base.Technologies.Technology_Mayas_AstralAlignment_Name": [
+    "Astral Alignment"
+  ],
+  "Base.Technologies.Technology_Mayas_AstralRituals_Name": [
+    "Astral Rituals"
+  ],
+  "Base.Technologies.Technology_Mayas_Aviculture_Name": [
+    "Aviculture"
+  ],
+  "Base.Technologies.Technology_Mayas_BetterJadeExtraction_Name": [
+    "Better Jade Extraction"
+  ],
+  "Base.Technologies.Technology_Mayas_BetterObsidianExtraction_Name": [
+    "Better Obsidian Extraction"
+  ],
+  "Base.Technologies.Technology_Mayas_Birdkeeping_Name": [
+    "Birdkeeping"
+  ],
+  "Base.Technologies.Technology_Mayas_ChocolateMaking_Name": [
+    "Chocolate Making"
+  ],
+  "Base.Technologies.Technology_Mayas_CurativeRituals_Name": [
+    "Curative Rituals"
+  ],
+  "Base.Technologies.Technology_Mayas_DaggerPerfection_Name": [
+    "Dagger Perfection"
+  ],
+  "Base.Technologies.Technology_Mayas_DivineAscension_Name": [
+    "Divine Ascension"
+  ],
+  "Base.Technologies.Technology_Mayas_Divining_Name": [
+    "Divining"
+  ],
+  "Base.Technologies.Technology_Mayas_EtchedLandmarks_Name": [
+    "Etched Landmarks"
+  ],
+  "Base.Technologies.Technology_Mayas_FeatherMastery_Name": [
+    "Feather Mastery"
+  ],
+  "Base.Technologies.Technology_Mayas_HeaddressCraft_Name": [
+    "Headdress Craft"
+  ],
+  "Base.Technologies.Technology_Mayas_ImprovedDaggers_Name": [
+    "Improved Daggers"
+  ],
+  "Base.Technologies.Technology_Mayas_JadeDeposits_Name": [
+    "Jade Deposits"
+  ],
+  "Base.Technologies.Technology_Mayas_JadeMastery_Name": [
+    "Jade Mastery"
+  ],
+  "Base.Technologies.Technology_Mayas_JadeProspecting_Name": [
+    "Jade Prospecting"
+  ],
+  "Base.Technologies.Technology_Mayas_MayaGlyphs_Name": [
+    "Maya Glyphs"
+  ],
+  "Base.Technologies.Technology_Mayas_MayanConsensus_Name": [
+    "Maya Consensus"
+  ],
+  "Base.Technologies.Technology_Mayas_NatureSpirits_Name": [
+    "Nature Spirits"
+  ],
+  "Base.Technologies.Technology_Mayas_ObsidianDeposits_Name": [
+    "Obsidian Deposits"
+  ],
+  "Base.Technologies.Technology_Mayas_ObsidianMastery_Name": [
+    "Obsidian Mastery"
+  ],
+  "Base.Technologies.Technology_Mayas_ObsidianProspecting_Name": [
+    "Obsidian Prospecting"
+  ],
+  "Base.Technologies.Technology_Mayas_PerfectedHeaddresses_Name": [
+    "Perfected Headdresses"
+  ],
+  "Base.Technologies.Technology_Mayas_PopulationGrowth_Name": [
+    "Population Growth"
+  ],
+  "Base.Technologies.Technology_Mayas_PreciseChronicle_Name": [
+    "Precise Chronicle"
+  ],
+  "Base.Technologies.Technology_Mayas_PriestSchooling_Name": [
+    "Craftsmen Schooling"
+  ],
+  "Base.Technologies.Technology_Mayas_RiseOfTheMayas_Name": [
+    "Rise of the Maya Empire"
+  ],
+  "Base.Technologies.Technology_Mayas_RitualDaggers_Name": [
+    "Ritual Daggers"
+  ],
+  "Base.Technologies.Technology_Mayas_RitualMastery_Name": [
+    "Ritual Mastery"
+  ],
+  "Base.Technologies.Technology_Mayas_RitualSites_Name": [
+    "Ritual Sites"
+  ],
+  "Base.Technologies.Technology_Mayas_SacredShrines_Name": [
+    "Sacred Shrines"
+  ],
+  "Base.Technologies.Technology_Mayas_SacrificialOfferings_Name": [
+    "Sacrificial Offerings"
+  ],
+  "Base.Technologies.Technology_Mayas_Shamanism_Name": [
+    "Shamanism"
+  ],
+  "Base.Technologies.Technology_Mayas_SolarRituals_Name": [
+    "Solar Rituals"
+  ],
+  "Base.Technologies.Technology_Mayas_SpiritualAncestry_Name": [
+    "Spiritual Ancestry"
+  ],
+  "Base.Technologies.Technology_Mayas_StateLaws_Name": [
+    "State Laws"
+  ],
+  "Base.Technologies.Technology_Mayas_StoneCarving_Name": [
+    "Stone Carving"
+  ],
+  "Base.Technologies.Technology_Mayas_SustainableMining_Name": [
+    "Sustainable Mining"
+  ],
+  "Base.Technologies.Technology_Mayas_XocolatlVirtuoso_Name": [
+    "Xocolatl Virtuoso"
+  ],
+  "Base.Technologies.Technology_Mayas_Xocolatl_Name": [
+    "Xocolatl"
+  ],
+  "Base.Technologies.Technology_MinoanEra_Administration_Name": [
+    "Administration"
+  ],
+  "Base.Technologies.Technology_MinoanEra_AnimalHusbandry_Name": [
+    "Animal Husbandry"
+  ],
+  "Base.Technologies.Technology_MinoanEra_Arenas_Name": [
+    "Battle Grounds"
+  ],
+  "Base.Technologies.Technology_MinoanEra_BasketWeaving_Name": [
+    "Basket Weaving"
+  ],
+  "Base.Technologies.Technology_MinoanEra_BronzeAutomata_Name": [
+    "Bronze Automata"
+  ],
+  "Base.Technologies.Technology_MinoanEra_CeramicArmorcraft_Name": [
+    "Ceramic Armorcraft"
+  ],
+  "Base.Technologies.Technology_MinoanEra_Columns_Name": [
+    "Columns"
+  ],
+  "Base.Technologies.Technology_MinoanEra_CompositeBow_Name": [
+    "Composite Bow"
+  ],
+  "Base.Technologies.Technology_MinoanEra_CretanQuivers_Name": [
+    "Cretan Quivers"
+  ],
+  "Base.Technologies.Technology_MinoanEra_DivinatoryStrategy_Name": [
+    "Divinatory Strategy"
+  ],
+  "Base.Technologies.Technology_MinoanEra_EquestrianArtistry_Name": [
+    "Equestrian Artistry"
+  ],
+  "Base.Technologies.Technology_MinoanEra_GlyphicWarding_Name": [
+    "Glyphic Warding"
+  ],
+  "Base.Technologies.Technology_MinoanEra_HawkeyeVision_Name": [
+    "Hawkeye Vision"
+  ],
+  "Base.Technologies.Technology_MinoanEra_HeavyInfantry_Name": [
+    "Minotaur's Vanguard"
+  ],
+  "Base.Technologies.Technology_MinoanEra_HeroAcademy_Name": [
+    "Hero Academy"
+  ],
+  "Base.Technologies.Technology_MinoanEra_IronPendant_Name": [
+    "Iron Pendant"
+  ],
+  "Base.Technologies.Technology_MinoanEra_LinenShirt_Name": [
+    "Linen Shirt"
+  ],
+  "Base.Technologies.Technology_MinoanEra_LionheartedInfantry_Name": [
+    "Lionhearted Infantry"
+  ],
+  "Base.Technologies.Technology_MinoanEra_MarbleBust_Name": [
+    "Marble Bust"
+  ],
+  "Base.Technologies.Technology_MinoanEra_Masonry_Name": [
+    "Masonry"
+  ],
+  "Base.Technologies.Technology_MinoanEra_Millstone_Name": [
+    "Millstone"
+  ],
+  "Base.Technologies.Technology_MinoanEra_MysticBattleChants_Name": [
+    "Mystic Battle Chants"
+  ],
+  "Base.Technologies.Technology_MinoanEra_OatProduction_Name": [
+    "Oat Production"
+  ],
+  "Base.Technologies.Technology_MinoanEra_OraclesGuidance_Name": [
+    "Oracle's Guidance"
+  ],
+  "Base.Technologies.Technology_MinoanEra_Screws_Name": [
+    "Screws"
+  ],
+  "Base.Technologies.Technology_MinoanEra_Shepherding_Name": [
+    "Shepherding"
+  ],
+  "Base.Technologies.Technology_MinoanEra_Siege_Name": [
+    "Minoan Sling Launcher"
+  ],
+  "Base.Technologies.Technology_MinoanEra_Stables_Name": [
+    "Stables"
+  ],
+  "Base.Technologies.Technology_MinoanEra_Township_Name": [
+    "Township"
+  ],
+  "Base.Technologies.Technology_MinoanEra_Winch_Name": [
+    "Winch"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_AlloyedArrowheads_Name": [
+    "Alloyed Arrowheads"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_Ballistas_Name": [
+    "Ballistas"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_Cape_Name": [
+    "Cape"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_CenturionCommand_Name": [
+    "Centurion Command"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_CenturionsAim_Name": [
+    "Centurions Aim"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_CircusMaximus_Name": [
+    "Circus Maximus"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_EnhancedTorsion_Name": [
+    "Enhanced Torsion"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_FieldMedicines_Name": [
+    "Field Medicines"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_Forums_Name": [
+    "Forums"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_Fountains_Name": [
+    "Fountains"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_Goblet_Name": [
+    "Goblet"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_HorseshoeAlloys_Name": [
+    "Horseshoe Alloys"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_ImprovedGladius_Name": [
+    "Improved Gladius"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_ImprovedStirrups_Name": [
+    "Improved Stirrups"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_Legionary_Name": [
+    "Legionary"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_Mosaic_Name": [
+    "Mosaic"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_PastureImprovement_Name": [
+    "Pasture Improvement"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_Princeps_Name": [
+    "Princeps"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_PublicGardens_Name": [
+    "Public Gardens"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_QuickReloadSystem_Name": [
+    "Quick Reload System"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_Sagittarii_Name": [
+    "Sagittarii"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_ShieldwallFortification_Name": [
+    "Shieldwall Fortification"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_Swinery_Name": [
+    "Swinery"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_TenantFarming_Name": [
+    "Tenant Farming"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_Turmae_Name": [
+    "Turmae"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_UnderfloorHeating_Name": [
+    "Underfloor Heating"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_UrbsAeterna_Name": [
+    "Urbs Aeterna"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_VillaRustica_Name": [
+    "Villa Rustica"
+  ],
+  "Base.Technologies.Technology_RomanEmpire_VillaUrbana_Name": [
+    "Villa Urbana"
+  ],
+  "Base.Technologies.Technology_StoneAge_Agriculture_Name": [
+    "Agriculture"
+  ],
+  "Base.Technologies.Technology_StoneAge_BabyBoom_Name": [
+    "Baby Boom"
+  ],
+  "Base.Technologies.Technology_StoneAge_BearCult_Name": [
+    "Tribal Celebrations"
+  ],
+  "Base.Technologies.Technology_StoneAge_Cavalry_Name": [
+    "Cavalry Barracks"
+  ],
+  "Base.Technologies.Technology_StoneAge_CavePaintings_Name": [
+    "Cave Paintings"
+  ],
+  "Base.Technologies.Technology_StoneAge_Cultivation_Name": [
+    "Cultivation"
+  ],
+  "Base.Technologies.Technology_StoneAge_DomesticatedGoats_Name": [
+    "Domesticated Goats"
+  ],
+  "Base.Technologies.Technology_StoneAge_Firemaker_Name": [
+    "Firemaker"
+  ],
+  "Base.Technologies.Technology_StoneAge_GoatPens_Name": [
+    "Goat Pens"
+  ],
+  "Base.Technologies.Technology_StoneAge_Herding_Name": [
+    "Herding"
+  ],
+  "Base.Technologies.Technology_StoneAge_Rifts_Name": [
+    "Einstein's Portal"
+  ],
+  "Base.Technologies.Technology_StoneAge_RuralCommunity_Name": [
+    "Rural Community"
+  ],
+  "Base.Technologies.Technology_StoneAge_SacredSites_Name": [
+    "Sacred Sites"
+  ],
+  "Base.Technologies.Technology_StoneAge_Slingshots_Name": [
+    "Slingshots"
+  ],
+  "Base.Technologies.Technology_StoneAge_SpearFighting_Name": [
+    "Spear Fighting"
+  ],
+  "Base.Technologies.Technology_StoneAge_TheWheel_Name": [
+    "The Wheel"
+  ],
+  "Base.Technologies.Technology_StoneAge_TribalSettlement_Name": [
+    "Tribal Settlement"
+  ],
+  "Base.Technologies.Technology_Vikings_BeekeepingMastery_Name": [
+    "Beekeeping Mastery"
+  ],
+  "Base.Technologies.Technology_Vikings_Beekeeping_Name": [
+    "Beekeeping"
+  ],
+  "Base.Technologies.Technology_Vikings_BurialSites_Name": [
+    "Burial Sites"
+  ],
+  "Base.Technologies.Technology_Vikings_DragonBoats_Name": [
+    "Dragon Boats"
+  ],
+  "Base.Technologies.Technology_Vikings_DriftNets_Name": [
+    "Drift Nets"
+  ],
+  "Base.Technologies.Technology_Vikings_FaeringMastery_Name": [
+    "Faering Mastery"
+  ],
+  "Base.Technologies.Technology_Vikings_FelagPartnerships_Name": [
+    "Felag Partnerships"
+  ],
+  "Base.Technologies.Technology_Vikings_FishingMastery_Name": [
+    "Fishing Mastery"
+  ],
+  "Base.Technologies.Technology_Vikings_FishingNets_Name": [
+    "Fishing Nets"
+  ],
+  "Base.Technologies.Technology_Vikings_FjordDominion_Name": [
+    "Fjord Dominion"
+  ],
+  "Base.Technologies.Technology_Vikings_FuneralAtSea_Name": [
+    "Funeral At Sea"
+  ],
+  "Base.Technologies.Technology_Vikings_GlacierMastery_Name": [
+    "Glacier Mastery"
+  ],
+  "Base.Technologies.Technology_Vikings_GlimaFighting_Name": [
+    "Glima Fighting"
+  ],
+  "Base.Technologies.Technology_Vikings_HarbourEconomics_Name": [
+    "Harbour Economics"
+  ],
+  "Base.Technologies.Technology_Vikings_HealingMead_Name": [
+    "Healing Mead"
+  ],
+  "Base.Technologies.Technology_Vikings_ImprovedBeekeeping_Name": [
+    "Improved Beekeeping"
+  ],
+  "Base.Technologies.Technology_Vikings_ImprovedFishing_Name": [
+    "Improved Fishing"
+  ],
+  "Base.Technologies.Technology_Vikings_Jarldom_Name": [
+    "Jarldom"
+  ],
+  "Base.Technologies.Technology_Vikings_LongDistanceSeafaring_Name": [
+    "Long Distance Seafaring"
+  ],
+  "Base.Technologies.Technology_Vikings_MagneticCompass_Name": [
+    "Magnetic Compass"
+  ],
+  "Base.Technologies.Technology_Vikings_MeadBrewery_Name": [
+    "Mead Brewery"
+  ],
+  "Base.Technologies.Technology_Vikings_MeadHalls_Name": [
+    "Mead Halls"
+  ],
+  "Base.Technologies.Technology_Vikings_MeadMastery_Name": [
+    "Mead Mastery"
+  ],
+  "Base.Technologies.Technology_Vikings_PerfectedHoney_Name": [
+    "Perfected Honey"
+  ],
+  "Base.Technologies.Technology_Vikings_Pictograms_Name": [
+    "Pictograms"
+  ],
+  "Base.Technologies.Technology_Vikings_PlunderingRaids_Name": [
+    "Plundering Raids"
+  ],
+  "Base.Technologies.Technology_Vikings_RiseOfTheVikings_Name": [
+    "Rise of the Vikings"
+  ],
+  "Base.Technologies.Technology_Vikings_RunicWriting_Name": [
+    "Runic Writing"
+  ],
+  "Base.Technologies.Technology_Vikings_Sagas_Name": [
+    "Sagas"
+  ],
+  "Base.Technologies.Technology_Vikings_Seafaring_Name": [
+    "Seafaring"
+  ],
+  "Base.Technologies.Technology_Vikings_SkaldicPoetry_Name": [
+    "Skaldic Poetry"
+  ],
+  "Base.Technologies.Technology_Vikings_SunCompass_Name": [
+    "Sun Compass"
+  ],
+  "Base.Technologies.Technology_Vikings_SuperiorBeekeeping_Name": [
+    "Superior Beekeeping"
+  ],
+  "Base.Technologies.Technology_Vikings_TaflGames_Name": [
+    "Tafl Games"
+  ],
+  "Base.Technologies.Technology_Vikings_TarOvens_Name": [
+    "Tar Ovens"
+  ],
+  "Base.Technologies.Technology_Vikings_Tattoos_Name": [
+    "Tattoos"
+  ],
+  "Base.Technologies.Technology_Vikings_TavernBrawls_Name": [
+    "Tavern Brawls"
+  ],
+  "Base.Technologies.Technology_Vikings_ThrallsAndKarls_Name": [
+    "Thralls And Karls"
+  ],
+  "Base.Technologies.Technology_Vikings_VikingHomesteads_Name": [
+    "Viking Homesteads"
+  ]
+}

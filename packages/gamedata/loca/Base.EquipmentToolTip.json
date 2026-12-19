@@ -1,0 +1,15 @@
+{
+  "Base.EquipmentToolTip.AttributeTypes": [
+    "• Sub attributes: {0} type (Random)",
+    "Sub attributes: {0} types (Random)"
+  ],
+  "Base.EquipmentToolTip.LevelUpCap": [
+    "• Level up Cap: {}"
+  ],
+  "Base.EquipmentToolTip.SubHeadlineAdornments": [
+    "A random hat, necklace or ring"
+  ],
+  "Base.EquipmentToolTip.SubHeadlineArmaments": [
+    "A random weapon or garment"
+  ]
+}

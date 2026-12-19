@@ -1,0 +1,332 @@
+{
+  "Base.InventoryItems.Atlantis_Orichalcum_Ingot_PickNow_Desc": [
+    "A chest that lets you choose 1 of 6 Orichalcum Ingots yourself."
+  ],
+  "Base.InventoryItems.Atlantis_Orichalcum_Ingot_PickNow_Name": [
+    "Orichalcum Ingot Chest"
+  ],
+  "Base.InventoryItems.InventoryItem_AgeUpgradeKit_Evolving_Desc": [
+    "Increases the Age of the selected Evolving Building by one, updating its output. It can’t be increased higher than your currently researched Age."
+  ],
+  "Base.InventoryItems.InventoryItem_AgeUpgradeKit_Evolving_Name": [
+    "Age Up Kit"
+  ],
+  "Base.InventoryItems.InventoryItem_Negotiation_one_more_Turn_Desc": [
+    "This item grants you an additional turn in the Negotiation minigame."
+  ],
+  "Base.InventoryItems.InventoryItem_Negotiation_one_more_Turn_Name": [
+    "Negotiation Turn Item"
+  ],
+  "Base.InventoryItems.InventoryItem_ResearchPoints_Bundle_Desc": [
+    "This item grants a specific number of research points."
+  ],
+  "Base.InventoryItems.InventoryItem_ResearchPoints_Bundle_Name": [
+    "Research Point Package"
+  ],
+  "Base.InventoryItems.SelectionKit_ATH_Goods_100_Desc": [
+    "This selection kit lets you choose between different goods."
+  ],
+  "Base.InventoryItems.SelectionKit_ATH_Goods_100_Name": [
+    "Abundant Goods Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_ATH_Goods_40_Desc": [
+    "This selection kit lets you choose between different goods."
+  ],
+  "Base.InventoryItems.SelectionKit_ATH_Goods_40_Name": [
+    "Small goods selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_ATH_Goods_60_Desc": [
+    "This selection kit lets you choose between different goods."
+  ],
+  "Base.InventoryItems.SelectionKit_ATH_Goods_60_Name": [
+    "Medium goods selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_ATH_Goods_80_Desc": [
+    "This selection kit lets you choose between different goods."
+  ],
+  "Base.InventoryItems.SelectionKit_ATH_Goods_80_Name": [
+    "Large goods selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier1_1_Desc": [
+    "This Selection Kit lets you choose between different Ascension Materials - Tier I."
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier1_1_Name": [
+    "Ascension Material Selection Kit I"
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier1_2_Desc": [
+    "This selection kit lets you choose between different Ascension materials - tier I."
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier1_2_Name": [
+    "Ascension material selection kit I"
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier1_5_Desc": [
+    "This selection kit lets you choose between different Ascension materials - tier I."
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier1_5_Name": [
+    "Ascension material selection kit I"
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier1_7_Desc": [
+    "This selection kit lets you choose between different Ascension materials - tier I."
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier1_7_Name": [
+    "Ascension material selection kit I"
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier2_1_Desc": [
+    "This Selection Kit lets you choose between different Ascension Materials - Tier II."
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier2_1_Name": [
+    "Ascension Material Selection Kit II"
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier2_2_Desc": [
+    "This selection kit lets you choose between different Ascension materials - tier II."
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier2_2_Name": [
+    "Ascension material selection kit II"
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier3_1_Desc": [
+    "This Selection Kit lets you choose between different Ascension Materials - Tier III."
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier3_1_Name": [
+    "Ascension Material Selection Kit III"
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier3_2_Desc": [
+    "This Selection Kit lets you choose between different Ascension Materials - Tier III."
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier3_2_Name": [
+    "Ascension Material Selection Kit III"
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier3_5_Desc": [
+    "This Selection Kit lets you choose between different Ascension Materials - Tier III."
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier3_5_Name": [
+    "Ascension Material Selection Kit III"
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier4_2_Desc": [
+    "This Selection Kit lets you choose between different Ascension Materials - Tier IV."
+  ],
+  "Base.InventoryItems.SelectionKit_SupportAscenionMaterial_Tier4_2_Name": [
+    "Ascension Material Selection Kit IV"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_100_Desc": [
+    "This selection kit lets you choose between differently colored common crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_100_Name": [
+    "Common crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_20_Desc": [
+    "This selection kit lets you choose between differently colored common crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_20_Name": [
+    "Common crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_210_Desc": [
+    "This Selection Kit lets you choose between differently colored Common Crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_210_Name": [
+    "Common Crest Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_30_Desc": [
+    "This selection kit lets you choose between differently colored common crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_30_Name": [
+    "Common crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_350_Desc": [
+    "This Selection Kit lets you choose between differently colored Common Crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_350_Name": [
+    "Common Crest Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_70_Desc": [
+    "This Selection Kit lets you choose between differently colored Common Crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_70_Name": [
+    "Common Crest Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_80_Desc": [
+    "This selection kit lets you choose between differently colored common crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestCommon_80_Name": [
+    "Common crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_100_Desc": [
+    "This selection kit lets you choose between differently colored enhanced crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_100_Name": [
+    "Enhanced crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_120_Desc": [
+    "This selection kit lets you choose between differently colored enhanced crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_120_Name": [
+    "Enhanced crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_150_Desc": [
+    "This Selection Kit lets you choose between differently colored Enhanced Crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_150_Name": [
+    "Enhanced Crest Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_20_Desc": [
+    "This selection kit lets you choose between differently colored enhanced crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_20_Name": [
+    "Enhanced crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_240_Desc": [
+    "This selection kit lets you choose between differently colored enhanced crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_240_Name": [
+    "Enhanced crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_250_Desc": [
+    "This Selection Kit lets you choose between differently colored Enhanced Crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_250_Name": [
+    "Enhanced Crest Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_30_Desc": [
+    "This selection kit lets you choose between differently colored Enhanced Crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_30_Name": [
+    "Enhanced crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_50_Desc": [
+    "This Selection Kit lets you choose between differently colored Enhanced Crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_50_Name": [
+    "Enhanced Crest Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_80_Desc": [
+    "This selection kit lets you choose between differently colored enhanced crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEnhanced_80_Name": [
+    "Enhanced crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEpic_50_Desc": [
+    "This Selection Kit lets you choose between differently colored Midnight Crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEpic_50_Name": [
+    "Midnight Crest Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEpic_80_Desc": [
+    "This Selection Kit lets you choose between differently colored Midnight Crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestEpic_80_Name": [
+    "Midnight Crest Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestSuperior_120_Desc": [
+    "This Selection Kit lets you choose between differently colored Superior Crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestSuperior_120_Name": [
+    "Superior Crest Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestSuperior_200_Desc": [
+    "This Selection Kit lets you choose between differently colored Superior Crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestSuperior_200_Name": [
+    "Superior Crest Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestSuperior_40_Desc": [
+    "This Selection Kit lets you choose between differently colored Superior Crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestSuperior_40_Name": [
+    "Superior Crest Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestSuperior_70_Desc": [
+    "This selection kit lets you choose between differently colored superior crests."
+  ],
+  "Base.InventoryItems.SelectionKit_TeslaStorm_CrestSuperior_70_Name": [
+    "Superior crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_ascensionmaterials_14_Desc": [
+    "This Selection Kit lets you choose between different Ascension Materials."
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_ascensionmaterials_14_Name": [
+    "Ascension Material Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_ascensionmaterials_20_Desc": [
+    "This selection kit lets you choose between different Ascension materials."
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_ascensionmaterials_20_Name": [
+    "Ascension material selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_ascensionmaterials_2_Desc": [
+    "This selection kit lets you choose between different Ascension materials."
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_ascensionmaterials_2_Name": [
+    "Ascension material selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_ascensionmaterials_40_Desc": [
+    "This Selection Kit lets you choose between different Ascension Materials."
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_ascensionmaterials_40_Name": [
+    "Ascension Material Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_ascensionmaterials_4_Desc": [
+    "This Selection Kit lets you choose between different Ascension Materials."
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_ascensionmaterials_4_Name": [
+    "Ascension Material Selection Kit"
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_ascensionmaterials_7_Desc": [
+    "This selection kit lets you choose between different Ascension materials."
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_ascensionmaterials_7_Name": [
+    "Ascension material selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_teslacrests_110_Desc": [
+    "This selection kit lets you choose between differently colored crests."
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_teslacrests_110_Name": [
+    "Crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_teslacrests_300_Desc": [
+    "This selection kit lets you choose between differently colored crests."
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_teslacrests_300_Name": [
+    "Crest selection kit"
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_teslacrests_50_Desc": [
+    "This selection kit lets you choose between differently colored crests."
+  ],
+  "Base.InventoryItems.SelectionKit_current_era_teslacrests_50_Name": [
+    "Crest selection kit"
+  ],
+  "Base.InventoryItems.Selection_Kit_Anniversary_2_StarUp_HeroFragments_5_Desc": [
+    "This Selection Kit lets you choose between different Eternalization Hero Fragments."
+  ],
+  "Base.InventoryItems.Selection_Kit_Anniversary_2_StarUp_HeroFragments_5_Name": [
+    "Eternalization Hero Fragment Selection Kit"
+  ],
+  "Base.InventoryItems.Selection_Kit_Coin_Food_1_Desc": [
+    "This selection kit lets you choose between Food and Coins."
+  ],
+  "Base.InventoryItems.Selection_Kit_Coin_Food_1_Name": [
+    "Coin / Food Selection Kit"
+  ],
+  "Base.InventoryItems.Selection_Kit_Food_RP_1_Desc": [
+    "This selection kit lets you choose between Food and Research Points."
+  ],
+  "Base.InventoryItems.Selection_Kit_Food_RP_1_Name": [
+    "Food / RP Selection Kit"
+  ],
+  "Base.InventoryItems.Selection_Kit_Food_RP_2_Desc": [
+    "This selection kit lets you choose between Food and Research Points."
+  ],
+  "Base.InventoryItems.Selection_Kit_Food_RP_2_Name": [
+    "Food / RP Selection Kit"
+  ],
+  "Base.InventoryItems.Selection_Kit_Food_RP_3_Desc": [
+    "This selection kit lets you choose between Food and Research Points."
+  ],
+  "Base.InventoryItems.Selection_Kit_Food_RP_3_Name": [
+    "Food / RP Selection Kit"
+  ],
+  "Base.InventoryItems.Selection_Kit_Ingots_2_Desc": [
+    "This Selection Kit lets you choose between different Orichalcum Ingots."
+  ],
+  "Base.InventoryItems.Selection_Kit_Ingots_2_Name": [
+    "Orichalcum Ingot Selection Kit"
+  ]
+}

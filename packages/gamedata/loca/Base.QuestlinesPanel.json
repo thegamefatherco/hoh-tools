@@ -1,0 +1,823 @@
+{
+  "Base.QuestlinesPanel.AcquireEncounter": [
+    "Solve <b>{0}</b> encounter of any region.",
+    "Solve <b>{0}</b> encounters of any region."
+  ],
+  "Base.QuestlinesPanel.AcquireEncounterByContinent": [
+    "Solve <b>{0}</b> encounter in continent <b>{0}</b>.",
+    "Solve <b>{0}</b> encounters in continent <b>{0}</b>."
+  ],
+  "Base.QuestlinesPanel.AcquireEncounterByRegion": [
+    "Solve <b>{0}</b> encounter of region <b>{0}</b>. <b>{1}</b>",
+    "Solve <b>{0}</b> encounters of region <b>{0}</b>. <b>{1}</b>"
+  ],
+  "Base.QuestlinesPanel.AcquireEncounterBySpecific": [
+    "Solve {0}"
+  ],
+  "Base.QuestlinesPanel.AcquireRegion": [
+    "Solve <b>{0}</b> region.",
+    "Solve <b>{0}</b> regions."
+  ],
+  "Base.QuestlinesPanel.AcquireRegionByContinent": [
+    "Solve <b>{0}</b> region in continent <b>{0}</b>.",
+    "Solve <b>{0}</b> regions in continent <b>{0}</b>."
+  ],
+  "Base.QuestlinesPanel.AcquireRegionBySpecific": [
+    "Solve region <b>{0}</b>. <b>{1}</b>"
+  ],
+  "Base.QuestlinesPanel.AllEncountersOf": [
+    "all encounters of <b>{0}</b>"
+  ],
+  "Base.QuestlinesPanel.AscendHeroAnyHeroTask": [
+    "Ascend any <b>Hero</b>.",
+    "Ascend <b>Heroes</b> <b>{0}</b> times."
+  ],
+  "Base.QuestlinesPanel.AscendHeroHeroesOfClassTask": [
+    "Ascend any hero of class <b>{0}</b>.",
+    "Ascend any hero of class <b>{0}</b> <b>{1}</b> times."
+  ],
+  "Base.QuestlinesPanel.AscendHeroHeroesOfRarityTask": [
+    "Ascend a <b>{0}</b>-Star Hero.",
+    "Ascend <b>{0}</b>-Star Heroes <b>{1}</b> times."
+  ],
+  "Base.QuestlinesPanel.AscendHeroSpecificHeroTask": [
+    "Ascend <b>{0}</b>.",
+    "Ascend <b>{0}</b> <b>{1}</b> times."
+  ],
+  "Base.QuestlinesPanel.AutoProduction": [
+    "auto-production",
+    "auto-productions"
+  ],
+  "Base.QuestlinesPanel.BazaarAcceptOfferTask": [
+    "Accept <b>{0}</b> offer in the Bazaar.",
+    "Accept <b>{0}</b> offers in the Bazaar."
+  ],
+  "Base.QuestlinesPanel.BazaarAcceptOfferTaskByResource": [
+    "Accept <b>{0}</b> <b>{1}</b> offer in the Bazaar.",
+    "Accept <b>{0}</b> <b>{1}</b> offers in the Bazaar."
+  ],
+  "Base.QuestlinesPanel.BuyHarborShopOfferTask": [
+    "Buy <b>{0}</b> item from the <b>{1}</b> in the {2}.",
+    "Buy <b>{0}</b> items from the <b>{1}</b> in the {2}."
+  ],
+  "Base.QuestlinesPanel.BuyShopOfferTask": [
+    "Buy <b>{0}</b> item in the {1}.",
+    "Buy <b>{0}</b> items in the {1}."
+  ],
+  "Base.QuestlinesPanel.BuySpecificShopOfferTask": [
+    "Buy <b>{0}</b> item in the <b>{1}</b> in the {2}.",
+    "Buy <b>{0}</b> items in the <b>{1}</b> in the {2}."
+  ],
+  "Base.QuestlinesPanel.ClaimDailyLogin": [
+    "Claim Daily Reward"
+  ],
+  "Base.QuestlinesPanel.Collect": [
+    "Collect"
+  ],
+  "Base.QuestlinesPanel.CollectCampaignStars": [
+    "Collect <b>{0}</b> Star from Campaign Map battles.",
+    "Collect <b>{0}</b> Stars from Campaign Map battles."
+  ],
+  "Base.QuestlinesPanel.CollectCampaignStarsByContinent": [
+    "Collect <b>{0}</b> Star from Campaign Map battles on continent <b>{1}</b>.",
+    "Collect <b>{0}</b> Stars from Campaign Map battles on continent <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectCampaignStarsByRegion": [
+    "Collect <b>{0}</b> Star from Campaign Map battles in region <b>{1}</b>.",
+    "Collect <b>{0}</b> Stars from Campaign Map Battles in region <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectProduction": [
+    "Collect <b>{0} {1}</b> {2}.",
+    "Collect <b>{0} {1}</b> {2}."
+  ],
+  "Base.QuestlinesPanel.CollectProductionFromBuilding": [
+    "Collect <b>{0} {1}</b> {3} in a <b>{2}</b>.",
+    "Collect <b>{0} {1}</b> {3} in a <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectProductionFromBuildingInSpecificCity": [
+    "Collect <b>{0} {1}</b> {4} in a <b>{2}</b> in <b>{3}</b>.",
+    "Collect <b>{0} {1}</b> {4} in a <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectProductionInAge": [
+    "Collect <b>{0} {1}</b> {3} from {2}.",
+    "Collect <b>{0} {1}</b> {3} from {2}."
+  ],
+  "Base.QuestlinesPanel.CollectProductionInAgeFromBuilding": [
+    "Collect <b>{0} {1}</b> {5} in a <b>{2}</b> from <b>{4}</b>.",
+    "Collect <b>{0} {1}</b> {5} in a <b>{2}</b> from <b>{4}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectProductionInAgeFromBuildingInSpecificCity": [
+    "Collect <b>{0} {1}</b> {5} in a <b>{2}</b> in <b>{3}</b> from <b>{4}</b>.",
+    "Collect <b>{0} {1}</b> {5} in a <b>{2}</b> in <b>{3}</b> from <b>{4}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectProductionInAgeInSpecificCity": [
+    "Collect <b>{0} {1}</b> {4} in <b>{2}</b> from {3}.",
+    "Collect <b>{0} {1}</b> {4} in <b>{2}</b> from {3}."
+  ],
+  "Base.QuestlinesPanel.CollectProductionInSpecificCity": [
+    "Collect <b>{0} {1}</b> {3} in <b>{2}</b>.",
+    "Collect <b>{0} {1}</b> {3} in <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectResource": [
+    "Collect <b>{0} {1}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectResourceFromBuildingType": [
+    "Collect <b>{0} {1}</b> from <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectResourceFromBuildingTypeInSpecificCity": [
+    "Collect <b>{0} {1}</b> from <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectResourceInAge": [
+    "Collect <b>{0} {1}</b> from <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectResourceInAgeFromBuildingType": [
+    "Collect <b>{0} {1}</b> from <b>{2}</b> from <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectResourceInAgeFromBuildingTypeInSpecificCity": [
+    "Collect <b>{0} {1}</b> from <b>{2}</b> from <b>{3}</b> in <b>{4}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectResourceInAgeInSpecificCity": [
+    "Collect <b>{0} {1}</b> from <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectResourceInSpecificCity": [
+    "Collect <b>{0} {1}</b> in <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectResourcePlayerRanking": [
+    "Fill <b>{0}</b> <b>Crate</b> of a <b>World Wonder</b> in an <b>Allied Culture</b>.",
+    "Fill <b>{0}</b> <b>Crates</b> of a <b>World Wonder</b> in an <b>Allied Culture</b>."
+  ],
+  "Base.QuestlinesPanel.CollectWorkerProduction": [
+    "Collect <b>{0}</b> production in <b>{1}</b> from <b>{2}</b> in <b>{3}</b>.",
+    "Collect <b>{0}</b> productions in <b>{1}</b> from <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectWorkerProductionLong": [
+    "Collect <b>{0} long</b> production in <b>{1}s</b> from <b>{2}</b> in <b>{3}</b>.",
+    "Collect <b>{0} long</b> productions in <b>{1}s</b> from <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectWorkerProductionMedium": [
+    "Collect <b>{0} medium</b> production in <b>{1}s</b> from <b>{2}</b> in <b>{3}</b>.",
+    "Collect <b>{0} medium</b> productions in <b>{1}s</b> from <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.CollectWorkerProductionShort": [
+    "Collect <b>{0} short</b> production in <b>{1}s</b> from <b>{2}</b> in <b>{3}</b>.",
+    "Collect <b>{0} short</b> productions in <b>{1}s</b> from <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.Complete": [
+    "Complete"
+  ],
+  "Base.QuestlinesPanel.CompleteCertainWonderLevelsInCertainCitiesTask": [
+    "Complete <b>{0:d}</b> level of <b>{1:s}</b> in <b>{2:s}</b>.",
+    "Complete <b>{0:d}</b> levels of <b>{1:s}</b> in <b>{2:s}</b>."
+  ],
+  "Base.QuestlinesPanel.CompleteCertainWonderLevelsTask": [
+    "Complete <b>{0:d}</b> level of <b>{1:s}</b>.",
+    "Complete <b>{0:d}</b> levels of <b>{1:s}</b>."
+  ],
+  "Base.QuestlinesPanel.CompleteEncounter": [
+    "Win <b>{0}</b> battle.",
+    "Win <b>{0}</b> battles."
+  ],
+  "Base.QuestlinesPanel.CompleteEncounterSpecific": [
+    "Win <b>{0}</b> encounter {1}.",
+    "Win <b>{0}</b> any of these: {1}."
+  ],
+  "Base.QuestlinesPanel.CompleteEventBattle": [
+    "Win Stage <b>{0}</b> in the <b>{1}</b> event.",
+    "Win Stages <b>{0}</b> in the <b>{1}</b> event."
+  ],
+  "Base.QuestlinesPanel.CompleteHistoricBattleEncounter": [
+    "Win <b>{0}</b> Historic Battle.",
+    "Win <b>{0}</b> Historic Battles."
+  ],
+  "Base.QuestlinesPanel.CompleteSpecific": [
+    "Win <b>{0}</b> {1}.",
+    "Win <b>{0}</b> any of these: {1}."
+  ],
+  "Base.QuestlinesPanel.CompleteTeslaStormEncounter": [
+    "Win <b>{0}</b> battle in Tesla Storms.",
+    "Win <b>{0}</b> battles in Tesla Storms."
+  ],
+  "Base.QuestlinesPanel.CompleteTreasureHuntBattleTask": [
+    "Win <b>{0}</b> battle in the <b>Treasure Hunt</b>.",
+    "Win <b>{0}</b> battles in the <b>Treasure Hunt</b>."
+  ],
+  "Base.QuestlinesPanel.CompleteTreasureHuntEncounterTask": [
+    "Win <b>{0}</b> <b>Treasure Hunt</b> encounter",
+    "Win <b>{0}</b> <b>Treasure Hunt</b> encounters"
+  ],
+  "Base.QuestlinesPanel.CompleteTreasureHuntStageTask": [
+    "Win <b>{0} Treasure Hunt</b> on <b>stage {1}</b>",
+    "Win <b>{0} Treasure Hunts</b> on <b>stage {1}</b>"
+  ],
+  "Base.QuestlinesPanel.CompleteWonderLevelsInCertainCitiesTask": [
+    "Complete <b>{0:d}</b> level of any Wonder in <b>{1:s}</b>.",
+    "Complete <b>{0:d}</b> levels of any Wonder in <b>{1:s}</b>."
+  ],
+  "Base.QuestlinesPanel.CompleteWonderLevelsTask": [
+    "Complete <b>{0:d}</b> level of any Wonder in an Allied Culture.",
+    "Complete <b>{0:d}</b> levels of any Wonder in an Allied Culture."
+  ],
+  "Base.QuestlinesPanel.ConstructBuildingInAgeTask": [
+    "Construct <b>{0} {1}</b> from <b>{2}</b>.",
+    "Construct <b>{0} {1}</b> from <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.ConstructBuildingInCityAndAgeTask": [
+    "Construct <b>{0} {1}</b> from <b>{2}</b> in <b>{3}</b>.",
+    "Construct <b>{0} {1}</b> from <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.ConstructBuildingInCityTask": [
+    "Construct <b>{0} {1}</b> in <b>{2}</b>.",
+    "Construct <b>{0} {1}</b> in <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.ConstructBuildingTask": [
+    "Construct <b>{0} {1}</b>.",
+    "Construct <b>{0} {1}</b>."
+  ],
+  "Base.QuestlinesPanel.ConstructSpecificBuildingInAgeTask": [
+    "Construct <b>{0} {1}</b> on level <b>{2}</b> from <b>{3}</b>.",
+    "Construct <b>{0} {1}</b> on level <b>{2}</b> from <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.ConstructSpecificBuildingInCityAndAgeTask": [
+    "Construct <b>{0} {1}</b> on level <b>{2}</b> from <b>{3}</b> in <b>{4}</b>.",
+    "Construct <b>{0} {1}</b> on level <b>{2}</b> from <b>{3}</b> in <b>{4}</b>."
+  ],
+  "Base.QuestlinesPanel.ConstructSpecificBuildingInCityTask": [
+    "Construct <b>{0} {1}</b> on level <b>{2}</b> in <b>{3}</b>.",
+    "Construct <b>{0} {1}</b> on level <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.ConstructSpecificBuildingTask": [
+    "Construct <b>{0} {1}</b> on level <b>{2}</b>.",
+    "Construct <b>{0} {1}</b> on level <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.ConstructWonderTask": [
+    "Construct <b>{0}</b>.",
+    "Construct <b>{0}</b>."
+  ],
+  "Base.QuestlinesPanel.ConvertResourceTask": [
+    "Convert any resource for <b>{0}</b>"
+  ],
+  "Base.QuestlinesPanel.CrossSellingHeader": [
+    "Forge of Empires"
+  ],
+  "Base.QuestlinesPanel.CrossSellingTask": [
+    "Download Forge of Empires and research the technology “Pottery” to receive a special reward"
+  ],
+  "Base.QuestlinesPanel.DailyLogin": [
+    "Claim your daily login reward during the event."
+  ],
+  "Base.QuestlinesPanel.DailyLoginRewardHeader": [
+    "Your Rewards"
+  ],
+  "Base.QuestlinesPanel.DailyLoginTask": [
+    "Sign in <b>today</b>."
+  ],
+  "Base.QuestlinesPanel.DefeatEnemyUnitsTask": [
+    "Defeat <b>{0}</b> enemy unit",
+    "Defeat <b>{0}</b> enemy units"
+  ],
+  "Base.QuestlinesPanel.DefeatEnemyUnitsTaskColor": [
+    "Defeat a <b>{1}</b> enemy",
+    "Defeat <b>{0}</b> <b>{1}</b> enemies"
+  ],
+  "Base.QuestlinesPanel.DefeatEnemyUnitsTaskHeroes": [
+    "Defeat <b>{0}</b> enemy <b>Hero</b>.",
+    "Defeat <b>{0}</b> enemy <b>Heroes</b>."
+  ],
+  "Base.QuestlinesPanel.DefeatEnemyUnitsTaskHeroesWithType": [
+    "Defeat <b>{0}</b> enemy hero of type <b>{1}</b>",
+    "Defeat <b>{0}</b> enemy heroes of type <b>{1}</b>"
+  ],
+  "Base.QuestlinesPanel.DefeatEnemyUnitsTaskWithType": [
+    "Defeat <b>{0}</b> enemy unit of type <b>{1}</b>",
+    "Defeat <b>{0}</b> enemy units of type <b>{1}</b>"
+  ],
+  "Base.QuestlinesPanel.EncounterOfRegion": [
+    "encounter {0} in {1}",
+    "encounters {0} in {1}"
+  ],
+  "Base.QuestlinesPanel.EquipHeroTask": [
+    "Equip a Hero with an Equipment item.",
+    "Equip a Hero with <b>{0}</b> Equipment items."
+  ],
+  "Base.QuestlinesPanel.FinishBattleAtLocationTask": [
+    "Finish <b>{0}</b> <b>{1}</b> battle.",
+    "Finish <b>{0}</b> <b>{1}</b> battles."
+  ],
+  "Base.QuestlinesPanel.FinishBattleTask": [
+    "Finish <b>{0}</b> battle.",
+    "Finish <b>{0}</b> battles."
+  ],
+  "Base.QuestlinesPanel.FinishBattleWithHeroAtLocationTask": [
+    "Finish <b>{0:d}</b> <b>{1:s}</b> battle with <b>{2:s}</b>.",
+    "Finish <b>{0:d}</b> <b>{1:s}</b> battles with <b>{2:s}</b>."
+  ],
+  "Base.QuestlinesPanel.FinishBattleWithHeroTask": [
+    "Finish <b>{0:d}</b> battle with <b>{1:s}</b>.",
+    "Finish <b>{0:d}</b> battles with <b>{1:s}</b>."
+  ],
+  "Base.QuestlinesPanel.FinishPvpBattleInTierTask": [
+    "Finish <b>{0:d}</b> Tier {1:s} battle in the <b>{2:s}</b>.",
+    "Finish <b>{0:d}</b> Tier {1:s} battles in the <b>{2:s}</b>."
+  ],
+  "Base.QuestlinesPanel.FinishPvpBattleInTierTaskWin": [
+    "Win <b>{0:d}</b> Tier {1:s} battle in the <b>{2:s}</b>.",
+    "Win <b>{0:d}</b> Tier {1:s} battles in the <b>{2:s}</b>."
+  ],
+  "Base.QuestlinesPanel.FinishPvpBattleTask": [
+    "Finish <b>{0:d}</b> <b>{1:s}</b> battle.",
+    "Finish <b>{0:d}</b> <b>{1:s}</b> battles."
+  ],
+  "Base.QuestlinesPanel.FinishPvpBattleTaskWin": [
+    "Win <b>{0:d}</b> battle in the <b>{1:s}</b>.",
+    "Win <b>{0:d}</b> battles in the <b>{1:s}</b>."
+  ],
+  "Base.QuestlinesPanel.GainWorker": [
+    "Gain <b>{0} {1}</b>.",
+    "Gain <b>{0} {1}</b>."
+  ],
+  "Base.QuestlinesPanel.GainWorkerInSpecificCity": [
+    "Gain <b>{0} {1}</b> in <b>{2}</b>.",
+    "Gain <b>{0} {1}</b> in <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.GetHeroRewardTask": [
+    "Pull a Hero.",
+    "Pull <b>{0}</b> Heroes."
+  ],
+  "Base.QuestlinesPanel.GetSpecificRarityHeroRewardTask": [
+    "Pull a <b>{0}</b>-star Hero.",
+    "Pull <b>{0}</b> <b>{1}</b>-star Heroes."
+  ],
+  "Base.QuestlinesPanel.HaveAllianceTask": [
+    "Be part of an Alliance."
+  ],
+  "Base.QuestlinesPanel.HaveBuildingInAgeTask": [
+    "Have <b>{0} {1}</b> from <b>{2}</b>.",
+    "Have <b>{0} {1}</b> from <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveBuildingInCityAndAgeTask": [
+    "Have <b>{0} {1}</b> from <b>{2}</b> in <b>{3}</b>.",
+    "Have <b>{0} {1}</b> from <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveBuildingInCityTask": [
+    "Have <b>{0} {1}</b> in <b>{2}</b>.",
+    "Have <b>{0} {1}</b> in <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveBuildingTask": [
+    "Have <b>{0} {1}</b>.",
+    "Have <b>{0} {1}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveEquipmentTask": [
+    "Have <b>{0}</b> Equipment item at Lvl <b>{1}</b>.",
+    "Have <b>{0}</b> Equipment items at Lvl <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveExpansion": [
+    "Have <b>{0}</b> expansion.",
+    "Have <b>{0}</b> expansions."
+  ],
+  "Base.QuestlinesPanel.HaveExpansionInCity": [
+    "Have <b>{0}</b> expansion in <b>{1}</b>.",
+    "Have <b>{0}</b> expansions in <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveHappyBuildingsInAgeAndCityTask": [
+    "Have <b>{0} {1}</b> from <b>{2}</b> in <b>{3}</b> on happiness level {4}{5}."
+  ],
+  "Base.QuestlinesPanel.HaveHappyBuildingsInAgeTask": [
+    "Have <b>{0} {1}</b> from <b>{2}</b> on happiness level {3}{4}."
+  ],
+  "Base.QuestlinesPanel.HaveHappyBuildingsInCityTask": [
+    "Have <b>{0} {1}</b> in <b>{2}</b> on happiness level {3}{4}."
+  ],
+  "Base.QuestlinesPanel.HaveHappyBuildingsTask": [
+    "Have <b>{0} {1}</b> on happiness level {2}{3}."
+  ],
+  "Base.QuestlinesPanel.HaveHeroesOfClassOnLevelTask": [
+    "Have <b>{0}</b> <b>{1}</b> Hero on Level <b>{2}</b>.",
+    "Have <b>{0}</b> <b>{1}</b> Heroes on Level <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveHeroesOfClassTask": [
+    "Have <b>{0}</b> <b>{1}</b> Hero.",
+    "Have <b>{0}</b> <b>{1}</b> Heroes."
+  ],
+  "Base.QuestlinesPanel.HaveHeroesOfRarityTask": [
+    "Have <b>{0}</b> <b>{1}</b>-Star Hero.",
+    "Have <b>{0}</b> <b>{1}</b>-Star Heroes."
+  ],
+  "Base.QuestlinesPanel.HaveHeroesOnAscensionLevelTask": [
+    "Have <b>{0}</b> Hero on Ascension Level <b>{1}</b>.",
+    "Have <b>{0}</b> Heroes on Ascension Level <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveHeroesOnLevelTask": [
+    "Have <b>{0}</b> Hero on Level <b>{1}</b>.",
+    "Have <b>{0}</b> Heroes on Level <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveHeroesTask": [
+    "Have <b>{0}</b> Hero.",
+    "Have <b>{0}</b> Heroes."
+  ],
+  "Base.QuestlinesPanel.HaveHeroesWithAbilityLevelTask": [
+    "Have <b>{0}</b> hero with ability level <b>{1}</b>.",
+    "Have <b>{0}</b> heroes with ability level <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveIrrigatedBuildingsInAgeAndCityTask": [
+    "Have <b>{0} {1}</b> from <b>{2}</b> in <b>{3}</b> on irrigation level {4}{5}."
+  ],
+  "Base.QuestlinesPanel.HaveIrrigatedBuildingsInAgeTask": [
+    "Have <b>{0} {1}</b> from <b>{2}</b> on irrigation level {3}{4}."
+  ],
+  "Base.QuestlinesPanel.HaveIrrigatedBuildingsInCityTask": [
+    "Have <b>{0} {1}</b> in <b>{2}</b> on irrigation level {3}{4}."
+  ],
+  "Base.QuestlinesPanel.HaveIrrigatedBuildingsTask": [
+    "Have <b>{0} {1}</b> on irrigation level {2}{3}."
+  ],
+  "Base.QuestlinesPanel.HaveResource": [
+    "Have <b>{0} {1}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveResourceFromAge": [
+    "Have <b>{0} {1}</b> from age <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveResourceFromAgeAndCity": [
+    "Have <b>{0} {1}</b> from <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveResourceInCity": [
+    "Have <b>{0} {1}</b> in <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveSpecificBuildingInAgeTask": [
+    "Have <b>{0} {1}</b> on level <b>{2}</b> from <b>{3}</b>.",
+    "Have <b>{0} {1}</b> on level <b>{2}</b> from <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveSpecificBuildingInCityAndAgeTask": [
+    "Have <b>{0} {1}</b> on level <b>{2}</b> from <b>{3}</b> in <b>{4}</b>.",
+    "Have <b>{0} {1}</b> on level <b>{2}</b> from <b>{3}</b> in <b>{4}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveSpecificBuildingInCityTask": [
+    "Have <b>{0} {1}</b> on level <b>{2}</b> in <b>{3}</b>.",
+    "Have <b>{0} {1}</b> on level <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveSpecificBuildingTask": [
+    "Have <b>{0} {1}</b> on level <b>{2}</b>.",
+    "Have <b>{0} {1}</b> on level <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveSpecificExpansion": [
+    "Claim <b>{0}</b>"
+  ],
+  "Base.QuestlinesPanel.HaveSpecificExpansionInCity": [
+    "Claim <b>{0}</b> in <b>{1}</b>"
+  ],
+  "Base.QuestlinesPanel.HaveSpecificExpansionSubTypeInCity": [
+    "Have <b>{0}</b> <b>{1}</b> expansion in <b>{2}</b>.",
+    "Have <b>{0}</b> <b>{1}</b> expansions in <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveSpecificHeroOnLevelTask": [
+    "Have <b>{0}</b> on Level <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveSpecificHeroTask": [
+    "Have <b>{0}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveStageOfExpansionInCity": [
+    "Complete <b>{0}</b> stage of <b>{1}</b> of the <b>{2}</b>.",
+    "Complete <b>{0}</b> stages out of <b>{1}</b> of the <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveWonderActiveTask": [
+    "Activate {0} Wonder.",
+    "Activate {0} Wonders."
+  ],
+  "Base.QuestlinesPanel.HaveWonderOnLevelTask": [
+    "Have <b>{0}</b> on level <b>{1}</b>.",
+    "Have <b>{0}</b> on level <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveWonderTask": [
+    "Build <b>{0}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveWorker": [
+    "Have <b>{0} {1}</b>.",
+    "Have <b>{0} {1}</b>."
+  ],
+  "Base.QuestlinesPanel.HaveWorkerInSpecificCity": [
+    "Have <b>{0} {1}</b> in <b>{2}</b>.",
+    "Have <b>{0} {1}</b> in <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.Header": [
+    "Questlines"
+  ],
+  "Base.QuestlinesPanel.IncreaseAbilityLevelAnyHeroTask": [
+    "Level up the <b>Ability</b> of any <b>Hero</b>.",
+    "Level up the <b>Ability</b> of <b>Heroes</b> <b>{0}</b> times."
+  ],
+  "Base.QuestlinesPanel.IncreaseAbilityLevelHeroesOfClassTask": [
+    "Increase ability level of any hero of class <b>{0}</b>.",
+    "Increase ability level of any hero of class <b>{0}</b> <b>{1}</b> times."
+  ],
+  "Base.QuestlinesPanel.IncreaseAbilityLevelHeroesOfRarityTask": [
+    "Increase ability level of a <b>{0}</b>-Star Hero.",
+    "Increase ability level of a <b>{0}</b>-Star Heroes <b>{1}</b> times."
+  ],
+  "Base.QuestlinesPanel.IncreaseAbilityLevelSpecificHeroTask": [
+    "Increase ability level of <b>{0}</b>.",
+    "Increase ability level of <b>{0}</b> <b>{1}</b> times."
+  ],
+  "Base.QuestlinesPanel.InitialRenamePlayerTask": [
+    "Change your display name for the first time."
+  ],
+  "Base.QuestlinesPanel.LevelUpAnyHeroTask": [
+    "Level up any <b>Hero</b>.",
+    "Level up <b>Heroes</b> <b>{0}</b> times."
+  ],
+  "Base.QuestlinesPanel.LevelUpAnyRelicTask": [
+    "Level up a <b>Relic</b>.",
+    "Level up <b>Relics</b> <b>{0}</b> times."
+  ],
+  "Base.QuestlinesPanel.LevelUpEquipmentTask": [
+    "Level up <b>{0}</b> Equipment item to Lvl <b>{1}</b>",
+    "Level up <b>{0}</b> Equipment items to Lvl <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.LevelUpEquipmentTaskWithoutMinLevel": [
+    "Level up an Equipment item.",
+    "Level up Equipment items <b>{0}</b> times."
+  ],
+  "Base.QuestlinesPanel.LevelUpHeroesOfClassTask": [
+    "Level up any hero of class <b>{0}</b>.",
+    "Level up any hero of class <b>{0}</b> <b>{1}</b> times."
+  ],
+  "Base.QuestlinesPanel.LevelUpHeroesOfRarityTask": [
+    "Level up a <b>{0}</b>-Star Hero.",
+    "Level up <b>{0}</b>-Star Heroes <b>{1}</b> times."
+  ],
+  "Base.QuestlinesPanel.LevelUpRelicOfRarityTask": [
+    "Level up a <b>{0}</b>-star Relic.",
+    "Level up <b>{0}</b>-star Relics <b>{1}</b> times."
+  ],
+  "Base.QuestlinesPanel.LevelUpSpecificHeroTask": [
+    "Level up <b>{0}</b>.",
+    "Level up <b>{0}</b> <b>{1}</b> times."
+  ],
+  "Base.QuestlinesPanel.LoginBrowserTask": [
+    "Create an <b>account</b> and log in using your web browser.",
+    "Create an <b>account</b> and log in <b>{0}</b> times using your web browser."
+  ],
+  "Base.QuestlinesPanel.NegotiationTask": [
+    "Solve this Negotiation."
+  ],
+  "Base.QuestlinesPanel.NextAgeHint": [
+    "New quests unlock when you reach"
+  ],
+  "Base.QuestlinesPanel.NoMoreQuestsHint": [
+    "There are no active quests."
+  ],
+  "Base.QuestlinesPanel.ObtainEquipmentTask": [
+    "Obtain <b>{0}</b> Equipment item.",
+    "Obtain <b>{0}</b> Equipment items."
+  ],
+  "Base.QuestlinesPanel.ObtainEquipmentWithRarityTask": [
+    "Obtain <b>{0}</b> <b>{1}</b> Equipment item.",
+    "Obtain <b>{0}</b> <b>{1}</b> Equipment items."
+  ],
+  "Base.QuestlinesPanel.OnlyUseInstantPlayTickets": [
+    "Win only using instant play tickets."
+  ],
+  "Base.QuestlinesPanel.OpenEventChestTask": [
+    "Spend event currency to receive a reward in a seasonal event {0} time.",
+    "Spend event currency to receive a reward in a seasonal event {0} times."
+  ],
+  "Base.QuestlinesPanel.OpenRiftTask": [
+    "Open any <b>Portal</b>.",
+    "Open any <b>Portal</b> <b>{0}</b> times."
+  ],
+  "Base.QuestlinesPanel.OpenSpecificRiftTask": [
+    "Open the {1}.",
+    "Open {1} rifts {0} times."
+  ],
+  "Base.QuestlinesPanel.OrAlternativeTask": [
+    "or"
+  ],
+  "Base.QuestlinesPanel.OrHigherHint": [
+    " or higher"
+  ],
+  "Base.QuestlinesPanel.PayResource": [
+    "Pay <b>{0} {1}</b>."
+  ],
+  "Base.QuestlinesPanel.PerformRitual": [
+    "Start a ritual.",
+    "Start <b>{0}</b> rituals."
+  ],
+  "Base.QuestlinesPanel.PerformRitualAtBuilding": [
+    "Start a ritual at <b>{1}</b>.",
+    "Start <b>{0}</b> rituals at <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.Production": [
+    "production",
+    "productions"
+  ],
+  "Base.QuestlinesPanel.QuestBattleTask": [
+    "Win this Battle."
+  ],
+  "Base.QuestlinesPanel.QuestIsTimeLocked": [
+    "This questline continues in:"
+  ],
+  "Base.QuestlinesPanel.ReachPvpTierTask": [
+    "Reach Arena Tier {0}."
+  ],
+  "Base.QuestlinesPanel.ResearchSpecificTechnology": [
+    "Research <b>{0}</b>."
+  ],
+  "Base.QuestlinesPanel.ResearchTechnology": [
+    "Research <b>{0}</b> technology.",
+    "Research <b>{0}</b> technologies."
+  ],
+  "Base.QuestlinesPanel.ResearchTechnologyForCity": [
+    "Research <b>{0}</b> technology for <b>{1}</b>.",
+    "Research <b>{0}</b> technologies for <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.ResearchTechnologyOfAge": [
+    "Research <b>{0}</b> technology from <b>{1}</b>.",
+    "Research <b>{0}</b> technologies from <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.ResearchTechnologyOfAgeForCity": [
+    "Research <b>{0}</b> technology of <b>{1}</b> for <b>{2}</b>.",
+    "Research <b>{0}</b> technologies of <b>{1}</b> for <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.Reward": [
+    "Reward"
+  ],
+  "Base.QuestlinesPanel.ScoutRegion": [
+    "Scout <b>{0}</b> region.",
+    "Scout <b>{0}</b> regions."
+  ],
+  "Base.QuestlinesPanel.ScoutRegionOfAge": [
+    "Scout <b>{0}</b> region of <b>{1}</b>.",
+    "Scout <b>{0}</b> regions of <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.ScoutRegionOfAgeAndFaction": [
+    "Scout <b>{0}</b> region of <b>{1}</b> ruled by <b>{2}</b>.",
+    "Scout <b>{0}</b> regions of <b>{1}</b> ruled by <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.ScoutRegionOfAgeAndLeader": [
+    "Scout <b>{0}</b> region of <b>{1}</b> ruled by <b>{2}</b>.",
+    "Scout <b>{0}</b> regions of <b>{1}</b> ruled by <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.ScoutRegionOfFaction": [
+    "Scout <b>{0}</b> region ruled by <b>{1}</b>.",
+    "Scout <b>{0}</b> regions ruled by <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.ScoutRegionOfLeader": [
+    "Scout <b>{0}</b> region ruled by <b>{1}</b>.",
+    "Scout <b>{0}</b> regions ruled by <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.ScoutSpecificRegion": [
+    "Scout <b>{0}</b>."
+  ],
+  "Base.QuestlinesPanel.SolveIncidentsTask": [
+    "Solve <b>{0}</b> <b>Incident</b>.",
+    "Solve <b>{0}</b> <b>Incidents</b>."
+  ],
+  "Base.QuestlinesPanel.SolveIncidentsTaskNoIncident": [
+    "Come back later to solve more incidents"
+  ],
+  "Base.QuestlinesPanel.SolveIncidentsTaskWaitForIncidents": [
+    "Wait for new incidents to appear"
+  ],
+  "Base.QuestlinesPanel.SolveQuestsTask": [
+    "Solve {0} Quest.",
+    "Solve {0} Quests."
+  ],
+  "Base.QuestlinesPanel.SpendResearchPointToAnySpecificWonder": [
+    "Spend <b>{0}</b> Research Point on any <b>{1}</b>.",
+    "Spend <b>{0}</b> Research Points on any <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.SpendResearchPointToAnyWonder": [
+    "Spend <b>{0}</b> Research Point on any Wonders.",
+    "Spend <b>{0}</b> Research Points on any Wonders."
+  ],
+  "Base.QuestlinesPanel.SpendResearchPointToOtherSpecificWonder": [
+    "Spend <b>{0}</b> Research Point on any <b>{1}</b> of other players.",
+    "Spend <b>{0}</b> Research Points on any <b>{1}</b> of other players."
+  ],
+  "Base.QuestlinesPanel.SpendResearchPointToOtherWonder": [
+    "Spend <b>{0}</b> Research Point on any Wonders of other players.",
+    "Spend <b>{0}</b> Research Points on any Wonders of other players."
+  ],
+  "Base.QuestlinesPanel.SpendResearchPointToOwnSpecificWonder": [
+    "Spend <b>{0}</b> Research Point on your <b>{1}</b>.",
+    "Spend <b>{0}</b> Research Points on your <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.SpendResearchPointToOwnWonder": [
+    "Spend <b>{0}</b> Research Point on any of your Wonders.",
+    "Spend <b>{0}</b> Research Points on any of your Wonders."
+  ],
+  "Base.QuestlinesPanel.SpendResearchPoints": [
+    "Spend <b>{0}</b> <b>Research Point</b>.",
+    "Spend <b>{0}</b> <b>Research Points</b>."
+  ],
+  "Base.QuestlinesPanel.SpendResourceTask": [
+    "Spend <b>{0} {1}</b>."
+  ],
+  "Base.QuestlinesPanel.StageOfRegion": [
+    "Stage {0} in {1}",
+    "Stages {0} in {1}"
+  ],
+  "Base.QuestlinesPanel.Start": [
+    "Start"
+  ],
+  "Base.QuestlinesPanel.StartAbilityTrainingForBarracksTask": [
+    "Start <b>{0}</b> ability training in the <b>{1}</b>",
+    "Start <b>{0}</b> ability trainings in the <b>{1}</b>"
+  ],
+  "Base.QuestlinesPanel.StartAbilityTrainingTask": [
+    "Start <b>{0}</b> ability training",
+    "Start <b>{0}</b> ability trainings"
+  ],
+  "Base.QuestlinesPanel.StartProduction": [
+    "Start <b>{0} {1}</b> {2}.",
+    "Start <b>{0} {1}</b> {2}."
+  ],
+  "Base.QuestlinesPanel.StartProductionFromBuilding": [
+    "Start <b>{0} {1}</b> {3} in a <b>{2}</b>.",
+    "Start <b>{0} {1}</b> {3} in a <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.StartProductionFromBuildingInSpecificCity": [
+    "Start <b>{0} {1}</b> {4} in a <b>{2}</b> in <b>{3}</b>.",
+    "Start <b>{0} {1}</b> {4} in a <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.QuestlinesPanel.StartProductionInAge": [
+    "Start <b>{0} {1}</b> {3} from <b>{2}</b>.",
+    "Start <b>{0} {1}</b> {3} from <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.StartProductionInAgeFromBuilding": [
+    "Start <b>{0} {1}</b> {5} in a <b>{2}</b> from <b>{4}</b>.",
+    "Start <b>{0} {1}</b> {5} in a <b>{2}</b> from <b>{4}</b>."
+  ],
+  "Base.QuestlinesPanel.StartProductionInAgeFromBuildingInSpecificCity": [
+    "Start <b>{0} {1}</b> {5} in a <b>{2}</b> in <b>{3}</b> from <b>{4}</b>.",
+    "Start <b>{0} {1}</b> {5} in a <b>{2}</b> in <b>{3}</b> from <b>{4}</b>."
+  ],
+  "Base.QuestlinesPanel.StartProductionInAgeInSpecificCity": [
+    "Start <b>{0} {1}</b> {4} in <b>{2}</b> from {3}.",
+    "Start <b>{0} {1}</b> {4} in <b>{2}</b> from {3}."
+  ],
+  "Base.QuestlinesPanel.StartProductionInSpecificCity": [
+    "Start <b>{0} {1}</b> {3} in <b>{2}</b>.",
+    "Start <b>{0} {1}</b> {3} in <b>{2}</b>."
+  ],
+  "Base.QuestlinesPanel.TranscendAnyRelicTask": [
+    "Transcend a <b>Relic</b>.",
+    "Transcend <b>Relics</b> <b>{0}</b> times."
+  ],
+  "Base.QuestlinesPanel.TranscendAnyRelicToStepTask": [
+    "Transcend a Relic to step <b>{0}</b>.",
+    "Transcend Relics to step <b>{0}</b> <b>{1}</b> times."
+  ],
+  "Base.QuestlinesPanel.TranscendRelicOfRarityTask": [
+    "Transcend a <b>{0}</b>-star Relic.",
+    "Transcend <b>{0}</b>-star Relics <b>{1}</b> times."
+  ],
+  "Base.QuestlinesPanel.TranscendRelicOfRarityToStepTask": [
+    "Transcend a <b>{0}</b>-star Relic to step <b>{1}</b>.",
+    "Transcend <b>{0}</b>-star Relics to step <b>{1}</b> <b>{2}</b> times."
+  ],
+  "Base.QuestlinesPanel.UseExcavationSiteTask": [
+    "Use the {1}.",
+    "Use the {1} {0} times."
+  ],
+  "Base.QuestlinesPanel.WinBattleAtLocationTask": [
+    "Win <b>{0}</b> <b>{1}</b> battle.",
+    "Win <b>{0}</b> <b>{1}</b> battles."
+  ],
+  "Base.QuestlinesPanel.WinBattleTask": [
+    "Win <b>{0}</b> battle.",
+    "Win <b>{0}</b> battles."
+  ],
+  "Base.QuestlinesPanel.WinBattleTaskNoBattles": [
+    "Win battles anywhere to solve this task."
+  ],
+  "Base.QuestlinesPanel.WinBattleWaveWithCommanderTask": [
+    "Win {0} battle wave, using the skill of commander <b>{1}</b>.",
+    "Win {0} battle waves, using the skill of commander <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.WinBattleWithHeroAtLocationTask": [
+    "Win <b>{0}</b> <b>{1}</b> battle with <b>{2:s}</b>.",
+    "Win <b>{0}</b> <b>{1}</b> battles with <b>{2:s}</b>."
+  ],
+  "Base.QuestlinesPanel.WinBattleWithHeroTask": [
+    "Win <b>{0:d}</b> battle with <b>{1:s}</b>.",
+    "Win <b>{0:d}</b> battles with <b>{1:s}</b>."
+  ],
+  "Base.QuestlinesPanel.WinBattleWithoutUnitTask": [
+    "Win {0} battle without using <b>{1}</b>.",
+    "Win {0} battles without using <b>{1}</b>."
+  ],
+  "Base.QuestlinesPanel.WinConsecutiveBattleTask": [
+    "Win <b>{0}</b> battle.",
+    "Win <b>{0}</b> consecutive battles."
+  ],
+  "Base.QuestlinesPanel.WithoutUsingInstantPlayTickets": [
+    "Win without instant play tickets."
+  ],
+  "Base.QuestlinesPanel.WonderContributionTask": [
+    "Fulfill <b>{0}</b> Wonder help request from other players.",
+    "Fulfill <b>{0}</b> Wonder help requests from other players."
+  ],
+  "Base.QuestlinesPanel.WonderInventionTask": [
+    "Invent <b>{0}</b> time.",
+    "Invent <b>{0}</b> times."
+  ]
+}

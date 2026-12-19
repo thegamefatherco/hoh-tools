@@ -1,0 +1,143 @@
+{
+  "Base.KeyboardShortcuts.Description.Alliance": [
+    "Alliance"
+  ],
+  "Base.KeyboardShortcuts.Description.Arena": [
+    "Arena"
+  ],
+  "Base.KeyboardShortcuts.Description.Battle": [
+    "Battle"
+  ],
+  "Base.KeyboardShortcuts.Description.Buildings": [
+    "Buildings"
+  ],
+  "Base.KeyboardShortcuts.Description.CampaignMap": [
+    "Campaign map"
+  ],
+  "Base.KeyboardShortcuts.Description.Chat": [
+    "Chat"
+  ],
+  "Base.KeyboardShortcuts.Description.Community": [
+    "Community"
+  ],
+  "Base.KeyboardShortcuts.Description.FifthHeroAbility": [
+    "5th hero ability"
+  ],
+  "Base.KeyboardShortcuts.Description.FifthProduction": [
+    "5th Production"
+  ],
+  "Base.KeyboardShortcuts.Description.FirstHeroAbility": [
+    "1st hero ability"
+  ],
+  "Base.KeyboardShortcuts.Description.FirstProduction": [
+    "1st Production"
+  ],
+  "Base.KeyboardShortcuts.Description.FourthHeroAbility": [
+    "4th hero ability"
+  ],
+  "Base.KeyboardShortcuts.Description.FourthProduction": [
+    "4th Production"
+  ],
+  "Base.KeyboardShortcuts.Description.GoodsOverview": [
+    "Goods overview"
+  ],
+  "Base.KeyboardShortcuts.Description.Heroes": [
+    "Heroes"
+  ],
+  "Base.KeyboardShortcuts.Description.Inventory": [
+    "Inventory"
+  ],
+  "Base.KeyboardShortcuts.Description.Leaderboard": [
+    "Leaderboard"
+  ],
+  "Base.KeyboardShortcuts.Description.MoveMode": [
+    "Move mode"
+  ],
+  "Base.KeyboardShortcuts.Description.Portal": [
+    "Portal"
+  ],
+  "Base.KeyboardShortcuts.Description.QuestPanel": [
+    "Quest panel"
+  ],
+  "Base.KeyboardShortcuts.Description.Research": [
+    "Research"
+  ],
+  "Base.KeyboardShortcuts.Description.SeasonPass": [
+    "Season pass"
+  ],
+  "Base.KeyboardShortcuts.Description.SecondHeroAbility": [
+    "2nd hero ability"
+  ],
+  "Base.KeyboardShortcuts.Description.SecondProduction": [
+    "2nd Production"
+  ],
+  "Base.KeyboardShortcuts.Description.Settings": [
+    "Settings"
+  ],
+  "Base.KeyboardShortcuts.Description.Shop": [
+    "Shop"
+  ],
+  "Base.KeyboardShortcuts.Description.SixthHeroAbility": [
+    "6th Hero Ability"
+  ],
+  "Base.KeyboardShortcuts.Description.SixthProduction": [
+    "6th Production"
+  ],
+  "Base.KeyboardShortcuts.Description.StartUpgrade": [
+    "Start Upgrade"
+  ],
+  "Base.KeyboardShortcuts.Description.Stash": [
+    "Stash Building"
+  ],
+  "Base.KeyboardShortcuts.Description.TabDown": [
+    "Tab Down"
+  ],
+  "Base.KeyboardShortcuts.Description.TabLeft": [
+    "Tab Left"
+  ],
+  "Base.KeyboardShortcuts.Description.TabRight": [
+    "Tab Right"
+  ],
+  "Base.KeyboardShortcuts.Description.TabUp": [
+    "Tab Up"
+  ],
+  "Base.KeyboardShortcuts.Description.Tesla": [
+    "Tesla Storms"
+  ],
+  "Base.KeyboardShortcuts.Description.ThirdHeroAbility": [
+    "3rd hero ability"
+  ],
+  "Base.KeyboardShortcuts.Description.ThirdProduction": [
+    "3rd Production"
+  ],
+  "Base.KeyboardShortcuts.Description.ToggleCulture": [
+    "Toggle culture"
+  ],
+  "Base.KeyboardShortcuts.Description.TreasureHunt": [
+    "Treasure hunt"
+  ],
+  "Base.KeyboardShortcuts.Description.Worker": [
+    "Worker management"
+  ],
+  "Base.KeyboardShortcuts.Section.Battle": [
+    "Battle"
+  ],
+  "Base.KeyboardShortcuts.Section.BattleOverview": [
+    "Battle overview"
+  ],
+  "Base.KeyboardShortcuts.Section.BuildingOverview": [
+    "Building Overview"
+  ],
+  "Base.KeyboardShortcuts.Section.City": [
+    "City"
+  ],
+  "Base.KeyboardShortcuts.Section.EventCity": [
+    "Allied Culture"
+  ],
+  "Base.KeyboardShortcuts.Section.MoveMode": [
+    "Move Mode"
+  ],
+  "Base.KeyboardShortcuts.Section.TabNavigation": [
+    "Tab Navigation"
+  ]
+}

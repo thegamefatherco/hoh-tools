@@ -1,0 +1,38 @@
+{
+  "Base.PvpPanel.DefenseTeam": [
+    "Defense Team"
+  ],
+  "Base.PvpPanel.EmptyDefenseTeamError": [
+    "Please pick some Heroes for your Defense Team."
+  ],
+  "Base.PvpPanel.EmptyMultiDefenseTeamError": [
+    "Please set up all 3 defense teams to apply."
+  ],
+  "Base.PvpPanel.Fight": [
+    "Fight"
+  ],
+  "Base.PvpPanel.Points": [
+    "Points"
+  ],
+  "Base.PvpPanel.Ranking": [
+    "Ranking"
+  ],
+  "Base.PvpPanel.Results": [
+    "Results"
+  ],
+  "Base.PvpPanel.RewardUnlockRequirementText": [
+    "Win battles {0}/{1} to unlock"
+  ],
+  "Base.PvpPanel.SeasonEndsIn": [
+    "Season ends in"
+  ],
+  "Base.PvpPanel.SeasonRewards": [
+    "{0} Season Rewards"
+  ],
+  "Base.PvpPanel.Team": [
+    "Team"
+  ],
+  "Base.PvpPanel.Tier": [
+    "Tier"
+  ]
+}

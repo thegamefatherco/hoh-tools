@@ -1,0 +1,20 @@
+{
+  "Base.InventoryItemDialog.BattleGameTargetHeadline": [
+    "Battle Item"
+  ],
+  "Base.InventoryItemDialog.BattleGameTargetText": [
+    "This item can be used from within a battle."
+  ],
+  "Base.InventoryItemDialog.BuildingTargetHeadline": [
+    "Building Item"
+  ],
+  "Base.InventoryItemDialog.BuildingTargetText": [
+    "This item can be used from within a building."
+  ],
+  "Base.InventoryItemDialog.StandardHeadline": [
+    "Reward Item"
+  ],
+  "Base.InventoryItemDialog.StandardText": [
+    "This item cannot be used within the inventory, but must be used within the respective context."
+  ]
+}

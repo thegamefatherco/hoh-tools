@@ -1,0 +1,65 @@
+{
+  "Base.UnlockableFeatures.Alliance": [
+    "Alliance"
+  ],
+  "Base.UnlockableFeatures.AutoBattle": [
+    "Automatic Battle"
+  ],
+  "Base.UnlockableFeatures.BattleSpeedUp": [
+    "1.5x Battle Speed"
+  ],
+  "Base.UnlockableFeatures.Bazaar": [
+    "Bazaar"
+  ],
+  "Base.UnlockableFeatures.ChronoShop": [
+    "Chrono Shop"
+  ],
+  "Base.UnlockableFeatures.DailyBonus": [
+    "Daily Bonus"
+  ],
+  "Base.UnlockableFeatures.Elitearena": [
+    "Elite Arena"
+  ],
+  "Base.UnlockableFeatures.Equipment": [
+    "Equipment"
+  ],
+  "Base.UnlockableFeatures.EquipmentMode2": [
+    "Sparta's Last Stand Historic Battle"
+  ],
+  "Base.UnlockableFeatures.EquipmentMode3": [
+    "Fall of Troy Historic Battle"
+  ],
+  "Base.UnlockableFeatures.EventCities": [
+    "Allied Culture Events"
+  ],
+  "Base.UnlockableFeatures.Events": [
+    "Events"
+  ],
+  "Base.UnlockableFeatures.Offerwall": [
+    "Offerwall"
+  ],
+  "Base.UnlockableFeatures.Pantheon": [
+    "Pantheon"
+  ],
+  "Base.UnlockableFeatures.PrivateChat": [
+    "Chat"
+  ],
+  "Base.UnlockableFeatures.Pvp": [
+    "Arena"
+  ],
+  "Base.UnlockableFeatures.Relics": [
+    "Relics"
+  ],
+  "Base.UnlockableFeatures.Rift": [
+    "Einstein's Portal"
+  ],
+  "Base.UnlockableFeatures.SeasonPass": [
+    "Season Pass"
+  ],
+  "Base.UnlockableFeatures.TreasureHunt": [
+    "Treasure Hunt"
+  ],
+  "Base.UnlockableFeatures.Wonders": [
+    "Wonders"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "Base.WoAAttackPopup.DistanceTimerHeading": [
+    "Return Time:"
+  ],
+  "Base.WoAAttackPopup.FatigueModifierDesc": [
+    "No fight is entirely free!\nAll participating heroes (Friend and Foe) are guaranteed to lose at least 4% Health per hero per battle, up to a total of {0}%, even if they outmatch their opponent.\nThis does not apply to battles with no enemies.\n"
+  ],
+  "Base.WoAAttackPopup.FatigueModifierTitle": [
+    "Attrition"
+  ],
+  "Base.WoAAttackPopup.FullSquadRequiredWarning": [
+    "You need to place {0} heroes to attack."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "Base.AccountSettingsPopup.EmailPopup": [
+    "Change E-mail"
+  ],
+  "Base.AccountSettingsPopup.Header": [
+    "Account Settings"
+  ],
+  "Base.AccountSettingsPopup.PasswordPopup": [
+    "Change Password"
+  ],
+  "Base.AccountSettingsPopup.ResendConfirmationMail": [
+    "Resend Confirmation Mail"
+  ],
+  "Base.AccountSettingsPopup.Username": [
+    "Username"
+  ]
+}

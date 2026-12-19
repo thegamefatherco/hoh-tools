@@ -1,0 +1,62 @@
+{
+  "Base.TreasureHuntRankingPanel.AllianceRank": [
+    "Alliance Rank"
+  ],
+  "Base.TreasureHuntRankingPanel.Bronze": [
+    "Bronze"
+  ],
+  "Base.TreasureHuntRankingPanel.Claim": [
+    "Claim"
+  ],
+  "Base.TreasureHuntRankingPanel.ClaimYourReward": [
+    "Claim your reward!"
+  ],
+  "Base.TreasureHuntRankingPanel.Gold": [
+    "Gold"
+  ],
+  "Base.TreasureHuntRankingPanel.Group": [
+    "Group"
+  ],
+  "Base.TreasureHuntRankingPanel.GroupRanking": [
+    "Group Ranking"
+  ],
+  "Base.TreasureHuntRankingPanel.Internal": [
+    "Internal"
+  ],
+  "Base.TreasureHuntRankingPanel.Iron": [
+    "Iron"
+  ],
+  "Base.TreasureHuntRankingPanel.LateJoiner": [
+    "Joined after the season started"
+  ],
+  "Base.TreasureHuntRankingPanel.MakeProgressToRank": [
+    "Progress in the Treasure Hunt to get ranked"
+  ],
+  "Base.TreasureHuntRankingPanel.NoRankingProgress": [
+    "No ranking entries available"
+  ],
+  "Base.TreasureHuntRankingPanel.Overlord": [
+    "Overlord"
+  ],
+  "Base.TreasureHuntRankingPanel.Platinum": [
+    "Platinum"
+  ],
+  "Base.TreasureHuntRankingPanel.Silver": [
+    "Silver"
+  ],
+  "Base.TreasureHuntRankingPanel.TreasureHuntLeague": [
+    "Treasure Hunt League"
+  ],
+  "Base.TreasureHuntRankingPanel.TreasureHuntLeagueInfo": [
+    "At the end of each <style=MC>Treasure Hunt</style>, the top alliances move a league up, while the bottom alliances move a league down.<br><br>There are six leagues: <style=MC>Iron</style>, <style=MC>Bronze</style>, <style=MC>Silver</style>, <style=MC>Gold</style>, <style=MC>Platinum</style>, and <style=MC>Overlord</style>. The higher the league, the better the rewards.<br><br>Make sure to complete <b>at least 3 encounters</b> to obtain your rewards."
+  ],
+  "Base.TreasureHuntRankingPanel.TreasureHuntLeagueRewards": [
+    "First Place Rewards:"
+  ],
+  "Base.TreasureHuntRankingPanel.TreasureHuntRanking": [
+    "Treasure Hunt Ranking"
+  ],
+  "Base.TreasureHuntRankingPanel.YourRank": [
+    "Your Rank"
+  ]
+}

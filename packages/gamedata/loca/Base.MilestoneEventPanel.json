@@ -1,0 +1,17 @@
+{
+  "Base.MilestoneEventPanel.ClaimAll": [
+    "Claim All"
+  ],
+  "Base.MilestoneEventPanel.CurrentPoints": [
+    "Current Points:"
+  ],
+  "Base.MilestoneEventPanel.DailyCapResetIn": [
+    "Daily cap reset in: {0}"
+  ],
+  "Base.MilestoneEventPanel.Go": [
+    "Go"
+  ],
+  "Base.MilestoneEventPanel.MainReward": [
+    "Main Reward"
+  ]
+}

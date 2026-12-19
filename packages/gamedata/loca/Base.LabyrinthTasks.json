@@ -1,0 +1,20 @@
+{
+  "Base.LabyrinthTasks.LeaderboardEvent_SherlockHolmes2027_Labyrinth_1.task_description": [
+    "Win battles while solving cases to receive Trophies! Elite battles, mini bosses and Moriarty give more."
+  ],
+  "Base.LabyrinthTasks.LeaderboardEvent_SherlockHolmes2027_Labyrinth_1.task_name": [
+    "Sherlock Holmes vs. Moriarty"
+  ],
+  "Base.LabyrinthTasks.LeaderboardEvent_SherlockHolmes2027_Labyrinth_Battle_1_Task_1.description": [
+    "Win a battle or a rescue during a case"
+  ],
+  "Base.LabyrinthTasks.LeaderboardEvent_SherlockHolmes2027_Labyrinth_Elite_1_Task_1.description": [
+    "Win an elite battle during a case"
+  ],
+  "Base.LabyrinthTasks.LeaderboardEvent_SherlockHolmes2027_Labyrinth_MiniBoss_1_Task_1.description": [
+    "Defeat a mini boss during a case"
+  ],
+  "Base.LabyrinthTasks.LeaderboardEvent_SherlockHolmes2027_Labyrinth_Moriarty_1_Task_1.description": [
+    "Defeat Moriarty at the end of a case"
+  ]
+}

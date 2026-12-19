@@ -1,0 +1,17 @@
+{
+  "Base.GatedExpansionPopup.Activate": [
+    "Activate expansion"
+  ],
+  "Base.GatedExpansionPopup.AdjacentExpansionUnlocked": [
+    "You need to unlock an adjacent expansion first"
+  ],
+  "Base.GatedExpansionPopup.Remove": [
+    "Remove the obstacle"
+  ],
+  "Base.GatedExpansionPopup.RemoveGlacier": [
+    "Remove the Glacier"
+  ],
+  "Base.GatedExpansionPopup.Repair": [
+    "Repair the Bridge"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "Base.EquipmentTooltipHistoricBattle.Encounter_SiegeOfOrleans_1_FirstUnlock_1.description": [
+    "Equipment gained here description"
+  ],
+  "Base.EquipmentTooltipHistoricBattle.Encounter_SiegeOfOrleans_1_FirstUnlock_1.title": [
+    "Equipment reward"
+  ],
+  "Base.EquipmentTooltipHistoricBattle.Generic.description": [
+    "You will get {0} item",
+    "You will get {0} items"
+  ],
+  "Base.EquipmentTooltipHistoricBattle.Generic.title": [
+    "Equipment reward"
+  ]
+}

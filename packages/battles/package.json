@@ -9,8 +9,10 @@
   },
   "scripts": {
     "check-types": "tsc --noEmit",
-    "test": "bun test",
-    "build:data": "bun scripts/build-data.ts"
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@hoh-tools/gamedata": "workspace:*"
   },
   "devDependencies": {
     "@hoh-tools/config": "workspace:*",

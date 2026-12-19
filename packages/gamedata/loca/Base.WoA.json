@@ -1,0 +1,80 @@
+{
+  "Base.WoA.BannerConflictPhase": [
+    "Conflict!"
+  ],
+  "Base.WoA.BannerPreparationPhase": [
+    "Prepare for Battle"
+  ],
+  "Base.WoA.BannerResolutionPhase": [
+    "Conflict ended"
+  ],
+  "Base.WoA.BattlefieldNotPreparedYet": [
+    "Battlefield is not prepared yet. Check back later."
+  ],
+  "Base.WoA.ConflictEndsIn": [
+    "Battle ends in:"
+  ],
+  "Base.WoA.ConflictEndsInCountdown": [
+    "Battle ends in: {0}"
+  ],
+  "Base.WoA.ConflictStartsIn": [
+    "Battle starts in:"
+  ],
+  "Base.WoA.ConflictStartsInCountdown": [
+    "Battle starts in: {0}"
+  ],
+  "Base.WoA.HasEnded": [
+    "has ended"
+  ],
+  "Base.WoA.Header": [
+    "Battle for Atlantis"
+  ],
+  "Base.WoA.HeroIsGarrisoned": [
+    "Hero is garrisoned at {0:s}"
+  ],
+  "Base.WoA.HeroIsKnockedOut": [
+    "Hero is knocked out"
+  ],
+  "Base.WoA.HeroIsRepairing": [
+    "Hero is repairing at {0:s}"
+  ],
+  "Base.WoA.HeroIsReturning": [
+    "Hero is returning to headquarters"
+  ],
+  "Base.WoA.LeaveAllianceWarning": [
+    "You are currently participating in a Battle for Atlantis event. Leaving your alliance will end your participation, and you will not be able to rejoin the event with a new alliance."
+  ],
+  "Base.WoA.LeftActiveEventMessage": [
+    "You left the Battle for Atlantis event."
+  ],
+  "Base.WoA.NeutralFaction": [
+    "Atlantean Remnants"
+  ],
+  "Base.WoA.NextSeasonIn": [
+    "Next season in:"
+  ],
+  "Base.WoA.NotPartOfActiveEventMessage": [
+    "You are not part of this Battle for Atlantis event."
+  ],
+  "Base.WoA.OpponentSquadUpdated": [
+    "Opponent squad has been updated!"
+  ],
+  "Base.WoA.Recap": [
+    "Recap"
+  ],
+  "Base.WoA.RefreshStateMessage": [
+    "Oops! Something went wrong with the game data.\nWe’re refreshing it to get you back on track.\n\n{0}\n{1}\n"
+  ],
+  "Base.WoA.ResolutionEndsIn": [
+    "Ends in:"
+  ],
+  "Base.WoA.SquadPresetUnavailableHeroes": [
+    "Some heroes in this preset are currently unavailable."
+  ],
+  "Base.WoA.VictoryPointsDesc": [
+    "Victory Points contribute to your alliance ranking. The alliance with the most Victory Points wins the event!"
+  ],
+  "Base.WoA.VictoryPointsTitle": [
+    "Victory Points"
+  ]
+}

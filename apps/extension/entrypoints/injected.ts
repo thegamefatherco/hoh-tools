@@ -8,7 +8,10 @@ const PATCH_WINDOW_KEY = "__hohtools_proxy_patched";
 
 /** All game calls: equipment actions answer with an empty body, so their requests matter. */
 const WATCH_RULES: WatchRules = {
-  paths: { "/game/startup": { event: ProxyEvent.STARTUP } },
+  paths: {
+    "/game/startup": { event: ProxyEvent.STARTUP },
+    "/game/wakeup": { event: ProxyEvent.WAKEUP },
+  },
   prefixes: [{ event: ProxyEvent.GAME, prefix: "/game/" }],
 };
 

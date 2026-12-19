@@ -1,0 +1,11 @@
+{
+  "Base.TreasureHuntAttemptShopPopup.Headline": [
+    "Buy Attempts"
+  ],
+  "Base.TreasureHuntAttemptShopPopup.MapCompleted": [
+    "You already completed the Treasure Hunt! No more attempts needed."
+  ],
+  "Base.TreasureHuntAttemptShopPopup.MaxReached": [
+    "You can't buy more Attempts"
+  ]
+}

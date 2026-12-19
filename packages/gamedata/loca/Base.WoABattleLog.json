@@ -1,0 +1,47 @@
+{
+  "Base.WoABattleLog.CenterUnlocked": [
+    "The center can be captured now."
+  ],
+  "Base.WoABattleLog.DamagedEnemies": [
+    "{0} damaged enemies at {1}."
+  ],
+  "Base.WoABattleLog.DefenseWon": [
+    "{0} won a defense at {1}."
+  ],
+  "Base.WoABattleLog.Empty": [
+    "No actions yet."
+  ],
+  "Base.WoABattleLog.Garrisoned": [
+    "{0} garrisoned a slot at {1}."
+  ],
+  "Base.WoABattleLog.HealedHeroes": [
+    "{0} healed heroes at {1}."
+  ],
+  "Base.WoABattleLog.InnerRingUnlocked": [
+    "The inner ring can be captured now."
+  ],
+  "Base.WoABattleLog.PoiCaptured": [
+    "Your alliance gained control of {0}."
+  ],
+  "Base.WoABattleLog.PoiLost": [
+    "Your alliance lost control of {0}."
+  ],
+  "Base.WoABattleLog.RepairStarted": [
+    "{0} started repairs at {1}."
+  ],
+  "Base.WoABattleLog.SlotBreached": [
+    "{0} breached a slot at {1}."
+  ],
+  "Base.WoABattleLog.SlotLost": [
+    "A slot was lost at {0}."
+  ],
+  "Base.WoABattleLog.Start": [
+    "End of log."
+  ],
+  "Base.WoABattleLog.Title": [
+    "Battle Log"
+  ],
+  "Base.WoABattleLog.Withdrawn": [
+    "{0} withdrew heroes from {1}."
+  ]
+}

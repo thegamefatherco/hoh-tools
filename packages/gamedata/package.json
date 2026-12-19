@@ -1,0 +1,39 @@
+{
+  "name": "@hoh-tools/gamedata",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./game.json": "./game.json",
+    "./icons": "./src/icons.ts",
+    "./battles": "./src/battles/data.ts",
+    "./city-layout": "./src/city-layout/data.ts",
+    "./equipment": "./src/equipment/data.ts",
+    "./negotiation": "./src/negotiation/data.ts",
+    "./proto/equipment-events": "./src/proto/equipment-events.ts",
+    "./proto/hunt-events": "./src/proto/hunt-events.ts",
+    "./proto/negotiation-events": "./src/proto/negotiation-events.ts",
+    "./proto/startup": "./src/proto/startup.ts",
+    "./proto/google/*": "./src/proto/generated/ts/google/protobuf/*.ts",
+    "./proto/generated/*": "./src/proto/generated/ts/*.ts"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "check-sources": "bun scripts/check-sources.ts",
+    "decode-capture": "bun scripts/decode-capture.ts",
+    "test": "bun test",
+    "update": "bun scripts/update.ts",
+    "protobuf:generate": "buf generate",
+    "protobuf:lint": "buf lint proto"
+  },
+  "dependencies": {
+    "@protobuf-ts/runtime": "^2.11.1"
+  },
+  "devDependencies": {
+    "@bufbuild/buf": "^1.75.0",
+    "@hoh-tools/config": "workspace:*",
+    "@protobuf-ts/plugin": "^2.11.1",
+    "@types/bun": "latest",
+    "typescript": "^6.0.3"
+  }
+}

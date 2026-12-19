@@ -1,0 +1,20 @@
+{
+  "Base.RPSInfoPopup.BlueUnits": [
+    "<color=#479AFF><uppercase>Blue units</uppercase></color> deal {0} damage to <color=#FF4C31>Red units</color> and {1}<nobr> damage to <color=#089C00>Green units</color>."
+  ],
+  "Base.RPSInfoPopup.GreenUnits": [
+    "<color=#089C00><uppercase>Green units</uppercase></color> deal {0} damage to <color=#479AFF>Blue units</color> and {1}<nobr> damage to <color=#FF4C31>Red units</color>."
+  ],
+  "Base.RPSInfoPopup.PurpleUnits": [
+    "<color=#7C3BE3><uppercase>Purple units</uppercase></color> deal {0} damage to <color=#D7940E>Yellow units</color> and {1}<nobr> damage to <color=#7C3BE3>Purple units</color>."
+  ],
+  "Base.RPSInfoPopup.RPSHeadline": [
+    "Color advantage system"
+  ],
+  "Base.RPSInfoPopup.RedUnits": [
+    "<color=#FF4C31><uppercase>Red units</uppercase></color> deal {0} damage to <color=#089C00>Green units</color> and {1}<nobr> damage to <color=#479AFF>Blue units</color>."
+  ],
+  "Base.RPSInfoPopup.YellowUnits": [
+    "<color=#D7940E><uppercase>Yellow units</uppercase></color> deal {0} damage to <color=#7C3BE3>Purple units</color> and {1}<nobr> damage to <color=#D7940E>Yellow units</color>."
+  ]
+}

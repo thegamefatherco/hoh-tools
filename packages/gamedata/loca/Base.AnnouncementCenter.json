@@ -1,0 +1,26 @@
+{
+  "Base.AnnouncementCenter.Event_Calendar": [
+    "Event Calendar"
+  ],
+  "Base.AnnouncementCenter.Event_Calendar_Disclaimer": [
+    "Event dates and times are subject to change."
+  ],
+  "Base.AnnouncementCenter.Event_Name": [
+    "Event"
+  ],
+  "Base.AnnouncementCenter.Headline": [
+    "Community"
+  ],
+  "Base.AnnouncementCenter.Info_Name": [
+    "Info"
+  ],
+  "Base.AnnouncementCenter.News": [
+    "News"
+  ],
+  "Base.AnnouncementCenter.NoMessages": [
+    "There is no news available"
+  ],
+  "Base.AnnouncementCenter.Social": [
+    "Social"
+  ]
+}

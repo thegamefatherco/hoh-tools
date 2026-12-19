@@ -1,0 +1,1004 @@
+{
+  "Base.EventBattleBoosts.AScandalInBohemia_Desc": [
+    "Her ability also increases her Evasion by {evasion} for {duration}"
+  ],
+  "Base.EventBattleBoosts.AScandalInBohemia_Name": [
+    "A Scandal in Bohemia"
+  ],
+  "Base.EventBattleBoosts.Adrenaline_Desc": [
+    "Defeating an enemy charges the ability by {charge_on_kill}. Cooldown: {cooldown}"
+  ],
+  "Base.EventBattleBoosts.Adrenaline_Name": [
+    "Adrenaline"
+  ],
+  "Base.EventBattleBoosts.Almanac_Desc": [
+    "Enemies blocked by his ability get {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.Almanac_Name": [
+    "Almanac"
+  ],
+  "Base.EventBattleBoosts.Ambush_Desc": [
+    "{delay} into each wave, Stuns all enemies for {stun_duration}"
+  ],
+  "Base.EventBattleBoosts.Ambush_Name": [
+    "Ambush"
+  ],
+  "Base.EventBattleBoosts.Ambushed_Desc": [
+    "{delay} into each wave, Stuns a random allied Hero for {stun_duration}"
+  ],
+  "Base.EventBattleBoosts.Ambushed_Name": [
+    "Ambushed"
+  ],
+  "Base.EventBattleBoosts.AnalyticalEngine_Desc": [
+    "Her Basic Attacks have a {chance} chance to place a Clue"
+  ],
+  "Base.EventBattleBoosts.AnalyticalEngine_Name": [
+    "Analytical Engine"
+  ],
+  "Base.EventBattleBoosts.AppleShot_Desc": [
+    "His ability deals {dmg_per_clue} more DMG per Clue on the target"
+  ],
+  "Base.EventBattleBoosts.AppleShot_Name": [
+    "Apple Shot"
+  ],
+  "Base.EventBattleBoosts.ArmyDoctor_Desc": [
+    "His ability also increases DEF of all allies by {def_buff} for {duration}"
+  ],
+  "Base.EventBattleBoosts.ArmyDoctor_Name": [
+    "Army Doctor"
+  ],
+  "Base.EventBattleBoosts.AspsSecret_Desc": [
+    "Enemies she Mind Controls get {atk_spd} ATK SPD while they have a Clue"
+  ],
+  "Base.EventBattleBoosts.AspsSecret_Name": [
+    "Asp's Secret"
+  ],
+  "Base.EventBattleBoosts.Blackmail_Desc": [
+    "Her Basic Attacks steal {atk_steal} ATK for {duration}. Stacks up to {max_stacks} times"
+  ],
+  "Base.EventBattleBoosts.Blackmail_Name": [
+    "Blackmail"
+  ],
+  "Base.EventBattleBoosts.Bloodhound_Desc": [
+    "His ability Heals him {heal_per_clue} more Max. HP per Clue allies place (max {max_enemies})"
+  ],
+  "Base.EventBattleBoosts.Bloodhound_Name": [
+    "Bloodhound"
+  ],
+  "Base.EventBattleBoosts.Bloodlust_Desc": [
+    "Ability kills increase ATK by {atk_bonus}. Stacks up to {max_stacks} times"
+  ],
+  "Base.EventBattleBoosts.Bloodlust_Name": [
+    "Bloodlust"
+  ],
+  "Base.EventBattleBoosts.Bloodrush_Desc": [
+    "Defeating an enemy Heals {heal_percentage} of Max. HP. Cooldown: {cooldown}"
+  ],
+  "Base.EventBattleBoosts.Bloodrush_Name": [
+    "Bloodrush"
+  ],
+  "Base.EventBattleBoosts.BluntedBlades_Desc": [
+    "Reduces ATK of all allies by {attack}"
+  ],
+  "Base.EventBattleBoosts.BluntedBlades_Name": [
+    "Blunted Blades"
+  ],
+  "Base.EventBattleBoosts.Bodyguard_Desc": [
+    "Gives {transfer_percentage} of own Max. HP to allied Heroes below {hp_threshold} HP (once each)"
+  ],
+  "Base.EventBattleBoosts.Bodyguard_Name": [
+    "Bodyguard"
+  ],
+  "Base.EventBattleBoosts.BonelessCunning_Desc": [
+    "Increases allies' ATK by {atk_per_clue} per Clue allies place (max {max_enemies})"
+  ],
+  "Base.EventBattleBoosts.BonelessCunning_Name": [
+    "Boneless Cunning"
+  ],
+  "Base.EventBattleBoosts.BookOfFiveRings_Desc": [
+    "Each strike of his ability has a {chance} chance to place a Clue"
+  ],
+  "Base.EventBattleBoosts.BookOfFiveRings_Name": [
+    "Book of Five Rings"
+  ],
+  "Base.EventBattleBoosts.Bulwark_Desc": [
+    "At wave start, Shields themselves for {shield} of their Max. HP for {duration}"
+  ],
+  "Base.EventBattleBoosts.Bulwark_Name": [
+    "Bulwark"
+  ],
+  "Base.EventBattleBoosts.ByTheBook_Desc": [
+    "His ability also increases his DEF by {def_buff} for {duration}"
+  ],
+  "Base.EventBattleBoosts.ByTheBook_Name": [
+    "By the Book"
+  ],
+  "Base.EventBattleBoosts.CalculatedRisk_Desc": [
+    "Enemies his ability places a Clue on lose {atk_debuff} ATK for {duration}"
+  ],
+  "Base.EventBattleBoosts.CalculatedRisk_Name": [
+    "Calculated Risk"
+  ],
+  "Base.EventBattleBoosts.CannotTellALie_Desc": [
+    "Enemies hit by his ability get {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.CannotTellALie_Name": [
+    "Cannot Tell a Lie"
+  ],
+  "Base.EventBattleBoosts.CaseClosed_Desc": [
+    "When an enemy Hero with a Clue is defeated, Heals allies for {heal_percentage} of Max. HP"
+  ],
+  "Base.EventBattleBoosts.CaseClosed_Name": [
+    "Case Closed"
+  ],
+  "Base.EventBattleBoosts.CheatDeath_Desc": [
+    "The first {saves} defeated Heroes survive with {heal_percentage} of their Max. HP"
+  ],
+  "Base.EventBattleBoosts.CheatDeath_Name": [
+    "Cheat Death"
+  ],
+  "Base.EventBattleBoosts.ChivalricCode_Desc": [
+    "When an enemy with a Clue is defeated, his buffed ally Heals {heal} of Max. HP"
+  ],
+  "Base.EventBattleBoosts.ChivalricCode_Name": [
+    "Chivalric Code"
+  ],
+  "Base.EventBattleBoosts.ClearHead_Desc": [
+    "Increases Ability Charge speed by {focus_regen}"
+  ],
+  "Base.EventBattleBoosts.ClearHead_Name": [
+    "Clear Head"
+  ],
+  "Base.EventBattleBoosts.ClearMind_Desc": [
+    "Their Heals also cleanse Mind Control and Charm"
+  ],
+  "Base.EventBattleBoosts.ClearMind_Name": [
+    "Clear Mind"
+  ],
+  "Base.EventBattleBoosts.Codex_Desc": [
+    "Enemies near his landing point get {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.Codex_Name": [
+    "Codex"
+  ],
+  "Base.EventBattleBoosts.ColdReading_Desc": [
+    "His ability also reduces enemy Accuracy by {accuracy_per_clue} per Clue for {duration}"
+  ],
+  "Base.EventBattleBoosts.ColdReading_Name": [
+    "Cold Reading"
+  ],
+  "Base.EventBattleBoosts.ColdSnap_Desc": [
+    "{delay} into each wave, Freezes the {targets} highest-ATK enemies for {freeze_duration}"
+  ],
+  "Base.EventBattleBoosts.ColdSnap_Name": [
+    "Cold Snap"
+  ],
+  "Base.EventBattleBoosts.ConcussiveRounds_Desc": [
+    "Basic Attacks have a {chance} chance to Stun the target for {stun_duration}"
+  ],
+  "Base.EventBattleBoosts.ConcussiveRounds_Name": [
+    "Concussive Rounds"
+  ],
+  "Base.EventBattleBoosts.ConquerorsInsight_Desc": [
+    "Enemies he Mind Controls get {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.ConquerorsInsight_Name": [
+    "Conqueror's Insight"
+  ],
+  "Base.EventBattleBoosts.Contagion_Desc": [
+    "Defeated enemies spread their negative effects to the nearest enemy"
+  ],
+  "Base.EventBattleBoosts.Contagion_Name": [
+    "Contagion"
+  ],
+  "Base.EventBattleBoosts.CourtIntrigue_Desc": [
+    "Enemies she Charms get {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.CourtIntrigue_Name": [
+    "Court Intrigue"
+  ],
+  "Base.EventBattleBoosts.Crescendo_Desc": [
+    "Enemies Stunned by his ability get Clues: {first_clues}, then {second_clues}, then {later_clues} per use"
+  ],
+  "Base.EventBattleBoosts.Crescendo_Name": [
+    "Crescendo"
+  ],
+  "Base.EventBattleBoosts.CriminalNetwork_Desc": [
+    "When allies Mind Control an enemy, its nearest ally gets {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.CriminalNetwork_Name": [
+    "Criminal Network"
+  ],
+  "Base.EventBattleBoosts.CriticalCare_Desc": [
+    "Their Heals have a {crit_heal_chance} chance to be a critical Heal"
+  ],
+  "Base.EventBattleBoosts.CriticalCare_Name": [
+    "Critical Care"
+  ],
+  "Base.EventBattleBoosts.CunningEye_Desc": [
+    "His Basic Attacks have a {chance} chance to place a Clue"
+  ],
+  "Base.EventBattleBoosts.CunningEye_Name": [
+    "Cunning Eye"
+  ],
+  "Base.EventBattleBoosts.CurseOfThePharaoh_Desc": [
+    "Increases his DEF by {def_per_clue} per Clue allies place (max {max_clued})"
+  ],
+  "Base.EventBattleBoosts.CurseOfThePharaoh_Name": [
+    "Curse of the Pharaoh"
+  ],
+  "Base.EventBattleBoosts.DeadlyEdge_Desc": [
+    "Increases Crit DMG by {crit_damage}"
+  ],
+  "Base.EventBattleBoosts.DeadlyEdge_Name": [
+    "Deadly Edge"
+  ],
+  "Base.EventBattleBoosts.DemonKingsVerdict_Desc": [
+    "His ability deals {dmg_per_clue} more DMG per Clue on the target"
+  ],
+  "Base.EventBattleBoosts.DemonKingsVerdict_Name": [
+    "Demon King's Verdict"
+  ],
+  "Base.EventBattleBoosts.Disarm_Desc": [
+    "Basic Attacks have a {chance} chance to cleanse all positive effects"
+  ],
+  "Base.EventBattleBoosts.Disarm_Name": [
+    "Disarm"
+  ],
+  "Base.EventBattleBoosts.DoubleStrike_Desc": [
+    "Basic Attacks have a {chance} chance to hit again for {damage_percentage} of ATK"
+  ],
+  "Base.EventBattleBoosts.DoubleStrike_Name": [
+    "Double Strike"
+  ],
+  "Base.EventBattleBoosts.Dragnet_Desc": [
+    "Enemies his ability places a Clue on are Stunned for {stun}"
+  ],
+  "Base.EventBattleBoosts.Dragnet_Name": [
+    "Dragnet"
+  ],
+  "Base.EventBattleBoosts.EdictsOfAshoka_Desc": [
+    "His ability also places {clues} Clues on the {targets} highest-ATK enemies"
+  ],
+  "Base.EventBattleBoosts.EdictsOfAshoka_Name": [
+    "Edicts of Ashoka"
+  ],
+  "Base.EventBattleBoosts.Elementary_Desc": [
+    "His ability places {clues} Clues instead of 1"
+  ],
+  "Base.EventBattleBoosts.Elementary_Name": [
+    "Elementary"
+  ],
+  "Base.EventBattleBoosts.Emancipation_Desc": [
+    "Increases allies' DEF by {def_per_clue} per Clue allies place (max {max_enemies})"
+  ],
+  "Base.EventBattleBoosts.Emancipation_Name": [
+    "Emancipation"
+  ],
+  "Base.EventBattleBoosts.EpicOfEvidence_Desc": [
+    "Enemies he Stuns get {clues} Clue(s)"
+  ],
+  "Base.EventBattleBoosts.EpicOfEvidence_Name": [
+    "Epic of Evidence"
+  ],
+  "Base.EventBattleBoosts.ExposedWeakness_Desc": [
+    "Their ability also makes all enemies take {damage_amp} more DMG for {duration}"
+  ],
+  "Base.EventBattleBoosts.ExposedWeakness_Name": [
+    "Exposed Weakness"
+  ],
+  "Base.EventBattleBoosts.FaceThatLaunched_Desc": [
+    "When her Warrior spawns, enemies within a radius of {radius} get {clues} Clue(s)"
+  ],
+  "Base.EventBattleBoosts.FaceThatLaunched_Name": [
+    "Face That Launched"
+  ],
+  "Base.EventBattleBoosts.FemmeFatale_Desc": [
+    "Her ability also Charms the target for {charm_duration}"
+  ],
+  "Base.EventBattleBoosts.FemmeFatale_Name": [
+    "Femme Fatale"
+  ],
+  "Base.EventBattleBoosts.FieldCare_Desc": [
+    "Increases Heals received by {heal_taken} and Shields by {shield_taken}"
+  ],
+  "Base.EventBattleBoosts.FieldCare_Name": [
+    "Field Care"
+  ],
+  "Base.EventBattleBoosts.FlightLog_Desc": [
+    "When she rescues an ally, places {clues} Clues on the nearest enemy Hero"
+  ],
+  "Base.EventBattleBoosts.FlightLog_Name": [
+    "Flight Log"
+  ],
+  "Base.EventBattleBoosts.Fortified_Desc": [
+    "Increases Max. HP by {max_hp}"
+  ],
+  "Base.EventBattleBoosts.Fortified_Name": [
+    "Fortified"
+  ],
+  "Base.EventBattleBoosts.Frenzy_Desc": [
+    "Every {interval}, increases ATK SPD by {atk_speed_bonus} for {duration}"
+  ],
+  "Base.EventBattleBoosts.Frenzy_Name": [
+    "Frenzy"
+  ],
+  "Base.EventBattleBoosts.Gloriana_Desc": [
+    "Increases allies' Crit Chance by {crit_per_clue} per Clue allies place (max {max_enemies})"
+  ],
+  "Base.EventBattleBoosts.Gloriana_Name": [
+    "Gloriana"
+  ],
+  "Base.EventBattleBoosts.GovernmentFunding_Desc": [
+    "Allies he funds also get {crit_chance} Crit Chance for {duration}"
+  ],
+  "Base.EventBattleBoosts.GovernmentFunding_Name": [
+    "Government Funding"
+  ],
+  "Base.EventBattleBoosts.GrailQuest_Desc": [
+    "Each strike of his ability has a {chance} chance to place a Clue"
+  ],
+  "Base.EventBattleBoosts.GrailQuest_Name": [
+    "Grail Quest"
+  ],
+  "Base.EventBattleBoosts.GrandStrategy_Desc": [
+    "Increases allies' Evasion by {evasion_per_clue} per Clue allies place (max {max_enemies})"
+  ],
+  "Base.EventBattleBoosts.GrandStrategy_Name": [
+    "Grand Strategy"
+  ],
+  "Base.EventBattleBoosts.GrisGris_Desc": [
+    "Her Poison deals {dmg_per_clue} more DMG per Clue on the target"
+  ],
+  "Base.EventBattleBoosts.GrisGris_Name": [
+    "Gris-Gris"
+  ],
+  "Base.EventBattleBoosts.Hardened_Desc": [
+    "Increases DEF by {defense}"
+  ],
+  "Base.EventBattleBoosts.Hardened_Name": [
+    "Hardened"
+  ],
+  "Base.EventBattleBoosts.HeadStart_Desc": [
+    "At the start of the battle, charges the ability by {initial_focus}"
+  ],
+  "Base.EventBattleBoosts.HeadStart_Name": [
+    "Head Start"
+  ],
+  "Base.EventBattleBoosts.HedgedBets_Desc": [
+    "Allies whose DEF he increases also Heal {heal} of their Max. HP"
+  ],
+  "Base.EventBattleBoosts.HedgedBets_Name": [
+    "Hedged Bets"
+  ],
+  "Base.EventBattleBoosts.HiddenBlade_Desc": [
+    "Her ability deals {dmg_per_clue} more DMG per Clue on the target"
+  ],
+  "Base.EventBattleBoosts.HiddenBlade_Name": [
+    "Hidden Blade"
+  ],
+  "Base.EventBattleBoosts.HighlandWitness_Desc": [
+    "Enemies hit by his ability get {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.HighlandWitness_Name": [
+    "Highland Witness"
+  ],
+  "Base.EventBattleBoosts.HuntedHeel_Desc": [
+    "Defeating an enemy with a Clue increases his ATK SPD by {atk_spd} for {duration}"
+  ],
+  "Base.EventBattleBoosts.HuntedHeel_Name": [
+    "Hunted Heel"
+  ],
+  "Base.EventBattleBoosts.IklwaMarks_Desc": [
+    "Each of his projectiles has a {chance} chance to place a Clue"
+  ],
+  "Base.EventBattleBoosts.IklwaMarks_Name": [
+    "Iklwa Marks"
+  ],
+  "Base.EventBattleBoosts.ImperialCensor_Desc": [
+    "Her ability places {clues} Clues on each target"
+  ],
+  "Base.EventBattleBoosts.ImperialCensor_Name": [
+    "Imperial Censor"
+  ],
+  "Base.EventBattleBoosts.ImperialEngineering_Desc": [
+    "Increases Max. HP and DEF of Big Ben by {stat_bonus}"
+  ],
+  "Base.EventBattleBoosts.ImperialEngineering_Name": [
+    "Imperial Engineering"
+  ],
+  "Base.EventBattleBoosts.Inquisition_Desc": [
+    "Her Shields get {shield_per_clue} stronger per Clue allies place (max {max_clued})"
+  ],
+  "Base.EventBattleBoosts.Inquisition_Name": [
+    "Inquisition"
+  ],
+  "Base.EventBattleBoosts.InspiredOnslaught_Desc": [
+    "Their ability also gives allies {atk_bonus} of the holder's ATK for {duration}"
+  ],
+  "Base.EventBattleBoosts.InspiredOnslaught_Name": [
+    "Inspired Onslaught"
+  ],
+  "Base.EventBattleBoosts.Intermission_Desc": [
+    "{delay} into each wave, Heals all allies for {missing_hp_heal} of their missing HP"
+  ],
+  "Base.EventBattleBoosts.Intermission_Name": [
+    "Intermission"
+  ],
+  "Base.EventBattleBoosts.IronWill_Desc": [
+    "Their ability also increases their DEF by {def_buff} for {duration}"
+  ],
+  "Base.EventBattleBoosts.IronWill_Name": [
+    "Iron Will"
+  ],
+  "Base.EventBattleBoosts.JudgementOfMinos_Desc": [
+    "His Heals get {heal_per_clue} stronger per Clue allies place (max {max_clued})"
+  ],
+  "Base.EventBattleBoosts.JudgementOfMinos_Name": [
+    "Judgement of Minos"
+  ],
+  "Base.EventBattleBoosts.KeenEye_Desc": [
+    "Increases Crit Chance by {crit_chance}"
+  ],
+  "Base.EventBattleBoosts.KeenEye_Name": [
+    "Keen Eye"
+  ],
+  "Base.EventBattleBoosts.KillerInstinct_Desc": [
+    "Increases Crit Chance by {crit_chance}"
+  ],
+  "Base.EventBattleBoosts.KillerInstinct_Name": [
+    "Killer Instinct"
+  ],
+  "Base.EventBattleBoosts.Kindling_Desc": [
+    "Attacks have a {chance} chance to deal {dot_damage} of ATK as Burn DMG over {dot_duration}"
+  ],
+  "Base.EventBattleBoosts.Kindling_Name": [
+    "Kindling"
+  ],
+  "Base.EventBattleBoosts.KnowYourEnemy_Desc": [
+    "Increases allies' ATK SPD by {atk_speed_per_clue} per Clue allies place (max {max_clued})"
+  ],
+  "Base.EventBattleBoosts.KnowYourEnemy_Name": [
+    "Know Your Enemy"
+  ],
+  "Base.EventBattleBoosts.LacedTea_Desc": [
+    "At battle start, Poisons all allies for {poison_percentage} of Max. HP per second for {duration}"
+  ],
+  "Base.EventBattleBoosts.LacedTea_Name": [
+    "Laced Tea"
+  ],
+  "Base.EventBattleBoosts.Lacerate_Desc": [
+    "Attacks have a {chance} chance to deal {dot_damage} of ATK as Bleed DMG over {dot_duration}"
+  ],
+  "Base.EventBattleBoosts.Lacerate_Name": [
+    "Lacerate"
+  ],
+  "Base.EventBattleBoosts.LampOfTruth_Desc": [
+    "When an enemy with a Clue is defeated, charges her ability by {charge}"
+  ],
+  "Base.EventBattleBoosts.LampOfTruth_Name": [
+    "Lamp of Truth"
+  ],
+  "Base.EventBattleBoosts.LastRites_Desc": [
+    "When defeated, Heals allies within a radius of {radius} for {heal_percentage} of own Max. HP"
+  ],
+  "Base.EventBattleBoosts.LastRites_Name": [
+    "Last Rites"
+  ],
+  "Base.EventBattleBoosts.LastStand_Desc": [
+    "Below {hp_threshold} HP, Heals {heal_percentage} of Max. HP over {duration} (once)"
+  ],
+  "Base.EventBattleBoosts.LastStand_Name": [
+    "Last Stand"
+  ],
+  "Base.EventBattleBoosts.LateToTheScene_Desc": [
+    "At battle start, allies' abilities stop charging for {initial_focus}"
+  ],
+  "Base.EventBattleBoosts.LateToTheScene_Name": [
+    "Late to the Scene"
+  ],
+  "Base.EventBattleBoosts.LingeringMalice_Desc": [
+    "Increases the duration of their negative effects by {duration_bonus}"
+  ],
+  "Base.EventBattleBoosts.LingeringMalice_Name": [
+    "Lingering Malice"
+  ],
+  "Base.EventBattleBoosts.LondonFog_Desc": [
+    "At wave start, reduces Accuracy of all enemies by {accuracy_reduction} for {duration}"
+  ],
+  "Base.EventBattleBoosts.LondonFog_Name": [
+    "London Fog"
+  ],
+  "Base.EventBattleBoosts.LongLiveTheQueen_Desc": [
+    "Below {hp_threshold} HP, Shields herself for {shield} of Max. HP for {duration} (once)"
+  ],
+  "Base.EventBattleBoosts.LongLiveTheQueen_Name": [
+    "Long Live the Queen"
+  ],
+  "Base.EventBattleBoosts.LooseThread_Desc": [
+    "Basic Attacks have a {chance} chance to place {clues} Clue"
+  ],
+  "Base.EventBattleBoosts.LooseThread_Name": [
+    "Loose Thread"
+  ],
+  "Base.EventBattleBoosts.LoyalCompanion_Desc": [
+    "When an allied Hero is defeated, charges his ability by {charge}"
+  ],
+  "Base.EventBattleBoosts.LoyalCompanion_Name": [
+    "Loyal Companion"
+  ],
+  "Base.EventBattleBoosts.MarkedMan_Desc": [
+    "At battle start, allies attack the highest-ATK enemy Hero for {duration}"
+  ],
+  "Base.EventBattleBoosts.MarkedMan_Name": [
+    "Marked Man"
+  ],
+  "Base.EventBattleBoosts.Martyr_Desc": [
+    "When defeated, deals {damage_percentage} of their Max. HP to enemies within a radius of {radius}"
+  ],
+  "Base.EventBattleBoosts.Martyr_Name": [
+    "Martyr"
+  ],
+  "Base.EventBattleBoosts.Monuments_Desc": [
+    "Increases allies' ATK by {atk_per_clue} per Clue allies place (max {max_enemies})"
+  ],
+  "Base.EventBattleBoosts.Monuments_Name": [
+    "Monuments"
+  ],
+  "Base.EventBattleBoosts.MoriartysMark_Desc": [
+    "At battle start, a random allied Hero takes {damage_amp} more DMG for {duration}"
+  ],
+  "Base.EventBattleBoosts.MoriartysMark_Name": [
+    "Moriarty's Mark"
+  ],
+  "Base.EventBattleBoosts.MuddledMind_Desc": [
+    "Reduces Ability Charge speed of all allies by {focus_regen}"
+  ],
+  "Base.EventBattleBoosts.MuddledMind_Name": [
+    "Muddled Mind"
+  ],
+  "Base.EventBattleBoosts.NaughtyList_Desc": [
+    "His ability also places {clues} Clues on the highest-ATK enemy Hero"
+  ],
+  "Base.EventBattleBoosts.NaughtyList_Name": [
+    "Naughty List"
+  ],
+  "Base.EventBattleBoosts.NavigatorsLog_Desc": [
+    "When allies Stun an enemy, {chance} chance to place a Clue on it"
+  ],
+  "Base.EventBattleBoosts.NavigatorsLog_Name": [
+    "Navigator's Log"
+  ],
+  "Base.EventBattleBoosts.NeighbourhoodWatch_Desc": [
+    "At wave start, places {clues} Clue(s) on the {targets} highest-ATK enemies"
+  ],
+  "Base.EventBattleBoosts.NeighbourhoodWatch_Name": [
+    "Neighbourhood Watch"
+  ],
+  "Base.EventBattleBoosts.Nimble_Desc": [
+    "Increases Evasion by {evasion}"
+  ],
+  "Base.EventBattleBoosts.Nimble_Name": [
+    "Nimble"
+  ],
+  "Base.EventBattleBoosts.NosyNeighbour_Desc": [
+    "Her ability places {clues} Clues instead of 1"
+  ],
+  "Base.EventBattleBoosts.NosyNeighbour_Name": [
+    "Nosy Neighbour"
+  ],
+  "Base.EventBattleBoosts.Observation_Desc": [
+    "His Basic Attacks place {clues} Clue. Increases ATK SPD by {atk_speed}"
+  ],
+  "Base.EventBattleBoosts.Observation_Name": [
+    "Observation"
+  ],
+  "Base.EventBattleBoosts.OpeningVolley_Desc": [
+    "At wave start, enemy Heroes lose {hero_hp_loss} of Max. HP, other enemies {minion_hp_loss}"
+  ],
+  "Base.EventBattleBoosts.OpeningVolley_Name": [
+    "Opening Volley"
+  ],
+  "Base.EventBattleBoosts.OverflowBarrier_Desc": [
+    "Turns {shield_percentage} of excess Heals into a Shield for {duration}"
+  ],
+  "Base.EventBattleBoosts.OverflowBarrier_Name": [
+    "Overflow Barrier"
+  ],
+  "Base.EventBattleBoosts.Overkill_Desc": [
+    "Ability kills pass {transfer_percent} of the excess DMG to the nearest enemy"
+  ],
+  "Base.EventBattleBoosts.Overkill_Name": [
+    "Overkill"
+  ],
+  "Base.EventBattleBoosts.PaperArmour_Desc": [
+    "Reduces DEF of all allies by {defense}"
+  ],
+  "Base.EventBattleBoosts.PaperArmour_Name": [
+    "Paper Armour"
+  ],
+  "Base.EventBattleBoosts.PaperTrail_Desc": [
+    "At wave start, places {clues} Clues on all enemies"
+  ],
+  "Base.EventBattleBoosts.PaperTrail_Name": [
+    "Paper Trail"
+  ],
+  "Base.EventBattleBoosts.PeaSouper_Desc": [
+    "At battle start, reduces Move SPD of all allies by {move_speed} for {duration}"
+  ],
+  "Base.EventBattleBoosts.PeaSouper_Name": [
+    "Pea-Souper"
+  ],
+  "Base.EventBattleBoosts.PharaohsDecree_Desc": [
+    "When an enemy with a Clue is defeated, charges the least-charged ally by {charge}"
+  ],
+  "Base.EventBattleBoosts.PharaohsDecree_Name": [
+    "Pharaoh's Decree"
+  ],
+  "Base.EventBattleBoosts.PhysiciansNotes_Desc": [
+    "During his buff, allied Basic Attacks have a {chance} chance to place a Clue"
+  ],
+  "Base.EventBattleBoosts.PhysiciansNotes_Name": [
+    "Physician's Notes"
+  ],
+  "Base.EventBattleBoosts.PirateConfederation_Desc": [
+    "Her Shields get {shield_per_clue} stronger per Clue allies place (max {max_clued})"
+  ],
+  "Base.EventBattleBoosts.PirateConfederation_Name": [
+    "Pirate Confederation"
+  ],
+  "Base.EventBattleBoosts.PoisonedChalice_Desc": [
+    "Enemies that get a Clue from allies take {burn_bonus} more Burn DMG"
+  ],
+  "Base.EventBattleBoosts.PoisonedChalice_Name": [
+    "Poisoned Chalice"
+  ],
+  "Base.EventBattleBoosts.PowderTrail_Desc": [
+    "Enemies Doused by him also get {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.PowderTrail_Name": [
+    "Powder Trail"
+  ],
+  "Base.EventBattleBoosts.Prophecy_Desc": [
+    "His target gets {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.Prophecy_Name": [
+    "Prophecy"
+  ],
+  "Base.EventBattleBoosts.PurifyingTouch_Desc": [
+    "Their Heals also cleanse Burn, Bleed and Poison"
+  ],
+  "Base.EventBattleBoosts.PurifyingTouch_Name": [
+    "Purifying Touch"
+  ],
+  "Base.EventBattleBoosts.QuackDoctor_Desc": [
+    "Reduces Heals received by {heal_taken} and Shields by {shield_taken}"
+  ],
+  "Base.EventBattleBoosts.QuackDoctor_Name": [
+    "Quack Doctor"
+  ],
+  "Base.EventBattleBoosts.QuickHands_Desc": [
+    "Increases ATK SPD by {attack_speed}"
+  ],
+  "Base.EventBattleBoosts.QuickHands_Name": [
+    "Quick Hands"
+  ],
+  "Base.EventBattleBoosts.RadiantEvidence_Desc": [
+    "Enemies hit by her vials get {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.RadiantEvidence_Name": [
+    "Radiant Evidence"
+  ],
+  "Base.EventBattleBoosts.RaidersTally_Desc": [
+    "Enemies he Taunts get {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.RaidersTally_Name": [
+    "Raider's Tally"
+  ],
+  "Base.EventBattleBoosts.RattledNerves_Desc": [
+    "Reduces ATK SPD of all allies by {attack_speed}"
+  ],
+  "Base.EventBattleBoosts.RattledNerves_Name": [
+    "Rattled Nerves"
+  ],
+  "Base.EventBattleBoosts.ReichenbachFalls_Desc": [
+    "Below {hp_threshold} HP: untargetable for {untargetable}, Poisons enemies for {poison_per_tick} ATK/s (once)"
+  ],
+  "Base.EventBattleBoosts.ReichenbachFalls_Name": [
+    "Reichenbach Falls"
+  ],
+  "Base.EventBattleBoosts.Relativity_Desc": [
+    "Each Black Hole hit has a {chance} chance to place a Clue"
+  ],
+  "Base.EventBattleBoosts.Relativity_Name": [
+    "Relativity"
+  ],
+  "Base.EventBattleBoosts.Retribution_Desc": [
+    "When an allied Hero is defeated, allies attack the killer for {duration}"
+  ],
+  "Base.EventBattleBoosts.Retribution_Name": [
+    "Retribution"
+  ],
+  "Base.EventBattleBoosts.RoyalDecree_Desc": [
+    "When Big Ben lands, Stuns enemies within a radius of {radius} for {stun_duration}"
+  ],
+  "Base.EventBattleBoosts.RoyalDecree_Name": [
+    "Royal Decree"
+  ],
+  "Base.EventBattleBoosts.RoyalGuardsMark_Desc": [
+    "His target gets {clues} Clues, which jump to the nearest enemy on defeat"
+  ],
+  "Base.EventBattleBoosts.RoyalGuardsMark_Name": [
+    "Royal Guard's Mark"
+  ],
+  "Base.EventBattleBoosts.RoyalSeal_Desc": [
+    "Their ability also Shields allies for {shield} of their Base DMG for {duration}"
+  ],
+  "Base.EventBattleBoosts.RoyalSeal_Name": [
+    "Royal Seal"
+  ],
+  "Base.EventBattleBoosts.ScorchedEarth_Desc": [
+    "Their ability also deals {burn_dmg} of ATK as Burn DMG over {burn_duration}"
+  ],
+  "Base.EventBattleBoosts.ScorchedEarth_Name": [
+    "Scorched Earth"
+  ],
+  "Base.EventBattleBoosts.ScotlandYard_Desc": [
+    "Also Shields the lowest-HP linked ally for {shield_share} of his Shield for {duration}"
+  ],
+  "Base.EventBattleBoosts.ScotlandYard_Name": [
+    "Scotland Yard"
+  ],
+  "Base.EventBattleBoosts.SearchForTheFather_Desc": [
+    "His ability deals {dmg_per_clue} more DMG per Clue on the target"
+  ],
+  "Base.EventBattleBoosts.SearchForTheFather_Name": [
+    "Search for the Father"
+  ],
+  "Base.EventBattleBoosts.SecondWind_Desc": [
+    "Below {hp_threshold} HP, Heals {heal_percentage} of Max. HP (once)"
+  ],
+  "Base.EventBattleBoosts.SecondWind_Name": [
+    "Second Wind"
+  ],
+  "Base.EventBattleBoosts.SelfEvidentTruths_Desc": [
+    "The enemy he transfers DMG to gets {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.SelfEvidentTruths_Name": [
+    "Self-Evident Truths"
+  ],
+  "Base.EventBattleBoosts.ServiceRevolver_Desc": [
+    "His Basic Attacks have a {chance} chance to place {clues} Clue"
+  ],
+  "Base.EventBattleBoosts.ServiceRevolver_Name": [
+    "Service Revolver"
+  ],
+  "Base.EventBattleBoosts.Sharpened_Desc": [
+    "Increases ATK by {attack}"
+  ],
+  "Base.EventBattleBoosts.Sharpened_Name": [
+    "Sharpened"
+  ],
+  "Base.EventBattleBoosts.ShieldmaidensTally_Desc": [
+    "When she defeats an enemy with a Clue, charges her ability by {charge}"
+  ],
+  "Base.EventBattleBoosts.ShieldmaidensTally_Name": [
+    "Shieldmaiden's Tally"
+  ],
+  "Base.EventBattleBoosts.ShockCommand_Desc": [
+    "Their ability also Stuns a random enemy for {stun_duration}"
+  ],
+  "Base.EventBattleBoosts.ShockCommand_Name": [
+    "Shock Command"
+  ],
+  "Base.EventBattleBoosts.Shrapnel_Desc": [
+    "Basic Attacks have a {chance} chance to deal {damage_percentage} Base DMG within a radius of {radius}"
+  ],
+  "Base.EventBattleBoosts.Shrapnel_Name": [
+    "Shrapnel"
+  ],
+  "Base.EventBattleBoosts.SpareRoom_Desc": [
+    "Allies she Shields also get {def_buff} more DEF for {duration}"
+  ],
+  "Base.EventBattleBoosts.SpareRoom_Name": [
+    "Spare Room"
+  ],
+  "Base.EventBattleBoosts.SpiritWitness_Desc": [
+    "His Shields get {shield_per_clue} stronger per Clue allies place (max {max_clued})"
+  ],
+  "Base.EventBattleBoosts.SpiritWitness_Name": [
+    "Spirit Witness"
+  ],
+  "Base.EventBattleBoosts.SteadyHand_Desc": [
+    "His ability also Shields all allies for {shield} of his Base DMG for {duration}"
+  ],
+  "Base.EventBattleBoosts.SteadyHand_Name": [
+    "Steady Hand"
+  ],
+  "Base.EventBattleBoosts.StoneColdFacts_Desc": [
+    "Enemies she Stuns get {clues} Clue(s)"
+  ],
+  "Base.EventBattleBoosts.StoneColdFacts_Name": [
+    "Stone Cold Facts"
+  ],
+  "Base.EventBattleBoosts.StripEnchantment_Desc": [
+    "Their ability also cleanses {count} positive effects from all enemies"
+  ],
+  "Base.EventBattleBoosts.StripEnchantment_Name": [
+    "Strip Enchantment"
+  ],
+  "Base.EventBattleBoosts.SunlitTruth_Desc": [
+    "Her Rays deal {dmg_per_clue} more DMG per Clue on the target"
+  ],
+  "Base.EventBattleBoosts.SunlitTruth_Name": [
+    "Sunlit Truth"
+  ],
+  "Base.EventBattleBoosts.SweepingBlows_Desc": [
+    "Basic Attacks also deal {splash_damage} Base DMG to enemies within a radius of {radius}"
+  ],
+  "Base.EventBattleBoosts.SweepingBlows_Name": [
+    "Sweeping Blows"
+  ],
+  "Base.EventBattleBoosts.SwiftMarch_Desc": [
+    "Increases Move SPD by {move_speed}"
+  ],
+  "Base.EventBattleBoosts.SwiftMarch_Name": [
+    "Swift March"
+  ],
+  "Base.EventBattleBoosts.TeaTime_Desc": [
+    "Allies she Shields also Heal {heal} of their Max. HP"
+  ],
+  "Base.EventBattleBoosts.TeaTime_Name": [
+    "Tea Time"
+  ],
+  "Base.EventBattleBoosts.TheDiogenesClub_Desc": [
+    "His ability also charges the ability of the ally he funds by {charge}"
+  ],
+  "Base.EventBattleBoosts.TheDiogenesClub_Name": [
+    "The Diogenes Club"
+  ],
+  "Base.EventBattleBoosts.TheGameIsAfoot_Desc": [
+    "Deals {damage_bonus} more DMG to enemies with a Clue"
+  ],
+  "Base.EventBattleBoosts.TheGameIsAfoot_Name": [
+    "The Game is Afoot"
+  ],
+  "Base.EventBattleBoosts.TheScienceOfDeduction_Desc": [
+    "His ability also deals {max_hp_per_clue} of the target's Max. HP per Clue on it"
+  ],
+  "Base.EventBattleBoosts.TheScienceOfDeduction_Name": [
+    "The Science of Deduction"
+  ],
+  "Base.EventBattleBoosts.TheWoman_Desc": [
+    "When she defeats a Hero, charges her ability by {charge}"
+  ],
+  "Base.EventBattleBoosts.TheWoman_Name": [
+    "The Woman"
+  ],
+  "Base.EventBattleBoosts.ThickSkin_Desc": [
+    "{dot_damage_taken} DMG-Over-Time taken"
+  ],
+  "Base.EventBattleBoosts.ThickSkin_Name": [
+    "Thick Skin"
+  ],
+  "Base.EventBattleBoosts.ThousandAndOneNights_Desc": [
+    "His Heals get {heal_per_clue} stronger per Clue allies place (max {max_clued})"
+  ],
+  "Base.EventBattleBoosts.ThousandAndOneNights_Name": [
+    "Thousand and One Nights"
+  ],
+  "Base.EventBattleBoosts.Thunderclap_Desc": [
+    "Basic Attacks have a {chance} chance to call lightning for {damage_percentage} of ATK"
+  ],
+  "Base.EventBattleBoosts.Thunderclap_Name": [
+    "Thunderclap"
+  ],
+  "Base.EventBattleBoosts.TimelyPurge_Desc": [
+    "Their ability also cleanses {count} negative effects from all allies"
+  ],
+  "Base.EventBattleBoosts.TimelyPurge_Name": [
+    "Timely Purge"
+  ],
+  "Base.EventBattleBoosts.TotemsGaze_Desc": [
+    "When her Totem spawns, enemies within a radius of {radius} get {clues} Clue(s)"
+  ],
+  "Base.EventBattleBoosts.TotemsGaze_Name": [
+    "Totem's Gaze"
+  ],
+  "Base.EventBattleBoosts.Toxin_Desc": [
+    "Attacks have a {chance} chance to deal {dot_damage} of ATK as Poison DMG over {dot_duration}"
+  ],
+  "Base.EventBattleBoosts.Toxin_Name": [
+    "Toxin"
+  ],
+  "Base.EventBattleBoosts.Transfiguration_Desc": [
+    "Enemies she transforms get {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.Transfiguration_Name": [
+    "Transfiguration"
+  ],
+  "Base.EventBattleBoosts.Tribute_Desc": [
+    "The enemy he pulls gets {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.Tribute_Name": [
+    "Tribute"
+  ],
+  "Base.EventBattleBoosts.TurtleShipLog_Desc": [
+    "Each of his shots places {clues} Clue, the last one {last_shot_clues}"
+  ],
+  "Base.EventBattleBoosts.TurtleShipLog_Name": [
+    "Turtle Ship Log"
+  ],
+  "Base.EventBattleBoosts.TwelveLabours_Desc": [
+    "His ability deals {dmg_per_clue} more DMG per Clue on the target"
+  ],
+  "Base.EventBattleBoosts.TwelveLabours_Name": [
+    "Twelve Labours"
+  ],
+  "Base.EventBattleBoosts.UnconditionalSurrender_Desc": [
+    "His target gets 1 Clue per positive effect he cleanses (max {max_clues})"
+  ],
+  "Base.EventBattleBoosts.UnconditionalSurrender_Name": [
+    "Unconditional Surrender"
+  ],
+  "Base.EventBattleBoosts.UnderworldNetwork_Desc": [
+    "His ability also reduces DEF of enemies with a Clue by {def_debuff} for {duration}"
+  ],
+  "Base.EventBattleBoosts.UnderworldNetwork_Name": [
+    "Underworld Network"
+  ],
+  "Base.EventBattleBoosts.VeniVidiDeduxi_Desc": [
+    "Enemies he Taunts get {clues} Clues"
+  ],
+  "Base.EventBattleBoosts.VeniVidiDeduxi_Name": [
+    "Veni, Vidi, Deduxi"
+  ],
+  "Base.EventBattleBoosts.VictorsMomentum_Desc": [
+    "Defeating an enemy charges the ability by {charge_on_kill}. Cooldown: {cooldown}"
+  ],
+  "Base.EventBattleBoosts.VictorsMomentum_Name": [
+    "Victor's Momentum"
+  ],
+  "Base.EventBattleBoosts.Visions_Desc": [
+    "Her ability Heals {heal_per_clue} more Max. HP per Clue allies place (max {max_clued})"
+  ],
+  "Base.EventBattleBoosts.Visions_Name": [
+    "Visions"
+  ],
+  "Base.EventBattleBoosts.WantedPoster_Desc": [
+    "His ability places {clues} Clues on the target"
+  ],
+  "Base.EventBattleBoosts.WantedPoster_Name": [
+    "Wanted Poster"
+  ],
+  "Base.EventBattleBoosts.WarHymn_Desc": [
+    "Their ability also increases ATK SPD of all allies by {atk_speed_bonus} for {duration}"
+  ],
+  "Base.EventBattleBoosts.WarHymn_Name": [
+    "War Hymn"
+  ],
+  "Base.EventBattleBoosts.WeaversPatience_Desc": [
+    "When an enemy with a Clue is defeated, charges her ability by {charge}"
+  ],
+  "Base.EventBattleBoosts.WeaversPatience_Name": [
+    "Weaver's Patience"
+  ],
+  "Base.EventBattleBoosts.WebOfCrime_Desc": [
+    "Defeated enemies with a Clue spread their Poison to {targets} other enemies"
+  ],
+  "Base.EventBattleBoosts.WebOfCrime_Name": [
+    "Web of Crime"
+  ],
+  "Base.EventBattleBoosts.WestminsterChimes_Desc": [
+    "Her ability also increases ATK of allied Heroes by {atk_buff} for {duration}"
+  ],
+  "Base.EventBattleBoosts.WestminsterChimes_Name": [
+    "Westminster Chimes"
+  ],
+  "Base.EventBattleBoosts.YoureNicked_Desc": [
+    "His ability also Taunts enemies within a radius of {radius} for {taunt_duration}"
+  ],
+  "Base.EventBattleBoosts.YoureNicked_Name": [
+    "You're Nicked"
+  ]
+}

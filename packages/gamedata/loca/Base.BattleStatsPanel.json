@@ -1,0 +1,14 @@
+{
+  "Base.BattleStatsPanel.BattleStats": [
+    "Battle Stats"
+  ],
+  "Base.BattleStatsPanel.Hero": [
+    "Hero"
+  ],
+  "Base.BattleStatsPanel.Minions": [
+    "Minions"
+  ],
+  "Base.BattleStatsPanel.NoDataAvailable": [
+    "No data available"
+  ]
+}

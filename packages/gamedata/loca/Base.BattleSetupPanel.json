@@ -1,0 +1,63 @@
+{
+  "Base.BattleSetupPanel.AbilityDeckFull": [
+    "Ability deck is full."
+  ],
+  "Base.BattleSetupPanel.BattleButton": [
+    "Battle"
+  ],
+  "Base.BattleSetupPanel.CallBack": [
+    "Call back"
+  ],
+  "Base.BattleSetupPanel.CallBackAll": [
+    "Call all back"
+  ],
+  "Base.BattleSetupPanel.ClosePresets": [
+    "Close presets"
+  ],
+  "Base.BattleSetupPanel.ConfirmPresetDeletion": [
+    "Are you sure you want to delete this preset?"
+  ],
+  "Base.BattleSetupPanel.EventHeroDeployed": [
+    "{0} is deployed!"
+  ],
+  "Base.BattleSetupPanel.EventHeroNotDeployed": [
+    "Deploy {0} to earn:"
+  ],
+  "Base.BattleSetupPanel.HeroClassFilterReset": [
+    "Hero class filters reset"
+  ],
+  "Base.BattleSetupPanel.HeroDefeated": [
+    "Hero is defeated and needs to recover at a Healing Shrine."
+  ],
+  "Base.BattleSetupPanel.HeroExhausted": [
+    "Hero is exhausted and needs to recover at a healing shrine."
+  ],
+  "Base.BattleSetupPanel.HeroNotAvailable": [
+    "Hero cannot be used on this battlefield."
+  ],
+  "Base.BattleSetupPanel.LockedSlotHint": [
+    "Keep playing to unlock more slots."
+  ],
+  "Base.BattleSetupPanel.OpenAbilityInfo": [
+    "Long press hero to open hero info"
+  ],
+  "Base.BattleSetupPanel.OpenPresets": [
+    "Open presets"
+  ],
+  "Base.BattleSetupPanel.Place": [
+    "Place"
+  ],
+  "Base.BattleSetupPanel.PresetDeleteTitle": [
+    "Delete Preset"
+  ],
+  "Base.BattleSetupPanel.SkipAllNeedsAllRounds": [
+    "You need to have heroes prepared for all 3 rounds to resolve all 3 battles at once"
+  ],
+  "Base.BattleSetupPanel.UnExhaustCostLabel": [
+    "Costs: {0}"
+  ],
+  "Base.BattleSetupPanel.UsingExhaustedHeroCost": [
+    "Using an exhausted hero will cost you {0} Ambrosia!",
+    "Using exhausted heroes will cost you {0} Ambrosia!"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "Base.UnitColors.unit_color.blue": [
+    "Blue"
+  ],
+  "Base.UnitColors.unit_color.green": [
+    "Green"
+  ],
+  "Base.UnitColors.unit_color.neutral": [
+    "Neutral"
+  ],
+  "Base.UnitColors.unit_color.purple": [
+    "Purple"
+  ],
+  "Base.UnitColors.unit_color.red": [
+    "Red"
+  ],
+  "Base.UnitColors.unit_color.yellow": [
+    "Yellow"
+  ]
+}

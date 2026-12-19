@@ -10,7 +10,7 @@ description: The model, the search and the packages behind the city layout optim
 | `@hoh-tools/city-layout` | Game data, the input builder, the evaluator and the optimizer engine. Pure TypeScript, no UI. |
 | `@hoh-tools/city-layout-ui` | The React page, the state and the worker client. Used by the web app and the extension. |
 
-`packages/city-layout/scripts/build-data.ts` extracts the compact data from the raw game exports in `packages/city-layout/input/exports` (`BuildingDefinitionDTO`, `CityDefinitionDTO`, `ExpansionDefinitionDTO`) into `src/generated/gamedata.json`.
+`packages/gamedata/scripts/extract/city-layout.ts` extracts the compact data from the raw game exports in `packages/gamedata/gamedesign` (`BuildingDefinitionDTO`, `CityDefinitionDTO`, `ExpansionDefinitionDTO`) into `packages/gamedata/src/city-layout/data.json`. Run `bun run gamedata:update` from the repository root after copying new game files.
 
 ## Culture and happiness
 

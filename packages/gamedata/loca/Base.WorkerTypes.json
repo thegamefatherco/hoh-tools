@@ -1,0 +1,22 @@
+{
+  "Base.WorkerTypes.City_Name": [
+    "Worker",
+    "Workers"
+  ],
+  "Base.WorkerTypes.Fisher_Name": [
+    "Fisherman",
+    "Fishermen"
+  ],
+  "Base.WorkerTypes.PriestMaya_Name": [
+    "Craftsman",
+    "Craftsmen"
+  ],
+  "Base.WorkerTypes.SailorVikings_Name": [
+    "Sailor",
+    "Sailors"
+  ],
+  "Base.WorkerTypes.Trading_Name": [
+    "Trade Worker",
+    "Trade Workers"
+  ]
+}

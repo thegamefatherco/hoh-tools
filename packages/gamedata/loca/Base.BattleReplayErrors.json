@@ -1,0 +1,14 @@
+{
+  "Base.BattleReplayErrors.ReplayFailedText": [
+    "The replay could not be loaded. Please try again later."
+  ],
+  "Base.BattleReplayErrors.ReplayFailedTitle": [
+    "Something Went Wrong"
+  ],
+  "Base.BattleReplayErrors.ReplayUnavailableText": [
+    "This replay is no longer available. Replays can only be watched for a limited time after a battle."
+  ],
+  "Base.BattleReplayErrors.ReplayUnavailableTitle": [
+    "Replay Unavailable"
+  ]
+}

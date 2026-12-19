@@ -1,0 +1,20 @@
+{
+  "Base.LabyrinthInfoPopup.Abilities": [
+    "Abilities"
+  ],
+  "Base.LabyrinthInfoPopup.AbilityEntry": [
+    "<uppercase>{0}</uppercase><br>{1}"
+  ],
+  "Base.LabyrinthInfoPopup.GeneralRules": [
+    "General Rules"
+  ],
+  "Base.LabyrinthInfoPopup.InfoTab": [
+    "Info"
+  ],
+  "Base.LabyrinthInfoPopup.MiniBosses": [
+    "Mini Bosses"
+  ],
+  "Base.LabyrinthInfoPopup.StoryTab": [
+    "Story"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "Base.HarborShopPanel.AgeLockedLabel": [
+    "Unlocks in Age:"
+  ],
+  "Base.HarborShopPanel.Alliance.ButtonLabel": [
+    "Alliance"
+  ],
+  "Base.HarborShopPanel.Alliance.ShopDescription": [
+    "Placeholder"
+  ],
+  "Base.HarborShopPanel.Alliance.ShopName": [
+    "Alliance shop"
+  ],
+  "Base.HarborShopPanel.Atlantis.ButtonLabel": [
+    "Atlantis"
+  ],
+  "Base.HarborShopPanel.Atlantis.ShopDescription": [
+    "The Atlantis Shop offers items in exchange for Tritons"
+  ],
+  "Base.HarborShopPanel.Atlantis.ShopName": [
+    "Atlantis Shop"
+  ],
+  "Base.HarborShopPanel.Chrono.ButtonLabel": [
+    "Chrono"
+  ],
+  "Base.HarborShopPanel.Chrono.ShopDescription": [
+    "The Chrono Shop offers items in exchange for Chrono Crystals"
+  ],
+  "Base.HarborShopPanel.Chrono.ShopName": [
+    "Chrono Shop"
+  ],
+  "Base.HarborShopPanel.EventLockedLabel": [
+    "Unlocks with Event:"
+  ],
+  "Base.HarborShopPanel.HarborLabel": [
+    "Harbor"
+  ],
+  "Base.HarborShopPanel.HarborShopLabel": [
+    "Harbor shop"
+  ],
+  "Base.HarborShopPanel.NoContent": [
+    "No offers available"
+  ],
+  "Base.HarborShopPanel.OfferNotUnlocked": [
+    "Offer is still locked!"
+  ],
+  "Base.HarborShopPanel.OfferSoldOut": [
+    "Offer is sold out!"
+  ],
+  "Base.HarborShopPanel.PurchaseLimitText": [
+    "Limit: {0}/{1}"
+  ],
+  "Base.HarborShopPanel.PurchasesRemainingText": [
+    "Purchases remaining: {0}"
+  ],
+  "Base.HarborShopPanel.PvPArena.ButtonLabel": [
+    "Arena"
+  ],
+  "Base.HarborShopPanel.PvPArena.ShopDescription": [
+    "The Arena Shop offers items in exchange for Arena Medals"
+  ],
+  "Base.HarborShopPanel.PvPArena.ShopName": [
+    "Arena Shop"
+  ],
+  "Base.HarborShopPanel.PvPEliteArena.ButtonLabel": [
+    "Elite Arena"
+  ],
+  "Base.HarborShopPanel.PvPEliteArena.ShopDescription": [
+    "The Arena Shop offers items in exchange for Elite Arena Medals"
+  ],
+  "Base.HarborShopPanel.PvpTierLockedLabel": [
+    "Unlocks with Tier:"
+  ],
+  "Base.HarborShopPanel.RefreshTimeLabel": [
+    "Refresh time:"
+  ],
+  "Base.HarborShopPanel.SoldOutLabel": [
+    "Sold Out"
+  ],
+  "Base.HarborShopPanel.TimeLockedLabel": [
+    "Purchasable in:"
+  ],
+  "Base.HarborShopPanel.TreasureHunt.AthCompletedHeading": [
+    "Congratulations!"
+  ],
+  "Base.HarborShopPanel.TreasureHunt.AthCompletedLine1": [
+    "You finished {0} difficulty this week."
+  ],
+  "Base.HarborShopPanel.TreasureHunt.AthCompletedLine2": [
+    "The next difficulty can be played next week."
+  ],
+  "Base.HarborShopPanel.TreasureHunt.AthDowntimeBattleMenuButton": [
+    "See final Results"
+  ],
+  "Base.HarborShopPanel.TreasureHunt.AthDowntimeFinalResults": [
+    "Final Results:"
+  ],
+  "Base.HarborShopPanel.TreasureHunt.AthDowntimeHeading": [
+    "The Season has ended."
+  ],
+  "Base.HarborShopPanel.TreasureHunt.AthDowntimeTimer": [
+    "Next Season starts in:"
+  ],
+  "Base.HarborShopPanel.TreasureHunt.ButtonLabel": [
+    "Treasure Hunt"
+  ],
+  "Base.HarborShopPanel.TreasureHunt.ShopDescription": [
+    "The Treasure Hunt Shop offers items in exchange for Doubloons"
+  ],
+  "Base.HarborShopPanel.TreasureHunt.ShopName": [
+    "Treasure Hunt Shop"
+  ],
+  "Base.HarborShopPanel.TreasureHuntDofficultyLockedLabel": [
+    "Unlocks with Difficulty:"
+  ]
+}

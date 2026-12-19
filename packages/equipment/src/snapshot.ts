@@ -16,7 +16,7 @@ export interface EquipmentSnapshot {
   updatedAt: number;
 }
 
-/** What a game response changes; `@hoh-tools/protobufs/equipment-events` produces these. */
+/** What a game response changes; `@hoh-tools/gamedata/proto/equipment-events` produces these. */
 export type EquipmentEventLike =
   | {
       heroes: readonly HeroDtoLike[];

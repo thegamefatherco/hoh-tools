@@ -1,0 +1,348 @@
+{
+  "Base.HeroPanel.Ability": [
+    "Ability"
+  ],
+  "Base.HeroPanel.Ascend": [
+    "Ascend"
+  ],
+  "Base.HeroPanel.AscendRelic": [
+    "Transcend"
+  ],
+  "Base.HeroPanel.AscensionSuccessful": [
+    "Ascension\nSuccessful!\n"
+  ],
+  "Base.HeroPanel.AutoFill": [
+    "Auto Fill"
+  ],
+  "Base.HeroPanel.AutoFillEmpty": [
+    "Not enough items or resources to gain a level"
+  ],
+  "Base.HeroPanel.Awaken": [
+    "Awaken"
+  ],
+  "Base.HeroPanel.AwakenAvailableAfterLevel": [
+    "Available after completing awaken lvl. {0}"
+  ],
+  "Base.HeroPanel.AwakenLockedHint": [
+    "Only the 5-star form of this hero can be awakened."
+  ],
+  "Base.HeroPanel.AwakeningSuccessful": [
+    "Awakening\nsuccessful!\n"
+  ],
+  "Base.HeroPanel.BaseStats": [
+    "Base stats"
+  ],
+  "Base.HeroPanel.Biography": [
+    "Biography"
+  ],
+  "Base.HeroPanel.BlockedByCap": [
+    "Cannot add more xp"
+  ],
+  "Base.HeroPanel.CannotSalvageEquippedRelic": [
+    "You have to unequip the relic first"
+  ],
+  "Base.HeroPanel.CannotSalvageLockedRelic": [
+    "You have to unlock the relic first"
+  ],
+  "Base.HeroPanel.Details": [
+    "Details"
+  ],
+  "Base.HeroPanel.EmptyRelicsCollection": [
+    "You have no relics yet.<br>You can win relics in Seasonal Events."
+  ],
+  "Base.HeroPanel.Equip": [
+    "Equip"
+  ],
+  "Base.HeroPanel.EquipThisRelic": [
+    "Equip this relic?"
+  ],
+  "Base.HeroPanel.EquipWillUnequipRelic": [
+    "This relic will be unequipped from {0}"
+  ],
+  "Base.HeroPanel.Equipment": [
+    "Equipment"
+  ],
+  "Base.HeroPanel.EquipmentLocked": [
+    "Equipment locked. You can't sell it until you unlock it."
+  ],
+  "Base.HeroPanel.EquipmentSubAttributeUnlocksAt": [
+    "<sprite name=equipment_unlock> LVL {0}"
+  ],
+  "Base.HeroPanel.EquipmentUnlocked": [
+    "Equipment unlocked"
+  ],
+  "Base.HeroPanel.Equipped": [
+    "Equipped"
+  ],
+  "Base.HeroPanel.FastMovement": [
+    "Fast"
+  ],
+  "Base.HeroPanel.FocusAbilityChargeHeader": [
+    "Ability Charge:"
+  ],
+  "Base.HeroPanel.FocusInitialChargeChange": [
+    "Initial: <style=AwakenFocus>-{0}</style>"
+  ],
+  "Base.HeroPanel.FocusRegularChargeChange": [
+    "Regular: <style=AwakenFocus>-{0}</style>"
+  ],
+  "Base.HeroPanel.HeroAlreadyRestored": [
+    "This hero is already eternalized."
+  ],
+  "Base.HeroPanel.HeroLocked": [
+    "You don't own this hero yet"
+  ],
+  "Base.HeroPanel.HeroOverview": [
+    "Heroes"
+  ],
+  "Base.HeroPanel.HeroPower": [
+    "Power"
+  ],
+  "Base.HeroPanel.HeroPowerDescription": [
+    "The power value is calculated from the hero's attributes."
+  ],
+  "Base.HeroPanel.HitsPerMinutes": [
+    "{0} hits/min"
+  ],
+  "Base.HeroPanel.InitialAbilityCooldownLabel": [
+    "Initial Charge"
+  ],
+  "Base.HeroPanel.Intotal": [
+    "In total"
+  ],
+  "Base.HeroPanel.LevelRelicUp": [
+    "Level up"
+  ],
+  "Base.HeroPanel.LevelUp": [
+    "Level Up"
+  ],
+  "Base.HeroPanel.LevelupSuccessful": [
+    "Level up\nSuccessful!\n"
+  ],
+  "Base.HeroPanel.ManageRelics": [
+    "Manage relics"
+  ],
+  "Base.HeroPanel.MaxAbilityLevel": [
+    "Max LVL {0:d}"
+  ],
+  "Base.HeroPanel.MaxLevel": [
+    "Max Level"
+  ],
+  "Base.HeroPanel.MaxLevelUpgrade": [
+    "Max level upgrade"
+  ],
+  "Base.HeroPanel.MaxRelicLevel": [
+    "Max transcendence"
+  ],
+  "Base.HeroPanel.MediumMovement": [
+    "Medium"
+  ],
+  "Base.HeroPanel.Melee": [
+    "Melee"
+  ],
+  "Base.HeroPanel.NoAwakenPossible": [
+    "Hero cannot be awakened"
+  ],
+  "Base.HeroPanel.NoHeroesAvailable": [
+    "No heroes found for this filter"
+  ],
+  "Base.HeroPanel.NoItemWasInvested": [
+    "You need to invest items to gain xp"
+  ],
+  "Base.HeroPanel.NoRelicEquipped": [
+    "No relic equipped"
+  ],
+  "Base.HeroPanel.NoRestorationPossible": [
+    "Hero cannot be eternalized"
+  ],
+  "Base.HeroPanel.NotEnoughShards": [
+    "Not enough hero shards"
+  ],
+  "Base.HeroPanel.OtherRelics": [
+    "Other relics"
+  ],
+  "Base.HeroPanel.Pantheon": [
+    "Pantheon"
+  ],
+  "Base.HeroPanel.PantheonExplanation": [
+    "<style=HL2>Orichalcum Tokens</style>\nThree tiers of Orichalcum tokens are used to unlock Pantheon nodes. Orichalcum Shards are spent on Layers 1 and 2. Orichalcum Ore is spent on Layers 3 and 4. Orichalcum Ingots are spent on Layers 5 and 6. Ingots are Premium tokens and are class-specific, meaning each hero class requires its own Ingot type.\n\n<style=HL2>Node Activation</style>\nEach of Layers 1 through 5 contains 4 nodes, but you may only activate 2 of them. Your selections are locked until you reset the tree.\n\n<style=HL2>Star-Level Requirements</style>\nAdvancing through the Pantheon requires a minimum Star level for your hero. Layers 1 through 3 have no Star requirement. Layer 4 requires 3 Stars or higher. Layer 5 requires 4 Stars or higher. Layer 6 requires 5 Stars.\n\n<style=HL2>Resetting the Tree</style>\nYou can reset your hero's Pantheon tree at any time by spending 1 Lethean Water. No Orichalcum tokens are refunded. After a reset, you can re-upgrade the same hero's Pantheon back to its previous progress free of charge.\n"
+  ],
+  "Base.HeroPanel.PantheonLockedNodeHint": [
+    "Available after {0} activated node in the previous layer.",
+    "Available after {0} activated nodes in the previous layer."
+  ],
+  "Base.HeroPanel.PantheonResetAllNodesFloating": [
+    "All free nodes must be activated to reset."
+  ],
+  "Base.HeroPanel.PantheonResetButton": [
+    "Reset"
+  ],
+  "Base.HeroPanel.PantheonResetConfirmButton": [
+    "Confirm Reset"
+  ],
+  "Base.HeroPanel.PantheonResetConfirmTitle": [
+    "Reset Pantheon?"
+  ],
+  "Base.HeroPanel.PantheonResetCounter": [
+    "Unassigned nodes left {0} of {1}"
+  ],
+  "Base.HeroPanel.PantheonResetCounterAllSpent": [
+    "Unassigned nodes left {0} of {1} <sprite name=\"flat_check\" color=#76FF45>"
+  ],
+  "Base.HeroPanel.PantheonResetKeepBuildButton": [
+    "Keep current build"
+  ],
+  "Base.HeroPanel.PantheonResetStartButton": [
+    "Reset {0}"
+  ],
+  "Base.HeroPanel.PantheonResetStartMessage": [
+    "All nodes will be cleared and you can select new ones.\n\n<color=#BAA173>Each reset costs {0}.</color>\n"
+  ],
+  "Base.HeroPanel.PantheonResetTree": [
+    "Reset Pantheon"
+  ],
+  "Base.HeroPanel.PantheonSourceBoostDescEquipment": [
+    "{0} gains from Equipments increase by {1}%, excluding Set Bonuses."
+  ],
+  "Base.HeroPanel.PantheonSourceBoostDescRelic": [
+    "{0} gains from Relics increase by {1}%."
+  ],
+  "Base.HeroPanel.PantheonSourceEquipment": [
+    "Equipment"
+  ],
+  "Base.HeroPanel.PantheonSourceRelic": [
+    "Relic"
+  ],
+  "Base.HeroPanel.PantheonUpgrade": [
+    "Upgrade"
+  ],
+  "Base.HeroPanel.PassiveAbilities": [
+    "Passive Abilities"
+  ],
+  "Base.HeroPanel.PlusPassiveAbility": [
+    "+Passive Ability"
+  ],
+  "Base.HeroPanel.Preview": [
+    "Preview"
+  ],
+  "Base.HeroPanel.PrimaryStats": [
+    "Primary stats"
+  ],
+  "Base.HeroPanel.RegularAbilityCooldownLabel": [
+    "Regular Charge"
+  ],
+  "Base.HeroPanel.RelicBestHero": [
+    "Best suited hero"
+  ],
+  "Base.HeroPanel.RelicClassRestrictionInfo": [
+    "This relic can only be equipped by {0} heroes."
+  ],
+  "Base.HeroPanel.RelicLocked": [
+    "Relic locked. You can't salvage it until you unlock it."
+  ],
+  "Base.HeroPanel.RelicUnequipable": [
+    "This hero can't equip this relic."
+  ],
+  "Base.HeroPanel.RelicUnlocked": [
+    "Relic unlocked"
+  ],
+  "Base.HeroPanel.Relics": [
+    "Relics"
+  ],
+  "Base.HeroPanel.RelicsHint": [
+    "Look for this badge for recommended relics."
+  ],
+  "Base.HeroPanel.ReplaceCurrentlyEquippedRelic": [
+    "This will unequip {0}."
+  ],
+  "Base.HeroPanel.ReplaceRelic": [
+    "Replace"
+  ],
+  "Base.HeroPanel.Restoration": [
+    "Eternalize"
+  ],
+  "Base.HeroPanel.SalvageLastRelicConfirmationInfo": [
+    "<sprite name=warning> This is your last copy of this relic, are you sure you want to salvage it?"
+  ],
+  "Base.HeroPanel.SalvageLastRelicConfirmationTitle": [
+    "Salvage Last Relic Copy?"
+  ],
+  "Base.HeroPanel.SalvageRelic": [
+    "Salvage Relic"
+  ],
+  "Base.HeroPanel.SalvageRelicConfirmationMessage": [
+    "{0} will be destroyed and you receive {1} in return. This cannot be undone."
+  ],
+  "Base.HeroPanel.SalvageRelicConfirmationTitle": [
+    "Salvage Relic?"
+  ],
+  "Base.HeroPanel.SalvageRelicConfirmationYield": [
+    "{0} {1}"
+  ],
+  "Base.HeroPanel.SalvagedRelic": [
+    "Salvaged"
+  ],
+  "Base.HeroPanel.SecondaryStats": [
+    "Secondary stats"
+  ],
+  "Base.HeroPanel.ShareChat": [
+    "Share to Alliance Chat"
+  ],
+  "Base.HeroPanel.ShareSocial": [
+    "Share to Social Media"
+  ],
+  "Base.HeroPanel.SlowMovement": [
+    "Slow"
+  ],
+  "Base.HeroPanel.StatGroup.ability": [
+    "Ability Stats"
+  ],
+  "Base.HeroPanel.StatGroup.defensive": [
+    "Defensive Stats"
+  ],
+  "Base.HeroPanel.StatGroup.offensive": [
+    "Offensive Stats"
+  ],
+  "Base.HeroPanel.StatGroup.other": [
+    "Other Stats"
+  ],
+  "Base.HeroPanel.StatGroup.primary": [
+    "Primary Stats"
+  ],
+  "Base.HeroPanel.StatProfile": [
+    "Stat profile"
+  ],
+  "Base.HeroPanel.Stats": [
+    "Stats"
+  ],
+  "Base.HeroPanel.UncollectedHeroes": [
+    "Uncollected Heroes"
+  ],
+  "Base.HeroPanel.Unequip": [
+    "Unequip"
+  ],
+  "Base.HeroPanel.UnequipThisRelic": [
+    "Unequip this relic?"
+  ],
+  "Base.HeroPanel.UnitStatBoostAwakeningInfo": [
+    "Your awakenings are boosting this hero's stats. Awaken heroes with their essence from duplicates."
+  ],
+  "Base.HeroPanel.UnitStatBoostAwakeningTitle": [
+    "Awakening boost"
+  ],
+  "Base.HeroPanel.UnitStatBoostBarracksInfo": [
+    "Your {0} is boosting this hero's stats.\n\nUpgrade the {0} to improve the boost further.\n"
+  ],
+  "Base.HeroPanel.UnitStatBoostBarracksTitle": [
+    "Boosted by {0}"
+  ],
+  "Base.HeroPanel.UpdateTo": [
+    "Update to"
+  ],
+  "Base.HeroPanel.UpgradeTo": [
+    "Upgrade to"
+  ],
+  "Base.HeroPanel.WarningOverspendXp": [
+    "You are attempting to use an item that offers significantly more experience than required. Do you want to continue?"
+  ]
+}

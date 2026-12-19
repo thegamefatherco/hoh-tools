@@ -1,0 +1,14 @@
+{
+  "Base.LoginEventPanel.CumulativeProgression": [
+    "Each days login counts towards awesome rewards to collect."
+  ],
+  "Base.LoginEventPanel.EventDayLocked": [
+    "You cannot collect this yet, come back another day."
+  ],
+  "Base.LoginEventPanel.LinearProgression": [
+    "Login consistently every day to collect awesome rewards."
+  ],
+  "Base.LoginEventPanel.LoginBonus": [
+    "Login Bonus"
+  ]
+}

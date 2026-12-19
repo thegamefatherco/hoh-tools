@@ -1,0 +1,11 @@
+{
+  "Base.AbilityTrainingSlotOccupiedPopup.ExchangeButtonText": [
+    "Exchange"
+  ],
+  "Base.AbilityTrainingSlotOccupiedPopup.ExchangeHeroesQuestion": [
+    "Exchange heroes?"
+  ],
+  "Base.AbilityTrainingSlotOccupiedPopup.Headline": [
+    "Ability training slot occupied"
+  ]
+}

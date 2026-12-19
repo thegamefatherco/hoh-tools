@@ -1,0 +1,38 @@
+{
+  "Base.EquipmentLevelUpChances.equipment_level_up_chance.Guaranteed_Name": [
+    "Guaranteed"
+  ],
+  "Base.EquipmentLevelUpChances.equipment_level_up_chance.High1_Name": [
+    "High"
+  ],
+  "Base.EquipmentLevelUpChances.equipment_level_up_chance.High2_Name": [
+    "High"
+  ],
+  "Base.EquipmentLevelUpChances.equipment_level_up_chance.Low1_Name": [
+    "Low"
+  ],
+  "Base.EquipmentLevelUpChances.equipment_level_up_chance.Low2_Name": [
+    "Low"
+  ],
+  "Base.EquipmentLevelUpChances.equipment_level_up_chance.Low3_Name": [
+    "Low"
+  ],
+  "Base.EquipmentLevelUpChances.equipment_level_up_chance.Medium1_Name": [
+    "Medium"
+  ],
+  "Base.EquipmentLevelUpChances.equipment_level_up_chance.Medium2_Name": [
+    "Medium"
+  ],
+  "Base.EquipmentLevelUpChances.equipment_level_up_chance.Tiny1_Name": [
+    "Tiny"
+  ],
+  "Base.EquipmentLevelUpChances.equipment_level_up_chance.Tiny2_Name": [
+    "Tiny"
+  ],
+  "Base.EquipmentLevelUpChances.equipment_level_up_chance.Tiny3_Name": [
+    "Tiny"
+  ],
+  "Base.EquipmentLevelUpChances.equipment_level_up_chance.Tiny4_Name": [
+    "Tiny"
+  ]
+}

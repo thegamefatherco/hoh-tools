@@ -1,0 +1,11 @@
+{
+  "Base.SelectionKitSelection.CancelDescription": [
+    "You can postpone the decision and access it later from the inventory"
+  ],
+  "Base.SelectionKitSelection.ChooseRewardHeadline": [
+    "Choose your reward"
+  ],
+  "Base.SelectionKitSelection.RewardsSelected": [
+    "Rewards to choose ({0})"
+  ]
+}

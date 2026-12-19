@@ -1,0 +1,167 @@
+{
+  "Base.AllianceChatNotifications.Actions.Go": [
+    "Go"
+  ],
+  "Base.AllianceChatNotifications.Actions.Join": [
+    "Join"
+  ],
+  "Base.AllianceChatNotifications.Actions.Play": [
+    "Play"
+  ],
+  "Base.AllianceChatNotifications.AllianceProfileUpdated": [
+    "<color=#CA8D2E><u>{0}</u></color> has <color=#4FAD5B>updated</color> the <u>Alliance Profile</u>"
+  ],
+  "Base.AllianceChatNotifications.AllianceSettings": [
+    "Alliance Settings"
+  ],
+  "Base.AllianceChatNotifications.AllianceSettingsChanged": [
+    "<color=#CA8D2E><u>{0}</u></color> has <color=#4FAD5B>updated</color> the {1}"
+  ],
+  "Base.AllianceChatNotifications.Options.BlockPlayer": [
+    "Block Player"
+  ],
+  "Base.AllianceChatNotifications.Options.BlockedPlayers": [
+    "Blocked Players"
+  ],
+  "Base.AllianceChatNotifications.Options.BlockedPlayersUnblock": [
+    "Unblock"
+  ],
+  "Base.AllianceChatNotifications.Options.EnableChat": [
+    "Allow other Players to chat with you"
+  ],
+  "Base.AllianceChatNotifications.Options.EnablePublicChat": [
+    "Allow Players from outside your Alliance to chat with you"
+  ],
+  "Base.AllianceChatNotifications.Options.NoBlockedPlayers": [
+    "You have not blocked any players."
+  ],
+  "Base.AllianceChatNotifications.Options.OnlineStatusSetting": [
+    "Enable Online Status"
+  ],
+  "Base.AllianceChatNotifications.Options.OnlineStatusSettingDescription": [
+    "Visible only to Alliance members"
+  ],
+  "Base.AllianceChatNotifications.Options.PlayerProgress": [
+    "Show Player Progress Notifications"
+  ],
+  "Base.AllianceChatNotifications.Options.PlayersActivity": [
+    "Players' Activity"
+  ],
+  "Base.AllianceChatNotifications.Options.PrivacyTab": [
+    "Private Chats"
+  ],
+  "Base.AllianceChatNotifications.Options.SettingsNotificationAnyPlayerPopupText": [
+    "By default, any player can now send you private messages.<br><br>Adjust this anytime in the chat settings."
+  ],
+  "Base.AllianceChatNotifications.Options.SettingsNotificationPopupHeading": [
+    "Private Chats settings update"
+  ],
+  "Base.AllianceChatNotifications.Options.SettingsNotificationPopupText": [
+    "By default, only alliance members can now send you private messages.<br><br>Adjust this anytime in the chat settings."
+  ],
+  "Base.AllianceChatNotifications.Options.ShareProgress": [
+    "Share Player Progress"
+  ],
+  "Base.AllianceChatNotifications.Options.SystemMessages": [
+    "Show System Messages"
+  ],
+  "Base.AllianceChatNotifications.Options.Title": [
+    "Chat Notifications"
+  ],
+  "Base.AllianceChatNotifications.Options.TreasureHunt": [
+    "Treasure Hunt"
+  ],
+  "Base.AllianceChatNotifications.OtherPlayerSharedHeroMessageText": [
+    "{0} has shared {1}"
+  ],
+  "Base.AllianceChatNotifications.OtherPlayerSharedOtherHeroMessageText": [
+    "{0} has shared {1} of {2}"
+  ],
+  "Base.AllianceChatNotifications.OtherPlayerSharedPoiMessageText": [
+    "{0} has shared {1}"
+  ],
+  "Base.AllianceChatNotifications.OwnPlayerSharedHeroMessageText": [
+    "You have shared {0}"
+  ],
+  "Base.AllianceChatNotifications.OwnPlayerSharedOtherHeroMessageText": [
+    "You have shared {0} of {1}"
+  ],
+  "Base.AllianceChatNotifications.OwnPlayerSharedPoiMessageText": [
+    "You shared {0}"
+  ],
+  "Base.AllianceChatNotifications.PlayerDemoted": [
+    "<color=#CA8D2E><u>{0}</u></color> has been <color=#C53C34>demoted</color> to {1} by <u>{2}</u>"
+  ],
+  "Base.AllianceChatNotifications.PlayerDemotedAutomatically": [
+    "<color=#CA8D2E><u>{0}</u></color> has been <color=#C53C34>demoted</color> to {1} automatically"
+  ],
+  "Base.AllianceChatNotifications.PlayerHeroStarUp": [
+    "Awesome! {0} just eternalized {1}."
+  ],
+  "Base.AllianceChatNotifications.PlayerHeroStarUpTitle": [
+    "Eternalization"
+  ],
+  "Base.AllianceChatNotifications.PlayerJoined": [
+    "<color=#CA8D2E><u>{0}</u></color> has <color=#4FAD5B>joined</color> the alliance"
+  ],
+  "Base.AllianceChatNotifications.PlayerKicked": [
+    "<color=#CA8D2E><u>{0}</u></color> was <color=#C53C34>removed</color> from the alliance by <color=#CA8D2E><u>{1}</u></color>"
+  ],
+  "Base.AllianceChatNotifications.PlayerLeft": [
+    "<color=#CA8D2E><u>{0}</u></color> has <color=#C53C34>left</color> the alliance"
+  ],
+  "Base.AllianceChatNotifications.PlayerLegendaryDraw": [
+    "Awesome! {0} just summoned {1}."
+  ],
+  "Base.AllianceChatNotifications.PlayerLegendaryDrawTitle": [
+    "Legendary Hero"
+  ],
+  "Base.AllianceChatNotifications.PlayerNewEra": [
+    "Awesome! {0} has reached a new Era."
+  ],
+  "Base.AllianceChatNotifications.PlayerPromoted": [
+    "<color=#CA8D2E><u>{0}</u></color> has been <color=#4FAD5B>promoted</color> to {1} by <u>{2}</u>"
+  ],
+  "Base.AllianceChatNotifications.PlayerPromotedAutomatically": [
+    "<color=#CA8D2E><u>{0}</u></color> has been <color=#4FAD5B>promoted</color> to {1} automatically"
+  ],
+  "Base.AllianceChatNotifications.StartOfConversationReachedText": [
+    "Start of conversation"
+  ],
+  "Base.AllianceChatNotifications.SystemMessageTitle": [
+    "System Message"
+  ],
+  "Base.AllianceChatNotifications.TreasureHuntBegan": [
+    "<color=#CA8D2E>Treasure Hunt</color> has begun"
+  ],
+  "Base.AllianceChatNotifications.TreasureHuntDismissed": [
+    "<color=#CA8D2E>Treasure Hunt</color> was dismissed by the game"
+  ],
+  "Base.AllianceChatNotifications.TreasureHuntEnded": [
+    "<color=#CA8D2E>Treasure Hunt</color> has ended"
+  ],
+  "Base.AllianceChatNotifications.TreasureHuntEndedFloatingText": [
+    "This Treasure Hunt has ended"
+  ],
+  "Base.AllianceChatNotifications.TreasureHuntEndedText": [
+    "Your alliance rank: {0}"
+  ],
+  "Base.AllianceChatNotifications.TreasureHuntEndedTitle": [
+    "The treasure hunt has ended."
+  ],
+  "Base.AllianceChatNotifications.TreasureHuntStartText": [
+    "A new Treasure Hunt has started. Join now!"
+  ],
+  "Base.AllianceChatNotifications.TreasureHuntStartTitle": [
+    "Your Alliance needs you!"
+  ],
+  "Base.AllianceChatNotifications.TreasureLostTop": [
+    "Oh no, you've <color=#C53C34>lost</color> the <color=#CA8D2E>{0}</color> place. \nHurry up and take it back!\n"
+  ],
+  "Base.AllianceChatNotifications.TreasureReachedTop": [
+    "Well done, you've <color=#4FAD5B>got</color> the <color=#CA8D2E>{0}</color> place. \nCarry on and win the main prize!\n"
+  ],
+  "Base.AllianceChatNotifications.WoAHealingRequested": [
+    "<color=#CA8D2E>{0}</color> requests healing at {1}."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "Base.RewardInfoPopup.AverageProductionRate": [
+    "Produces on average: {0}"
+  ],
+  "Base.RewardInfoPopup.BonusCulture": [
+    "Bonus Culture"
+  ],
+  "Base.RewardInfoPopup.BonusProduction": [
+    "Bonus Production"
+  ],
+  "Base.RewardInfoPopup.Chest": [
+    "Chest"
+  ],
+  "Base.RewardInfoPopup.ChestDescription": [
+    "This chest contains:"
+  ],
+  "Base.RewardInfoPopup.FootnoteOneMultiChest": [
+    "The chance for the Daily Special has been increased to 100% for 1 of the next 5 draws."
+  ],
+  "Base.RewardInfoPopup.FootnoteOneSingleChest": [
+    "The chance for the Daily Special has been increased to 100% for the next draw."
+  ],
+  "Base.RewardInfoPopup.FootnoteTwoMultiChest": [
+    "The remaining 4 draws will have these regular chances."
+  ],
+  "Base.RewardInfoPopup.MysteryChestDescription": [
+    "On opening, you’ll get one of these items at random with the following chances:"
+  ],
+  "Base.RewardInfoPopup.PuzzlePieceDescription": [
+    "Collect {0} Puzzle Pieces to build this building."
+  ],
+  "Base.RewardInfoPopup.SelectionKit": [
+    "Selection Kit"
+  ],
+  "Base.RewardInfoPopup.SelectionKitDescription": [
+    "You may select {0} of:"
+  ]
+}

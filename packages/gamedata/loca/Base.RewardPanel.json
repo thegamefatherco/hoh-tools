@@ -1,0 +1,86 @@
+{
+  "Base.RewardPanel.AutoVictoryHeader": [
+    "Your Auto Victory Rewards"
+  ],
+  "Base.RewardPanel.BadgeNew": [
+    "New"
+  ],
+  "Base.RewardPanel.Blueprint": [
+    "Blueprint"
+  ],
+  "Base.RewardPanel.Blueprint_Short": [
+    "Blueprint"
+  ],
+  "Base.RewardPanel.BrowserRegistrationHeader": [
+    "Your Registration Rewards!"
+  ],
+  "Base.RewardPanel.BuildingCustomizationUnlocked": [
+    "Customization"
+  ],
+  "Base.RewardPanel.BuildingCustomizationUnlocked_Short": [
+    "Customization"
+  ],
+  "Base.RewardPanel.BuildingLimitIncreased": [
+    "Increased building limit"
+  ],
+  "Base.RewardPanel.BuildingLimitIncreased_Short": [
+    "Limit"
+  ],
+  "Base.RewardPanel.BuildingUnlocked": [
+    "New Building unlocked"
+  ],
+  "Base.RewardPanel.BuildingUnlocked_Short": [
+    "Building"
+  ],
+  "Base.RewardPanel.CityUnlocked": [
+    "Allied Culture"
+  ],
+  "Base.RewardPanel.ClaimAndView": [
+    "Claim & View"
+  ],
+  "Base.RewardPanel.DefaultHeader": [
+    "Your Rewards!"
+  ],
+  "Base.RewardPanel.EventHeader": [
+    "Your event rewards!"
+  ],
+  "Base.RewardPanel.ExpansionUnlocked": [
+    "New Expansion unlocked"
+  ],
+  "Base.RewardPanel.ExpansionUnlocked_Short": [
+    "Expansion"
+  ],
+  "Base.RewardPanel.HeroConverted": [
+    "Converted"
+  ],
+  "Base.RewardPanel.PickNow": [
+    "Pick Now"
+  ],
+  "Base.RewardPanel.PlayGamesRewardsHeader": [
+    "Your Play Games Rewards!"
+  ],
+  "Base.RewardPanel.PlayPointsHeader": [
+    "Your Google Play Points Rewards!"
+  ],
+  "Base.RewardPanel.PreRegistrationHeader": [
+    "Your Pre-Registration Rewards!"
+  ],
+  "Base.RewardPanel.PromoCodeHeader": [
+    "Your Promo Code Rewards!"
+  ],
+  "Base.RewardPanel.PuzzlePiece": [
+    "Puzzle Piece"
+  ],
+  "Base.RewardPanel.PuzzlePiece_Short": [
+    "Puzzle Piece"
+  ],
+  "Base.RewardPanel.RemainingItems": [
+    "Items remaining:"
+  ],
+  "Base.RewardPanel.UpgradeUnlocked": [
+    "New Upgrade available"
+  ],
+  "Base.RewardPanel.UpgradeUnlocked_Short": [
+    "Upgrade"
+  ]
+}

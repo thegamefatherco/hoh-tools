@@ -1,0 +1,56 @@
+{
+  "Base.HeroFilterPopover.AbilityLevel": [
+    "Ability level"
+  ],
+  "Base.HeroFilterPopover.AbilityTraining": [
+    "Ability training in progress"
+  ],
+  "Base.HeroFilterPopover.All": [
+    "All"
+  ],
+  "Base.HeroFilterPopover.Ascendable": [
+    "Ascendable"
+  ],
+  "Base.HeroFilterPopover.Attack": [
+    "ATK"
+  ],
+  "Base.HeroFilterPopover.Defense": [
+    "DEF"
+  ],
+  "Base.HeroFilterPopover.Filtering": [
+    "Filtering"
+  ],
+  "Base.HeroFilterPopover.HitPoints": [
+    "HP"
+  ],
+  "Base.HeroFilterPopover.Level": [
+    "Level"
+  ],
+  "Base.HeroFilterPopover.NonAscendable": [
+    "Non-Ascendable"
+  ],
+  "Base.HeroFilterPopover.Pinned": [
+    "Pinned"
+  ],
+  "Base.HeroFilterPopover.Power": [
+    "Power"
+  ],
+  "Base.HeroFilterPopover.ReadyForAscension": [
+    "Ready for ascension"
+  ],
+  "Base.HeroFilterPopover.ResetToDefault": [
+    "Reset to default"
+  ],
+  "Base.HeroFilterPopover.SearchByName": [
+    "Search by name"
+  ],
+  "Base.HeroFilterPopover.SortHeroesToBack": [
+    "Sort exhausted heroes to back"
+  ],
+  "Base.HeroFilterPopover.Sorting": [
+    "Sorting"
+  ],
+  "Base.HeroFilterPopover.Stars": [
+    "Stars"
+  ]
+}

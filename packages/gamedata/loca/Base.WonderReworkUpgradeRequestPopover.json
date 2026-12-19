@@ -1,0 +1,32 @@
+{
+  "Base.WonderReworkUpgradeRequestPopover.CancelHelpRequest": [
+    "Cancel help request."
+  ],
+  "Base.WonderReworkUpgradeRequestPopover.CrateCompleted": [
+    "The crate is completed"
+  ],
+  "Base.WonderReworkUpgradeRequestPopover.FillCrate": [
+    "Fill crate"
+  ],
+  "Base.WonderReworkUpgradeRequestPopover.FillMaxPossibleCrates": [
+    "Fill {0} crates"
+  ],
+  "Base.WonderReworkUpgradeRequestPopover.NoMoreHelpRequestsAvailable": [
+    "You have already used all {0} help requests for this Wonder level."
+  ],
+  "Base.WonderReworkUpgradeRequestPopover.OnlyFromAlliance": [
+    "Request only from Alliance"
+  ],
+  "Base.WonderReworkUpgradeRequestPopover.RequestAlreadyCompleted": [
+    "This help request already has been completed."
+  ],
+  "Base.WonderReworkUpgradeRequestPopover.RequestHelp": [
+    "Request Help"
+  ],
+  "Base.WonderReworkUpgradeRequestPopover.ResearchPointHelpRequestHint": [
+    "Other players can always contribute Research Points to your Wonders."
+  ],
+  "Base.WonderReworkUpgradeRequestPopover.ShowContributors": [
+    "Show Contributors"
+  ]
+}

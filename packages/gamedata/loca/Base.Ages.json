@@ -1,0 +1,218 @@
+{
+  "Base.Ages.AgeOfTheFranks_Decade": [
+    "550 A.D."
+  ],
+  "Base.Ages.AgeOfTheFranks_Finish": [
+    "550 A.D."
+  ],
+  "Base.Ages.AgeOfTheFranks_Name": [
+    "Age of the Franks"
+  ],
+  "Base.Ages.AgeOfTheFranks_Start": [
+    "550 A.D."
+  ],
+  "Base.Ages.AncientEgyptEvent_Name": [
+    "Ancient Egypt"
+  ],
+  "Base.Ages.BronzeAge_Decade": [
+    "3000 B.C."
+  ],
+  "Base.Ages.BronzeAge_Finish": [
+    "3000 B.C."
+  ],
+  "Base.Ages.BronzeAge_Name": [
+    "Bronze Age"
+  ],
+  "Base.Ages.BronzeAge_Start": [
+    "3000 B.C."
+  ],
+  "Base.Ages.ByzantineEra_Decade": [
+    "330 A.D."
+  ],
+  "Base.Ages.ByzantineEra_Finish": [
+    "330 A.D."
+  ],
+  "Base.Ages.ByzantineEra_Name": [
+    "Byzantine Era"
+  ],
+  "Base.Ages.ByzantineEra_Start": [
+    "330 A.D."
+  ],
+  "Base.Ages.China_Name": [
+    "China"
+  ],
+  "Base.Ages.ClassicGreece_Decade": [
+    "880 B.C."
+  ],
+  "Base.Ages.ClassicGreece_Finish": [
+    "880 B.C."
+  ],
+  "Base.Ages.ClassicGreece_Name": [
+    "Classical Greece"
+  ],
+  "Base.Ages.ClassicGreece_Start": [
+    "880 B.C."
+  ],
+  "Base.Ages.ComingSoon_Decade": [
+    "???"
+  ],
+  "Base.Ages.ComingSoon_Name": [
+    "Coming soon!"
+  ],
+  "Base.Ages.DawnAge_Decade": [
+    "50000 B.C."
+  ],
+  "Base.Ages.DawnAge_Finish": [
+    "50000 B.C."
+  ],
+  "Base.Ages.DawnAge_Name": [
+    "Dawn of Man"
+  ],
+  "Base.Ages.DawnAge_Start": [
+    "50000 B.C."
+  ],
+  "Base.Ages.EarlyGothicEra_Decade": [
+    "1250 A.D."
+  ],
+  "Base.Ages.EarlyGothicEra_Finish": [
+    "1250 A.D."
+  ],
+  "Base.Ages.EarlyGothicEra_Name": [
+    "Early Gothic Era"
+  ],
+  "Base.Ages.EarlyGothicEra_Start": [
+    "1250 A.D."
+  ],
+  "Base.Ages.EarlyRome_Decade": [
+    "750 B.C."
+  ],
+  "Base.Ages.EarlyRome_Finish": [
+    "750 B.C."
+  ],
+  "Base.Ages.EarlyRome_Name": [
+    "Early Rome"
+  ],
+  "Base.Ages.EarlyRome_Start": [
+    "750 B.C."
+  ],
+  "Base.Ages.Egypt_Name": [
+    "Egypt"
+  ],
+  "Base.Ages.FeudalAge_Decade": [
+    "1000 A.D."
+  ],
+  "Base.Ages.FeudalAge_Finish": [
+    "1000 A.D."
+  ],
+  "Base.Ages.FeudalAge_Name": [
+    "Feudal Age"
+  ],
+  "Base.Ages.FeudalAge_Start": [
+    "1000 A.D."
+  ],
+  "Base.Ages.HanseaticEra_Decade": [
+    "1370 A.D."
+  ],
+  "Base.Ages.HanseaticEra_Finish": [
+    "1370 A.D."
+  ],
+  "Base.Ages.HanseaticEra_Name": [
+    "Hanseatic Era"
+  ],
+  "Base.Ages.HanseaticEra_Start": [
+    "1370 A.D."
+  ],
+  "Base.Ages.HighMiddleAges_Decade": [
+    "1200 A.D."
+  ],
+  "Base.Ages.HighMiddleAges_Finish": [
+    "1200 A.D."
+  ],
+  "Base.Ages.HighMiddleAges_Name": [
+    "High Middle Ages"
+  ],
+  "Base.Ages.HighMiddleAges_Start": [
+    "1200 A.D."
+  ],
+  "Base.Ages.IberianEra_Decade": [
+    "1050 A.D."
+  ],
+  "Base.Ages.IberianEra_Finish": [
+    "1050 A.D."
+  ],
+  "Base.Ages.IberianEra_Name": [
+    "Iberian Era"
+  ],
+  "Base.Ages.IberianEra_Start": [
+    "1050 A.D."
+  ],
+  "Base.Ages.Ithaka_Name": [
+    "Ithaca"
+  ],
+  "Base.Ages.KingdomOfSicily_Decade": [
+    "1100 A.D."
+  ],
+  "Base.Ages.KingdomOfSicily_Finish": [
+    "1100 A.D."
+  ],
+  "Base.Ages.KingdomOfSicily_Name": [
+    "Kingdom of Sicily"
+  ],
+  "Base.Ages.KingdomOfSicily_Start": [
+    "1100 A.D."
+  ],
+  "Base.Ages.LateGothicEra_Decade": [
+    "1350 A.D."
+  ],
+  "Base.Ages.LateGothicEra_Finish": [
+    "1350 A.D."
+  ],
+  "Base.Ages.LateGothicEra_Name": [
+    "Late Gothic Era"
+  ],
+  "Base.Ages.LateGothicEra_Start": [
+    "1350 A.D."
+  ],
+  "Base.Ages.Mayas_Name": [
+    "Maya Empire"
+  ],
+  "Base.Ages.MinoanEra_Decade": [
+    "1600 B.C."
+  ],
+  "Base.Ages.MinoanEra_Finish": [
+    "1600 B.C."
+  ],
+  "Base.Ages.MinoanEra_Name": [
+    "Minoan Era"
+  ],
+  "Base.Ages.MinoanEra_Start": [
+    "1600 B.C."
+  ],
+  "Base.Ages.RomanEmpire_Decade": [
+    "50 B.C."
+  ],
+  "Base.Ages.RomanEmpire_Finish": [
+    "50 B.C."
+  ],
+  "Base.Ages.RomanEmpire_Name": [
+    "Roman Empire"
+  ],
+  "Base.Ages.RomanEmpire_Start": [
+    "50 B.C."
+  ],
+  "Base.Ages.StoneAge_Decade": [
+    "40000 B.C."
+  ],
+  "Base.Ages.StoneAge_Finish": [
+    "40000 B.C."
+  ],
+  "Base.Ages.StoneAge_Name": [
+    "Stone Age"
+  ],
+  "Base.Ages.StoneAge_Start": [
+    "40000 B.C."
+  ],
+  "Base.Ages.Vikings_Name": [
+    "Viking Kingdom"
+  ]
+}

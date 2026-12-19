@@ -23,10 +23,10 @@
     "check-types": "tsc --noEmit",
     "test": "bun test",
     "bench": "bun scripts/bench.ts",
-    "build:data": "bun scripts/build-data.ts",
     "build:icons": "bun scripts/build-icons.ts"
   },
   "dependencies": {
+    "@hoh-tools/gamedata": "workspace:*",
     "zod": "catalog:"
   },
   "devDependencies": {

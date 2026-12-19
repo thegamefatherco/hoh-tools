@@ -1,0 +1,20 @@
+{
+  "Base.World.FallOfTroy_Desc": [
+    "Smash the barricades and the gate!"
+  ],
+  "Base.World.FallOfTroy_Name": [
+    "Fall of Troy"
+  ],
+  "Base.World.SiegeOfOrleans_Desc": [
+    "Defend the city gates against the attackers!"
+  ],
+  "Base.World.SiegeOfOrleans_Name": [
+    "Siege of Orléans"
+  ],
+  "Base.World.SpartasLastStand_Desc": [
+    "Keep Leonidas and his 300 alive!"
+  ],
+  "Base.World.SpartasLastStand_Name": [
+    "Sparta's Last Stand"
+  ]
+}

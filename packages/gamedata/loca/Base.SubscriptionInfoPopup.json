@@ -1,0 +1,17 @@
+{
+  "Base.SubscriptionInfoPopup.Description_Android": [
+    "This subscription is for 30 days and renews automatically unless cancelled at least 24 hours prior to the end of the current period. Your account will be charged for renewal 24 hours prior to the end of the current period. Active subscriptions can be managed in the <link=\"{0}\"><u>Google Play Subscription Center</u></link>. Benefits from cancelled subscriptions will remain in effect until the end of the active period."
+  ],
+  "Base.SubscriptionInfoPopup.Description_Browser": [
+    "This subscription is for 30 days and non-renewing. For a renewing subscription, purchase on your mobile device."
+  ],
+  "Base.SubscriptionInfoPopup.Description_iOS": [
+    "This subscription is for 30 days and renews automatically unless cancelled at least 24 hours prior to the end of the current period. Your account will be charged for renewal 24 hours prior to the end of the current period. Active subscriptions can be managed in the Apple AppStore Subscription Center. Benefits from cancelled subscriptions will remain in effect until the end of the active period."
+  ],
+  "Base.SubscriptionInfoPopup.MonthlyRenewal": [
+    "Automatically renews monthly"
+  ],
+  "Base.SubscriptionInfoPopup.Title": [
+    "Info"
+  ]
+}

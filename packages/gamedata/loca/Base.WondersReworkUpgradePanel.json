@@ -1,0 +1,101 @@
+{
+  "Base.WondersReworkUpgradePanel.AdditionalCommanderSlot": [
+    "additional Commander Slot"
+  ],
+  "Base.WondersReworkUpgradePanel.AllUnitsBonusDescription": [
+    "Boosts the <b>{0}</b> of all of your units by <b>{1}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.BasicGrantDescription": [
+    "Grants <b>{0} {1}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.BonusCapInfo": [
+    "Usages: {0}/{1}"
+  ],
+  "Base.WondersReworkUpgradePanel.Complete Quest": [
+    "Complete any quest or task"
+  ],
+  "Base.WondersReworkUpgradePanel.ConditionalGrantDescription": [
+    "Grants you <b>{0}</b> whenever you <b>{1}, {2}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.CrateIsBeingFilled": [
+    "Please wait until the crate is filled."
+  ],
+  "Base.WondersReworkUpgradePanel.EventIdDynamicChangeSubDescription": [
+    "This Wonder produces Event Currency for any running Main Event."
+  ],
+  "Base.WondersReworkUpgradePanel.FillAllBoxes": [
+    "Fill all boxes!"
+  ],
+  "Base.WondersReworkUpgradePanel.IncreaseTagBonusDescription": [
+    "Counts as <b>{0}</b> of its own Wonder type(s): <b>{1}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.LimitedAmountText": [
+    "up to 5 times a day"
+  ],
+  "Base.WondersReworkUpgradePanel.RaiseRegeneratingCapBonusDescription": [
+    "Raises the regeneration cap for <b>{0}</b> to <b>{1}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.RegenerationTimeBoostBonusDescription": [
+    "Speeds up regeneration time for <b>{0}</b> by <b>{1}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.ResourceBonusByBuildingDescription": [
+    "Boosts the output of all productions from every <b>{0}</b> in <b>{1}</b> by <b>{2}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.ResourceBonusDescription": [
+    "Boosts the output of all <b>{0}</b> productions in <b>{1}</b> by <b>{2}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.SolveNegotiation": [
+    "Solve a Negotiation"
+  ],
+  "Base.WondersReworkUpgradePanel.SpecialTagTimedResourceBonusDescription": [
+    "Produces <b>{0}</b> extra per every other active <b>{1}</b> in <b>{2}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.SpecialTimedResourceBonusDescription": [
+    "Produces <b>{0}</b> in <b>{1}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.TagAllUnitsBonusDescription": [
+    "Boosts the <b>{0}</b> of all of your units by <b>{1}</b> extra per every other active <b>{2}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.TagRaiseRegeneratingCapBonusDescription": [
+    "Raises the regeneration cap for <b>{0}</b> to <b>{1}</b> extra per every other active <b>{2}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.TagRegenerationTimeBoostBonusDescription": [
+    "Speeds up regeneration time for <b>{0}</b> by <b>{1}</b> extra per every other active <b>{2}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.TagResourceBonusDescription": [
+    "Boosts the output of all <b>{0}</b> productions in <b>{1}</b> by <b>{2}</b> extra per every other active <b>{3}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.TagTimedResourceBonusDescription": [
+    "Produces <b>{0} {1}</b> extra per every other active <b>{2}</b> in <b>{3}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.TagTradeOfferBoostDescription": [
+    "Get <b>{0}</b> more Goods from <b>trade offers</b> extra per every other active <b>{1}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.TagUnitBonusDescription": [
+    "Boosts the <b>{0}</b> of all of your <b>{1} Units</b> by <b>{2}</b> extra per every other active <b>{3}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.TagUpgrade": [
+    "Bonus for every additional active {0} (independent of level)."
+  ],
+  "Base.WondersReworkUpgradePanel.TagWonderContributionBoostDescription": [
+    "Get <b>{0}</b> more Gears for <b>donations</b> to other players' Wonders extra per every other active <b>{1}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.TimedResourceBonusDescription": [
+    "Produces <b>{0} {1}</b> in <b>{2}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.TradeOfferBoostDescription": [
+    "Get <b>{0}</b> more Goods from <b>trade offers</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.TradeSlotCooldownBonusDescription": [
+    "Increases the <b>cooldown speed</b> of <b>trade offers</b> by <b>{0}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.UnitBonusDescription": [
+    "Boosts the <b>{0}</b> of all of your <b>{1} Units</b> by <b>{2}</b>."
+  ],
+  "Base.WondersReworkUpgradePanel.WinBattle": [
+    "win a Battle"
+  ],
+  "Base.WondersReworkUpgradePanel.WonderContributionBoostDescription": [
+    "Get <b>{0}</b> more Gears for <b>donations</b> to other players' Wonders."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "Base.Rewards.PvP_Ranking_1_Reward1_Name": [
+    "Legendary antimatter <sprite name=icon_rift_token_legendary>"
+  ],
+  "Base.Rewards.Reward_Atlantis_Orichalcum_Ingot_Random_Desc": [
+    "A chest with the chance to get 1 out of 6 random Orichalcum Ingots."
+  ],
+  "Base.Rewards.Reward_Atlantis_Orichalcum_Ingot_Random_Name": [
+    "Random Orichalcum Ingot Chest"
+  ],
+  "Base.Rewards.Reward_Building_BronzeAge_Collectable_SchoolV2_1_10_Name": [
+    "School"
+  ],
+  "Base.Rewards.Reward_Building_BronzeAge_Collectable_SchoolV2_1_1_Name": [
+    "School"
+  ],
+  "Base.Rewards.Reward_Building_BronzeAge_Collectable_SchoolV2_1_2_Name": [
+    "School"
+  ],
+  "Base.Rewards.Reward_Building_BronzeAge_Collectable_SchoolV2_1_3_Name": [
+    "School"
+  ],
+  "Base.Rewards.Reward_Building_BronzeAge_Collectable_SchoolV2_1_4_Name": [
+    "School"
+  ],
+  "Base.Rewards.Reward_Building_BronzeAge_Collectable_SchoolV2_1_5_Name": [
+    "School"
+  ],
+  "Base.Rewards.Reward_Building_BronzeAge_Collectable_SchoolV2_1_6_Name": [
+    "School"
+  ],
+  "Base.Rewards.Reward_Building_BronzeAge_Collectable_SchoolV2_1_7_Name": [
+    "School"
+  ],
+  "Base.Rewards.Reward_Building_BronzeAge_Collectable_SchoolV2_1_8_Name": [
+    "School"
+  ],
+  "Base.Rewards.Reward_Building_BronzeAge_Collectable_SchoolV2_1_9_Name": [
+    "School"
+  ],
+  "Base.Rewards.Reward_Food_Coins_XS_1_Name": [
+    "Food & Coins Bundle"
+  ],
+  "Base.Rewards.Reward_PvP_SeasonEnd_Chest_Common_Name": [
+    "Common Arena Chest"
+  ],
+  "Base.Rewards.Reward_PvP_SeasonEnd_Chest_Rare_Name": [
+    "Rare Arena Chest"
+  ],
+  "Base.Rewards.Reward_PvP_SeasonEnd_Chest_Uncommon_Name": [
+    "Uncommon Arena Chest"
+  ]
+}

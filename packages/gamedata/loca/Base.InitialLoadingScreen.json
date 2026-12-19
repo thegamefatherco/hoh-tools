@@ -1,0 +1,14 @@
+{
+  "Base.InitialLoadingScreen.BrowserLoadingFocusHeadline": [
+    "Please keep this tab active."
+  ],
+  "Base.InitialLoadingScreen.BrowserLoadingFocusHint": [
+    "To ensure continuous loading, please keep this tab active and open in the foreground.\nThe loading process will pause if the tab is not in focus. Thank you for your patience!\n"
+  ],
+  "Base.InitialLoadingScreen.DownloadingNewContent": [
+    "Downloading new content"
+  ],
+  "Base.InitialLoadingScreen.Loading": [
+    "Loading..."
+  ]
+}

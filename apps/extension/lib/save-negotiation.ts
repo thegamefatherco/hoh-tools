@@ -1,5 +1,5 @@
-import { readNegotiationGame } from "@hoh-tools/protobufs/negotiation-events";
-import type { NegotiationGameUpdate } from "@hoh-tools/protobufs/negotiation-events";
+import { readNegotiationGame } from "@hoh-tools/gamedata/proto/negotiation-events";
+import type { NegotiationGameUpdate } from "@hoh-tools/gamedata/proto/negotiation-events";
 import { StorageKey } from "@hoh-tools/proxy/enums";
 import { proxyMessageSchema } from "@hoh-tools/proxy/types";
 
@@ -14,6 +14,7 @@ export const GAME_NEGOTIATION_KEY =
 
 const NEGOTIATION_PREFIX = "/game/negotiation-game/";
 const BATCH_PATH = "/game/batch";
+const WAKEUP_PATH = "/game/wakeup";
 
 /** What storage holds, or null when it holds something else. */
 export const asStoredNegotiation = (
@@ -26,14 +27,18 @@ export const asStoredNegotiation = (
     ? (value as StoredNegotiation)
     : null;
 
-/** Keeps the negotiation game of a start or turn response. Runs in the background. */
+/** Keeps the negotiation game of a start, turn or wakeup response. Runs in the background. */
 export const saveNegotiation = async (payload: unknown): Promise<void> => {
   const parsed = proxyMessageSchema.safeParse(payload);
   if (!parsed.success) {
     return;
   }
   const { pathname, response, server } = parsed.data;
-  if (!(pathname.startsWith(NEGOTIATION_PREFIX) || pathname === BATCH_PATH)) {
+  const carriesNegotiation =
+    pathname.startsWith(NEGOTIATION_PREFIX) ||
+    pathname === BATCH_PATH ||
+    pathname === WAKEUP_PATH;
+  if (!carriesNegotiation) {
     return;
   }
   const game = readNegotiationGame(response);

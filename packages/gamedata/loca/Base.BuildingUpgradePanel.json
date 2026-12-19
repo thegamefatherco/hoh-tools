@@ -1,0 +1,32 @@
+{
+  "Base.BuildingUpgradePanel.AgeRequired": [
+    "Age required: {0}"
+  ],
+  "Base.BuildingUpgradePanel.BuildingStats": [
+    "Stats"
+  ],
+  "Base.BuildingUpgradePanel.Improvements": [
+    "Improvements"
+  ],
+  "Base.BuildingUpgradePanel.NewProduction": [
+    "New"
+  ],
+  "Base.BuildingUpgradePanel.OlderGoods": [
+    "Older goods"
+  ],
+  "Base.BuildingUpgradePanel.ProducedResources": [
+    "Produces"
+  ],
+  "Base.BuildingUpgradePanel.ProductionCosts": [
+    "Needs"
+  ],
+  "Base.BuildingUpgradePanel.ProductionRate": [
+    "Production Rate"
+  ],
+  "Base.BuildingUpgradePanel.ResearchRequired": [
+    "Research required"
+  ],
+  "Base.BuildingUpgradePanel.TrainingRate": [
+    "Training Rate"
+  ]
+}

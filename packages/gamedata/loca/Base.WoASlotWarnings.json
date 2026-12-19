@@ -1,0 +1,32 @@
+{
+  "Base.WoASlotWarnings.BattleNotStarted": [
+    "Available when the Battle begins."
+  ],
+  "Base.WoASlotWarnings.CaptureShield": [
+    "Target is protected by a Battle Shield"
+  ],
+  "Base.WoASlotWarnings.HaveAlreadyAction": [
+    "You already have an action in this Node"
+  ],
+  "Base.WoASlotWarnings.KnockedOutHeroesInSquad": [
+    "You need to heal knocked out heroes first."
+  ],
+  "Base.WoASlotWarnings.NoHealingItemsAvailable": [
+    "No Medkits left and the purchase limit has been reached."
+  ],
+  "Base.WoASlotWarnings.Protected": [
+    "This slot cannot be attacked while the Grace Period is active."
+  ],
+  "Base.WoASlotWarnings.QuickCaptureNoHeroesAvailable": [
+    "Quick capture not possible. All your heroes are knocked out or stationed."
+  ],
+  "Base.WoASlotWarnings.RepairShield": [
+    "Target is protected by a Battle Shield"
+  ],
+  "Base.WoASlotWarnings.ResolutionPhaseActive": [
+    "Action not possible in Resolution Phase."
+  ],
+  "Base.WoASlotWarnings.WithdrawContested": [
+    "You can't withdraw your squad while the Node is contested"
+  ]
+}

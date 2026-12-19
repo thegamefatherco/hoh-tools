@@ -1,0 +1,14 @@
+{
+  "Base.DailyBonusPanel.DailyReady": [
+    "Your Daily Reward is ready!"
+  ],
+  "Base.DailyBonusPanel.DailyTimer": [
+    "Next Reward available in {0}"
+  ],
+  "Base.DailyBonusPanel.Day": [
+    "Day"
+  ],
+  "Base.DailyBonusPanel.Title": [
+    "Daily Reward"
+  ]
+}

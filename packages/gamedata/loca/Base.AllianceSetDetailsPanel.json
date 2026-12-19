@@ -1,0 +1,77 @@
+{
+  "Base.AllianceSetDetailsPanel.AllianceAdmission": [
+    "Alliance Admission"
+  ],
+  "Base.AllianceSetDetailsPanel.AllianceDesc": [
+    "Alliance Description"
+  ],
+  "Base.AllianceSetDetailsPanel.AllianceLanguage": [
+    "Alliance Language"
+  ],
+  "Base.AllianceSetDetailsPanel.AllianceName": [
+    "Alliance Name"
+  ],
+  "Base.AllianceSetDetailsPanel.Closed": [
+    "No one can join"
+  ],
+  "Base.AllianceSetDetailsPanel.ClosedInviteOnly": [
+    "Invite Only"
+  ],
+  "Base.AllianceSetDetailsPanel.Header": [
+    "Alliance Creation {0}/{1}"
+  ],
+  "Base.AllianceSetDetailsPanel.NameAlreadyExists": [
+    "Alliance name already exists"
+  ],
+  "Base.AllianceSetDetailsPanel.NameNotAllowed": [
+    "Alliance name is not allowed"
+  ],
+  "Base.AllianceSetDetailsPanel.NavBarTitle": [
+    "Create Alliance"
+  ],
+  "Base.AllianceSetDetailsPanel.Open": [
+    "Open"
+  ],
+  "Base.AllianceSetDetailsPanel.OptionAll": [
+    "Any"
+  ],
+  "Base.AllianceSetDetailsPanel.OptionNoPref": [
+    "Flexible"
+  ],
+  "Base.AllianceSetDetailsPanel.PlayStyle": [
+    "Play Style"
+  ],
+  "Base.AllianceSetDetailsPanel.PlayStyleBeginner": [
+    "Beginner"
+  ],
+  "Base.AllianceSetDetailsPanel.PlayStyleCasual": [
+    "Casual"
+  ],
+  "Base.AllianceSetDetailsPanel.PlayStyleCompetitive": [
+    "Competitive"
+  ],
+  "Base.AllianceSetDetailsPanel.RequiredAge": [
+    "Required Age"
+  ],
+  "Base.AllianceSetDetailsPanel.RequiredBoALeague": [
+    "Battle for Atlantis League"
+  ],
+  "Base.AllianceSetDetailsPanel.RequiredTotalPower": [
+    "Required Total Power"
+  ],
+  "Base.AllianceSetDetailsPanel.RequiredTreasureHuntDifficulty": [
+    "Required Treasure Hunt Difficulty"
+  ],
+  "Base.AllianceSetDetailsPanel.RestrictionsLabel": [
+    "Restrictions"
+  ],
+  "Base.AllianceSetDetailsPanel.SetPlayStyle": [
+    "Set Play Style"
+  ],
+  "Base.AllianceSetDetailsPanel.WithApplication": [
+    "Application"
+  ],
+  "Base.AllianceSetDetailsPanel.WithInvite": [
+    "With Invite"
+  ]
+}

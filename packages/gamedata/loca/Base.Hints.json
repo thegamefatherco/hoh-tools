@@ -1,0 +1,74 @@
+{
+  "Base.Hints.Beach": [
+    "Cleaning the beach"
+  ],
+  "Base.Hints.Boars": [
+    "Provoking boars"
+  ],
+  "Base.Hints.Buildings": [
+    "Placing buildings"
+  ],
+  "Base.Hints.Campaign": [
+    "Shaping the Campaign Map"
+  ],
+  "Base.Hints.Coins": [
+    "Counting Coins"
+  ],
+  "Base.Hints.Cultures": [
+    "Rising the Cultures"
+  ],
+  "Base.Hints.Felix": [
+    "Preparing Einstein‘s Makeup"
+  ],
+  "Base.Hints.Fishes": [
+    "Feeding fish"
+  ],
+  "Base.Hints.Flasks": [
+    "Filling Research Point flasks"
+  ],
+  "Base.Hints.Grass": [
+    "Painting grass green"
+  ],
+  "Base.Hints.History": [
+    "Repeating history"
+  ],
+  "Base.Hints.Leader": [
+    "Writing Leaderboards"
+  ],
+  "Base.Hints.Mammoths": [
+    "Lullabying mammoths"
+  ],
+  "Base.Hints.Mood": [
+    "Figuring out culture mood"
+  ],
+  "Base.Hints.Mountains": [
+    "Plopping mountains"
+  ],
+  "Base.Hints.Research": [
+    "Drawing the Research Tree"
+  ],
+  "Base.Hints.Sand": [
+    "Grinding sand"
+  ],
+  "Base.Hints.Splines": [
+    "Reticulating splines"
+  ],
+  "Base.Hints.Streets": [
+    "Placing street tiles"
+  ],
+  "Base.Hints.Tools": [
+    "Sharpening battle tools"
+  ],
+  "Base.Hints.Trees": [
+    "Planting trees around the city"
+  ],
+  "Base.Hints.Water": [
+    "Pouring water into oceans"
+  ],
+  "Base.Hints.Wonders": [
+    "Polishing Wonders"
+  ],
+  "Base.Hints.Workers": [
+    "Waking up Workers"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "Base.VideoPlacementButton.ClaimReward": [
+    "Claim Reward!"
+  ],
+  "Base.VideoPlacementButton.NextBoost": [
+    "Next Boost"
+  ],
+  "Base.VideoPlacementButton.NoVideoAvailable": [
+    "No videos are available at the moment! Please try again later!"
+  ],
+  "Base.VideoPlacementButton.Remaining": [
+    "Remaining: {0}"
+  ],
+  "Base.VideoPlacementButton.RunOutOfImpressions": [
+    "You have used all your video rewards today! Please come back tomorrow!"
+  ],
+  "Base.VideoPlacementButton.StartBoost": [
+    "Start Boost"
+  ],
+  "Base.VideoPlacementButton.WatchNow": [
+    "Watch Now!"
+  ],
+  "Base.VideoPlacementButton.WatchToOpen": [
+    "Watch to Open!"
+  ]
+}

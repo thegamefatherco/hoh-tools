@@ -1,0 +1,35 @@
+{
+  "Base.TreasureHuntDifficulties.Difficulty_0_Name": [
+    "Rookie I"
+  ],
+  "Base.TreasureHuntDifficulties.Difficulty_10_Name": [
+    "Legend I"
+  ],
+  "Base.TreasureHuntDifficulties.Difficulty_1_Name": [
+    "Rookie II"
+  ],
+  "Base.TreasureHuntDifficulties.Difficulty_2_Name": [
+    "Apprentice I"
+  ],
+  "Base.TreasureHuntDifficulties.Difficulty_3_Name": [
+    "Apprentice II"
+  ],
+  "Base.TreasureHuntDifficulties.Difficulty_4_Name": [
+    "Veteran I"
+  ],
+  "Base.TreasureHuntDifficulties.Difficulty_5_Name": [
+    "Veteran II"
+  ],
+  "Base.TreasureHuntDifficulties.Difficulty_6_Name": [
+    "Master I"
+  ],
+  "Base.TreasureHuntDifficulties.Difficulty_7_Name": [
+    "Master II"
+  ],
+  "Base.TreasureHuntDifficulties.Difficulty_8_Name": [
+    "Grandmaster I"
+  ],
+  "Base.TreasureHuntDifficulties.Difficulty_9_Name": [
+    "Grandmaster II"
+  ]
+}

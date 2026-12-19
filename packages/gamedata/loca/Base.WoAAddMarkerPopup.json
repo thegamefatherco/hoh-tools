@@ -1,0 +1,11 @@
+{
+  "Base.WoAAddMarkerPopup.CharacterLimit": [
+    "Character Limit: {0}/{1}"
+  ],
+  "Base.WoAAddMarkerPopup.NameInput": [
+    "Enter here..."
+  ],
+  "Base.WoAAddMarkerPopup.Title": [
+    "Add marker"
+  ]
+}

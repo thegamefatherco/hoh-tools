@@ -1,0 +1,26 @@
+{
+  "Base.WoaCarousel.Slide1Desc": [
+    "Take part in a 4-way Alliance battle! Capture Nodes to earn <sprite name=\"victory_points\"> Victory Points. The alliance with the most Victory Points wins."
+  ],
+  "Base.WoaCarousel.Slide1Title": [
+    "The Goal"
+  ],
+  "Base.WoaCarousel.Slide2Desc": [
+    "Defeat all enemy garrison slots to capture a Node. Capturing grants a 60-minute Battle Shield and the Node begins generating <sprite name=\"woa_victory_points\"> Victory Points now."
+  ],
+  "Base.WoaCarousel.Slide2Title": [
+    "Capturing"
+  ],
+  "Base.WoaCarousel.Slide3Desc": [
+    "Every attack costs 1 <sprite name=\"woa_stamina\"> Atlantis Energy. All participating heroes take at least 4% Attrition per hero per battle, adding up to 20% total, win or lose! After a Battle, Heroes need time to travel back to the Headquarters. The farther the node, the longer the trip: each node of distance adds 30 minutes."
+  ],
+  "Base.WoaCarousel.Slide3Title": [
+    "Attacking & Fatigue"
+  ],
+  "Base.WoaCarousel.Slide4Desc": [
+    "Choose your 25-hero roster wisely. Use <sprite name=\"woa_healing_item\"> Medkits to fully heal a hero, but remember: Medkits expire at the end of the season."
+  ],
+  "Base.WoaCarousel.Slide4Title": [
+    "Medkits & Roster"
+  ]
+}

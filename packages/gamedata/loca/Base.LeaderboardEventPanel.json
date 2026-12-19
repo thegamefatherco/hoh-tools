@@ -1,0 +1,236 @@
+{
+  "Base.LeaderboardEventPanel.CollectedTotal": [
+    "During the event you collected: {0}"
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.AncientEgypt2026_Tutankhamun_Context": [
+    "Do any of the following actions to earn Trophies in the {eventName} and obtain the Mask Of Tutankhamun. The number of Trophies you receive depends on the specific action."
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.AnubisDungeon_Context": [
+    "Engage in Anubis' Awakening battles! Earn Trophies based on the stage in the Anubis' Awakening event - the higher the stage, the higher you'll rise!"
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.AnvilStrike_Context": [
+    "Earn Trophies for every Ember spent in the {eventName} - the more you spend, the higher you'll rise!"
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.BlackFriday2025_Context": [
+    "Earn Trophies for every Gem spent in the {eventName} - the more you spend, the higher you'll rise!"
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.ChestEvent_Context": [
+    "Do any of the following actions to earn Trophies and obtain in the {eventName}. The number of Trophies you receive depends on the specific action."
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.ExcavationRally_Context": [
+    "Power the Excavation Site and the Grand Excavation Site! Earn Trophies for every excavation in the {eventName} - the more you excavate, the higher you'll rise!"
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.Gacha_Context": [
+    "Open any Portal to earn Trophies and Rewards in the {eventName}. The number of Trophies you receive depends on the specific Portal."
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.GladiatorsGlory_Context": [
+    "Engage in {pvpLocations} battles! Earn Trophies based on your current Arena tier in the {eventName} - the higher your tier, the higher you'll rise!"
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.HistoricSpoils_Context": [
+    "Acquire any new Equipment piece in Historic Battles and earn Trophies based on Equipment's rarity in the {eventName} - the higher the rarity of the Equipment piece, the higher you'll rise!"
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.IntroText": [
+    "How to play the Event:"
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.Odyssey2026_Odysseus_Context": [
+    "Do any of the following actions to earn Trophies in the {eventName} and obtain exclusive rewards. The number of Trophies you receive depends on the specific action."
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.StaminaRush_Context": [
+    "Earn Trophies for every Stamina spent in the {eventName} - the more you spend, the higher you'll rise!"
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.SummonOfTheStars_Context": [
+    "Open any Portal and let the stars align! Earn Trophies based on your Hero's rarity in the {eventName} - the more stars your pulled Hero has, the higher you'll rise!"
+  ],
+  "Base.LeaderboardEventPanel.GachaInfo.TeslaTakedown_Context": [
+    "Win in Tesla Storm battles of a specific color! Earn Trophies based on the Tesla Storm stage in the {eventName} - the higher the stage, the higher you'll rise!"
+  ],
+  "Base.LeaderboardEventPanel.IndividualRewards": [
+    "Individual rewards"
+  ],
+  "Base.LeaderboardEventPanel.NoExtraRewards": [
+    "You did not gain extra rewards this time. Try ranking higher to get additional rewards."
+  ],
+  "Base.LeaderboardEventPanel.ParticipationInfo": [
+    "You need to have {0} points to participate in the event."
+  ],
+  "Base.LeaderboardEventPanel.PlayEvent": [
+    "Play {0} Event"
+  ],
+  "Base.LeaderboardEventPanel.RankingPoints": [
+    "Ranking Points"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.AntimatterUse_Description": [
+    "Use Antimatter to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.AntimatterUse_Name": [
+    "Use Antimatter"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.AnubisDungeon_Description": [
+    "Win Anubis' Awakening battles to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.AnubisDungeon_Name": [
+    "Wrath of Duat"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.BattleArena_2_Description": [
+    "Engage in Arena battles to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.BattleArena_2_Name": [
+    "Arena Battles"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.BattleArena_Description": [
+    "Win Arena battles to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.BattleArena_Name": [
+    "Arena Battles"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.EquipmentAcquire_Description": [
+    "Acquire brand new Equipment to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.EquipmentAcquire_Name": [
+    "Acquire Equipment"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.EquipmentUpgrade_Description": [
+    "Spend Ember and upgrade Equipment to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.EquipmentUpgrade_Name": [
+    "Upgrade Equipment"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.EventCity_Description": [
+    "Play the Allied Culture to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.EventCity_Name": [
+    "Allied Culture"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.ExcavationRally_Description": [
+    "Receive Trophies for making discoveries at the Excavation Site."
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.ExcavationRally_Name": [
+    "Explore the Excavation Site"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.GemsSpend_Description": [
+    "Spend Gems to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.GemsSpend_Name": [
+    "Spend Gems"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.GoldenSpike1ExcavationRally_Description": [
+    "Make discoveries at the Excavation Sites, level up and transcend Relics to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.GoldenSpike1ExcavationRally_Name": [
+    "Grant's Victory Smoke"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.Halloween2026ExcavationRally_Description": [
+    "Make discoveries at the Excavation Sites and power the Arcane Time Portal to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.Halloween2026ExcavationRally_Name": [
+    "Rite of the Voodoo Queens"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.HeroAcquire_Description": [
+    "Pull any Portal to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.HeroAcquire_Name": [
+    "Acquire Heroes"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.OdysseusMilestone_Description": [
+    "Aid Odysseus' Homecoming, and complete tasks to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.OdysseusMilestone_Name": [
+    "Odysseus' Homecoming"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.RallyOfHeroes_Description": [
+    "Receive Trophies based on the Portal type you pull from!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.RelicAscend_Description": [
+    "Transcend Relics to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.RelicAscend_Name": [
+    "Transcend Relics"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.RelicLevelUp_Description": [
+    "Level up Relics to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.RelicLevelUp_Name": [
+    "Level Up Relics"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.ScyllaDungeon_Description": [
+    "Win Scylla's Ambush battles to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.ScyllaDungeon_Name": [
+    "Trial of the Strait"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.SherlockHolmesMilestone_Description": [
+    "Assist Sherlock Holmes with his investigations, and complete tasks to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.SherlockHolmesMilestone_Name": [
+    "The Scarlet Thread"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.StaminaRush_Description": [
+    "Spend stamina during battles on the Campaign Map and against Tesla to earn powerful rewards!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.StaminaSpend_Description": [
+    "Spend Stamina to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.StaminaSpend_Name": [
+    "Spend Stamina"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.SummonOfTheStars_Description": [
+    "Receive Trophies based on the stars of the pulled Hero!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TeslaStormBlue_Description": [
+    "Win Tesla Storm battles of color Blue to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TeslaStormBlue_Name": [
+    "Blue Tesla Storm"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TeslaStormGreen_Description": [
+    "Win Tesla Storm battles of color Green to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TeslaStormGreen_Name": [
+    "Green Tesla Storm"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TeslaStormPurple_Description": [
+    "Win Tesla Storm battles of color Purple to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TeslaStormPurple_Name": [
+    "Purple Tesla Storm"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TeslaStormRed_Description": [
+    "Win Tesla Storm battles of color Red to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TeslaStormRed_Name": [
+    "Red Tesla Storm"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TeslaStormYellow_Description": [
+    "Win Tesla Storm battles of color Yellow to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TeslaStormYellow_Name": [
+    "Yellow Tesla Storm"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TeslaStorm_Description": [
+    "Win Tesla Storm battles to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TeslaStorm_Name": [
+    "Tesla Storm"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TutankhamunMilestone_Description": [
+    "Aid Tutankhamun's rise to power, and complete tasks to receive Trophies!"
+  ],
+  "Base.LeaderboardEventPanel.TaskInfo.TutankhamunMilestone_Name": [
+    "Tut's Rise to Power"
+  ],
+  "Base.LeaderboardEventPanel.TypeInfo.LeaderboardType_Content": [
+    "Players will be organized into groups of {0}.\nYou will compete against others in your group to earn Ranking Rewards and achieve Milestone Rewards.\n"
+  ],
+  "Base.LeaderboardEventPanel.TypeInfo.LeaderboardType_Extra": [
+    "At the end of the competition, the top {0} players will be rewarded with extra prizes!"
+  ],
+  "Base.LeaderboardEventPanel.TypeInfo.LeaderboardType_Headline": [
+    "Grouping"
+  ],
+  "Base.LeaderboardEventPanel.TypeInfo.LinkedTaskType_Content": [
+    "Depending on the number of Trophies you earn, you'll receive {0} as rewards. You can use these tokens in the {1} Event to obtain a wide variety of prizes!"
+  ],
+  "Base.LeaderboardEventPanel.TypeInfo.LinkedTaskType_Headline": [
+    "Rewards"
+  ]
+}

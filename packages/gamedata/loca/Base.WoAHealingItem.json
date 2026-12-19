@@ -1,0 +1,31 @@
+{
+  "Base.WoAHealingItem.HealAllyTitle": [
+    "Do you want to heal the hero of {0}?",
+    "Do you want to heal the heroes of {0}?"
+  ],
+  "Base.WoAHealingItem.HealOwnTitle": [
+    "Do you want to heal your hero?",
+    "Do you want to heal your heroes?"
+  ],
+  "Base.WoAHealingItem.HealSelectionInfo": [
+    "Select the Heroes you want to heal:"
+  ],
+  "Base.WoAHealingItem.HeroHeal": [
+    "Heal"
+  ],
+  "Base.WoAHealingItem.HeroHealSelected": [
+    "Heal Selected"
+  ],
+  "Base.WoAHealingItem.HeroesAlreadyHealed": [
+    "No healing needed. The heroes have been fully healed already."
+  ],
+  "Base.WoAHealingItem.NoHeroesSelectedToHeal": [
+    "Select the Heroes you want to heal first."
+  ],
+  "Base.WoAHealingItem.RemoveHealingRequest": [
+    "Remove Healing Request"
+  ],
+  "Base.WoAHealingItem.RequestHealing": [
+    "Request Healing"
+  ]
+}

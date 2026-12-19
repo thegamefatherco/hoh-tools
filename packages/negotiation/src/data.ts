@@ -1,8 +1,15 @@
-import { AGE_COUNT, AGE_LABELS } from "./ages.ts";
-import type { GameBand, GameData, GiftRow } from "./gamedata-types.ts";
-import gamedataJson from "./generated/gamedata.json" with { type: "json" };
+import {
+  AGE_COUNT,
+  AGE_LABELS,
+  GAME_DATA,
+} from "@hoh-tools/gamedata/negotiation";
+import type { GameBand, GiftRow } from "@hoh-tools/gamedata/negotiation";
 
-export { AGE_COUNT, AGE_IDS, AGE_LABELS } from "./ages.ts";
+export {
+  AGE_COUNT,
+  AGE_IDS,
+  AGE_LABELS,
+} from "@hoh-tools/gamedata/negotiation";
 
 /** A pool item resolved for one player age. */
 export interface ResolvedGift {
@@ -53,9 +60,6 @@ export interface ResolvedGame {
 }
 
 const RESOURCE_PREFIX = "resource.";
-
-// The JSON import widens the compact tuples to arrays; `scripts/build-data.ts` guarantees the shape.
-const GAME_DATA = gamedataJson as unknown as GameData;
 
 const GAME_BANDS = new Map<string, GameBand[]>(GAME_DATA.games);
 

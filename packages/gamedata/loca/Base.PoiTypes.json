@@ -1,0 +1,23 @@
+{
+  "Base.PoiTypes.excavation_site_Name": [
+    "Sea Shrine"
+  ],
+  "Base.PoiTypes.gateway_Name": [
+    "Gatehouse"
+  ],
+  "Base.PoiTypes.quadrant_stronghold_Name": [
+    "Royal Palace"
+  ],
+  "Base.PoiTypes.submersible_command_Name": [
+    "Headquarters"
+  ],
+  "Base.PoiTypes.sunken_archive_Name": [
+    "Noble House"
+  ],
+  "Base.PoiTypes.trident_tower_Name": [
+    "Trident Tower"
+  ],
+  "Base.PoiTypes.vault_fragment_Name": [
+    "Poseidon Vault"
+  ]
+}

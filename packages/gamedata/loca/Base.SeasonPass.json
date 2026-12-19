@@ -1,0 +1,161 @@
+{
+  "Base.SeasonPass.AccessButtonFree": [
+    "Free"
+  ],
+  "Base.SeasonPass.AccessButtonPremium": [
+    "Legendary"
+  ],
+  "Base.SeasonPass.BuyEventGoldPassTitle": [
+    "Get your Legendary Ticket!"
+  ],
+  "Base.SeasonPass.BuyGoldPassButtonText": [
+    "{0}"
+  ],
+  "Base.SeasonPass.BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic relic <nobr><style=epic>Aquila Standard</style></nobr> immediately!"
+  ],
+  "Base.SeasonPass.BuyGoldPassTitle": [
+    "Get your Season Pass Legendary Ticket!"
+  ],
+  "Base.SeasonPass.CollectAll": [
+    "Collect all"
+  ],
+  "Base.SeasonPass.CollectAllRewards": [
+    "Collect all rewards"
+  ],
+  "Base.SeasonPass.Collected": [
+    "Collected"
+  ],
+  "Base.SeasonPass.DailyTasksHeader": [
+    "Daily tasks"
+  ],
+  "Base.SeasonPass.EventCompletedText": [
+    "The next event starts in"
+  ],
+  "Base.SeasonPass.EventCompletedTitle": [
+    "Congratulations, you completed the Event!"
+  ],
+  "Base.SeasonPass.EventEndedGainedPoints": [
+    "<b>Congratulations</b>! You reached {0} checkpoints in the event!"
+  ],
+  "Base.SeasonPass.EventEndedNoParticipation": [
+    "Gain awesome rewards in the next event!"
+  ],
+  "Base.SeasonPass.EventEndedTitle": [
+    "The Event has ended!"
+  ],
+  "Base.SeasonPass.EventStartedTitle": [
+    "New Event has begun!"
+  ],
+  "Base.SeasonPass.EventTasksHeader": [
+    "Event Tasks"
+  ],
+  "Base.SeasonPass.ExclusiveHeroes": [
+    "Exclusive heroes during this event"
+  ],
+  "Base.SeasonPass.GoToNextSeason": [
+    "Show me"
+  ],
+  "Base.SeasonPass.GoldPassButtonText": [
+    "Get your Legendary Ticket to collect all rewards!"
+  ],
+  "Base.SeasonPass.GoldTicketSubline": [
+    "Complete the {0} and obtain these additional rewards!"
+  ],
+  "Base.SeasonPass.GoldenPass": [
+    "Legendary Ticket"
+  ],
+  "Base.SeasonPass.MissedPremiumLaneReward": [
+    "Previously missed Premium Lane rewards you can unlock with the Premium Pass!"
+  ],
+  "Base.SeasonPass.MoreContentText": [
+    "Reveal and obtain even more prizes as you progress further in the event! You can always obtain more prizes!"
+  ],
+  "Base.SeasonPass.MoreContentTitle": [
+    "More Prizes!"
+  ],
+  "Base.SeasonPass.MorePrizes": [
+    "More Prizes!"
+  ],
+  "Base.SeasonPass.New": [
+    "New"
+  ],
+  "Base.SeasonPass.NewQuests": [
+    "New quests!"
+  ],
+  "Base.SeasonPass.NewSeason": [
+    "New Season!"
+  ],
+  "Base.SeasonPass.NextCycleRewards": [
+    "Next Cycle Rewards"
+  ],
+  "Base.SeasonPass.NextSeasonStarted": [
+    "The next season has started!"
+  ],
+  "Base.SeasonPass.PreviousRewards": [
+    "Previous Rewards"
+  ],
+  "Base.SeasonPass.QuestRefresh": [
+    "Quest refresh in"
+  ],
+  "Base.SeasonPass.RewardsButton": [
+    "Rewards"
+  ],
+  "Base.SeasonPass.SeasonCompletedButtonText": [
+    "Close"
+  ],
+  "Base.SeasonPass.SeasonCompletedText": [
+    "The next season starts in"
+  ],
+  "Base.SeasonPass.SeasonCompletedTitle": [
+    "Congratulations, you completed the Season!"
+  ],
+  "Base.SeasonPass.SeasonEndedButtonText": [
+    "Continue"
+  ],
+  "Base.SeasonPass.SeasonEndedNoParticipationText": [
+    "You can gain awesome rewards in the next season!"
+  ],
+  "Base.SeasonPass.SeasonEndedText": [
+    "<b>Congratulations</b>! You reached checkpoint <b>{0}</b> in the last <b>Season</b>."
+  ],
+  "Base.SeasonPass.SeasonEndedTitle": [
+    "The Season has ended!"
+  ],
+  "Base.SeasonPass.SeasonEndsIn": [
+    "Season ends in:"
+  ],
+  "Base.SeasonPass.SeasonPassBattleOrNegotiationTask": [
+    "Win this battle or solve this negotiation."
+  ],
+  "Base.SeasonPass.SeasonStartedButtonText": [
+    "Show me!"
+  ],
+  "Base.SeasonPass.SeasonStartedText": [
+    "Take part to earn exclusive rewards!"
+  ],
+  "Base.SeasonPass.SeasonStartedTitle": [
+    "New Season has begun!"
+  ],
+  "Base.SeasonPass.SeasonalTaskCountdown": [
+    "Next Seasonal Task in"
+  ],
+  "Base.SeasonPass.SeasonalTasksHeader": [
+    "Seasonal Tasks"
+  ],
+  "Base.SeasonPass.TaskUnlocksIn": [
+    "Unlocks in {0}"
+  ],
+  "Base.SeasonPass.TasksButton": [
+    "Tasks"
+  ],
+  "Base.SeasonPass.TicketsAreSeparate": [
+    "The <style=epic>{0}</style> and <style=legendary>{1}</style> are separate from each other."
+  ],
+  "Base.SeasonPass.WeeklyTaskCountdown": [
+    "Next weekly task in"
+  ],
+  "Base.SeasonPass.WeeklyTasksHeader": [
+    "Weekly tasks"
+  ]
+}

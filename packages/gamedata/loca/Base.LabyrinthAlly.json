@@ -1,0 +1,14 @@
+{
+  "Base.LabyrinthAlly.BoostedHeroHeader": [
+    "Stat Boost"
+  ],
+  "Base.LabyrinthAlly.BoostedHeroSubtitle": [
+    "Gets stronger for this case."
+  ],
+  "Base.LabyrinthAlly.TemporaryAllyHeader": [
+    "Temporary Ally"
+  ],
+  "Base.LabyrinthAlly.TemporaryAllySubtitle": [
+    "Joins your team for this case."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "Base.Stats.DirectDamageAbilityEffect_Name": [
+    "Damage"
+  ],
+  "Base.Stats.DirectHealAbilityEffect_Name": [
+    "Health Points"
+  ],
+  "Base.Stats.SpawnUnitAbilityEffect_Name": [
+    "Unit Spawn"
+  ],
+  "Base.Stats.charges_Name": [
+    "Charges"
+  ],
+  "Base.Stats.cooldown_Name": [
+    "Cooldown"
+  ],
+  "Base.Stats.initial_cooldown_Name": [
+    "Initial Cooldown"
+  ],
+  "Base.Stats.radius_Name": [
+    "Radius"
+  ]
+}

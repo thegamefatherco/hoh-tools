@@ -1,0 +1,29 @@
+{
+  "Base.FurnacePanel.Convert": [
+    "Convert"
+  ],
+  "Base.FurnacePanel.DailyLimit": [
+    "Daily Limit: <color={0}>{1}</color> / {2}"
+  ],
+  "Base.FurnacePanel.GoodSelectionHeadline": [
+    "Select a good to convert"
+  ],
+  "Base.FurnacePanel.InsufficientGood": [
+    "You don't have enough of this good to convert."
+  ],
+  "Base.FurnacePanel.LimitHint": [
+    "You have reached the daily conversion limit."
+  ],
+  "Base.FurnacePanel.Max": [
+    "Max"
+  ],
+  "Base.FurnacePanel.Med": [
+    "Med"
+  ],
+  "Base.FurnacePanel.Min": [
+    "Min"
+  ],
+  "Base.FurnacePanel.SelectResourceFirst": [
+    "Select a resource first."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "Base.ChangeEmail.ActiveTaskMessage": [
+    "Confirmation e-mail has already been sent.\n\nWe have already sent an email to your new address {0}. Please check your inbox and click the link in the message to confirm the change.\n\nIn case you want to cancel this change, we have also sent an email to your old address {1}. Just click on the link included.\n"
+  ],
+  "Base.ChangeEmail.ChangeEmailNotPossibleHeader": [
+    "Change Email not possible"
+  ],
+  "Base.ChangeEmail.CurrentMail": [
+    "Current E-mail"
+  ],
+  "Base.ChangeEmail.EmailUpdatedMessage": [
+    "Email updated successfully."
+  ],
+  "Base.ChangeEmail.Header": [
+    "Change E-mail"
+  ],
+  "Base.ChangeEmail.PendingTaskMessage": [
+    "You recently changed your e-mail to {0}.\n\nFor security reasons it is only possible to change your email address every 14 days. Thank you for your understanding!\n\n{1} remaining.\n"
+  ],
+  "Base.ChangeEmail.SuccessDescription": [
+    "An e-mail was sent also to your old e-mail address, with which you can undo the e-mail change within 14 days. During these 14 days you cannot change your e-mail address again."
+  ],
+  "Base.ChangeEmail.SuccessMessage": [
+    "We sent an e-mail to your new address. Please open the link to confirm it."
+  ],
+  "Base.ChangeEmail.SuccessTitle": [
+    "You've got mail"
+  ]
+}

@@ -27,7 +27,7 @@ export const EXTRA_REST = 0;
 /** How many regular squads an enemy hero counts for. A judgement: the game gives no number. */
 export const ENEMY_HERO_WEIGHT = 3;
 
-/** The player's progress in one Treasure Hunt event, as `@hoh-tools/protobufs` reads it. */
+/** The player's progress in one Treasure Hunt event, as `@hoh-tools/gamedata/proto` reads it. */
 export interface HuntProgressLike {
   defeated: readonly string[];
   encounter: number;

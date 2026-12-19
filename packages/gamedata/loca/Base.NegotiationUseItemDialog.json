@@ -1,0 +1,14 @@
+{
+  "Base.NegotiationUseItemDialog.ConfirmUseItem": [
+    "Use Turn Item"
+  ],
+  "Base.NegotiationUseItemDialog.DialogText1": [
+    "Do you want to use an item to add another turn?"
+  ],
+  "Base.NegotiationUseItemDialog.DialogText2": [
+    "You will lose everything you already spent if you stop the Negotiation."
+  ],
+  "Base.NegotiationUseItemDialog.DialogTitle": [
+    "Use +1 Turn Item"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "Base.BuildingInfoPanel.BaseProduction": [
+    "Base production: {0}/h {1}"
+  ],
+  "Base.BuildingInfoPanel.BaseProductionShort": [
+    "{0}/h"
+  ],
+  "Base.BuildingInfoPanel.BeingUpgraded": [
+    "Upgrading to {0} level {1}"
+  ],
+  "Base.BuildingInfoPanel.BoostedResourceShort": [
+    "+{0}/h"
+  ],
+  "Base.BuildingInfoPanel.BoostsBuildingInRange": [
+    "Boosts all buildings in range"
+  ],
+  "Base.BuildingInfoPanel.ConstructionCompleted": [
+    "Construction Completed"
+  ],
+  "Base.BuildingInfoPanel.ConversionRate": [
+    "Conversion Rate"
+  ],
+  "Base.BuildingInfoPanel.CultureBonus": [
+    "Bonus for productions"
+  ],
+  "Base.BuildingInfoPanel.DailyLimits": [
+    "Daily Limits"
+  ],
+  "Base.BuildingInfoPanel.EvolvingLevel": [
+    "Lvl {0}"
+  ],
+  "Base.BuildingInfoPanel.EvolvingLevelRange": [
+    "Lvl {0} – {1}"
+  ],
+  "Base.BuildingInfoPanel.HeroBoostLabel": [
+    "boost for all {0} heroes"
+  ],
+  "Base.BuildingInfoPanel.NextPickup": [
+    "Next Pickup"
+  ],
+  "Base.BuildingInfoPanel.NoBonus": [
+    "no bonus"
+  ],
+  "Base.BuildingInfoPanel.NoHappinessEffects": [
+    "Not affected by culture buildings."
+  ],
+  "Base.BuildingInfoPanel.NoUpgradeWhileProducing": [
+    "Upgrade not possible during production"
+  ],
+  "Base.BuildingInfoPanel.NotEnoughResourcesToStartProduction": [
+    "Not enough resources to start production"
+  ],
+  "Base.BuildingInfoPanel.Required": [
+    "Required"
+  ],
+  "Base.BuildingInfoPanel.RequiresWorkers": [
+    "requires {0} worker",
+    "requires {0} workers"
+  ],
+  "Base.BuildingInfoPanel.TrainingBonus": [
+    "Bonus for training"
+  ],
+  "Base.BuildingInfoPanel.UnderConstruction": [
+    "Under construction"
+  ],
+  "Base.BuildingInfoPanel.Upgrade": [
+    "Upgrade"
+  ],
+  "Base.BuildingInfoPanel.UpgradeCompleted": [
+    "Upgrade Completed"
+  ]
+}

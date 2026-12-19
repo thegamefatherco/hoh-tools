@@ -1,17 +1,17 @@
-import { AGE_IDS, AGE_LABELS } from "./ages.ts";
-import type { GameData, RawBuilding, RawCity } from "./gamedata-types.ts";
-import gamedataJson from "./generated/gamedata.json" with { type: "json" };
+import {
+  AGE_IDS,
+  AGE_LABELS,
+  GAME_DATA,
+} from "@hoh-tools/gamedata/city-layout";
+import type { RawBuilding, RawCity } from "@hoh-tools/gamedata/city-layout";
 
-export { AGE_IDS, AGE_LABELS } from "./ages.ts";
+export { AGE_IDS, AGE_LABELS } from "@hoh-tools/gamedata/city-layout";
 export type {
   RawBuilding,
   RawCity,
   RawCultureArea,
   RawExpansion,
-} from "./gamedata-types.ts";
-
-// The JSON import widens the compact tuples to arrays; `scripts/build-data.ts` guarantees the shape.
-const GAME_DATA = gamedataJson as unknown as GameData;
+} from "@hoh-tools/gamedata/city-layout";
 
 export const BUILDINGS: readonly RawBuilding[] = GAME_DATA.buildings;
 export const CITIES: readonly RawCity[] = GAME_DATA.cities;

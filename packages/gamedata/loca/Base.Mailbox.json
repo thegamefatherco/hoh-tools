@@ -1,0 +1,35 @@
+{
+  "Base.Mailbox.ApplicationAcceptedCopy": [
+    "{} has accepted your application to the Alliance {}"
+  ],
+  "Base.Mailbox.ApplicationAcceptedHeadline": [
+    "Alliance Application accepted!"
+  ],
+  "Base.Mailbox.ApplicationDeniedCopy": [
+    "Sorry, {} has denied your application to the Alliance {}. Try applying to another Alliance!"
+  ],
+  "Base.Mailbox.ApplicationDeniedHeadline": [
+    "Alliance Application denied"
+  ],
+  "Base.Mailbox.DeleteAll": [
+    "Delete read messages"
+  ],
+  "Base.Mailbox.Deny": [
+    "Deny"
+  ],
+  "Base.Mailbox.Header": [
+    "Mailbox"
+  ],
+  "Base.Mailbox.InvitationCopy": [
+    "{} invited you to join the Alliance {}. Do you accept the Invite?"
+  ],
+  "Base.Mailbox.InvitationHeadline": [
+    "Alliance Invite from {0}"
+  ],
+  "Base.Mailbox.RemovalCopy": [
+    "Sorry, you have been removed from the Alliance {} by {}. Find an Alliance that suits you better!"
+  ],
+  "Base.Mailbox.RemovalHeadline": [
+    "Alliance Removal Notice"
+  ]
+}

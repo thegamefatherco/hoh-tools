@@ -1,0 +1,38 @@
+{
+  "Base.SiegeOfOrleansHistoricBattleInfoPopup.EnemySpawnDescription": [
+    "Enemies keep on spawning. Use Heroes that can deal with big amounts of Enemies at once."
+  ],
+  "Base.SiegeOfOrleansHistoricBattleInfoPopup.EnemySpawnHeader": [
+    "Enemy Spawns"
+  ],
+  "Base.SiegeOfOrleansHistoricBattleInfoPopup.GatesDescription": [
+    "Enemies will only attack the City Gates. If one gate falls, the battle is lost. Defeating all enemies while the gates have 10% or more health will lead to a 3-Star Victory."
+  ],
+  "Base.SiegeOfOrleansHistoricBattleInfoPopup.GatesHeader": [
+    "Protect the Gates"
+  ],
+  "Base.SiegeOfOrleansHistoricBattleInfoPopup.LaneInfoGreen": [
+    "Green enemies on this lane are weak to <style=MC2>Burn Damage</style>, which increases the amount of damage they receive from these effects by a certain %."
+  ],
+  "Base.SiegeOfOrleansHistoricBattleInfoPopup.LaneInfoPurple": [
+    "Purple enemies on this lane are weak to <style=MC2>Stun Effects</style>, which increases both the stun duration and the damage they receive during that time by a certain %"
+  ],
+  "Base.SiegeOfOrleansHistoricBattleInfoPopup.LaneInfoYellow": [
+    "Yellow enemies are weak to <style=MC2>Poison Damage</style>."
+  ],
+  "Base.SiegeOfOrleansHistoricBattleInfoPopup.LanedBattleDescription": [
+    "The Battlefield is separated into two independent lanes. Each requires its own strategy."
+  ],
+  "Base.SiegeOfOrleansHistoricBattleInfoPopup.LanedBattleHeader": [
+    "Laned Battle"
+  ],
+  "Base.SiegeOfOrleansHistoricBattleInfoPopup.LeftLaneDescription": [
+    "Purple enemies on this lane have a weakness to <style=MC>stun effects</style>, which increases the stun duration and the damage they receive during that time.<br><br>Yellow enemies have a weakness against <style=MC>poison damage</style>."
+  ],
+  "Base.SiegeOfOrleansHistoricBattleInfoPopup.RightLaneDescription": [
+    "Green enemies on this lane have a weakness to <style=MC>burn damage</style>, which increases the amount of damage they receive from these effects.<br><br>Yellow enemies have a weakness against <style=MC>poison damage</style>."
+  ],
+  "Base.SiegeOfOrleansHistoricBattleInfoPopup.TabHistory": [
+    "History"
+  ]
+}

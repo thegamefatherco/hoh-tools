@@ -1,0 +1,50 @@
+{
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.ally_hideout.description": [
+    "Rescue a hero who then joins the case."
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.ally_hideout.title": [
+    "Hero in Need"
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.battle.description": [
+    "Win a street fight."
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.battle.title": [
+    "Battle"
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.battle_elite.description": [
+    "A tougher fight. Win to pick a Boost."
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.battle_elite.title": [
+    "Elite Battle"
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.boss.description": [
+    "Close the case."
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.boss.title": [
+    "Moriarty"
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.hospital.description": [
+    "The team rests and recovers."
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.hospital.title": [
+    "Hospital"
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.miniboss.description": [
+    "Each one leaves behind a piece of evidence."
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.miniboss.title": [
+    "Mini-Boss"
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.riddle.description": [
+    "Solve it correctly to pick a Boost."
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.riddle.title": [
+    "Riddle"
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.stash.description": [
+    "Supplies left behind."
+  ],
+  "Base.LabyrinthRewardOverviewKinds.labyrinth_action_type.stash.title": [
+    "Stash"
+  ]
+}

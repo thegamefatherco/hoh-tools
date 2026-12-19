@@ -1,0 +1,398 @@
+{
+  "Base.PantheonNodes.pantheon_node.layer1_node1_AreaAttacker_Name": [
+    "Deadly Precision"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node1_Defender_Name": [
+    "Mending Spark"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node1_Healer_Name": [
+    "Mending Touch"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node1_Manipulator_Name": [
+    "Deadly Precision"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node1_SingleStriker_Name": [
+    "Deadly Precision"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node1_Supporter_Name": [
+    "Iron Skin"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node2_AreaAttacker_Name": [
+    "Lethal Edge"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node2_Defender_Name": [
+    "Savage Power"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node2_Healer_Name": [
+    "Savage Power"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node2_Manipulator_Name": [
+    "Lethal Edge"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node2_SingleStriker_Name": [
+    "Lethal Edge"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node2_Supporter_Name": [
+    "Supporting Shield"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node3_AreaAttacker_Name": [
+    "Savage Force"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node3_Defender_Name": [
+    "Vital Initiation"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node3_Healer_Name": [
+    "Vital Initiation"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node3_Manipulator_Name": [
+    "Savage Might"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node3_SingleStriker_Name": [
+    "Savage Force"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node3_Supporter_Name": [
+    "Vital Initiation"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node4_AreaAttacker_Name": [
+    "Rapid Assault"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node4_Defender_Name": [
+    "Iron Skin"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node4_Healer_Name": [
+    "Iron Skin"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node4_Manipulator_Name": [
+    "Iron Skin"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node4_SingleStriker_Name": [
+    "Rapid Assault"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer1_node4_Supporter_Name": [
+    "Savage Might"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node1_AreaAttacker_Name": [
+    "Mending Grace"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node1_Defender_Name": [
+    "Mending Grace"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node1_Healer_Name": [
+    "Mending Grace"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node1_Manipulator_Name": [
+    "Mending Grace"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node1_SingleStriker_Name": [
+    "Mending Grace"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node1_Supporter_Name": [
+    "Mending Grace"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node2_AreaAttacker_Name": [
+    "Shieldward"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node2_Defender_Name": [
+    "Shieldward"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node2_Healer_Name": [
+    "Shieldward"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node2_Manipulator_Name": [
+    "Shieldward"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node2_SingleStriker_Name": [
+    "Shieldward"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node2_Supporter_Name": [
+    "Shieldward"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node3_AreaAttacker_Name": [
+    "Vitality"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node3_Defender_Name": [
+    "Vitality"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node3_Healer_Name": [
+    "Vitality"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node3_Manipulator_Name": [
+    "Vitality"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node3_SingleStriker_Name": [
+    "Swift March"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node3_Supporter_Name": [
+    "Vitality"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node4_AreaAttacker_Name": [
+    "Phantom Step"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node4_Defender_Name": [
+    "Phantom Step"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node4_Healer_Name": [
+    "Phantom Step"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node4_Manipulator_Name": [
+    "Phantom Step"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node4_SingleStriker_Name": [
+    "Phantom Step"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer2_node4_Supporter_Name": [
+    "Phantom Step"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node1_AreaAttacker_Name": [
+    "Quickened Spirit"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node1_Defender_Name": [
+    "Quickened Spirit"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node1_Healer_Name": [
+    "Quickened Spirit"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node1_Manipulator_Name": [
+    "Quickened Spirit"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node1_SingleStriker_Name": [
+    "Quickened Spirit"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node1_Supporter_Name": [
+    "Quickened Spirit"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node2_AreaAttacker_Name": [
+    "Raw Power"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node2_Defender_Name": [
+    "Raw Power"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node2_Healer_Name": [
+    "Raw Power"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node2_Manipulator_Name": [
+    "Raw Power"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node2_SingleStriker_Name": [
+    "Raw Power"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node2_Supporter_Name": [
+    "Raw Power"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node3_AreaAttacker_Name": [
+    "Widespread Ruin"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node3_Defender_Name": [
+    "Shock Command"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node3_Healer_Name": [
+    "Blessed Hands"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node3_Manipulator_Name": [
+    "Strip Enchantment"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node3_SingleStriker_Name": [
+    "Executioner Edge"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node3_Supporter_Name": [
+    "Timely Purge"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node4_AreaAttacker_Name": [
+    "Momentum Surge"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node4_Defender_Name": [
+    "Iron Will"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node4_Healer_Name": [
+    "Overflow Barrier"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node4_Manipulator_Name": [
+    "Malevolent Touch"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node4_SingleStriker_Name": [
+    "Victor Momentum"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer3_node4_Supporter_Name": [
+    "Empowering Words"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node1_AreaAttacker_Name": [
+    "Sharpened Gear"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node1_Defender_Name": [
+    "Sharpened Gear"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node1_Healer_Name": [
+    "Sharpened Gear"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node1_Manipulator_Name": [
+    "Sharpened Gear"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node1_SingleStriker_Name": [
+    "Sharpened Gear"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node1_Supporter_Name": [
+    "Sharpened Gear"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node2_AreaAttacker_Name": [
+    "Armored Gear"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node2_Defender_Name": [
+    "Armored Gear"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node2_Healer_Name": [
+    "Armored Gear"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node2_Manipulator_Name": [
+    "Armored Gear"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node2_SingleStriker_Name": [
+    "Armored Gear"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node2_Supporter_Name": [
+    "Armored Gear"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node3_AreaAttacker_Name": [
+    "Relic Fury"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node3_Defender_Name": [
+    "Relic Fury"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node3_Healer_Name": [
+    "Relic Fury"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node3_Manipulator_Name": [
+    "Relic Fury"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node3_SingleStriker_Name": [
+    "Relic Fury"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node3_Supporter_Name": [
+    "Relic Fury"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node4_AreaAttacker_Name": [
+    "Relic Bulwark"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node4_Defender_Name": [
+    "Relic Bulwark"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node4_Healer_Name": [
+    "Relic Bulwark"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node4_Manipulator_Name": [
+    "Relic Bulwark"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node4_SingleStriker_Name": [
+    "Relic Bulwark"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer4_node4_Supporter_Name": [
+    "Relic Bulwark"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node1_AreaAttacker_Name": [
+    "Bloodlust"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node1_Defender_Name": [
+    "Unyielding Wall"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node1_Healer_Name": [
+    "Guardian Prayer"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node1_Manipulator_Name": [
+    "Crumbling Presence"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node1_SingleStriker_Name": [
+    "Hunter Triumph"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node1_Supporter_Name": [
+    "Fortifying Inspiration"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node2_AreaAttacker_Name": [
+    "Split Strike"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node2_Defender_Name": [
+    "Life Drinker"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node2_Healer_Name": [
+    "Rapid Relief"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node2_Manipulator_Name": [
+    "Weakening Presence"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node2_SingleStriker_Name": [
+    "Frenzy Strike"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node2_Supporter_Name": [
+    "Rallying Inspiration"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node3_AreaAttacker_Name": [
+    "Heavy Swings"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node3_Defender_Name": [
+    "Last Rites"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node3_Healer_Name": [
+    "Cling To Life"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node3_Manipulator_Name": [
+    "Exposed Weakness"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node3_SingleStriker_Name": [
+    "Heavy Swings"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node3_Supporter_Name": [
+    "Inspired Onslaught"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node4_AreaAttacker_Name": [
+    "Deadly Aim"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node4_Defender_Name": [
+    "Death Throes"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node4_Healer_Name": [
+    "Divine Intervention"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node4_Manipulator_Name": [
+    "Withering Presence"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node4_SingleStriker_Name": [
+    "Deadly Aim"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer5_node4_Supporter_Name": [
+    "Vitality Inspiration"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer6_node1_AreaAttacker_Name": [
+    "Might Ascent"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer6_node1_Defender_Name": [
+    "Iron Ascent"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer6_node1_Healer_Name": [
+    "Iron Ascent"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer6_node1_Manipulator_Name": [
+    "Might Ascent"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer6_node1_SingleStriker_Name": [
+    "Might Ascent"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer6_node1_Supporter_Name": [
+    "Iron Ascent"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer6_node2_AreaAttacker_Name": [
+    "Vital Ascent"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer6_node2_Defender_Name": [
+    "Vital Ascent"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer6_node2_Healer_Name": [
+    "Vital Ascent"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer6_node2_Manipulator_Name": [
+    "Vital Ascent"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer6_node2_SingleStriker_Name": [
+    "Vital Ascent"
+  ],
+  "Base.PantheonNodes.pantheon_node.layer6_node2_Supporter_Name": [
+    "Might Ascent"
+  ]
+}

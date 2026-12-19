@@ -1,0 +1,8 @@
+{
+  "Base.BattlePausePopup.Header": [
+    "The battle is currently paused"
+  ],
+  "Base.BattlePausePopup.Retreat": [
+    "Retreat"
+  ]
+}

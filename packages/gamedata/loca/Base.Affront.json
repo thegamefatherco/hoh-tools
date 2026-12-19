@@ -1,0 +1,89 @@
+{
+  "Base.Affront.CharacterLimit": [
+    "Character Limit: {0}/{1}"
+  ],
+  "Base.Affront.DuplicateReport": [
+    "The offense has already been reported.\nThank you for your report!\n"
+  ],
+  "Base.Affront.PermanentBan": [
+    "Your account has been suspended due to your in-game behavior."
+  ],
+  "Base.Affront.PopupTitleAllianceProfile": [
+    "You are reporting an inappropriate Alliance name or description:"
+  ],
+  "Base.Affront.PopupTitleCity": [
+    "You are reporting an inappropriate player city from:"
+  ],
+  "Base.Affront.PopupTitleDefault": [
+    "You are about to report:"
+  ],
+  "Base.Affront.PopupTitleMessage": [
+    "You are reporting an inappropriate message from:"
+  ],
+  "Base.Affront.PopupTitlePlayerProfile": [
+    "You are reporting an inappropriate username:"
+  ],
+  "Base.Affront.PopupTitleWoaMapMarker": [
+    "You are reporting an inappropriate map marker from:"
+  ],
+  "Base.Affront.ReasonMessage.AllianceInvite": [
+    "Use of inappropriate language in alliance invite"
+  ],
+  "Base.Affront.ReasonMessage.AllianceProfile": [
+    "Use of inappropriate language in your alliance profile"
+  ],
+  "Base.Affront.ReasonMessage.AllianceRequest": [
+    "Use of inappropriate language in alliance application"
+  ],
+  "Base.Affront.ReasonMessage.Chat": [
+    "Use of inappropriate language in chat messages"
+  ],
+  "Base.Affront.ReasonMessage.City": [
+    "Inappropriate city layout"
+  ],
+  "Base.Affront.ReasonMessage.Nickname": [
+    "Inappropriate user name"
+  ],
+  "Base.Affront.ReasonMessage.Unknown": [
+    "Inapropriate behavior"
+  ],
+  "Base.Affront.ReasonMessage.WoaMapMarker": [
+    "Inappropriate map marker text"
+  ],
+  "Base.Affront.ReportAlliance": [
+    "Report Alliance"
+  ],
+  "Base.Affront.ReportButton": [
+    "Send Report"
+  ],
+  "Base.Affront.ReportButtonLabel": [
+    "Report"
+  ],
+  "Base.Affront.ReportHintAllianceProfile": [
+    "Why is this Alliance name or description inappropriate?"
+  ],
+  "Base.Affront.ReportHintCity": [
+    "Why is this city inapropriate?"
+  ],
+  "Base.Affront.ReportHintDefault": [
+    "What is the reason for your report?"
+  ],
+  "Base.Affront.ReportHintMessage": [
+    "Why is this message inappropriate?"
+  ],
+  "Base.Affront.ReportHintPlayerProfile": [
+    "Why is this username inappropriate?"
+  ],
+  "Base.Affront.ReportHintWoaMapMarker": [
+    "Why is this map marker inappropriate?"
+  ],
+  "Base.Affront.ReportPlayer": [
+    "Report Player"
+  ],
+  "Base.Affront.ReportSent": [
+    "Your report has been sent."
+  ],
+  "Base.Affront.WarningHeader": [
+    "You received a warning for your behavior!"
+  ]
+}

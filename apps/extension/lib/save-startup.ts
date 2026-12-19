@@ -1,5 +1,5 @@
-import { readStartupCities } from "@hoh-tools/protobufs/startup";
-import type { StartupCity } from "@hoh-tools/protobufs/startup";
+import { readStartupCities } from "@hoh-tools/gamedata/proto/startup";
+import type { StartupCity } from "@hoh-tools/gamedata/proto/startup";
 import { ProxyEvent } from "@hoh-tools/proxy/enums";
 import { proxyMessageSchema } from "@hoh-tools/proxy/types";
 
@@ -26,17 +26,35 @@ const update = async (
   await storage.setItem(GAME_CITIES_KEY, stored);
 };
 
-// Startups can arrive close together (two tabs, reloads); updates are chained so none is lost.
+// Startups and wakeups can arrive close together (two tabs, reloads); updates are chained so none is lost.
 let pending: Promise<void> = Promise.resolve();
 
-/** Startup only carries the loaded cities, so the ones read earlier are kept. */
+/** Responses that can carry the loaded cities. */
+const CITY_EVENTS: ReadonlySet<ProxyEvent> = new Set([
+  ProxyEvent.STARTUP,
+  ProxyEvent.WAKEUP,
+]);
+
+/** A wakeup without a root context carries no cities; a startup without one is an error. */
+const readCities = (event: ProxyEvent, response: string): StartupCity[] => {
+  if (event === ProxyEvent.STARTUP) {
+    return readStartupCities(response);
+  }
+  try {
+    return readStartupCities(response);
+  } catch {
+    return [];
+  }
+};
+
+/** Startup and wakeup only carry the loaded cities, so the ones read earlier are kept. */
 export const saveStartupCities = async (payload: unknown): Promise<void> => {
   const parsed = proxyMessageSchema.safeParse(payload);
-  if (!parsed.success || parsed.data.event !== ProxyEvent.STARTUP) {
+  if (!(parsed.success && CITY_EVENTS.has(parsed.data.event))) {
     return;
   }
   const capturedAt = Date.now();
-  const cities = readStartupCities(parsed.data.response);
+  const cities = readCities(parsed.data.event, parsed.data.response);
   if (cities.length === 0) {
     return;
   }

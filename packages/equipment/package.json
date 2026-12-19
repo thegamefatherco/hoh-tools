@@ -18,13 +18,14 @@
   "scripts": {
     "check-types": "tsc --noEmit",
     "test": "bun test",
-    "build:data": "bun scripts/build-data.ts",
     "build:fixture": "bun scripts/build-fixture.ts",
     "build:icons": "bun scripts/build-icons.ts"
   },
+  "dependencies": {
+    "@hoh-tools/gamedata": "workspace:*"
+  },
   "devDependencies": {
     "@hoh-tools/config": "workspace:*",
-    "@hoh-tools/protobufs": "workspace:*",
     "@types/bun": "latest",
     "sharp": "^0.35.5",
     "typescript": "^6.0.3"

@@ -1,0 +1,47 @@
+{
+  "Base.EventRankingPopup.EndsIn": [
+    "Event ends in:"
+  ],
+  "Base.EventRankingPopup.EventCityInfo": [
+    "Play the Event to move up in the Leagues. Leagues are based on the progress of all players with at least one filled crate. You can progress by filling the crates in your World Wonder. Rewards are automatically obtained at the end of the Event."
+  ],
+  "Base.EventRankingPopup.EventEndedSubtext": [
+    "This is the rank you achieved and corresponding rewards you obtained with your event participation. Congratulations!"
+  ],
+  "Base.EventRankingPopup.HeaderTier1": [
+    "Hobby"
+  ],
+  "Base.EventRankingPopup.HeaderTier2": [
+    "Amateur"
+  ],
+  "Base.EventRankingPopup.HeaderTier3": [
+    "Bronze"
+  ],
+  "Base.EventRankingPopup.HeaderTier4": [
+    "Silver"
+  ],
+  "Base.EventRankingPopup.HeaderTier5": [
+    "Gold"
+  ],
+  "Base.EventRankingPopup.Info": [
+    "Play the Event to move up in the leagues. League requirements are based on the grand prize progress of all players with at least one progress point. Rewards are automatically obtained once the event ends."
+  ],
+  "Base.EventRankingPopup.InfoSpecific": [
+    "Play the Event to move up in the Leagues. League requirements are based on the {0} of all players with at least one {1}. Rewards are automatically obtained once the Event ends."
+  ],
+  "Base.EventRankingPopup.RequiredCrates": [
+    "Required Crates"
+  ],
+  "Base.EventRankingPopup.RequiredPoints": [
+    "Required Points"
+  ],
+  "Base.EventRankingPopup.RequiredProgress": [
+    "Required progress"
+  ],
+  "Base.EventRankingPopup.Title": [
+    "Event Ranking"
+  ],
+  "Base.EventRankingPopup.TopPercent": [
+    "Top {0}"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "Base.PortalError.CREDENTIALS_INVALID": [
+    "Email or password is not valid"
+  ],
+  "Base.PortalError.EMAIL_CHANGE_ACTIVE": [
+    "Email change request pending"
+  ],
+  "Base.PortalError.EMAIL_CONFLICT": [
+    "Email is already in use"
+  ],
+  "Base.PortalError.EMAIL_NOT_VALID": [
+    "Email is not valid"
+  ],
+  "Base.PortalError.NICKNAME_BLACKLISTED": [
+    "Username is not allowed"
+  ],
+  "Base.PortalError.NICKNAME_CONFLICT": [
+    "Username is already in use"
+  ],
+  "Base.PortalError.NICKNAME_TOO_LONG": [
+    "Username is too long"
+  ],
+  "Base.PortalError.NICKNAME_TOO_SHORT": [
+    "Username is too short"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "Base.WoaHeroRosterPopup.AvailableHeroes": [
+    "{0}/{1} Available"
+  ],
+  "Base.WoaHeroRosterPopup.ExhaustedHeadline": [
+    "Returning to Headquarters"
+  ],
+  "Base.WoaHeroRosterPopup.ExhaustedHint": [
+    "After a Battle, Heroes need time to travel back to the Headquarters."
+  ],
+  "Base.WoaHeroRosterPopup.GroupAvailable": [
+    "Available"
+  ],
+  "Base.WoaHeroRosterPopup.GroupEmpty": [
+    "None"
+  ],
+  "Base.WoaHeroRosterPopup.GroupGarrisoned": [
+    "Garrisoned"
+  ],
+  "Base.WoaHeroRosterPopup.GroupRepairing": [
+    "Repairing"
+  ],
+  "Base.WoaHeroRosterPopup.Hint": [
+    "Select 25 Heroes to use in the upcoming Conflict Phase."
+  ],
+  "Base.WoaHeroRosterPopup.KnockedOut": [
+    "Knocked Out"
+  ],
+  "Base.WoaHeroRosterPopup.RegenerationInfo": [
+    "Regenerating HP {0}/{1}. Combat ready at {2} HP."
+  ],
+  "Base.WoaHeroRosterPopup.ReturningHomeTooltipHeading": [
+    "Returning Home"
+  ],
+  "Base.WoaHeroRosterPopup.ReturningHomeTooltipText": [
+    "After a Battle, Heroes need time to travel back to the Headquarters. Attacking the nearest node costs {0} downtime. Each additional node of distance adds {1}."
+  ],
+  "Base.WoaHeroRosterPopup.Title": [
+    "Hero Roster"
+  ]
+}

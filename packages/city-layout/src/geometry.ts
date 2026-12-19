@@ -1,5 +1,6 @@
+import type { RawCity, RawExpansion } from "@hoh-tools/gamedata/city-layout";
+
 import { buildingById, cultureOf } from "./data.ts";
-import type { RawCity, RawExpansion } from "./gamedata-types.ts";
 
 export { rectsOverlap } from "./rect.ts";
 

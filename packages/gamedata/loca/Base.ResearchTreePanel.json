@@ -1,0 +1,20 @@
+{
+  "Base.ResearchTreePanel.CostsHeader": [
+    "Unlock Costs"
+  ],
+  "Base.ResearchTreePanel.Header": [
+    "Research"
+  ],
+  "Base.ResearchTreePanel.ResearchCompleted": [
+    "Research completed!"
+  ],
+  "Base.ResearchTreePanel.RewardsHeader": [
+    "Rewards"
+  ],
+  "Base.ResearchTreePanel.Unlock": [
+    "Unlock"
+  ],
+  "Base.ResearchTreePanel.UnlockRequirement": [
+    "Finish all previous research first."
+  ]
+}

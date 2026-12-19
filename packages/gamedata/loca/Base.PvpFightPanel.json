@@ -1,0 +1,23 @@
+{
+  "Base.PvpFightPanel.Attack": [
+    "Attack"
+  ],
+  "Base.PvpFightPanel.FreeRefresh": [
+    "Refresh opponents for free"
+  ],
+  "Base.PvpFightPanel.Headline": [
+    "Select Opponent"
+  ],
+  "Base.PvpFightPanel.PaidRefresh": [
+    "Opponents can be refreshed for free in: {0}"
+  ],
+  "Base.PvpFightPanel.PaidRefreshPopupMessage": [
+    "Do you want to refresh this list to receive a new selection of enemies?"
+  ],
+  "Base.PvpFightPanel.PaidRefreshPopupTitle": [
+    "Refresh Enemy List"
+  ],
+  "Base.PvpFightPanel.Refresh": [
+    "Refresh"
+  ]
+}

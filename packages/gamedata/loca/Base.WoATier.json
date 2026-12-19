@@ -1,0 +1,20 @@
+{
+  "Base.WoATier.Bronze": [
+    "Bronze"
+  ],
+  "Base.WoATier.Gold": [
+    "Gold"
+  ],
+  "Base.WoATier.Iron": [
+    "Iron"
+  ],
+  "Base.WoATier.Overlord": [
+    "Overlord"
+  ],
+  "Base.WoATier.Platinum": [
+    "Platinum"
+  ],
+  "Base.WoATier.Silver": [
+    "Silver"
+  ]
+}

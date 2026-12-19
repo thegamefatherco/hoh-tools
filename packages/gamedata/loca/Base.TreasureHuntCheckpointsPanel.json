@@ -1,0 +1,25 @@
+{
+  "Base.TreasureHuntCheckpointsPanel.CheckpointRound": [
+    "{0} Points"
+  ],
+  "Base.TreasureHuntCheckpointsPanel.CheckpointsCompleted": [
+    "Congratulations, you completed the alliance checkpoints challenge!"
+  ],
+  "Base.TreasureHuntCheckpointsPanel.RequirementsInformation": [
+    "Finish {0} more encounter to participate.",
+    "Finish {0} more encounters to participate."
+  ],
+  "Base.TreasureHuntCheckpointsPanel.SinglePlayerInfo": [
+    "Join an alliance for additional rewards."
+  ],
+  "Base.TreasureHuntCheckpointsPanel.SinglePlayerInfoAfterJoinedAlliance": [
+    "You can collect alliance checkpoints next season!"
+  ],
+  "Base.TreasureHuntCheckpointsPanel.Title": [
+    "Alliance Checkpoints"
+  ],
+  "Base.TreasureHuntCheckpointsPanel.UnseenProgress": [
+    "Your alliance buddies have collected {0} point.",
+    "Your alliance buddies have collected {0} points."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "Base.LabyrinthInfoPopupSherlockHolmes.AtHalfHealth": [
+    "Moriarty becomes <style=basestat_dark>untargetable</style> and sends in <style=basestat_dark>Moran, the Hound and Goons</style>. Once they're defeated, he returns with <style=basestat_dark>+15% ATK & DEF</style>."
+  ],
+  "Base.LabyrinthInfoPopupSherlockHolmes.AtHalfHealthHeader": [
+    "At 50% HP"
+  ],
+  "Base.LabyrinthInfoPopupSherlockHolmes.BossHeader": [
+    "Boss – Moriarty's War Machine"
+  ],
+  "Base.LabyrinthInfoPopupSherlockHolmes.CluesRule": [
+    "<uppercase>Every enemy</uppercase> starts the battle with <style=basestat_dark>2 Clues</style> already placed on them. Bring Clue Heroes like <style=basestat_dark>Sherlock Holmes</style> to make use of them right away."
+  ],
+  "Base.LabyrinthInfoPopupSherlockHolmes.CrowdControlRule": [
+    "<uppercase>Moriarty</uppercase>, <uppercase>Moran</uppercase> and <uppercase>the Hound</uppercase> are <style=basestat_dark>immune to Crowd Control</style> (Stun, Freeze, Taunt, Mind Control, Charm …)."
+  ],
+  "Base.LabyrinthInfoPopupSherlockHolmes.Header": [
+    "Moriarty's Lair"
+  ],
+  "Base.LabyrinthInfoPopupSherlockHolmes.IntroText": [
+    "Every case leads you across a new <style=basestat_dark>map</style> of London's underworld. Fight your way through, gather <style=basestat_dark>Evidence</style> and rally allies, then confront <uppercase>Moriarty</uppercase> to <style=basestat_dark>solve the case</style>."
+  ],
+  "Base.LabyrinthInfoPopupSherlockHolmes.StoryText": [
+    "*Story text"
+  ],
+  "Base.LabyrinthInfoPopupSherlockHolmes.StoryTitle": [
+    "*Story title"
+  ],
+  "Base.LabyrinthInfoPopupSherlockHolmes.StreetGoonsRule": [
+    "<uppercase>Street Goons</uppercase> strike back when defeated: each one hits a <style=basestat_dark>random Hero</style> with a powerful <style=basestat_dark>Single Strike</style>. Elite Goons hit even harder."
+  ]
+}

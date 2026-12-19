@@ -8,6 +8,8 @@ export enum ProxyEvent {
   /** Any other game call (`/game/*`): equipment actions, battles, batches… */
   GAME = "game",
   STARTUP = "startup",
+  /** `/game/wakeup`: the game resuming, which can resend cities, heroes and events. */
+  WAKEUP = "wakeup",
 }
 
 /** Keys in the extension's `browser.storage.local`. */

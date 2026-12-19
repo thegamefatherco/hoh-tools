@@ -1,0 +1,137 @@
+{
+  "Base.Subscriptions.BATTLE_SPEED_UP_Desc": [
+    "Unlocks the 2x battle speed option during battles."
+  ],
+  "Base.Subscriptions.BATTLE_SPEED_UP_Name": [
+    "Battle speed"
+  ],
+  "Base.Subscriptions.BATTLE_SPEED_UP_Promotion": [
+    "Get Grand architect's favor to double the battle speed!"
+  ],
+  "Base.Subscriptions.CONSTRUCTION_SLOTS_Desc": [
+    "Unlocks additional build slots, so you can build and upgrade more buildings at the same time."
+  ],
+  "Base.Subscriptions.CONSTRUCTION_SLOTS_Name": [
+    "Build Slots"
+  ],
+  "Base.Subscriptions.CONSTRUCTION_SLOTS_Promotion": [
+    "Unlock {0} additional Construction Slots"
+  ],
+  "Base.Subscriptions.EVENT_CITY_BAZAAR_SLOTS_Desc": [
+    "Unlocks additional Offer Slots at the Bazaar in Arabia."
+  ],
+  "Base.Subscriptions.EVENT_CITY_BAZAAR_SLOTS_Name": [
+    "Bazaar Offer Slots"
+  ],
+  "Base.Subscriptions.EVENT_CITY_BAZAAR_SLOTS_Promotion": [
+    "Unlock {0} more Bazaar Offer Slots."
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_ANCIENT_EGYPT_Desc": [
+    "Increases the storage capacity of your idle production buildings, so you can pile up more resources, before the building storage runs full."
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_ANCIENT_EGYPT_Name": [
+    "Building Storage"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_ANCIENT_EGYPT_Promotion": [
+    "Get Nefertiti's Favor to double your storage!"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_Arabia_Promotion": [
+    "Get Saladin's Favor to double your storage!"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_China_Promotion": [
+    "Get Mulan's Favor to double your storage!"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_Desc": [
+    "Increases the storage capacity of your idle production buildings, so you can pile up more resources, before the building storage runs full."
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_Egypt_Promotion": [
+    "Get Cleopatra's Favor to double your storage!"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_ITHAKA_Desc": [
+    "Increases the storage capacity of your idle production buildings, so you can pile up more resources, before the building storage runs full."
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_ITHAKA_Name": [
+    "Building Storage"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_ITHAKA_Promotion": [
+    "Get Penelope's Favor to double your storage!"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_Mayas_Promotion": [
+    "Get Lady Six Sky's Favor to double your storage!"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_Name": [
+    "Building Storage"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_DURATION_Vikings_Promotion": [
+    "Get Ragnar Lodbrok's favor to double your storage!"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_SLOTS_ANCIENT_EGYPT_Desc": [
+    "Unlocks additional production slots in every production building with manual Worker Productions (e.g. Workshops)."
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_SLOTS_ANCIENT_EGYPT_Name": [
+    "Production Slots"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_SLOTS_ANCIENT_EGYPT_Promotion": [
+    "Unlock {0} additional Production Slots"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_SLOTS_Desc": [
+    "Unlocks additional production slots in every production building with manual Worker Productions (e.g. Workshops)."
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_SLOTS_ITHAKA_Desc": [
+    "Unlocks additional production slots in every production building with manual Worker Productions (e.g. Workshops)."
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_SLOTS_ITHAKA_Name": [
+    "Production Slots"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_SLOTS_ITHAKA_Promotion": [
+    "Unlock {0} additional Production Slots"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_SLOTS_Name": [
+    "Production Slots"
+  ],
+  "Base.Subscriptions.EVENT_CITY_PRODUCTION_SLOTS_Promotion": [
+    "Unlock {0} additional Production Slots"
+  ],
+  "Base.Subscriptions.EVENT_CITY_STORAGE_CAPACITY_Desc": [
+    "Increases the storage of Camels."
+  ],
+  "Base.Subscriptions.EVENT_CITY_STORAGE_CAPACITY_Name": [
+    "Camel Storage"
+  ],
+  "Base.Subscriptions.PRODUCTION_DURATION_Desc": [
+    "Increases the storage capacity of your idle production buildings, so you can pile up more resources, before the building storage runs full."
+  ],
+  "Base.Subscriptions.PRODUCTION_DURATION_Name": [
+    "Building Storage"
+  ],
+  "Base.Subscriptions.PRODUCTION_DURATION_Promotion": [
+    "Get Grand Architect's Favor to double your storage!"
+  ],
+  "Base.Subscriptions.PRODUCTION_SLOTS_Desc": [
+    "Unlocks additional production slots in every production building with manual worker productions in your capital city (e.g. the hero academy)."
+  ],
+  "Base.Subscriptions.PRODUCTION_SLOTS_Name": [
+    "Production Slots"
+  ],
+  "Base.Subscriptions.PRODUCTION_SLOTS_Promotion": [
+    "Unlock {0} additional Production Slots"
+  ],
+  "Base.Subscriptions.STORAGE_CAPACITY_Desc": [
+    "Increases the storage of Coins and Food."
+  ],
+  "Base.Subscriptions.STORAGE_CAPACITY_Name": [
+    "Resource Storage"
+  ],
+  "Base.Subscriptions.STORAGE_CAPACITY_Promotion": [
+    "Get Storage Capacity!"
+  ],
+  "Base.Subscriptions.UNIT_SLOTS_Desc": [
+    "Unlocks additional unit squads in every barracks."
+  ],
+  "Base.Subscriptions.UNIT_SLOTS_Name": [
+    "Stationed Units"
+  ],
+  "Base.Subscriptions.UNIT_SLOTS_Promotion": [
+    "Unlock {0} additional Unit Slots"
+  ]
+}

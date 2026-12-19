@@ -2,8 +2,8 @@
  * Cuts a startup capture's `EquipmentPush` and `HeroPush` (proto JSON) down to the fields the
  * advisor reads, in the same DTO shape, for the tests.
  *
- * Usage: bun scripts/build-fixture.ts [startupDir]
- *   startupDir holds EquipmentPush.json and HeroPush.json (default: hoh-protos 1.60.2 capture).
+ * Usage: bun scripts/build-fixture.ts <startupDir>
+ *   startupDir holds EquipmentPush.json and HeroPush.json of a startup capture.
  * Output: fixtures/startup.json
  */
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -22,13 +22,14 @@ export interface StartupFixture {
 }
 
 const PACKAGE_ROOT = path.join(import.meta.dirname, "..");
-const DEFAULT_DIR = path.join(
-  PACKAGE_ROOT,
-  "../../../hoh-protos/output/zz0/1.60.2/startup"
-);
 const OUT_FILE = path.join(PACKAGE_ROOT, "fixtures", "startup.json");
 
-const startupDir = process.argv[2] ?? DEFAULT_DIR;
+const startupDir = process.argv.at(2);
+if (startupDir === undefined) {
+  throw new Error(
+    "Usage: bun scripts/build-fixture.ts <startupDir with EquipmentPush.json and HeroPush.json>"
+  );
+}
 
 const readPush = async <T>(name: string): Promise<T> => {
   const parsed = JSON.parse(

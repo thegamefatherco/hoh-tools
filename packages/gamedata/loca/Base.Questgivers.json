@@ -1,0 +1,74 @@
+{
+  "Base.Questgivers.Questgiver_Anubis_Name": [
+    "Anubis"
+  ],
+  "Base.Questgivers.Questgiver_BenjaminFranklin_Name": [
+    "Benjamin Franklin"
+  ],
+  "Base.Questgivers.Questgiver_LadySixSky_Name": [
+    "Lady Six Sky"
+  ],
+  "Base.Questgivers.Questgiver_MontezumaI_Name": [
+    "Montezuma I"
+  ],
+  "Base.Questgivers.Questgiver_Nefertiti_Name": [
+    "Nefertiti"
+  ],
+  "Base.Questgivers.Questgiver_Penelope_Name": [
+    "Penelope"
+  ],
+  "Base.Questgivers.Questgiver_RagnarLodbrok_Name": [
+    "Ragnar Lodbrok"
+  ],
+  "Base.Questgivers.Questgiver_Saladin_Name": [
+    "Saladin"
+  ],
+  "Base.Questgivers.Questgiver_StoneAge_Brokkr_Name": [
+    "Brokkr"
+  ],
+  "Base.Questgivers.Questgiver_Tesla_Name": [
+    "Nikola Tesla"
+  ],
+  "Base.Questgivers.Questgiver_Worker_Name": [
+    "Worker"
+  ],
+  "Base.Questgivers.hero.AlbertEinstein_Name": [
+    "Albert Einstein"
+  ],
+  "Base.Questgivers.hero.DrJohnWatson_Name": [
+    "Dr. John Watson"
+  ],
+  "Base.Questgivers.hero.FlorenceNightingale_Name": [
+    "Florence Nightingale"
+  ],
+  "Base.Questgivers.hero.MontezumaI_Name": [
+    "Montezuma I"
+  ],
+  "Base.Questgivers.hero.MycroftHolmes_Name": [
+    "Mycroft Holmes"
+  ],
+  "Base.Questgivers.hero.Nefertiti_Name": [
+    "Nefertiti"
+  ],
+  "Base.Questgivers.hero.NikolaTesla_Name": [
+    "Nikola Tesla"
+  ],
+  "Base.Questgivers.hero.Penelope_Name": [
+    "Penelope"
+  ],
+  "Base.Questgivers.hero.ProfessorJamesMoriarty_Name": [
+    "Prof. James Moriarty"
+  ],
+  "Base.Questgivers.hero.Saladin_Name": [
+    "Saladin"
+  ],
+  "Base.Questgivers.hero.SherlockHolmes_Name": [
+    "Sherlock Holmes"
+  ],
+  "Base.Questgivers.tutorial:Grok_Name": [
+    "Grok"
+  ],
+  "Base.Questgivers.tutorial:TeslaShadow_Name": [
+    "???"
+  ]
+}

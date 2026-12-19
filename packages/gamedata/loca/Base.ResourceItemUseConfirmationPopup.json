@@ -1,0 +1,8 @@
+{
+  "Base.ResourceItemUseConfirmationPopup.Content": [
+    "Using this will grant you {0} {1}"
+  ],
+  "Base.ResourceItemUseConfirmationPopup.Header": [
+    "Use {0}"
+  ]
+}

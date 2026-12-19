@@ -1,0 +1,35 @@
+{
+  "Base.EquipmentAutoEquip.AutoEquip": [
+    "Auto Equip"
+  ],
+  "Base.EquipmentAutoEquip.EquippedMostSuitable": [
+    "You have equipped the hero with the most suitable equipment"
+  ],
+  "Base.EquipmentAutoEquip.GoBack": [
+    "Go back"
+  ],
+  "Base.EquipmentAutoEquip.NoBetterEquipment": [
+    "No better equipment available"
+  ],
+  "Base.EquipmentAutoEquip.NothingEquipped": [
+    "Hero does not have any pieces equipped."
+  ],
+  "Base.EquipmentAutoEquip.QuickEquip": [
+    "Quick Equip"
+  ],
+  "Base.EquipmentAutoEquip.ReplaceDescription": [
+    "Here's the most suitable equipment for this hero. Do you want to replace the current equipment?"
+  ],
+  "Base.EquipmentAutoEquip.UnequipFailedTitle": [
+    "Couldn't unequip items"
+  ],
+  "Base.EquipmentAutoEquip.UnequipInventoryFull": [
+    "Your inventory doesn't hold any more equipment pieces. Consider selling some of the unused ones."
+  ],
+  "Base.EquipmentAutoEquip.UnequippedAll": [
+    "You unequipped all pieces."
+  ],
+  "Base.EquipmentAutoEquip.UnequippedSelected": [
+    "You unequipped the selected pieces."
+  ]
+}

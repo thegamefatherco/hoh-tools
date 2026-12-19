@@ -1,0 +1,23 @@
+{
+  "Base.WoaMarkers.attack_Name": [
+    "Attack"
+  ],
+  "Base.WoaMarkers.avoid_Name": [
+    "Avoid"
+  ],
+  "Base.WoaMarkers.defend_Name": [
+    "Defend"
+  ],
+  "Base.WoaMarkers.focus_Name": [
+    "Focus"
+  ],
+  "Base.WoaMarkers.heal_Name": [
+    "Heal"
+  ],
+  "Base.WoaMarkers.peace_Name": [
+    "Peace"
+  ],
+  "Base.WoaMarkers.repair_Name": [
+    "Repair"
+  ]
+}

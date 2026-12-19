@@ -1,0 +1,8 @@
+{
+  "Base.StartBattleWithEmptyHeroSlotsPopup.BattleSlotsAreEmptyWarning": [
+    "It appears you can still assign more heroes, do you really want to start this battle?"
+  ],
+  "Base.StartBattleWithEmptyHeroSlotsPopup.Header": [
+    "Start Battle?"
+  ]
+}

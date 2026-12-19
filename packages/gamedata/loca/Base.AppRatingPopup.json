@@ -1,0 +1,14 @@
+{
+  "Base.AppRatingPopup.AskToRate": [
+    "Great! Would you like to help us out by rating us in the app store?"
+  ],
+  "Base.AppRatingPopup.CallToAction": [
+    "Are you enjoying Heroes of History?"
+  ],
+  "Base.AppRatingPopup.NoThanks": [
+    "No, Thank You"
+  ],
+  "Base.AppRatingPopup.RateNow": [
+    "Rate Now"
+  ]
+}

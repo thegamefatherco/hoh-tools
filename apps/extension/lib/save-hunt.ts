@@ -1,5 +1,5 @@
-import { readHuntProgress } from "@hoh-tools/protobufs/hunt-events";
-import type { HuntProgress } from "@hoh-tools/protobufs/hunt-events";
+import { readHuntProgress } from "@hoh-tools/gamedata/proto/hunt-events";
+import type { HuntProgress } from "@hoh-tools/gamedata/proto/hunt-events";
 import { StorageKey } from "@hoh-tools/proxy/enums";
 import { proxyMessageSchema } from "@hoh-tools/proxy/types";
 

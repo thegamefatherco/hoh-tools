@@ -29,8 +29,8 @@
         "@hoh-tools/city-layout-ui": "workspace:*",
         "@hoh-tools/equipment": "workspace:*",
         "@hoh-tools/equipment-ui": "workspace:*",
+        "@hoh-tools/gamedata": "workspace:*",
         "@hoh-tools/negotiation-ui": "workspace:*",
-        "@hoh-tools/protobufs": "workspace:*",
         "@hoh-tools/proxy": "workspace:*",
         "@hoh-tools/ui": "workspace:*",
         "lucide-react": "^1.56.0",
@@ -161,6 +161,9 @@
     "packages/battles": {
       "name": "@hoh-tools/battles",
       "version": "0.1.0",
+      "dependencies": {
+        "@hoh-tools/gamedata": "workspace:*",
+      },
       "devDependencies": {
         "@hoh-tools/config": "workspace:*",
         "@types/bun": "latest",
@@ -171,6 +174,7 @@
       "name": "@hoh-tools/city-layout",
       "version": "0.1.0",
       "dependencies": {
+        "@hoh-tools/gamedata": "workspace:*",
         "zod": "catalog:",
       },
       "devDependencies": {
@@ -209,9 +213,11 @@
     "packages/equipment": {
       "name": "@hoh-tools/equipment",
       "version": "0.1.0",
+      "dependencies": {
+        "@hoh-tools/gamedata": "workspace:*",
+      },
       "devDependencies": {
         "@hoh-tools/config": "workspace:*",
-        "@hoh-tools/protobufs": "workspace:*",
         "@types/bun": "latest",
         "sharp": "^0.35.5",
         "typescript": "^6.0.3",
@@ -237,9 +243,26 @@
         "vite": "^8.3.4",
       },
     },
+    "packages/gamedata": {
+      "name": "@hoh-tools/gamedata",
+      "version": "0.1.0",
+      "dependencies": {
+        "@protobuf-ts/runtime": "^2.11.1",
+      },
+      "devDependencies": {
+        "@bufbuild/buf": "^1.75.0",
+        "@hoh-tools/config": "workspace:*",
+        "@protobuf-ts/plugin": "^2.11.1",
+        "@types/bun": "latest",
+        "typescript": "^6.0.3",
+      },
+    },
     "packages/negotiation": {
       "name": "@hoh-tools/negotiation",
       "version": "0.1.0",
+      "dependencies": {
+        "@hoh-tools/gamedata": "workspace:*",
+      },
       "devDependencies": {
         "@hoh-tools/config": "workspace:*",
         "@types/bun": "latest",
@@ -264,20 +287,6 @@
         "@types/react-dom": "^19.3.0",
         "typescript": "^6.0.3",
         "vite": "^8.3.4",
-      },
-    },
-    "packages/protobufs": {
-      "name": "@hoh-tools/protobufs",
-      "version": "0.1.0",
-      "dependencies": {
-        "@protobuf-ts/runtime": "^2.11.1",
-      },
-      "devDependencies": {
-        "@bufbuild/buf": "^1.75.0",
-        "@hoh-tools/config": "workspace:*",
-        "@protobuf-ts/plugin": "^2.11.1",
-        "@types/bun": "latest",
-        "typescript": "^6.0.3",
       },
     },
     "packages/proxy": {
@@ -549,7 +558,7 @@
 
     "@bruits/satteri-win32-x64-msvc": ["@bruits/satteri-win32-x64-msvc@0.11.7", "", { "os": "win32", "cpu": "x64" }, "sha512-OIyBFJ35uMu5CH5RWnIR3bKsZwScKZ7vXmhCohZ+qonT1SkxmHCEf4H8YRWThRL2EXdVDjkjhfOsaiA4O24Vvw=="],
 
-    "@bufbuild/buf": ["@bufbuild/buf@1.75.0", "", { "optionalDependencies": { "@bufbuild/buf-darwin-arm64": "1.75.0", "@bufbuild/buf-darwin-x64": "1.75.0", "@bufbuild/buf-linux-aarch64": "1.75.0", "@bufbuild/buf-linux-armv7": "1.75.0", "@bufbuild/buf-linux-x64": "1.75.0", "@bufbuild/buf-win32-arm64": "1.75.0", "@bufbuild/buf-win32-x64": "1.75.0" }, "hasInstallScript": true, "bin": { "buf": "bin/buf", "protoc-gen-buf-lint": "bin/protoc-gen-buf-lint", "protoc-gen-buf-breaking": "bin/protoc-gen-buf-breaking" } }, "sha512-uMuBCULLDax9/3d5Lo9mea38vuPDv4mrRVE4XfSq3qPcD5UUxlg0RJ9hm84lYCzI3A3lIvLeChxrw9c1RUiD2w=="],
+    "@bufbuild/buf": ["@bufbuild/buf@1.75.0", "", { "optionalDependencies": { "@bufbuild/buf-darwin-arm64": "1.75.0", "@bufbuild/buf-darwin-x64": "1.75.0", "@bufbuild/buf-linux-aarch64": "1.75.0", "@bufbuild/buf-linux-armv7": "1.75.0", "@bufbuild/buf-linux-x64": "1.75.0", "@bufbuild/buf-win32-arm64": "1.75.0", "@bufbuild/buf-win32-x64": "1.75.0" }, "bin": { "buf": "bin/buf", "protoc-gen-buf-lint": "bin/protoc-gen-buf-lint", "protoc-gen-buf-breaking": "bin/protoc-gen-buf-breaking" } }, "sha512-uMuBCULLDax9/3d5Lo9mea38vuPDv4mrRVE4XfSq3qPcD5UUxlg0RJ9hm84lYCzI3A3lIvLeChxrw9c1RUiD2w=="],
 
     "@bufbuild/buf-darwin-arm64": ["@bufbuild/buf-darwin-arm64@1.75.0", "", { "os": "darwin", "cpu": "arm64" }, "sha512-QiQYSmtVUcKy9DK/d+zJ3+D4iUQmmiDQ3i8/yBr8cf7Nr28lqKMAIKznJE/uGRsjr90fHaUQO+Xsedec0ArN5g=="],
 
@@ -771,6 +780,8 @@
 
     "@expo/vector-icons": ["@expo/vector-icons@15.1.1", "", { "peerDependencies": { "expo-font": ">=14.0.4", "react": "*", "react-native": "*" } }, "sha512-Iu2VkcoI5vygbtYngm7jb4ifxElNVXQYdDrYkT7UCEIiKLeWnQY0wf2ZhHZ+Wro6Sc5TaumpKUOqDRpLi5rkvw=="],
 
+    "@expo/ws-tunnel": ["@expo/ws-tunnel@2.0.1", "", { "peerDependencies": { "ws": "^8.0.0" } }, "sha512-mljsRffbOHzmSimYQbQu9h9NR3alwCCwEEouRGFL4QRTt8dNvsNtKEPa/5jHmtDLDtsh4xXsWKwzjN9BTpeXHQ=="],
+
     "@expo/xcpretty": ["@expo/xcpretty@4.4.7", "", { "dependencies": { "@babel/code-frame": "^7.20.0", "chalk": "^4.1.0", "js-yaml": "^4.1.0" }, "bin": { "excpretty": "build/cli.js" } }, "sha512-EbxYllZ7/ozONVZd425cm4XnolfW+AmSFT5aP7Jdno6oc3WrYQcHz2CO20z/2rwWwYgztmV2PXvYH+BQ8YFjqg=="],
 
     "@floating-ui/core": ["@floating-ui/core@1.8.0", "", { "dependencies": { "@floating-ui/utils": "^0.2.12" } }, "sha512-0CIZ5itps/8x7BG8dEIhs53BvCUH2PCoogtakwRTut+Arm58sJooJ0AuZhLw2HJYIR5cMLNPBSS728sPho2khQ=="],
@@ -813,11 +824,11 @@
 
     "@hoh-tools/equipment-ui": ["@hoh-tools/equipment-ui@workspace:packages/equipment-ui"],
 
+    "@hoh-tools/gamedata": ["@hoh-tools/gamedata@workspace:packages/gamedata"],
+
     "@hoh-tools/negotiation": ["@hoh-tools/negotiation@workspace:packages/negotiation"],
 
     "@hoh-tools/negotiation-ui": ["@hoh-tools/negotiation-ui@workspace:packages/negotiation-ui"],
-
-    "@hoh-tools/protobufs": ["@hoh-tools/protobufs@workspace:packages/protobufs"],
 
     "@hoh-tools/proxy": ["@hoh-tools/proxy@workspace:packages/proxy"],
 
@@ -3287,8 +3298,6 @@
 
     "@eslint/eslintrc/strip-json-comments": ["strip-json-comments@3.1.1", "", {}, "sha512-6fPc+R4ihwqP6N/aIv2f1gMH8lOVtWQHoqC4yK6oSDVVocumAsfCqjkXnqiYMhmMwS/mEHLp7Vehlt3ql6lEig=="],
 
-    "@expo/cli/@expo/ws-tunnel": ["@expo/ws-tunnel@2.0.1", "", { "peerDependencies": { "ws": "^8.0.0" } }, "sha512-mljsRffbOHzmSimYQbQu9h9NR3alwCCwEEouRGFL4QRTt8dNvsNtKEPa/5jHmtDLDtsh4xXsWKwzjN9BTpeXHQ=="],
-
     "@expo/cli/@react-native/asset-utils": ["@react-native/asset-utils@0.88.1", "", {}, "sha512-BLb5FF7NgggGYiCsA7KKkK2qFhn0K+6iGXOI+4Ucd+G7Robzw9Gt4WsWwxLt+Od+G+/hyqfz8ASokyWFZ6VcLw=="],
 
     "@expo/cli/ci-info": ["ci-info@3.9.0", "", {}, "sha512-NIxF55hv4nSqQswkAeiOi1r83xy8JldOFDTWiug55KBu9Jnblncd2U6ViHmYgHf01TPZS77NJBhBMKdWj9HQMQ=="],
@@ -3310,6 +3319,8 @@
     "@expo/package-manager/ora": ["ora@3.4.0", "", { "dependencies": { "chalk": "^2.4.2", "cli-cursor": "^2.1.0", "cli-spinners": "^2.0.0", "log-symbols": "^2.2.0", "strip-ansi": "^5.2.0", "wcwidth": "^1.0.1" } }, "sha512-eNwHudNbO1folBP3JsZ19v9azXWtQZjICdr3Q0TDPIaeBQ3mXLrh54wM+er0+hSp+dWKf+Z8KM58CYzEyIYxYg=="],
 
     "@expo/plist/xmlbuilder": ["xmlbuilder@15.1.1", "", {}, "sha512-yMqGBqtXyeN1e3TGYvgNgDVZ3j84W4cwkOXQswghol6APgZWaff9lnbvN7MHYJOiXsvGPXtjTYJEiC9J2wv9Eg=="],
+
+    "@expo/ws-tunnel/ws": ["ws@8.22.2", "", { "peerDependencies": { "bufferutil": "^4.0.1", "utf-8-validate": ">=5.0.2" }, "optionalPeers": ["bufferutil", "utf-8-validate"] }, "sha512-/rEZ2ejown2N5gxVTHUu9bVVC7ttu0/Tgzf5hbTOixR3Fs7mbbXgn2DbdbcKgJOmpQMtrIUWivtYuVMnp/W/yA=="],
 
     "@fumadocs/local-content/chokidar": ["chokidar@6.0.0", "", { "dependencies": { "readdirp": "^5.1.1" } }, "sha512-Ec2Z7wpcKBiMpR7DxteoqS/sq5G5d2A4fpxzPv6+fD7xNNdrTghn7L11YwV5EN1B3i72Erc3XVT5FkWIDx90+A=="],
 

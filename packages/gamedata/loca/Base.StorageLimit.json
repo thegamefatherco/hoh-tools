@@ -1,0 +1,8 @@
+{
+  "Base.StorageLimit.ResourceStorage": [
+    "{0} Storage"
+  ],
+  "Base.StorageLimit.TotalHourlyProduction": [
+    "Total Hourly Production"
+  ]
+}

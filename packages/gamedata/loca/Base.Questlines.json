@@ -1,0 +1,692 @@
+{
+  "Base.Questlines.Questline_Alliances_JoinAlliance_Name": [
+    "Alliances"
+  ],
+  "Base.Questlines.Questline_BronzeAge_AbilityTraining_Name": [
+    "Ability Training"
+  ],
+  "Base.Questlines.Questline_BronzeAge_CityQuest1_Name": [
+    "Bronze Age"
+  ],
+  "Base.Questlines.Questline_BronzeAge_CityQuest2_Name": [
+    "Crafting Goods"
+  ],
+  "Base.Questlines.Questline_BronzeAge_CityQuest3_Name": [
+    "New Workshops"
+  ],
+  "Base.Questlines.Questline_BronzeAge_CityQuest4_Name": [
+    "City Advancements"
+  ],
+  "Base.Questlines.Questline_BronzeAge_CityQuest5_Name": [
+    "Tactics and Technologies"
+  ],
+  "Base.Questlines.Questline_CampaignMap_Continent1_Name": [
+    "Conqueror I"
+  ],
+  "Base.Questlines.Questline_CampaignMap_Continent2_Name": [
+    "Conqueror II"
+  ],
+  "Base.Questlines.Questline_CampaignMap_Continent3_Name": [
+    "Conqueror III"
+  ],
+  "Base.Questlines.Questline_CampaignMap_Continent4_Name": [
+    "Conqueror IV"
+  ],
+  "Base.Questlines.Questline_CampaignMap_Continent5_Name": [
+    "Conqueror V"
+  ],
+  "Base.Questlines.Questline_CampaignMap_Continent6_1_Name": [
+    "Conqueror VI - part 1"
+  ],
+  "Base.Questlines.Questline_CampaignMap_Continent6_2_Name": [
+    "Conqueror VI - Part 2"
+  ],
+  "Base.Questlines.Questline_CampaignMap_Continent6_3_Name": [
+    "Conqueror VI - Part 3"
+  ],
+  "Base.Questlines.Questline_CampaignMap_Continent6_4_Name": [
+    "Conqueror VI - Part 4"
+  ],
+  "Base.Questlines.Questline_ChronoShop_Name": [
+    "Chrono Shop"
+  ],
+  "Base.Questlines.Questline_CityBuilding_AgeOfTheFranks_Name": [
+    "City Architect VI"
+  ],
+  "Base.Questlines.Questline_CityBuilding_ByzantineEra_Name": [
+    "City Architect V"
+  ],
+  "Base.Questlines.Questline_CityBuilding_ClassicGreece_Name": [
+    "City Architect II"
+  ],
+  "Base.Questlines.Questline_CityBuilding_EarlyGothicEra_Name": [
+    "City Architect XI"
+  ],
+  "Base.Questlines.Questline_CityBuilding_EarlyRome_Name": [
+    "City Architect III"
+  ],
+  "Base.Questlines.Questline_CityBuilding_FeudalAge_Name": [
+    "City Architect VII"
+  ],
+  "Base.Questlines.Questline_CityBuilding_HanseaticEra_Name": [
+    "City Architect XIII"
+  ],
+  "Base.Questlines.Questline_CityBuilding_HighMiddleAges_Name": [
+    "City Architect X"
+  ],
+  "Base.Questlines.Questline_CityBuilding_IberianEra_Name": [
+    "City Architect VIII"
+  ],
+  "Base.Questlines.Questline_CityBuilding_KingdomOfSicily_Name": [
+    "City Architect IX"
+  ],
+  "Base.Questlines.Questline_CityBuilding_LateGothicEra_Name": [
+    "City Architect XII"
+  ],
+  "Base.Questlines.Questline_CityBuilding_MinoanEra_Name": [
+    "City Architect I"
+  ],
+  "Base.Questlines.Questline_CityBuilding_RomanEmpire_Name": [
+    "City Architect IV"
+  ],
+  "Base.Questlines.Questline_CollectStars_Continent1_Name": [
+    "Star Collector I"
+  ],
+  "Base.Questlines.Questline_CollectStars_Continent1_Part3_Name": [
+    "Star Collector I"
+  ],
+  "Base.Questlines.Questline_CollectStars_Continent2_Name": [
+    "Star Collector II"
+  ],
+  "Base.Questlines.Questline_CollectStars_Continent3_Name": [
+    "Star Collector III"
+  ],
+  "Base.Questlines.Questline_CollectStars_Continent4_Name": [
+    "Star Collector IV"
+  ],
+  "Base.Questlines.Questline_CollectStars_Continent5_Name": [
+    "Star Collector V"
+  ],
+  "Base.Questlines.Questline_CollectStars_Continent6_1_Name": [
+    "Star collector VI - part 1"
+  ],
+  "Base.Questlines.Questline_CollectStars_Continent6_2_Name": [
+    "Star Collector VI - Part 2"
+  ],
+  "Base.Questlines.Questline_CollectStars_Continent6_3_Name": [
+    "Star Collector VI - Part 3"
+  ],
+  "Base.Questlines.Questline_CollectStars_Continent6_4_Name": [
+    "Star Collector VI - Part 4"
+  ],
+  "Base.Questlines.Questline_Equipment_Tasks_Name": [
+    "Equipment"
+  ],
+  "Base.Questlines.Questline_EventCity_AncientEgyptEvent_GoldOre_Name": [
+    "Ankhs"
+  ],
+  "Base.Questlines.Questline_EventCity_AncientEgyptEvent_HorusTemple_Start_Name": [
+    "Anubis' Awakening"
+  ],
+  "Base.Questlines.Questline_EventCity_AncientEgyptEvent_Irrigation_Name": [
+    "Irrigation"
+  ],
+  "Base.Questlines.Questline_EventCity_AncientEgyptEvent_MoreWorkers_Name": [
+    "Workforce"
+  ],
+  "Base.Questlines.Questline_EventCity_AncientEgyptEvent_Papyrus_Name": [
+    "Papyrus Scrolls"
+  ],
+  "Base.Questlines.Questline_EventCity_AncientEgyptEvent_ProgressTier1_Name": [
+    "Dark Horizon"
+  ],
+  "Base.Questlines.Questline_EventCity_AncientEgyptEvent_ProgressTier2_HorusTemple_Name": [
+    "Face of Darkness"
+  ],
+  "Base.Questlines.Questline_EventCity_AncientEgyptEvent_RepairTheBridge_Name": [
+    "Crossing the Nile"
+  ],
+  "Base.Questlines.Questline_EventCity_AncientEgyptEvent_WonderProgress_HorusTemple_1_Name": [
+    "Horus Temple - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_AncientEgyptEvent_WonderProgress_HorusTemple_2_Name": [
+    "Horus Temple - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_AncientEgyptEvent_WonderProgress_HorusTemple_3_Name": [
+    "Horus Temple - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_BazaarExtensions_Petra_Name": [
+    "Market Momentum"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_Bazaar_Petra_Name": [
+    "Catalyst for Prosperity"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_Irrigation_Petra_Name": [
+    "The Water Network"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_MoreWorkers_Petra_Name": [
+    "The Population Principle"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_Petra_Start_Name": [
+    "The Desert Trail Gambit"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_ProgressTier1_Petra_Name": [
+    "From Seed to Summit"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_ProgressTier2_Petra_Name": [
+    "Marks of Distinction"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_RepairTheBridge_Name": [
+    "The Golden Crossing"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_WonderProgress_Petra_1_Name": [
+    "Petra - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_WonderProgress_Petra_2_Name": [
+    "Petra - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_WonderProgress_Petra_3_Name": [
+    "Petra - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_Workshop_Coffee_Petra_Name": [
+    "Brew of Influence"
+  ],
+  "Base.Questlines.Questline_EventCity_Arabia_Workshop_Incense_Petra_Name": [
+    "The Scented Compact"
+  ],
+  "Base.Questlines.Questline_EventCity_China_ForbiddenCity_Start_Name": [
+    "The Festival of Lights"
+  ],
+  "Base.Questlines.Questline_EventCity_China_GreatWall_Start_Name": [
+    "Guardian of Heritage"
+  ],
+  "Base.Questlines.Questline_EventCity_China_MoreWorkers_Name": [
+    "Workforce"
+  ],
+  "Base.Questlines.Questline_EventCity_China_ProgressTier1_Name": [
+    "Path to Greatness"
+  ],
+  "Base.Questlines.Questline_EventCity_China_ProgressTier2_ForbiddenCity_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_China_ProgressTier2_GreatWall_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_China_ProgressTier2_TerracottaArmy_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_China_RepairTheBridge_1_Name": [
+    "Mount Song Crossing"
+  ],
+  "Base.Questlines.Questline_EventCity_China_RepairTheBridge_2_Name": [
+    "Within Reach"
+  ],
+  "Base.Questlines.Questline_EventCity_China_Rice_Name": [
+    "Rice Farms"
+  ],
+  "Base.Questlines.Questline_EventCity_China_Silk_Name": [
+    "Silk Production"
+  ],
+  "Base.Questlines.Questline_EventCity_China_TerracottaArmy_Start_Name": [
+    "The Festival of Warriors"
+  ],
+  "Base.Questlines.Questline_EventCity_China_WonderProgress_ForbiddenCity_1_Name": [
+    "The Forbidden City - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_China_WonderProgress_ForbiddenCity_2_Name": [
+    "The Forbidden City - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_China_WonderProgress_ForbiddenCity_3_Name": [
+    "The Forbidden City - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_China_WonderProgress_GreatWall_1_Name": [
+    "The Great Wall - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_China_WonderProgress_GreatWall_2_Name": [
+    "The Great Wall - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_China_WonderProgress_GreatWall_3_Name": [
+    "The Great Wall - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_China_WonderProgress_TerracottaArmy_1_Name": [
+    "The Terracotta Army - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_China_WonderProgress_TerracottaArmy_2_Name": [
+    "The Terracotta Army - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_China_WonderProgress_TerracottaArmy_3_Name": [
+    "The Terracotta Army - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_AbuSimbel_Start_Name": [
+    "The Visionary Invitation"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_CheopsPyramid_Start_Name": [
+    "The Grand Celebration"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_GoldOre_Name": [
+    "Ankhs"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_GreatSphinx_Start_Name": [
+    "The Trade Exhibition"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_Irrigation_Name": [
+    "Irrigation"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_MoreWorkers_Name": [
+    "Workforce"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_Papyrus_Name": [
+    "Papyrus Scrolls"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_ProgressTier1_Name": [
+    "Path to Greatness"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_ProgressTier2_AbuSimbel_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_ProgressTier2_CheopsPyramid_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_ProgressTier2_GreatSphinx_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_RepairTheBridge_Name": [
+    "Crossing the Nile"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_WonderProgress_AbuSimbel_1_Name": [
+    "Abu Simbel - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_WonderProgress_AbuSimbel_2_Name": [
+    "Abu Simbel - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_WonderProgress_AbuSimbel_3_Name": [
+    "Abu Simbel - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_WonderProgress_CheopsPyramid_1_Name": [
+    "The Cheops Pyramid - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_WonderProgress_CheopsPyramid_2_Name": [
+    "The Cheops Pyramid - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_WonderProgress_CheopsPyramid_3_Name": [
+    "The Cheops Pyramid - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_WonderProgress_GreatSphinx_1_Name": [
+    "The Great Sphinx - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_WonderProgress_GreatSphinx_2_Name": [
+    "The Great Sphinx - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_Egypt_WonderProgress_GreatSphinx_3_Name": [
+    "The Great Sphinx - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Ithaka_MoreWorkers_Name": [
+    "Workforce"
+  ],
+  "Base.Questlines.Questline_EventCity_Ithaka_OliveOil_Name": [
+    "Oil Worthy of a King"
+  ],
+  "Base.Questlines.Questline_EventCity_Ithaka_PenelopesHearth_Start_Name": [
+    "The Hearth I Keep"
+  ],
+  "Base.Questlines.Questline_EventCity_Ithaka_ProgressTier1_Name": [
+    "By Day I Weave"
+  ],
+  "Base.Questlines.Questline_EventCity_Ithaka_ProgressTier2_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_Ithaka_Seafood_Name": [
+    "What the Sea Owes Me"
+  ],
+  "Base.Questlines.Questline_EventCity_Ithaka_WaterExpansion_Name": [
+    "Watching the Horizon"
+  ],
+  "Base.Questlines.Questline_EventCity_Ithaka_Wine_Name": [
+    "Laertes' Vines"
+  ],
+  "Base.Questlines.Questline_EventCity_Ithaka_WonderProgress_PenelopesHearth_1_Name": [
+    "Penelope's Hearth - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_Ithaka_WonderProgress_PenelopesHearth_2_Name": [
+    "Penelope's Hearth - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_Ithaka_WonderProgress_PenelopesHearth_3_Name": [
+    "Penelope's Hearth - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_ChichenItza_Start_Name": [
+    "The Fading Cenote of Chaac"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_MoreWorkers_LadySixSky_Name": [
+    "Workforce"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_MoreWorkers_LadySixSky_Tikal_Name": [
+    "Workforce"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_MoreWorkers_MontezumaI_SahilPalace_Name": [
+    "Workforce"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_ProgressTier1_LadySixSky_Name": [
+    "Path to Sacred Power"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_ProgressTier1_LadySixSky_Tikal_Name": [
+    "Sanctuary of Devotion"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_ProgressTier1_MontezumaI_SahilPalace_Name": [
+    "Forging Imperial Alliances"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_ProgressTier2_ChichenItza_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_ProgressTier2_LadySixSky_Tikal_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_ProgressTier2_MontezumaI_SahilPalace_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_Quarries_LadySixSky_Name": [
+    "Stones of the Gods"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_Quarries_LadySixSky_Tikal_Name": [
+    "Stones of the Gods"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_Quarries_MontezumaI_SahilPalace_Name": [
+    "Stones of the Gods"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_RitualSites_LadySixSky_Name": [
+    "Forgotten Shrines of Power"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_RitualSites_LadySixSky_Tikal_Name": [
+    "Forgotten Shrines of Power"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_RitualSites_MontezumaI_SahilPalace_Name": [
+    "Forgotten Shrines of Power"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_SayilPalace_Start_Name": [
+    "Rivals at the Threshold"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_Tikal_Start_Name": [
+    "The Divine Convergence"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_WonderProgress_ChichenItza_1_Name": [
+    "Chichen Itza - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_WonderProgress_ChichenItza_2_Name": [
+    "Chichen Itza - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_WonderProgress_ChichenItza_3_Name": [
+    "Chichen Itza - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_WonderProgress_SahilPalace_1_Name": [
+    "Sayil Palace - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_WonderProgress_SahilPalace_2_Name": [
+    "Sayil Palace - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_WonderProgress_SahilPalace_3_Name": [
+    "Sayil Palace - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_WonderProgress_Tikal_1_Name": [
+    "Tikal - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_WonderProgress_Tikal_2_Name": [
+    "Tikal - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_WonderProgress_Tikal_3_Name": [
+    "Tikal - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_Workshops_LadySixSky_Name": [
+    "Sacred Workshop Foundations"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_Workshops_LadySixSky_Tikal_Name": [
+    "Sacred Workshop Foundations"
+  ],
+  "Base.Questlines.Questline_EventCity_Mayas_Workshops_MontezumaI_SahilPalace_Name": [
+    "Sacred Workshop Foundations"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_DragonshipEllida_Start_Name": [
+    "Ellida's Wake"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_ExpeditionPreparations_Lagertha_Name": [
+    "Expedition Preparations"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_ExpeditionPreparations_Ragnar_Name": [
+    "Expedition Preparations"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_GlacierMastery_Lagertha_Name": [
+    "Eternal Ice"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_GlacierMastery_Ragnar_Name": [
+    "Eternal Ice"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_MoreWorkers_Lagertha_Name": [
+    "Workforce"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_MoreWorkers_Ragnar_Name": [
+    "Workforce"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_ProgressTier1_Lagertha_Name": [
+    "Journey to Greatness"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_ProgressTier1_Ragnar_Name": [
+    "Journey to Greatness"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_ProgressTier2_DragonshipEllida_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_ProgressTier2_Valhalla_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_ProgressTier2_Yggdrasil_Name": [
+    "The Final Stretch"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_Provisions_Lagertha_Name": [
+    "Provisions"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_Provisions_Ragnar_Name": [
+    "Provisions"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_Valhalla_Start_Name": [
+    "Bravery's Call"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_WonderProgress_DragonshipEllida_1_Name": [
+    "Dragonship Ellida - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_WonderProgress_DragonshipEllida_2_Name": [
+    "Dragonship Ellida - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_WonderProgress_DragonshipEllida_3_Name": [
+    "Dragonship Ellida - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_WonderProgress_Valhalla_1_Name": [
+    "Valhalla - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_WonderProgress_Valhalla_2_Name": [
+    "Valhalla - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_WonderProgress_Valhalla_3_Name": [
+    "Valhalla - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_WonderProgress_Yggdrasil_1_Name": [
+    "Yggdrasil - Phase I"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_WonderProgress_Yggdrasil_2_Name": [
+    "Yggdrasil - Phase II"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_WonderProgress_Yggdrasil_3_Name": [
+    "Yggdrasil - Phase III"
+  ],
+  "Base.Questlines.Questline_EventCity_Vikings_Yggdrasil_Start_Name": [
+    "Leaves of Fate"
+  ],
+  "Base.Questlines.Questline_Event_BrowserLogin_Start_Name": [
+    "Bind your email to get exclusive rewards!"
+  ],
+  "Base.Questlines.Questline_Event_LegendaryPull_Start_Name": [
+    "Glitch in time"
+  ],
+  "Base.Questlines.Questline_FOE_CrossSelling_Finish": [
+    "I'm glad to see you again! You truely earned your <style=MC>reward</style>!"
+  ],
+  "Base.Questlines.Questline_FOE_CrossSelling_Name": [
+    "Try Forge of Empires"
+  ],
+  "Base.Questlines.Questline_FOE_CrossSelling_Start": [
+    "Brave player, a new quest awaits on the shores of your city. Move on to new adventures, but don't forget to come back! Download <style=MC>Forge of Empires</style> and research the technology <style=MC>Pottery</style> to receive a special reward."
+  ],
+  "Base.Questlines.Questline_MinoanEra_BarracksUpgrade_Name": [
+    "Modern Military"
+  ],
+  "Base.Questlines.Questline_MinoanEra_HeroAcademy_Name": [
+    "Hero Academy"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_AgeOfHeroes_Name": [
+    "Age of Heroes"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_Agriculture_Name": [
+    "Agriculture"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_BattleTactics_Name": [
+    "Battle Tactics"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_BuildingACommunity_Name": [
+    "Building a Community"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_CityPlanning_Name": [
+    "City Planning"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_ConquerAndExpand_Name": [
+    "Rescue Mission"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_CultureIntroduction_Name": [
+    "Culture Introduction"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_DawnOfANewAge_Name": [
+    "Dawn of a new Age"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_Foundations_Name": [
+    "Foundations"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_KingOfTheBeasts_Name": [
+    "King of the Beasts"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_MediumFarm_Name": [
+    "Gift of Goats"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_TheBrink_Name": [
+    "The Brink"
+  ],
+  "Base.Questlines.Questline_NewOnboardingStoneAge_TheHerosJourney_Name": [
+    "The Hero's Journey"
+  ],
+  "Base.Questlines.Questline_Player_ChangeName_Name": [
+    "A Proper Name"
+  ],
+  "Base.Questlines.Questline_Research_AgeOfTheFranks_Name": [
+    "Master Researcher VI"
+  ],
+  "Base.Questlines.Questline_Research_ByzantineEra_Name": [
+    "Master Researcher V"
+  ],
+  "Base.Questlines.Questline_Research_ClassicGreece_Name": [
+    "Master Researcher II"
+  ],
+  "Base.Questlines.Questline_Research_EarlyGothicEra_Name": [
+    "Master Researcher XI"
+  ],
+  "Base.Questlines.Questline_Research_EarlyRome_Name": [
+    "Master Researcher III"
+  ],
+  "Base.Questlines.Questline_Research_FeudalAge_Name": [
+    "Master Researcher VII"
+  ],
+  "Base.Questlines.Questline_Research_HanseaticEra_Name": [
+    "Master Researcher XIII"
+  ],
+  "Base.Questlines.Questline_Research_HighMiddleAges_Name": [
+    "Master Researcher X"
+  ],
+  "Base.Questlines.Questline_Research_IberianEra_Name": [
+    "Master Researcher VIII"
+  ],
+  "Base.Questlines.Questline_Research_KingdomOfSicily_Name": [
+    "Master Researcher IX"
+  ],
+  "Base.Questlines.Questline_Research_LateGothicEra_Name": [
+    "Master Researcher XII"
+  ],
+  "Base.Questlines.Questline_Research_MinoanEra_Name": [
+    "Master Researcher I"
+  ],
+  "Base.Questlines.Questline_Research_RomanEmpire_Name": [
+    "Master Researcher IV"
+  ],
+  "Base.Questlines.Questline_StoneAge_Agriculture_Name": [
+    "Agriculture"
+  ],
+  "Base.Questlines.Questline_StoneAge_BattleTactics_Name": [
+    "Battle Tactics"
+  ],
+  "Base.Questlines.Questline_StoneAge_BuildingACommunity_Name": [
+    "Building a Community "
+  ],
+  "Base.Questlines.Questline_StoneAge_CityPlanning_Name": [
+    "City Planner"
+  ],
+  "Base.Questlines.Questline_StoneAge_ConquerAndExpand_Name": [
+    "To Battle!"
+  ],
+  "Base.Questlines.Questline_StoneAge_CultureIntroduction_Name": [
+    "Introducing Culture"
+  ],
+  "Base.Questlines.Questline_StoneAge_DawnOfANewAge_Name": [
+    "Dawn of a New Age"
+  ],
+  "Base.Questlines.Questline_StoneAge_Foundations_Name": [
+    "Foundations"
+  ],
+  "Base.Questlines.Questline_StoneAge_KingOfTheBeasts_Name": [
+    "King of the Beasts"
+  ],
+  "Base.Questlines.Questline_StoneAge_MediumFarm_Name": [
+    "Gift of Goats"
+  ],
+  "Base.Questlines.Questline_StoneAge_TheBrink_Name": [
+    "The Brink"
+  ],
+  "Base.Questlines.Questline_StoneAge_TheHerosJourney_Name": [
+    "The Hero's Journey"
+  ],
+  "Base.Questlines.Questline_TeslaStorm_SolveStages1_Name": [
+    "Tesla Storms I"
+  ],
+  "Base.Questlines.Questline_TeslaStorm_SolveStages2_Name": [
+    "Tesla Storms II"
+  ],
+  "Base.Questlines.Questline_TeslaStorm_SolveStages3_Name": [
+    "Tesla Storms III"
+  ],
+  "Base.Questlines.Questline_TeslaStorm_SolveStages4_Name": [
+    "Tesla Storms IV"
+  ],
+  "Base.Questlines.Questline_TeslaStorm_SolveStages5_Name": [
+    "Tesla Storms V"
+  ],
+  "Base.Questlines.Questline_WorldFair_2024_Daily_Name": [
+    "Daily World Fair Questline"
+  ],
+  "Base.Questlines.Questline_WorldFair_2024_Rush_1_Name": [
+    "World Fair Event Questline I"
+  ],
+  "Base.Questlines.Questline_WorldFair_2024_Rush_2_Name": [
+    "World Fair Event Questline II"
+  ],
+  "Base.Questlines.Questline_WorldFair_2024_Rush_3_Name": [
+    "World Fair Event Questline III"
+  ],
+  "Base.Questlines.Questline_WorldFair_2024_Rush_4_Name": [
+    "World Fair Event Questline IV"
+  ],
+  "Base.Questlines.Questline_WorldFair_2024_Rush_5_Name": [
+    "World Fair Event Questline V"
+  ]
+}

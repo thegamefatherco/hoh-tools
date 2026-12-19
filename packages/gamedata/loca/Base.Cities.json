@@ -1,0 +1,38 @@
+{
+  "Base.Cities.City_AncientEgyptEvent_Name": [
+    "Ancient Egypt"
+  ],
+  "Base.Cities.City_Arabia_CityOfBrass_Name": [
+    "Arabia"
+  ],
+  "Base.Cities.City_Arabia_NoriasOfHama_Name": [
+    "Arabia"
+  ],
+  "Base.Cities.City_Arabia_Petra_Name": [
+    "Arabia"
+  ],
+  "Base.Cities.City_Capital_Name": [
+    "Capital City"
+  ],
+  "Base.Cities.City_China_Name": [
+    "China"
+  ],
+  "Base.Cities.City_Egypt_Name": [
+    "Egypt"
+  ],
+  "Base.Cities.City_Ithaka_Name": [
+    "Ithaca"
+  ],
+  "Base.Cities.City_Mayas_ChichenItza_Name": [
+    "Maya Empire"
+  ],
+  "Base.Cities.City_Mayas_SayilPalace_Name": [
+    "Maya Empire"
+  ],
+  "Base.Cities.City_Mayas_Tikal_Name": [
+    "Maya Empire"
+  ],
+  "Base.Cities.City_Vikings_Name": [
+    "Viking Kingdom"
+  ]
+}

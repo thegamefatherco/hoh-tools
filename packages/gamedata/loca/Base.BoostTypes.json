@@ -1,0 +1,47 @@
+{
+  "Base.BoostTypes.BoostResource_Name": [
+    "Production Boost"
+  ],
+  "Base.BoostTypes.BoostUnit_Name": [
+    "Unit Boost"
+  ],
+  "Base.BoostTypes.CompleteQuest": [
+    "Complete quest or task"
+  ],
+  "Base.BoostTypes.CultureBoost": [
+    "Culture Boost"
+  ],
+  "Base.BoostTypes.Grants": [
+    "Grants"
+  ],
+  "Base.BoostTypes.ProduceResource_Name": [
+    "Production"
+  ],
+  "Base.BoostTypes.RaiseCapBoost": [
+    "Raises Cap"
+  ],
+  "Base.BoostTypes.RegeneratingTimeBoost": [
+    "Regenerating Time Boost"
+  ],
+  "Base.BoostTypes.SolveNegotiation": [
+    "Solve Negotiation"
+  ],
+  "Base.BoostTypes.StatBoost": [
+    "{0} Boost"
+  ],
+  "Base.BoostTypes.TradeCooldownBoost": [
+    "Trade Cooldown Boost"
+  ],
+  "Base.BoostTypes.TradeOfferBoost": [
+    "Trade Offer Boost"
+  ],
+  "Base.BoostTypes.UnitBoost": [
+    "{0} Boost"
+  ],
+  "Base.BoostTypes.WinBattle": [
+    "Win Battle"
+  ],
+  "Base.BoostTypes.WonderContributionBoost": [
+    "Wonder Contribution Boost"
+  ]
+}

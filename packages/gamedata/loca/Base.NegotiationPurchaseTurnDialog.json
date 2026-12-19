@@ -1,0 +1,17 @@
+{
+  "Base.NegotiationPurchaseTurnDialog.ConfirmEndButton": [
+    "Stop negotiation"
+  ],
+  "Base.NegotiationPurchaseTurnDialog.DialogText1": [
+    "Do you want to buy another turn?"
+  ],
+  "Base.NegotiationPurchaseTurnDialog.DialogText2": [
+    "You will lose everything you already spent if you stop the negotiation."
+  ],
+  "Base.NegotiationPurchaseTurnDialog.DialogTitle": [
+    "Just {0} offers left!"
+  ],
+  "Base.NegotiationPurchaseTurnDialog.PurchaseTurnButton": [
+    "One more turn"
+  ]
+}

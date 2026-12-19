@@ -1,0 +1,14 @@
+{
+  "Base.EquipmentUnequipPanel.Description": [
+    "Following equipment will be unequipped from {0}"
+  ],
+  "Base.EquipmentUnequipPanel.Unequip": [
+    "Unequip"
+  ],
+  "Base.EquipmentUnequipPanel.UnequipCostsLabel": [
+    "Unequip for <sprite=\"InlineIcons\" name=\"{0}_small\"> {1}"
+  ],
+  "Base.EquipmentUnequipPanel.UnequipTitle": [
+    "Unequip the following equipment:"
+  ]
+}

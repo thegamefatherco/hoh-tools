@@ -1,0 +1,29 @@
+{
+  "Base.TreasureHuntNegotiationPopup.Description": [
+    "Solve this negotiation to heal all your heroes by <style=ath_heal>{0}</style>"
+  ],
+  "Base.TreasureHuntNegotiationPopup.DiscardNegotiationDescription": [
+    "If you discard the Healing shrine, you will lose the chance to heal your heroes."
+  ],
+  "Base.TreasureHuntNegotiationPopup.DiscardNegotiationHeadline": [
+    "Discard Healing shrine"
+  ],
+  "Base.TreasureHuntNegotiationPopup.DoNotDiscard": [
+    "Don't discard"
+  ],
+  "Base.TreasureHuntNegotiationPopup.Headline": [
+    "Healing shrine {0}/{1}!"
+  ],
+  "Base.TreasureHuntNegotiationPopup.HeroHealthHint": [
+    "Your Heroes are in top shape! No healing is required."
+  ],
+  "Base.TreasureHuntNegotiationPopup.HeroHealthStatus": [
+    "Hero health status"
+  ],
+  "Base.TreasureHuntNegotiationPopup.Negotiate": [
+    "Negotiate"
+  ],
+  "Base.TreasureHuntNegotiationPopup.PossibleResourcesNeeded": [
+    "Possible resources needed"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "Base.Notifications.CampaignEnergyFullText": [
+    "Your stamina has fully replenished and your heroes are ready to fight!"
+  ],
+  "Base.Notifications.CampaignEnergyFullTitle": [
+    "⚔️ Ready for more?"
+  ],
+  "Base.Notifications.IdleWorkersText": [
+    "Your workers are ready to contribute! Assign them NOW! ⏳"
+  ],
+  "Base.Notifications.IdleWorkersTextPartner": [
+    "Your workers in {0} are ready to contribute! Assign them NOW! ⏳"
+  ],
+  "Base.Notifications.IdleWorkersTitle": [
+    "🚶 Idle workers"
+  ],
+  "Base.Notifications.RemindFreeGachaDrawText": [
+    "Claim your FREE hero pull NOW! Only {0} hours left! ⏰"
+  ],
+  "Base.Notifications.RemindFreeGachaDrawTitle": [
+    "🌀 Get your next Hero!"
+  ]
+}

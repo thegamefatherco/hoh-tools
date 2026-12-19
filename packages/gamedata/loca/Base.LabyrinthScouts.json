@@ -1,0 +1,131 @@
+{
+  "Base.LabyrinthScouts.labyrinth_action_type.hospital.scout_target": [
+    "Healing Spot"
+  ],
+  "Base.LabyrinthScouts.labyrinth_action_type.miniboss.scout_target": [
+    "Mini-Boss"
+  ],
+  "Base.LabyrinthScouts.labyrinth_action_type.story.scout_target": [
+    "Sherlock's Friend"
+  ],
+  "Base.LabyrinthScouts.labyrinth_action_type.story_roster.scout_target": [
+    "Hero in Need"
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.first_case_kingscross.scenario": [
+    "A steam-filled platform where a railway guard swears a monster prowls the old graveyard."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.first_case_palace.scenario": [
+    "A palace butler polishing the great chandelier, who knows who broke out of Millbank Prison last night."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_apothecary.scenario": [
+    "A dim apothecary trading in whispers."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_ballroom.scenario": [
+    "A butler in the newly renovated ballroom looks the other way while two old rivals dance."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_barmaid.scenario": [
+    "A public house where the barmaid listens."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_brick.scenario": [
+    "A kitchen at night where a brick brings a message through the window."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_cab.scenario": [
+    "A hansom cab whose driver hears everything."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_chandelier.scenario": [
+    "A ballroom at midnight where a lowered chandelier hides one special crystal."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_chess.scenario": [
+    "A silent club room where two brothers speak only through their chess moves."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_chorusgirl.scenario": [
+    "A stage door where a chorus girl waits for her admirer."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_clocktower.scenario": [
+    "Inside the great clock tower, a fight behind the glowing dial."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_doorman.scenario": [
+    "A smoky club whose doorman knows more than he says."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_flowergirl.scenario": [
+    "A street corner where a flower girl waits."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_foreman.scenario": [
+    "A factory yard where the foreman counts every crate."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_graveyard.scenario": [
+    "A misty graveyard where some graves were recently disturbed."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_informant.scenario": [
+    "A gaslit alley where a nervous informant waits."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_irregular.scenario": [
+    "The streets at night, where Sherlock's irregulars bring him the news."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_kingscross.scenario": [
+    "A steam-filled platform where a railway guard watches the clock a little too closely."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_lamplighter.scenario": [
+    "A dark path where the lamplighter makes his rounds."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_laundry.scenario": [
+    "A steaming laundry where stains tell their own stories."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_lookout.scenario": [
+    "A rain-soaked rooftop where a lookout signals."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_messengerboy.scenario": [
+    "A telegraph office with a curious messenger boy."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_mudlark.scenario": [
+    "A muddy riverbank where a mudlark scavenges."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_opera.scenario": [
+    "An opera box where a famous singer watches the watchers."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_pawnbroker.scenario": [
+    "A cluttered pawnshop with a sharp-eyed owner."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_pickpocket.scenario": [
+    "A crowded market stall watched by a wary pickpocket."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_pigeon.scenario": [
+    "A moonlit cathedral where a messenger pigeon finds its way home."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_platformporter.scenario": [
+    "A station platform where a porter waits."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_portrait.scenario": [
+    "Behind the Queen's portrait, a safe that only a doctor's ear can open."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_queen.scenario": [
+    "A royal throne room where the Queen rewards a service no one may speak of."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_secretsociety.scenario": [
+    "A museum hall at midnight where a hidden society gathers around an ancient sarcophagus."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_secretsociety_church.scenario": [
+    "A museum hall at midnight where a hidden society gathers around an ancient sarcophagus."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_sniper.scenario": [
+    "A back alley where a lady and a sniper trade secrets."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_statue.scenario": [
+    "A misty park where an old statue hides a freshly uncovered inscription."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_stevedore.scenario": [
+    "A foggy dock where a stevedore keeps watch."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_sundial.scenario": [
+    "A moonlit sundial whose shadow points to a secret sign."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_tosher.scenario": [
+    "A sewer tunnel where a tosher knows where the poison flows."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_verger.scenario": [
+    "A quiet chapel where the verger lingers."
+  ],
+  "Base.LabyrinthScouts.labyrinth_scout.tipster_waterman.scenario": [
+    "A river crossing where a waterman rows strangers at night."
+  ]
+}

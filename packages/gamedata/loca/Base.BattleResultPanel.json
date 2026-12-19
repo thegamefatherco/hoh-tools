@@ -1,0 +1,59 @@
+{
+  "Base.BattleResultPanel.AdvancedWaveWarning": [
+    "Do you really want to retry this battle starting with the first wave?"
+  ],
+  "Base.BattleResultPanel.BackToMapButton": [
+    "Back To Map"
+  ],
+  "Base.BattleResultPanel.DefeatHeader": [
+    "Defeat"
+  ],
+  "Base.BattleResultPanel.DefeatHintAdjustFormation": [
+    "Adjust your formation"
+  ],
+  "Base.BattleResultPanel.DefeatHintConjurHeroes": [
+    "Conjure heroes"
+  ],
+  "Base.BattleResultPanel.DefeatHintLevelUp": [
+    "Level up your team"
+  ],
+  "Base.BattleResultPanel.DefeatHintUpgradeYourBarracks": [
+    "Upgrade your barracks"
+  ],
+  "Base.BattleResultPanel.EnemyArmy": [
+    "Enemy Army"
+  ],
+  "Base.BattleResultPanel.ExhaustionHint": [
+    "Heroes are exhausted and have to rest for {0} Treasure Hunt battles."
+  ],
+  "Base.BattleResultPanel.FewerUnitsAdvancedWaveWarning": [
+    "Some of your units are still hurt. Do you want to retry this battle starting with the first wave and fewer units?"
+  ],
+  "Base.BattleResultPanel.FewerUnitsWarning": [
+    "Some of your units are still hurt. Do you want to retry this battle with fewer units?"
+  ],
+  "Base.BattleResultPanel.LastWave": [
+    "Last Wave"
+  ],
+  "Base.BattleResultPanel.NextWave": [
+    "Next Wave"
+  ],
+  "Base.BattleResultPanel.Replay": [
+    "Replay"
+  ],
+  "Base.BattleResultPanel.RetreatHeader": [
+    "Retreat"
+  ],
+  "Base.BattleResultPanel.TimeIsUpHeader": [
+    "Time's up"
+  ],
+  "Base.BattleResultPanel.TryAgain": [
+    "Try Again"
+  ],
+  "Base.BattleResultPanel.VictoryHeader": [
+    "Victory"
+  ],
+  "Base.BattleResultPanel.YourArmy": [
+    "Your Army"
+  ]
+}

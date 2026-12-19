@@ -1,0 +1,20 @@
+{
+  "Base.WelcomeBack.BonusPassTitle": [
+    "Bonus Pass"
+  ],
+  "Base.WelcomeBack.LoginEventTitle": [
+    "7-Day Bonus"
+  ],
+  "Base.WelcomeBack.NewsTitle": [
+    "News"
+  ],
+  "Base.WelcomeBack.TasksTitle": [
+    "Tasks"
+  ],
+  "Base.WelcomeBack.WelcomeBackHubTitle": [
+    "Welcome Back Hub"
+  ],
+  "Base.WelcomeBack.WelcomeBonusTitle": [
+    "Welcome Bonus"
+  ]
+}

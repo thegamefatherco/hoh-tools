@@ -1,0 +1,41 @@
+{
+  "Base.BuildingContextPanel.AbilityTab": [
+    "Ability"
+  ],
+  "Base.BuildingContextPanel.BonusProduction": [
+    "Bonus Production"
+  ],
+  "Base.BuildingContextPanel.Boost": [
+    "Boost"
+  ],
+  "Base.BuildingContextPanel.CollectProduction": [
+    "Collect"
+  ],
+  "Base.BuildingContextPanel.ConvertTab": [
+    "Convert"
+  ],
+  "Base.BuildingContextPanel.CurrentBonus": [
+    "Current Bonus"
+  ],
+  "Base.BuildingContextPanel.CurrentProduction": [
+    "Current Production"
+  ],
+  "Base.BuildingContextPanel.Customization": [
+    "Customization"
+  ],
+  "Base.BuildingContextPanel.Empty": [
+    "Empty"
+  ],
+  "Base.BuildingContextPanel.InfoTab": [
+    "Info"
+  ],
+  "Base.BuildingContextPanel.ProductionLabel": [
+    "Production"
+  ],
+  "Base.BuildingContextPanel.ProductionTab": [
+    "Production"
+  ],
+  "Base.BuildingContextPanel.UpgradeTab": [
+    "Upgrade"
+  ]
+}

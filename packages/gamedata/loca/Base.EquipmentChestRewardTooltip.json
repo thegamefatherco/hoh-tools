@@ -1,0 +1,19 @@
+{
+  "Base.EquipmentChestRewardTooltip.DropSetInfo": [
+    "This item is part of the following set:",
+    "Drops random equipment from these sets:"
+  ],
+  "Base.EquipmentChestRewardTooltip.MaxAttributeCountInfo": [
+    "{0} Random sub attribute",
+    "{0} Random sub attributes"
+  ],
+  "Base.EquipmentChestRewardTooltip.MinMaxAttributeCountInfo": [
+    "{0} - {1} Random sub attributes"
+  ],
+  "Base.EquipmentChestRewardTooltip.RandomSlotInfo": [
+    "Random: {0}"
+  ],
+  "Base.EquipmentChestRewardTooltip.RandomWeaponOrGarment": [
+    "A random weapon or garment"
+  ]
+}

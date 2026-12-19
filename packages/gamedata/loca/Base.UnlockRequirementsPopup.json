@@ -1,0 +1,71 @@
+{
+  "Base.UnlockRequirementsPopup.AllianceDescription": [
+    "Join an Alliance to unlock access to the Battle for Atlantis."
+  ],
+  "Base.UnlockRequirementsPopup.AllianceRequirement": [
+    "Join an Alliance"
+  ],
+  "Base.UnlockRequirementsPopup.AllianceTitle": [
+    "Alliance Requirement"
+  ],
+  "Base.UnlockRequirementsPopup.Bazaar": [
+    "Within the Bazaar, you can get specific goods, that then can be refined in your workshops."
+  ],
+  "Base.UnlockRequirementsPopup.ChronoShop": [
+    "Spend chrono crystals to get valuable rewards."
+  ],
+  "Base.UnlockRequirementsPopup.EliteArena": [
+    "Battle against other players, climb the Arena Ranking and win valuable rewards."
+  ],
+  "Base.UnlockRequirementsPopup.Equipment": [
+    "Battle in Historic Battles to gain valuable equipment."
+  ],
+  "Base.UnlockRequirementsPopup.EquipmentMode2": [
+    "Battle in Sparta's Last Stand to gain valuable equipment."
+  ],
+  "Base.UnlockRequirementsPopup.EquipmentMode3": [
+    "Battle in Fall of Troy to gain valuable equipment."
+  ],
+  "Base.UnlockRequirementsPopup.EventDescription": [
+    "In Events, you can win special rewards. To take part in an Event, you have to fulfil the following requirements."
+  ],
+  "Base.UnlockRequirementsPopup.EventInactiveDescription": [
+    "The recent event has ended. You will be notified as soon as the next Battle for Atlantis is about to start."
+  ],
+  "Base.UnlockRequirementsPopup.EventInactiveTitle": [
+    "Event inactive"
+  ],
+  "Base.UnlockRequirementsPopup.GenericDescription": [
+    "Needs {0} to be unlocked."
+  ],
+  "Base.UnlockRequirementsPopup.LockedContentDescription": [
+    "Unlock {0} to access the {1}."
+  ],
+  "Base.UnlockRequirementsPopup.OngoingBattleDescription": [
+    "You cannot participate until the next Battle for Atlantis starts.\nOnly players who stay in their alliance from the start of the Preparation phase can take part.\n"
+  ],
+  "Base.UnlockRequirementsPopup.OngoingBattleTitle": [
+    "Ongoing Battle"
+  ],
+  "Base.UnlockRequirementsPopup.Pantheon": [
+    "Fight in Battle for Atlantis to empower your heroes through the Pantheon."
+  ],
+  "Base.UnlockRequirementsPopup.Pvp": [
+    "Battle against other players, climb the Arena Ranking and win valuable rewards."
+  ],
+  "Base.UnlockRequirementsPopup.Relics": [
+    "Uncover ancient relics to aid your heroes in battle."
+  ],
+  "Base.UnlockRequirementsPopup.Requirement": [
+    "Unlock {0}"
+  ],
+  "Base.UnlockRequirementsPopup.Rift": [
+    "Gather new heroes by summoning them through the portal."
+  ],
+  "Base.UnlockRequirementsPopup.Title": [
+    "{0} Requirement"
+  ],
+  "Base.UnlockRequirementsPopup.WaitMessage": [
+    "You will be notified."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "Base.NegotiationPanel.GenericNegotiatorAlreadyGotCorrectGift": [
+    "This negotiator already received the correct gift."
+  ],
+  "Base.NegotiationPanel.GenericNegotiatorDoesNotWantThisGift": [
+    "This negotiator does not want this gift."
+  ],
+  "Base.NegotiationPanel.GenericNoNegotiatorWantsThisGift": [
+    "No remaining negotiator wants this gift."
+  ],
+  "Base.NegotiationPanel.GenericReactionBubbleCorrect": [
+    "Correct!"
+  ],
+  "Base.NegotiationPanel.GenericReactionBubbleNotIncluded": [
+    "Not needed anywhere."
+  ],
+  "Base.NegotiationPanel.GenericReactionBubbleOther": [
+    "Needed for another negotiator."
+  ],
+  "Base.NegotiationPanel.InstructionsConfirmationPhase": [
+    "Are you sure?"
+  ],
+  "Base.NegotiationPanel.InstructionsOfferPhase": [
+    "Offer resources"
+  ],
+  "Base.NegotiationPanel.InstructionsResultPhase": [
+    "Are you ready?"
+  ],
+  "Base.NegotiationPanel.NegotiationsLost": [
+    "Negotiation failed!"
+  ],
+  "Base.NegotiationPanel.NegotiationsWon": [
+    "Congratulations!"
+  ],
+  "Base.NegotiationPanel.NextTurnButton": [
+    "Next Turn"
+  ],
+  "Base.NegotiationPanel.StartInstructions": [
+    "Find the correct combination!"
+  ],
+  "Base.NegotiationPanel.SubmitTurnButton": [
+    "Submit"
+  ],
+  "Base.NegotiationPanel.TurnsLeft": [
+    "Turns Left: {0}"
+  ]
+}

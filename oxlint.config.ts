@@ -11,7 +11,7 @@ export default defineConfig({
     ".agents/**",
     ".claude/skills/**",
     // Generated protobuf-ts types.
-    "packages/protobufs/src/generated/**",
+    "packages/gamedata/src/proto/generated/**",
   ],
   rules: {
     "react/no-unescaped-entities": "off",

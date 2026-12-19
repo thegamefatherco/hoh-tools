@@ -1,6 +1,6 @@
 import { applyEquipmentEvents } from "@hoh-tools/equipment/snapshot";
 import type { EquipmentSnapshot } from "@hoh-tools/equipment/snapshot";
-import { readEquipmentEvents } from "@hoh-tools/protobufs/equipment-events";
+import { readEquipmentEvents } from "@hoh-tools/gamedata/proto/equipment-events";
 import { StorageKey } from "@hoh-tools/proxy/enums";
 import { proxyMessageSchema } from "@hoh-tools/proxy/types";
 

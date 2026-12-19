@@ -1,7 +1,7 @@
 /**
  * Turns the game's icon PNGs into small WebP files for the equipment UI.
  *
- * Inputs (input/icons, game data 1.60.2; the folders hold more icons than are used now):
+ * Inputs (packages/gamedata/icons/equipment; the folders hold more icons than are used now):
  *   unit_stats/icon_unit_stat_<Stat>[_percent].png      stats of attributes and set bonuses
  *   equipment_sets/icon_equipmentset_<set>.png          one per set
  *   equipment_sets/icon_equipment_<set>_<slot>.png      one per item, fallback_equipment_<slot>
@@ -22,6 +22,7 @@ import { existsSync } from "node:fs";
 import { mkdir, rm } from "node:fs/promises";
 import path from "node:path";
 
+import { iconsDir } from "@hoh-tools/gamedata/icons";
 import sharp from "sharp";
 
 import {
@@ -40,7 +41,7 @@ import {
 } from "../src/icons.ts";
 
 const PACKAGE_ROOT = path.join(import.meta.dirname, "..");
-const ICONS_DIR = path.join(PACKAGE_ROOT, "input", "icons");
+const ICONS_DIR = iconsDir("equipment");
 const DEFAULT_OUT = path.join(
   PACKAGE_ROOT,
   "..",
