@@ -20,6 +20,7 @@
     "@hoh-tools/city-layout-ui": "workspace:*",
     "@hoh-tools/equipment": "workspace:*",
     "@hoh-tools/equipment-ui": "workspace:*",
+    "@hoh-tools/events-ui": "workspace:*",
     "@hoh-tools/gamedata": "workspace:*",
     "@hoh-tools/negotiation-ui": "workspace:*",
     "@hoh-tools/proxy": "workspace:*",

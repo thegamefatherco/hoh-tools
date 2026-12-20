@@ -29,6 +29,7 @@
         "@hoh-tools/city-layout-ui": "workspace:*",
         "@hoh-tools/equipment": "workspace:*",
         "@hoh-tools/equipment-ui": "workspace:*",
+        "@hoh-tools/events-ui": "workspace:*",
         "@hoh-tools/gamedata": "workspace:*",
         "@hoh-tools/negotiation-ui": "workspace:*",
         "@hoh-tools/proxy": "workspace:*",
@@ -239,6 +240,26 @@
         "@types/bun": "latest",
         "@types/react": "^19.3.0",
         "@types/react-dom": "^19.3.0",
+        "typescript": "^6.0.3",
+        "vite": "^8.3.4",
+      },
+    },
+    "packages/events-ui": {
+      "name": "@hoh-tools/events-ui",
+      "version": "0.1.0",
+      "dependencies": {
+        "@hoh-tools/gamedata": "workspace:*",
+        "@hoh-tools/ui": "workspace:*",
+        "lucide-react": "^1.56.0",
+        "react": "^19.3.0",
+        "react-dom": "^19.3.0",
+      },
+      "devDependencies": {
+        "@hoh-tools/config": "workspace:*",
+        "@types/bun": "latest",
+        "@types/react": "^19.3.0",
+        "@types/react-dom": "^19.3.0",
+        "sharp": "^0.35.5",
         "typescript": "^6.0.3",
         "vite": "^8.3.4",
       },
@@ -823,6 +844,8 @@
     "@hoh-tools/equipment": ["@hoh-tools/equipment@workspace:packages/equipment"],
 
     "@hoh-tools/equipment-ui": ["@hoh-tools/equipment-ui@workspace:packages/equipment-ui"],
+
+    "@hoh-tools/events-ui": ["@hoh-tools/events-ui@workspace:packages/events-ui"],
 
     "@hoh-tools/gamedata": ["@hoh-tools/gamedata@workspace:packages/gamedata"],
 

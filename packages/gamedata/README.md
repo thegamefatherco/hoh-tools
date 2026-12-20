@@ -32,7 +32,7 @@ Everything copied out of the game, and everything derived from it:
    bun run gamedata:update
    ```
 
-4. If icons changed, run `bun run build:icons` in the feature package (`equipment`, `negotiation`, `city-layout`). Then run `bun run test`.
+4. If icons changed, run `bun run build:icons` in the feature package (`equipment`, `negotiation`, `city-layout`, `events-ui`). Then run `bun run test`.
 
 `check-sources` fails on a missing file and names where it comes from. It also lists copied files that nothing reads, so you can delete them.
 
@@ -41,6 +41,7 @@ Everything copied out of the game, and everything derived from it:
 ```ts
 import { GAME_DATA } from "@hoh-tools/gamedata/equipment";
 import { BATTLE_DATA } from "@hoh-tools/gamedata/battles";
+import { EVENT_DATA } from "@hoh-tools/gamedata/events";
 import { readStartupCities } from "@hoh-tools/gamedata/proto/startup";
 ```
 

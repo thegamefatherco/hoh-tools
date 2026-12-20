@@ -2,6 +2,7 @@ import { recordCapture } from "@/lib/capture-log";
 import { CAPTURE_MESSAGE } from "@/lib/game-cities";
 import { GAME_URL_PATTERNS } from "@/lib/game-urls";
 import { saveEquipment } from "@/lib/save-equipment";
+import { saveEvents } from "@/lib/save-events";
 import { saveHunt } from "@/lib/save-hunt";
 import { saveNegotiation } from "@/lib/save-negotiation";
 import { saveStartupCities } from "@/lib/save-startup";
@@ -57,6 +58,11 @@ const saveCapture = async (payload: unknown): Promise<void> => {
     await saveEquipment(payload);
   } catch (error) {
     console.error("[hoh-tools] Could not read equipment from the game", error);
+  }
+  try {
+    await saveEvents(payload);
+  } catch (error) {
+    console.error("[hoh-tools] Could not read events from the game", error);
   }
   try {
     await saveHunt(payload);

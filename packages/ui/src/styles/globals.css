@@ -6,6 +6,7 @@
 @source "../../../negotiation-ui/src";
 @source "../../../city-layout-ui/src";
 @source "../../../equipment-ui/src";
+@source "../../../events-ui/src";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -62,6 +63,17 @@
   --city-goods: oklch(0.55 0.17 300);
   --city-barracks: oklch(0.56 0.19 25);
   --city-highlight: oklch(0.58 0.2 255);
+  /* Event calendar lanes, top to bottom. Neighbours stay apart for colour-blind players in this order. */
+  --event-pass: #257de0;
+  --event-seasonal: #f47230;
+  --event-challenge: #00b894;
+  --event-promotion: #f2a600;
+  --event-culture: #ee7fac;
+  --event-hunt: #008a17;
+  --event-atlantis: #6a4ce2;
+  --event-arena: #ec4647;
+  --event-other: oklch(0.6 0.02 255);
+  --event-extra: oklch(0.6 0 0);
 }
 
 .dark {
@@ -114,6 +126,16 @@
   --city-goods: oklch(0.66 0.15 300);
   --city-barracks: oklch(0.65 0.18 25);
   --city-highlight: oklch(0.72 0.16 255);
+  --event-pass: #338ced;
+  --event-seasonal: #e76624;
+  --event-challenge: #00a888;
+  --event-promotion: #d28e05;
+  --event-culture: #e24d8b;
+  --event-hunt: #0aac23;
+  --event-atlantis: #9887ef;
+  --event-arena: #eb6263;
+  --event-other: oklch(0.65 0.02 255);
+  --event-extra: oklch(0.65 0 0);
 }
 
 @theme inline {

@@ -82,6 +82,21 @@ export const SOURCES = {
     ],
     startup: [],
   },
+  events: {
+    gamedesign: ["WoADefinitionDTO.json"],
+    loca: [
+      "Base.Calendar_components",
+      "Base.DailyOfferPanel",
+      "Base.EventCalendar",
+      "Base.HarborShopPanel",
+      "Base.Heroes",
+      "Base.IngameEvents",
+      "Base.PiggyBanks",
+      "Base.UnlockableFeatures",
+      "Base.WoA",
+    ],
+    startup: [],
+  },
   negotiation: {
     gamedesign: [
       "NegotiationGameDefinitionDTO.json",
