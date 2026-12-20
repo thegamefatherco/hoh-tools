@@ -44,11 +44,12 @@ export const saveEquipment = async (payload: unknown): Promise<void> => {
   if (!parsed.success) {
     return;
   }
-  const events = readEquipmentEvents(parsed.data.response);
+  const { pathname, request, response, server } = parsed.data;
+  const events = readEquipmentEvents(response, { pathname, request });
   if (events.length === 0) {
     return;
   }
-  const write = update(pending, parsed.data.server, events);
+  const write = update(pending, server, events);
   pending = write;
   await write;
 };

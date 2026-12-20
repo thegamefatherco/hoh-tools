@@ -18,6 +18,9 @@ import {
 import { cn } from "@hoh-tools/ui/lib/utils";
 import { ChevronDown } from "lucide-react";
 
+import { EquipButton } from "./equip-controls.tsx";
+import { planEquip } from "./equip-plan.ts";
+import type { EquipMove } from "./equip-plan.ts";
 import { formatFit, formatGain } from "./format.ts";
 import { SetBadges, SlotCards } from "./heroes-panel.tsx";
 import { ClassIcon, ElementIcon } from "./icons.tsx";
@@ -106,8 +109,15 @@ const FactorList = ({
   );
 };
 
+/** Equipping from the results, when the game can be told. */
+export interface Equipping {
+  isBusy: boolean;
+  onEquip: (moves: readonly EquipMove[]) => void;
+}
+
 const MemberResult = ({
   disabled,
+  equipping,
   items,
   levels,
   member,
@@ -116,6 +126,7 @@ const MemberResult = ({
   twoLanes,
 }: {
   disabled: ReadonlySet<FactorId>;
+  equipping: Equipping | null;
   items: readonly OwnedItem[];
   levels: StatLevels;
   member: TunedMember;
@@ -159,6 +170,19 @@ const MemberResult = ({
           </span>
         )}
         <SetBadges sets={build.sets} />
+        {equipping !== null && (
+          <span className="ml-auto">
+            <EquipButton
+              {...equipping}
+              label="Equip"
+              plan={planEquip(
+                [{ heroId: plan.heroId, items: build.items }],
+                items
+              )}
+              title={`Equip ${heroName(plan.heroId)}?`}
+            />
+          </span>
+        )}
       </header>
       {priorities !== "" && (
         <p className="text-muted-foreground">
@@ -190,6 +214,7 @@ const MemberResult = ({
 /** The plan: each hero's build, what changes from now, and how the encounter tuned it. */
 export const TeamResults = ({
   disabled,
+  equipping,
   items,
   members,
   mode,
@@ -198,6 +223,7 @@ export const TeamResults = ({
   twoLanes,
 }: {
   disabled: ReadonlySet<FactorId>;
+  equipping: Equipping | null;
   items: readonly OwnedItem[];
   members: readonly TunedMember[];
   mode: StatMode;
@@ -212,7 +238,7 @@ export const TeamResults = ({
   );
   return (
     <div className="flex flex-col gap-3">
-      <p className="flex flex-wrap items-baseline gap-x-3">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
         <span className="font-medium tabular-nums">
           Team fit {formatFit(totalWeight > 0 ? plan.total / totalWeight : 0)}
         </span>
@@ -224,12 +250,29 @@ export const TeamResults = ({
             Search capped: this plan is very good but not proven best.
           </span>
         )}
-      </p>
+        {equipping !== null && (
+          <span className="ml-auto">
+            <EquipButton
+              {...equipping}
+              label="Equip whole team"
+              plan={planEquip(
+                plan.members.map(({ build, heroId }) => ({
+                  heroId,
+                  items: build.items,
+                })),
+                items
+              )}
+              title="Equip the whole team?"
+            />
+          </span>
+        )}
+      </div>
       {plan.members.map((entry) => {
         const member = memberById.get(entry.heroId);
         return member === undefined ? null : (
           <MemberResult
             disabled={disabled}
+            equipping={equipping}
             items={items}
             key={entry.heroId}
             levels={statPriorities[entry.heroId] ?? NO_STAT_LEVELS}

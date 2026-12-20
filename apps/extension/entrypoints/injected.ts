@@ -1,5 +1,6 @@
 import { initializeProxy } from "@hoh-tools/proxy";
 import { ProxyEvent } from "@hoh-tools/proxy/enums";
+import { initializeActionManager } from "@hoh-tools/proxy/managers/action.manager";
 import { initializeRequestManager } from "@hoh-tools/proxy/managers/request.manager";
 import type { WatchRules } from "@hoh-tools/proxy/types";
 
@@ -23,4 +24,5 @@ export default defineUnlistedScript(() => {
   page[PATCH_WINDOW_KEY] = true;
   initializeProxy();
   initializeRequestManager(WATCH_RULES);
+  initializeActionManager();
 });

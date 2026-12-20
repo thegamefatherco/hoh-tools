@@ -11,6 +11,7 @@
     "./equipment": "./src/equipment/data.ts",
     "./negotiation": "./src/negotiation/data.ts",
     "./proto/equipment-events": "./src/proto/equipment-events.ts",
+    "./proto/equipment-requests": "./src/proto/equipment-requests.ts",
     "./proto/hunt-events": "./src/proto/hunt-events.ts",
     "./proto/negotiation-events": "./src/proto/negotiation-events.ts",
     "./proto/startup": "./src/proto/startup.ts",

@@ -1,6 +1,7 @@
 import { base64decode } from "@protobuf-ts/runtime";
 
 import {
+  BatchRequest,
   BatchResponse,
   WrappedResponse,
 } from "./generated/ts/communication.ts";
@@ -17,6 +18,11 @@ import {
   HeroUpdatedPush,
 } from "./generated/ts/hero.ts";
 import type { HeroDTO } from "./generated/ts/hero.ts";
+import {
+  PinnedItemType,
+  PinPush,
+  TogglePinnedRequest,
+} from "./generated/ts/pin.ts";
 
 /** Equipment and hero pushes of any game response, batched responses included. */
 
@@ -29,7 +35,23 @@ export type EquipmentEvent =
   /** Items sold. */
   | { ids: string[]; kind: "removed" }
   /** A hero unlocked or changed. */
-  | { hero: HeroDTO; kind: "hero" };
+  | { hero: HeroDTO; kind: "hero" }
+  /** Every locked item, replacing what was known. */
+  | { ids: string[]; kind: "locks" }
+  /** One item locked or unlocked. */
+  | { id: string; kind: "lock"; locked: boolean };
+
+/** The call a response answers: locking answers with nothing, so its request matters. */
+export interface GameCall {
+  pathname: string;
+  /** The request body, base64. */
+  request?: string;
+}
+
+const HTTP_OK = 200;
+const STARTUP_PATH = "/game/startup";
+const BATCH_PATH = "/game/batch";
+export const TOGGLE_PIN_PATH = "/game/pin/toggle";
 
 const contextMessages = (context: PushContextDTO | undefined): Any[] =>
   context === undefined
@@ -82,6 +104,16 @@ const toEvent = (any: Any): EquipmentEvent | null => {
     const { equipment_ids } = Any.unpack(any, EquipmentRemovedPush);
     return { ids: equipment_ids.map(String), kind: "removed" };
   }
+  if (Any.contains(any, PinPush)) {
+    return {
+      ids: Any.unpack(any, PinPush)
+        .pinned_items.filter(
+          (item) => item.type === PinnedItemType.PinnedItemType_EQUIPMENT
+        )
+        .map((item) => String(item.item_id)),
+      kind: "locks",
+    };
+  }
   for (const type of [HeroUnlockedPush, HeroUpdatedPush]) {
     if (Any.contains(any, type)) {
       const { hero } = Any.unpack(any, type);
@@ -91,34 +123,115 @@ const toEvent = (any: Any): EquipmentEvent | null => {
   return null;
 };
 
+/** Whether a response reports an error instead of doing what was asked. */
+export const isRefused = (wrapped: WrappedResponse): boolean =>
+  wrapped.error_type !== 0 || wrapped.error_message !== "";
+
+const toLockEvent = (request: TogglePinnedRequest): EquipmentEvent[] =>
+  request.type === PinnedItemType.PinnedItemType_EQUIPMENT
+    ? [
+        {
+          id: String(request.item_id),
+          kind: "lock",
+          locked: request.is_pinned,
+        },
+      ]
+    : [];
+
+const batchLocks = (
+  request: Uint8Array,
+  wrapped: WrappedResponse
+): EquipmentEvent[] => {
+  if (
+    wrapped.response === undefined ||
+    !Any.contains(wrapped.response, BatchResponse)
+  ) {
+    return [];
+  }
+  const answers = new Map(
+    Any.unpack(wrapped.response, BatchResponse).responses.map((answer) => [
+      String(answer.uuid?.bytes),
+      answer,
+    ])
+  );
+  return BatchRequest.fromBinary(request).requests.flatMap((entry) => {
+    const answer = answers.get(String(entry.uuid?.bytes));
+    const isDone =
+      answer !== undefined &&
+      answer.status_code === HTTP_OK &&
+      (answer.response === undefined || !isRefused(answer.response));
+    return isDone &&
+      entry.url === TOGGLE_PIN_PATH &&
+      entry.request !== undefined &&
+      Any.contains(entry.request, TogglePinnedRequest)
+      ? toLockEvent(Any.unpack(entry.request, TogglePinnedRequest))
+      : [];
+  });
+};
+
+/** Items locked or unlocked by a call, read from its request. */
+const readToggles = (
+  { pathname, request }: GameCall,
+  wrapped: WrappedResponse
+): EquipmentEvent[] => {
+  if (request === undefined || isRefused(wrapped)) {
+    return [];
+  }
+  try {
+    if (pathname === TOGGLE_PIN_PATH) {
+      return toLockEvent(TogglePinnedRequest.fromBinary(base64decode(request)));
+    }
+    return pathname === BATCH_PATH
+      ? batchLocks(base64decode(request), wrapped)
+      : [];
+  } catch {
+    // Not the request this path should carry: nothing is known to have changed.
+    return [];
+  }
+};
+
 /**
  * The equipment events of a captured response (base64). A response with the full hero list
- * (`HeroPush`, sent by startup) becomes one "full" event with every item it carries.
+ * (`HeroPush`, sent by startup) becomes one "full" event with every item it carries. Pass the
+ * call it answers to read locks too.
  */
-export const readEquipmentEvents = (base64: string): EquipmentEvent[] => {
+export const readEquipmentEvents = (
+  base64: string,
+  call?: GameCall
+): EquipmentEvent[] => {
   const wrapped = readWrapped(base64);
   if (wrapped === null) {
     return [];
   }
   const pushes = collectPushes(wrapped);
+  const events: EquipmentEvent[] = [];
   const heroPushes = pushes.filter((any) => Any.contains(any, HeroPush));
   if (heroPushes.length > 0) {
-    return [
-      {
-        heroes: heroPushes.flatMap((any) => Any.unpack(any, HeroPush).unlocked),
-        items: pushes
-          .filter((any) => Any.contains(any, EquipmentPush))
-          .flatMap((any) => Any.unpack(any, EquipmentPush).equipments),
-        kind: "full",
-      },
-    ];
+    events.push({
+      heroes: heroPushes.flatMap((any) => Any.unpack(any, HeroPush).unlocked),
+      items: pushes
+        .filter((any) => Any.contains(any, EquipmentPush))
+        .flatMap((any) => Any.unpack(any, EquipmentPush).equipments),
+      kind: "full",
+    });
+    const locks = pushes
+      .filter((any) => Any.contains(any, PinPush))
+      .flatMap((any) => toEvent(any) ?? []);
+    // A player who locked nothing may get no list at startup.
+    if (locks.length === 0 && call?.pathname === STARTUP_PATH) {
+      locks.push({ ids: [], kind: "locks" });
+    }
+    events.push(...locks);
+    return events;
   }
-  const events: EquipmentEvent[] = [];
   for (const any of pushes) {
     const event = toEvent(any);
     if (event !== null) {
       events.push(event);
     }
+  }
+  if (call !== undefined) {
+    events.push(...readToggles(call, wrapped));
   }
   return events;
 };

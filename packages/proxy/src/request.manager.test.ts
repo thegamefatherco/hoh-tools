@@ -1,7 +1,8 @@
 import { describe, expect, test } from "bun:test";
 
+import { toBase64 } from "./base64.ts";
 import { ProxyEvent } from "./enums.ts";
-import { findWatchedEvent, toBase64 } from "./managers/request.manager.ts";
+import { findWatchedEvent } from "./managers/request.manager.ts";
 
 describe("toBase64", () => {
   test("matches the platform encoder, across chunk boundaries", () => {

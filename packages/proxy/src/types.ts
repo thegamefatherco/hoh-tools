@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-import { ProxyEvent, ProxyEventSource } from "./enums.ts";
+import { ActionStatus, ProxyEvent, ProxyEventSource } from "./enums.ts";
 
 /** A captured response, as the proxy hands it to its handlers. */
 export interface ExtractedData {
@@ -38,3 +38,48 @@ export const proxyMessageSchema = z.object({
 });
 
 export type ProxyMessage = z.infer<typeof proxyMessageSchema>;
+
+/** The only game calls the extension may send. */
+export const ACTION_PATHS = [
+  "/game/equipment/equip",
+  "/game/equipment/sell",
+  "/game/equipment/unequip",
+  "/game/pin/toggle",
+] as const;
+
+/** A game action to send from the game page. */
+export const gameActionSchema = z.object({
+  /** The request body, base64. */
+  body: z.string(),
+  pathname: z.enum(ACTION_PATHS),
+  /** First label of the game host, for example "un1". */
+  server: z.string(),
+});
+
+export type GameAction = z.infer<typeof gameActionSchema>;
+
+/** The message the content script posts to the injected script. */
+export const actionMessageSchema = gameActionSchema.extend({
+  id: z.string(),
+  source: z.literal(ProxyEventSource.HOH_TOOLS_ACTION),
+});
+
+export type ActionMessage = z.infer<typeof actionMessageSchema>;
+
+export const actionResultSchema = z.object({
+  /** HTTP status, when the game answered. */
+  httpStatus: z.number().optional(),
+  /** The response body, base64, when the game answered. */
+  response: z.string().optional(),
+  status: z.enum(ActionStatus),
+});
+
+export type ActionResult = z.infer<typeof actionResultSchema>;
+
+/** The injected script's answer to an action message with the same id. */
+export const actionResultMessageSchema = actionResultSchema.extend({
+  id: z.string(),
+  source: z.literal(ProxyEventSource.HOH_TOOLS_ACTION_RESULT),
+});
+
+export type ActionResultMessage = z.infer<typeof actionResultMessageSchema>;

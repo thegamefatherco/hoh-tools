@@ -105,6 +105,21 @@ describe("inventory review", () => {
     expect(review.sellEmbers).toBe(SLOT_IDS.length * saleEmbers(2, 4));
   });
 
+  test("locked items are never sell candidates", () => {
+    const locked = reviewInventory(inventory(), [HERO], {
+      k: 1,
+      locked: ["Hand-2-4"],
+      slotK: 1,
+      top: 1,
+    });
+    expect(reviewOf(locked, "Hand-2-4")).toMatchObject({
+      reasons: ["locked"],
+      verdict: "keeper",
+    });
+    expect(locked.sellCount).toBe(review.sellCount - 1);
+    expect(locked.sellEmbers).toBe(review.sellEmbers - saleEmbers(2, 4));
+  });
+
   test("count against the cap", () => {
     expect(review.count).toBe(11);
     expect(review.cap).toBe(EQUIPMENT_CAP);

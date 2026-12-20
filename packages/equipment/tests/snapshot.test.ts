@@ -97,6 +97,46 @@ describe("applyEquipmentEvents", () => {
   });
 });
 
+const lock = (id: string, locked: boolean) =>
+  ({ id, kind: "lock", locked }) as const;
+
+describe("locks", () => {
+  test("stay unknown until the game lists them", () => {
+    const snapshot = start();
+    expect(snapshot.locked).toBeUndefined();
+    expect(applyEquipmentEvents(snapshot, [lock("1", true)], 200)).toBe(
+      snapshot
+    );
+  });
+
+  test("follow the list and every toggle after it", () => {
+    const listed = applyEquipmentEvents(
+      start(),
+      [{ ids: ["2"], kind: "locks" }],
+      200
+    );
+    expect(listed?.locked).toEqual(["2"]);
+    const both = applyEquipmentEvents(listed, [lock("1", true)], 300);
+    expect(both?.locked).toEqual(["1", "2"]);
+    expect(applyEquipmentEvents(both, [lock("1", true)], 400)).toBe(both);
+    expect(applyEquipmentEvents(both, [lock("2", false)], 400)?.locked).toEqual(
+      ["1"]
+    );
+  });
+
+  test("survive a full list that doesn't mention them", () => {
+    const listed = applyEquipmentEvents(
+      start(),
+      [
+        { ids: ["2"], kind: "locks" },
+        { heroes: [], items: [dto("2")], kind: "full" },
+      ],
+      200
+    );
+    expect(listed?.locked).toEqual(["2"]);
+  });
+});
+
 describe("replaying a recorded session", () => {
   test("ends with the game's state after every action", () => {
     // Seeded with the item that gets sold, so its removal shows.
