@@ -1,0 +1,211 @@
+[
+  {
+    "id": "effect_modifier_type.BasicAttack",
+    "taken_stats": [
+      "unit_stat.BasicAttackDamageTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.BasicAttackDamageAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.StormcastBurnAoe",
+    "taken_stats": [
+      "unit_stat.StormcastDamageTakenAmp",
+      "unit_stat.BurnDamageTakenAmp",
+      "unit_stat.DotDamageTakenAmp",
+      "unit_stat.AoeDamageTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.StormcastDamageAmp",
+      "unit_stat.BurnDamageAmp",
+      "unit_stat.DotDamageAmp",
+      "unit_stat.AoeDamageAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.Bleed",
+    "taken_stats": [
+      "unit_stat.BleedDamageTakenAmp",
+      "unit_stat.DotDamageTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.BleedDamageAmp",
+      "unit_stat.DotDamageAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.DefenseStatChange",
+    "taken_stats": [
+      "unit_stat.DefenseBuffTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.DefenseBuffGivenAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.StatusEffect",
+    "given_stats": [
+      "unit_stat.StatusEffectDurationAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.Poison",
+    "taken_stats": [
+      "unit_stat.PoisonDamageTakenAmp",
+      "unit_stat.DotDamageTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.PoisonDamageAmp",
+      "unit_stat.DotDamageAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.AttackStatChange",
+    "taken_stats": [
+      "unit_stat.AttackBuffTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.AttackBuffGivenAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.Lightning",
+    "taken_stats": [
+      "unit_stat.LightningDamageTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.LightningDamageAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.Shield",
+    "taken_stats": [
+      "unit_stat.ShieldTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.ShieldGivenAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.StormcastPoison",
+    "taken_stats": [
+      "unit_stat.StormcastDamageTakenAmp",
+      "unit_stat.PoisonDamageTakenAmp",
+      "unit_stat.DotDamageTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.StormcastDamageAmp",
+      "unit_stat.PoisonDamageAmp",
+      "unit_stat.DotDamageAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.Stun",
+    "taken_stats": [
+      "unit_stat.StunDurationTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.StunDurationAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.Aoe",
+    "taken_stats": [
+      "unit_stat.AoeDamageTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.AoeDamageAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.StormcastAoe",
+    "taken_stats": [
+      "unit_stat.StormcastDamageTakenAmp",
+      "unit_stat.AoeDamageTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.StormcastDamageAmp",
+      "unit_stat.AoeDamageAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.DefenseNegativeStatChange",
+    "taken_stats": [
+      "unit_stat.DefenseDebuffTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.DefenseDebuffGivenAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.SingleTarget",
+    "taken_stats": [
+      "unit_stat.SingleTargetDamageTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.SingleTargetDamageAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.Frost",
+    "taken_stats": [
+      "unit_stat.FrostDamageTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.FrostDamageAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.Burn",
+    "taken_stats": [
+      "unit_stat.BurnDamageTakenAmp",
+      "unit_stat.DotDamageTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.BurnDamageAmp",
+      "unit_stat.DotDamageAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.Heal",
+    "taken_stats": [
+      "unit_stat.HealTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.HealGivenAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  },
+  {
+    "id": "effect_modifier_type.StormcastBurn",
+    "taken_stats": [
+      "unit_stat.StormcastDamageTakenAmp",
+      "unit_stat.BurnDamageTakenAmp",
+      "unit_stat.DotDamageTakenAmp"
+    ],
+    "given_stats": [
+      "unit_stat.StormcastDamageAmp",
+      "unit_stat.BurnDamageAmp",
+      "unit_stat.DotDamageAmp"
+    ],
+    "@type": "type.googleapis.com/BattleEffectModifierTypeDTO"
+  }
+]

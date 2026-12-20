@@ -1,0 +1,7 @@
+[
+  {
+    "url": "wss://zz1-chat.heroesgame.com/ws/stomp",
+    "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIyNjgyMCIsImF1dGgiOlsiY2hhdC5vbmxpbmVzdGF0ZSIsImNoYXQuZWRpdC1vd24tbWVzc2FnZSIsImNoYXQuZGVsZXRlLW93bi1tZXNzYWdlIl0sImlhdCI6MTc5NzYxMzczOH0.qFbkoyfeCY3RSgQLhNhYkoCb8kE_a5GGalsBuA1AlythA0ItjtZs3S5XEpgP_TZQW5TOfqBnsg1-xtgD5pLuIg",
+    "@type": "type.googleapis.com/SocketLoginResponse"
+  }
+]

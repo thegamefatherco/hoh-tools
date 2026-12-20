@@ -1,0 +1,10 @@
+[
+  {
+    "event_id": "97153",
+    "alliance_rank": 2,
+    "reward_amount": "1458",
+    "resource_id": "resource.tritons",
+    "collected": true,
+    "@type": "type.googleapis.com/WoAPendingRewardPush"
+  }
+]

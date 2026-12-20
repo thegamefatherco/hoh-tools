@@ -1,0 +1,1986 @@
+[
+  {
+    "id": "battle_status_effect.EventBattleBoost_GrisGris",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_GrisGris",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.HeavySwingsBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.HeavySwingsBuff",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.IronWillBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.IronWillBuff",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.NitocrisProjectileMark",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.NitocrisProjectileMark",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_UnconditionalSurrender_Mark",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_UnconditionalSurrender_Mark",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_GrandStrategy",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_GrandStrategy",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.CalabashPipeSmokeScreen",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.CalabashPipeSmokeScreen",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_CheatDeath_Charge",
+    "type": "BattleEffectType_SPECIAL_MECHANIC",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_CheatDeath_Charge",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ReduceFocusRegen",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ReduceFocusRegen",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ScarabBeetleDefenseBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ScarabBeetleDefenseBuff",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.TheLycurgusCupBlessing",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.TheLycurgusCupBlessing",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.TutankhamunTransform",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.CirceTransform",
+        "stack_strategy": "REPLACE"
+      },
+      {
+        "battle_status_effect_id": "battle_status_effect.TutankhamunTransform",
+        "stack_strategy": "DONT_APPLY"
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.SeondeokImmunity",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.SeondeokImmunity",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_Bloodlust_Buff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_Bloodlust_Buff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 5,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.Charm",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.MindControl",
+        "stack_strategy": "DONT_APPLY"
+      },
+      {
+        "battle_status_effect_id": "battle_status_effect.Taunt",
+        "stack_strategy": "REPLACE"
+      },
+      {
+        "battle_status_effect_id": "battle_status_effect.ReverseTaunt",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "duration_adjuster": {
+      "@type": "type.googleapis.com/GameDesignReference",
+      "id": "power_level_penalty_adjuster.Charm",
+      "dto_type_url": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+    },
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_NavigatorsLog",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_NavigatorsLog",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ReduceAccuracy",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ReduceAccuracy",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "duration_adjuster": {
+      "@type": "type.googleapis.com/GameDesignReference",
+      "id": "power_level_penalty_adjuster.ReduceAccuracy",
+      "dto_type_url": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+    },
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_JudgementOfMinos",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_JudgementOfMinos",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.IsabellaTaunt",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.IsabellaTaunt",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "duration_adjuster": {
+      "@type": "type.googleapis.com/GameDesignReference",
+      "id": "power_level_penalty_adjuster.IsabellaTaunt",
+      "dto_type_url": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+    },
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.Evasion",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.Evasion",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.CatherineDoTAmpDebuff",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.CatherineDoTAmpDebuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.BloodlustBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.BloodlustBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 3,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.BleedDamageTakenDebuff",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.BleedDamageTakenDebuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ReduceDefense",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ReduceDefense",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.AttackSpeedSlowAura",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.AttackSpeedSlowAura",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_Blackmail_Gain",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_Blackmail_Gain",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 5,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ExposedWeaknessDebuff",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ExposedWeaknessDebuff",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.Stun",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.Stun",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "duration_adjuster": {
+      "@type": "type.googleapis.com/GameDesignReference",
+      "id": "power_level_penalty_adjuster.Stun",
+      "dto_type_url": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+    },
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ScyllaMawImmunity",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ScyllaMawImmunity",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.StormcastDamageTakenDebuff",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.StormcastDamageTakenDebuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.SaladinMark",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.SaladinMark",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.SpiritLink",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.SpiritLink",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.MindPalace",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.MindPalace",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.MycroftHolmesMountingEvidence",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.MycroftHolmesMountingEvidence",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 5,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.UnyieldingWallBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.UnyieldingWallBuff",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.Clue",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.Clue",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.OverflowBarrierShield",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.OverflowBarrierShield",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_Bodyguard_Used",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_Bodyguard_Used",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_PirateConfederation",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_PirateConfederation",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.DotDamageTakenDebuff",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.DotDamageTakenDebuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.AoeDamageTakenDebuff",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.AoeDamageTakenDebuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.TutankhamunDrain",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.TutankhamunDrain",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.SaladinMoveSpeedBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.SaladinMoveSpeedBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ArkOfTheCovenantAoEAmpBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ArkOfTheCovenantAoEAmpBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 7,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ToEnemySpiritLink",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ToEnemySpiritLink",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.TeslaCharge",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.TeslaCharge",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.CritChanceBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.CritChanceBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.FrenzyStrikeBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.FrenzyStrikeBuff",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.MagnifyingGlassDefenseDebuff",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.MagnifyingGlassDefenseDebuff",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.DeerstalkerCapEvasionBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.DeerstalkerCapEvasionBuff",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ReduceAttack",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ReduceAttack",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.LastRitesCaster",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.LastRitesCaster",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.FallOfTroyBurn",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.FallOfTroyBurn",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.MindControl",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.Taunt",
+        "stack_strategy": "REPLACE"
+      },
+      {
+        "battle_status_effect_id": "battle_status_effect.ReverseTaunt",
+        "stack_strategy": "REPLACE"
+      },
+      {
+        "battle_status_effect_id": "battle_status_effect.MindControl",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "duration_adjuster": {
+      "@type": "type.googleapis.com/GameDesignReference",
+      "id": "power_level_penalty_adjuster.MindControl",
+      "dto_type_url": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+    },
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_Gloriana",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_Gloriana",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.HPRegen",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.HPRegen",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.BookOfTheDeadAoEAmpBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.BookOfTheDeadAoEAmpBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 15,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_ImperialEngineering_Buff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_ImperialEngineering_Buff",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.MycroftHolmesFunding",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.MycroftHolmesFunding",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_KnowYourEnemy",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_KnowYourEnemy",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.HoudiniSelfTrap",
+    "type": "BattleEffectType_SPECIAL_MECHANIC",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.HoudiniSelfTrap",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.Doused",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.Doused",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.Taunt",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.MindControl",
+        "stack_strategy": "DONT_APPLY"
+      },
+      {
+        "battle_status_effect_id": "battle_status_effect.Taunt",
+        "stack_strategy": "REPLACE"
+      },
+      {
+        "battle_status_effect_id": "battle_status_effect.ReverseTaunt",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "duration_adjuster": {
+      "@type": "type.googleapis.com/GameDesignReference",
+      "id": "power_level_penalty_adjuster.Taunt",
+      "dto_type_url": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+    },
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.AbilityBlock",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.AbilityBlock",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "duration_adjuster": {
+      "@type": "type.googleapis.com/GameDesignReference",
+      "id": "power_level_penalty_adjuster.AbilityBlock",
+      "dto_type_url": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+    },
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.WatsonsMedicalBagWatsonHealAmpBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.WatsonsMedicalBagWatsonHealAmpBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 2,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.AttackBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.AttackBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_SpiritWitness",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_SpiritWitness",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.HealthRegen",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.HealthRegen",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ScyllaMeleeMaw",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ScyllaMeleeMaw",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.SherlocksViolinSherlockAoEAmpBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.SherlocksViolinSherlockAoEAmpBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.Invincibility",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.Invincibility",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.SaladinAttackSpeedBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.SaladinAttackSpeedBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.KiviuqSpiritLink",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.KiviuqSpiritLink",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_PoisonedChalice",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_PoisonedChalice",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.AttackSpeedBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.AttackSpeedBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.MoveSpeedBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.MoveSpeedBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_AspsSecret",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_AspsSecret",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.HoudiniEndTrapPassive",
+    "type": "BattleEffectType_SPECIAL_MECHANIC",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.HoudiniEndTrapPassive",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_Monuments",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_Monuments",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.MycroftHolmesEvidenceMarker",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.MycroftHolmesEvidenceMarker",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ReduceAttackSpeed",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ReduceAttackSpeed",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_NosyNeighbour_Window",
+    "type": "BattleEffectType_SPECIAL_MECHANIC",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_NosyNeighbour_Window",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.PoisonDamageTakenDebuff",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.PoisonDamageTakenDebuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.QueenVictoriaBigBenTransfer",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.QueenVictoriaBigBenTransfer",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ImhotepPoisonDamage",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ImhotepPoisonDamage",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.NonTargetable",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.NonTargetable",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ScyllaMawHPRegen",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ScyllaMawHPRegen",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.Bleed",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.Bleed",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_TheDiogenesClub_Window",
+    "type": "BattleEffectType_SPECIAL_MECHANIC",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_TheDiogenesClub_Window",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.HunterTriumphBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.HunterTriumphBuff",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.BernoulliBirdAmpBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.BernoulliBirdAmpBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 40,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ScyllaMawBleed",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ScyllaMawBleed",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.BurnAura",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.BurnAura",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_ReichenbachPoison",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_ReichenbachPoison",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.AccuracyBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.AccuracyBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.InspectorLestradeTransfer",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.InspectorLestradeTransfer",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ZhengYiSaoShieldSignal",
+    "type": "BattleEffectType_SPECIAL_MECHANIC",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ZhengYiSaoShieldSignal",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.RhinocerosOfMapungubweDamageTakenAmp",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.RhinocerosOfMapungubweDamageTakenAmp",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.Poison",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.Poison",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_Inquisition",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_Inquisition",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_ThousandAndOneNights",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_ThousandAndOneNights",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_TeaTime_Window",
+    "type": "BattleEffectType_SPECIAL_MECHANIC",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_TeaTime_Window",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ImhotepPoison",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ImhotepPoison",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.DefenseBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.DefenseBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_RoyalDecree_Landed",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_RoyalDecree_Landed",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.BurnDamageTakenDebuff",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.BurnDamageTakenDebuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.DrJohnWatsonImmunity",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.DrJohnWatsonImmunity",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_Emancipation",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_Emancipation",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.SaintLucyHealCostMarker",
+    "type": "BattleEffectType_SPECIAL_MECHANIC",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.SaintLucyHealCostMarker",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_CurseOfThePharaoh",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_CurseOfThePharaoh",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_Bloodhound_Clues",
+    "type": "BattleEffectType_SPECIAL_MECHANIC",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_Bloodhound_Clues",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.TorchBurn",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.TorchBurn",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.SaintNicholasAmpBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.SaintNicholasAmpBuff",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ClingToLifeBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ClingToLifeBuff",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.CritDamageBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.CritDamageBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.TutankhamunAura",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.TutankhamunAura",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_Visions_Clues",
+    "type": "BattleEffectType_SPECIAL_MECHANIC",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_Visions_Clues",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ScyllaMawAttacker",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ScyllaMawAttacker",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.CirceTransform",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.CirceTransform",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ReverseTaunt",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.MindControl",
+        "stack_strategy": "DONT_APPLY"
+      },
+      {
+        "battle_status_effect_id": "battle_status_effect.Taunt",
+        "stack_strategy": "REPLACE"
+      },
+      {
+        "battle_status_effect_id": "battle_status_effect.ReverseTaunt",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_BonelessCunning",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_BonelessCunning",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.AquilaCritChanceBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.AquilaCritChanceBuff",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_Bodyguard_Marker",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_Bodyguard_Marker",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.WatsonsMedicalBagHealAmpBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.WatsonsMedicalBagHealAmpBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 2,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_Blackmail_Loss",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_Blackmail_Loss",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.InspiredOnslaughtBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.InspiredOnslaughtBuff",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.HannibalBarcaImmunity",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.HannibalBarcaImmunity",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.SingleTargetDamageTakenDebuff",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.SingleTargetDamageTakenDebuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.OdaNobunagaCharge",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.OdaNobunagaCharge",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ReduceMovementSpeed",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ReduceMovementSpeed",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.QueenVictoriaBigBenAura",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.QueenVictoriaBigBenAura",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ProtectiveMark",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ProtectiveMark",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.FlorenceReviveHPRegen",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.FlorenceReviveHPRegen",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.JoystickBattleUnbeatableDefense",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.JoystickBattleUnbeatableDefense",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.Burn",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.Burn",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.AbacusEvasion",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.AbacusEvasion",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.SherlocksViolinAoEAmpBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.SherlocksViolinAoEAmpBuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "stack_limit": 10,
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.GuardianPrayerBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.GuardianPrayerBuff",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.BasicAttackDamageTakenDebuff",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.BasicAttackDamageTakenDebuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.HealTakenDebuff",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.HealTakenDebuff",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "duration_adjuster": {
+      "@type": "type.googleapis.com/GameDesignReference",
+      "id": "power_level_penalty_adjuster.HealTakenDebuff",
+      "dto_type_url": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+    },
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.DeadlyAimBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.DeadlyAimBuff",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.HoudiniEnemyTrap",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_SPECIAL_MECHANIC",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.HoudiniEnemyTrap",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "duration_adjuster": {
+      "@type": "type.googleapis.com/GameDesignReference",
+      "id": "power_level_penalty_adjuster.HoudiniEnemyTrap",
+      "dto_type_url": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+    },
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.FallOfTroyImmunity",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.FallOfTroyImmunity",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_PhysiciansNotes",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_PhysiciansNotes",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.MarkOfDungeonBoss",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.MarkOfDungeonBoss",
+        "stack_strategy": "STACK"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.TeslaImmunity",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.TeslaImmunity",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ShieldBuff",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ShieldBuff",
+        "stack_strategy": "ONE_PER_ORIGIN_UNIT"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.DungeonBossImmunity",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.DungeonBossImmunity",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.EventBattleBoost_HedgedBets_Window",
+    "type": "BattleEffectType_SPECIAL_MECHANIC",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.EventBattleBoost_HedgedBets_Window",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ScyllaMawCritFrenzy",
+    "type": "BattleEffectType_BUFF",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ScyllaMawCritFrenzy",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.HealAura",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.HealAura",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.FallOfTroyDefensiveImmunity",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.FallOfTroyDefensiveImmunity",
+        "stack_strategy": "REPLACE"
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.ShieldAura",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.ShieldAura",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  },
+  {
+    "id": "battle_status_effect.Freeze",
+    "orientation": "BattleEffectOrientation_NEGATIVE",
+    "type": "BattleEffectType_STATUS",
+    "stack_strategies": [
+      {
+        "battle_status_effect_id": "battle_status_effect.Freeze",
+        "stack_strategy": "IF_LONGER_REPLACE"
+      }
+    ],
+    "duration_adjuster": {
+      "@type": "type.googleapis.com/GameDesignReference",
+      "id": "power_level_penalty_adjuster.Freeze",
+      "dto_type_url": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+    },
+    "cleanseable": true,
+    "@type": "type.googleapis.com/BattleStatusEffectDTO"
+  }
+]

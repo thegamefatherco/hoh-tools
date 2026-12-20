@@ -1,0 +1,35 @@
+[
+  {
+    "states": [
+      {
+        "network_id": "social_network_reward.facebook",
+        "claimed": true,
+        "seen": true
+      },
+      {
+        "network_id": "social_network_reward.discord",
+        "claimed": true,
+        "seen": true
+      },
+      {
+        "network_id": "social_network_reward.reddit",
+        "claimed": true,
+        "seen": true
+      },
+      {
+        "network_id": "social_network_reward.youtube",
+        "claimed": true,
+        "seen": true
+      },
+      {
+        "network_id": "social_network_reward.instagram",
+        "claimed": true,
+        "seen": true
+      }
+    ],
+    "claimed_grand_reward_ids": [
+      "social_grand_reward.default"
+    ],
+    "@type": "type.googleapis.com/SocialRewardPush"
+  }
+]

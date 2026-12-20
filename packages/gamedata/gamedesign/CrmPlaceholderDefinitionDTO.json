@@ -1,0 +1,48 @@
+[
+  {
+    "id": "crm_placeholder.price-slot=5",
+    "external_product_id": "hec_ig_tier_50",
+    "@type": "type.googleapis.com/CrmPlaceholderDefinitionDTO"
+  },
+  {
+    "id": "crm_placeholder.price-slot=4",
+    "external_product_id": "hec_ig_tier_20",
+    "@type": "type.googleapis.com/CrmPlaceholderDefinitionDTO"
+  },
+  {
+    "id": "crm_placeholder.price-slot=7",
+    "external_product_id": "hec_ig_tier_60",
+    "@type": "type.googleapis.com/CrmPlaceholderDefinitionDTO"
+  },
+  {
+    "id": "crm_placeholder.ingamePlayerId",
+    "@type": "type.googleapis.com/CrmPlaceholderDefinitionDTO"
+  },
+  {
+    "id": "crm_placeholder.playerName",
+    "@type": "type.googleapis.com/CrmPlaceholderDefinitionDTO"
+  },
+  {
+    "id": "crm_placeholder.localeId",
+    "@type": "type.googleapis.com/CrmPlaceholderDefinitionDTO"
+  },
+  {
+    "id": "crm_placeholder.price-slot=130",
+    "external_product_id": "hec_ig_tier_30",
+    "@type": "type.googleapis.com/CrmPlaceholderDefinitionDTO"
+  },
+  {
+    "id": "crm_placeholder.price-slot=3",
+    "external_product_id": "hec_ig_tier_10",
+    "@type": "type.googleapis.com/CrmPlaceholderDefinitionDTO"
+  },
+  {
+    "id": "crm_placeholder.price-slot=2",
+    "external_product_id": "hec_ig_tier_5",
+    "@type": "type.googleapis.com/CrmPlaceholderDefinitionDTO"
+  },
+  {
+    "id": "crm_placeholder.playerEra",
+    "@type": "type.googleapis.com/CrmPlaceholderDefinitionDTO"
+  }
+]

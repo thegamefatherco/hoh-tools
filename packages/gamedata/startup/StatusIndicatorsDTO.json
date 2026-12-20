@@ -1,0 +1,21 @@
+[
+  {
+    "indicators": [
+      {
+        "context": "IndicatorContext_BUILDING",
+        "updates": 224,
+        "last_seen": "1970-01-01T00:00:00Z"
+      },
+      {
+        "context": "IndicatorContext_RIFT",
+        "last_seen": "2026-12-18T05:32:48.662922077Z"
+      },
+      {
+        "context": "IndicatorContext_QUESTS",
+        "updates": 5,
+        "last_seen": "2026-12-18T06:50:14.703315447Z"
+      }
+    ],
+    "@type": "type.googleapis.com/StatusIndicatorsDTO"
+  }
+]

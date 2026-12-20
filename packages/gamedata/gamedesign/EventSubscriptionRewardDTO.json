@@ -1,0 +1,66 @@
+[
+  {
+    "base_data": {
+      "id": "event_subscription_reward.ShopOffer_Arabia_Subscription_Benefit_1_Reward_1"
+    },
+    "event_subscription_component_id": "event_subscription.EventCity_Arabia",
+    "@type": "type.googleapis.com/EventSubscriptionRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "event_subscription_reward.ShopOffer_Ithaka_Subscription_Benefit_1_Reward_1"
+    },
+    "event_subscription_component_id": "event_subscription.EventCity_Ithaka",
+    "@type": "type.googleapis.com/EventSubscriptionRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "event_subscription_reward.ShopOffer_Vikings_Subscription_Benefit_1_Reward_1"
+    },
+    "event_subscription_component_id": "event_subscription.EventCity_Vikings",
+    "@type": "type.googleapis.com/EventSubscriptionRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "event_subscription_reward.ShopOffer_Mayas_Subscription_Benefit_1_Reward_1"
+    },
+    "event_subscription_component_id": "event_subscription.EventCity_Mayas",
+    "@type": "type.googleapis.com/EventSubscriptionRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "event_subscription_reward.Capital_Browser"
+    },
+    "event_subscription_component_id": "event_subscription.Capital_Browser",
+    "@type": "type.googleapis.com/EventSubscriptionRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "event_subscription_reward.ShopOffer_China_Subscription_Benefit_1_Reward_1"
+    },
+    "event_subscription_component_id": "event_subscription.EventCity_China",
+    "@type": "type.googleapis.com/EventSubscriptionRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "event_subscription_reward.Capital_Trial",
+      "hidden": true
+    },
+    "event_subscription_component_id": "event_subscription.Capital_Trial",
+    "@type": "type.googleapis.com/EventSubscriptionRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "event_subscription_reward.ShopOffer_AncientEgyptEvent_Subscription_Benefit_1_Reward_1"
+    },
+    "event_subscription_component_id": "event_subscription.EventCity_AncientEgyptEvent",
+    "@type": "type.googleapis.com/EventSubscriptionRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "event_subscription_reward.ShopOffer_Egypt_Subscription_Benefit_1_Reward_1"
+    },
+    "event_subscription_component_id": "event_subscription.EventCity_Egypt",
+    "@type": "type.googleapis.com/EventSubscriptionRewardDTO"
+  }
+]

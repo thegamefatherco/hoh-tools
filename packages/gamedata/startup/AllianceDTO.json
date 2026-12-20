@@ -1,0 +1,89 @@
+[
+  {
+    "alliance_id": "3601",
+    "members_count": 20,
+    "settings": {
+      "name": "Clueless II",
+      "description": "You don't have to log in every day, but inactivity for more than 2 weeks = you're out. Welcome back if you start to play again though.. Be a hero!",
+      "locale": "en_DK",
+      "banner": {
+        "icon_id": 13,
+        "crest_id": 1,
+        "crest_color": 3,
+        "icon_color": 3
+      },
+      "locales": [
+        "en_DK"
+      ]
+    },
+    "rank": 21,
+    "max_members": 20,
+    "woa_wins_by_tier": [
+      0,
+      3
+    ],
+    "woa_rating": 1498.4715423218827,
+    "@type": "type.googleapis.com/AllianceDTO"
+  },
+  {
+    "alliance_id": "4301",
+    "members_count": 15,
+    "settings": {
+      "name": "Bourgogne71",
+      "description": "Joueurs respectueux ",
+      "locale": "fr_FR",
+      "banner": {
+        "icon_id": 24,
+        "crest_id": 1,
+        "crest_color": 5,
+        "icon_color": 3
+      },
+      "locales": [
+        "fr_FR"
+      ]
+    },
+    "rank": 50,
+    "max_members": 20,
+    "recent_members": {
+      "3798": "2026-12-17T12:22:42.347705818Z",
+      "19071": "2026-12-17T05:46:15.007154957Z"
+    },
+    "woa_wins_by_tier": [
+      0,
+      0,
+      1
+    ],
+    "woa_rating": 1512.3378474294848,
+    "@type": "type.googleapis.com/AllianceDTO"
+  },
+  {
+    "alliance_id": "24001",
+    "members_count": 19,
+    "settings": {
+      "name": "Löwenherz",
+      "description": "Wir suchen Mitglieder, die sich gerne an der Schatzjagd beteiligen. Wäre auch schön, wenn Ihr euch einen verständlichen Namen geben würdet.",
+      "locale": "de_DE",
+      "playstyle": "PlaystyleType_CASUAL",
+      "banner": {
+        "icon_id": 50,
+        "crest_id": 4,
+        "crest_color": 8,
+        "icon_color": 5
+      },
+      "playstyles": [
+        "PlaystyleType_CASUAL"
+      ],
+      "locales": [
+        "de_DE"
+      ]
+    },
+    "rank": 55,
+    "max_members": 20,
+    "woa_wins_by_tier": [
+      5,
+      6
+    ],
+    "woa_rating": 1540.868209883453,
+    "@type": "type.googleapis.com/AllianceDTO"
+  }
+]

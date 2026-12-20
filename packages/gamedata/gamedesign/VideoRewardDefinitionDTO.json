@@ -1,0 +1,232 @@
+[
+  {
+    "definition_id": "video_rewards.VideoReward_VideoIncident",
+    "placement": "VideoIncident",
+    "max_per_day": 5,
+    "cooldown": "3600s",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/RewardDefinitionDTO",
+        "id": "reward.Reward_Incident_VideoIncident_Chest_1",
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/MysteryChestRewardDTO",
+            "base_data": {
+              "id": "mystery_chest.Reward_Incident_VideoIncident_Chest_1_Id"
+            },
+            "rewards": [
+              {
+                "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+                "base_data": {
+                  "id": "Reward_Incident_VideoIncident_Chest_1_1"
+                },
+                "dynamic_definition_id": "dynamic_action_change.Dac_Reward_Coins_10",
+                "amount": 1
+              },
+              {
+                "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+                "base_data": {
+                  "id": "Reward_Incident_VideoIncident_Chest_1_2"
+                },
+                "dynamic_definition_id": "dynamic_action_change.Dac_Reward_Food_10",
+                "amount": 1
+              },
+              {
+                "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+                "base_data": {
+                  "id": "Reward_Incident_VideoIncident_Chest_1_3"
+                },
+                "dynamic_definition_id": "dynamic_action_change.Dac_VideoReward_XP_30",
+                "amount": 1
+              },
+              {
+                "@type": "type.googleapis.com/ResourceRewardDTO",
+                "base_data": {
+                  "id": "Reward_Incident_VideoIncident_Chest_1_4"
+                },
+                "resource": "resource.rift_token_common_part",
+                "amount": "1"
+              }
+            ],
+            "chances": [
+              30,
+              30,
+              20,
+              20
+            ],
+            "asset_id": "icon_mystery_chest_gold"
+          }
+        ],
+        "base_data": {
+          "id": "reward.Reward_Incident_VideoIncident_Chest_1"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/VideoRewardDefinitionDTO"
+  },
+  {
+    "definition_id": "video_rewards.VideoReward_HealCasualtiesReward",
+    "placement": "HealCasualtiesReward",
+    "max_per_day": 1,
+    "cooldown": "0s",
+    "@type": "type.googleapis.com/VideoRewardDefinitionDTO"
+  },
+  {
+    "definition_id": "video_rewards.VideoReward_CampaignBattleTickets",
+    "placement": "CampaignBattleTickets",
+    "max_per_day": 3,
+    "cooldown": "0s",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "VRC_CampaignTickets_Reward_1"
+        },
+        "resource": "resource.campaign_battle_ticket",
+        "amount": "2"
+      }
+    ],
+    "@type": "type.googleapis.com/VideoRewardDefinitionDTO"
+  },
+  {
+    "definition_id": "video_rewards.VideoReward_WinBattle",
+    "placement": "WinBattle",
+    "max_per_day": 1,
+    "cooldown": "0s",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {},
+        "resource": "resource.coins",
+        "amount": "250"
+      }
+    ],
+    "@type": "type.googleapis.com/VideoRewardDefinitionDTO"
+  },
+  {
+    "definition_id": "video_rewards.VideoReward_LoseBattle",
+    "placement": "LoseBattle",
+    "max_per_day": 1,
+    "cooldown": "0s",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {},
+        "resource": "resource.research_points",
+        "amount": "1"
+      }
+    ],
+    "@type": "type.googleapis.com/VideoRewardDefinitionDTO"
+  },
+  {
+    "definition_id": "video_rewards.VideoReward_CampaignEnergy",
+    "placement": "CampaignEnergy",
+    "max_per_day": 3,
+    "cooldown": "0s",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "VRC_CampaignEnergy_Reward_1"
+        },
+        "resource": "resource.campaign_energy",
+        "amount": "8"
+      }
+    ],
+    "@type": "type.googleapis.com/VideoRewardDefinitionDTO"
+  },
+  {
+    "definition_id": "video_rewards.VideoReward_DailyEconomyBoost",
+    "placement": "DailyEconomyBoost",
+    "max_per_day": 4,
+    "cooldown": "0s",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DailyEconomyBoostRewardDTO",
+        "base_data": {
+          "id": "VRC_DailyEconomyBoost_Reward_1"
+        }
+      }
+    ],
+    "components": [
+      {
+        "@type": "type.googleapis.com/DailyEconomyBoostComponentDTO",
+        "id": "Boost_DailyEconomyBoostComponent_1",
+        "level": 1,
+        "modifier": 0.05,
+        "duration": "3600s",
+        "building_types": [
+          "home",
+          "farm",
+          "workshop"
+        ],
+        "cities": [
+          "city.City_Capital"
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/DailyEconomyBoostComponentDTO",
+        "id": "Boost_DailyEconomyBoostComponent_2",
+        "level": 2,
+        "modifier": 0.1,
+        "duration": "3600s",
+        "building_types": [
+          "home",
+          "farm",
+          "workshop"
+        ],
+        "cities": [
+          "city.City_Capital"
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/DailyEconomyBoostComponentDTO",
+        "id": "Boost_DailyEconomyBoostComponent_3",
+        "level": 3,
+        "modifier": 0.15,
+        "duration": "3600s",
+        "building_types": [
+          "home",
+          "farm",
+          "workshop"
+        ],
+        "cities": [
+          "city.City_Capital"
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/DailyEconomyBoostComponentDTO",
+        "id": "Boost_DailyEconomyBoostComponent_4",
+        "level": 4,
+        "modifier": 0.2,
+        "duration": "3600s",
+        "building_types": [
+          "home",
+          "farm",
+          "workshop"
+        ],
+        "cities": [
+          "city.City_Capital"
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/VideoRewardDefinitionDTO"
+  },
+  {
+    "definition_id": "video_rewards.VideoReward_ResearchPoints",
+    "placement": "ResearchPoints",
+    "max_per_day": 5,
+    "cooldown": "0s",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/GameRegeneratingTraitTimeSkipRewardDTO",
+        "resource_definition_id": "resource.research_points",
+        "duration": "1200s",
+        "base_data": {
+          "id": "VRC_ResearchPoints_Reward_1"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/VideoRewardDefinitionDTO"
+  }
+]

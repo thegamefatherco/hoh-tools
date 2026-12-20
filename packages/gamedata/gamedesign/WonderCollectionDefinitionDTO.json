@@ -1,0 +1,204 @@
+[
+  {
+    "id": "wonder_collection.StoriesAndMyths",
+    "buy_chest": {
+      "rewards": [
+        {
+          "@type": "type.googleapis.com/RewardDefinitionDTO",
+          "id": "reward.Reward_Building_BronzeAge_Collectable_SchoolV2_1_1",
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/MysteryChestRewardDTO",
+              "base_data": {
+                "id": "mystery_chest.Reward_Building_BronzeAge_Collectable_SchoolV2_1_1_Id"
+              },
+              "rewards": [
+                {
+                  "@type": "type.googleapis.com/ResourceRewardDTO",
+                  "base_data": {
+                    "id": "Reward_Building_BronzeAge_Collectable_SchoolV2_1_1_1"
+                  },
+                  "resource": "resource.research_points",
+                  "amount": "1"
+                },
+                {
+                  "@type": "type.googleapis.com/ResourceRewardDTO",
+                  "base_data": {
+                    "id": "Reward_Building_BronzeAge_Collectable_SchoolV2_1_1_2"
+                  },
+                  "resource": "resource.research_points",
+                  "amount": "2"
+                }
+              ],
+              "chances": [
+                95,
+                5
+              ],
+              "asset_id": "icon_chest_rp"
+            }
+          ],
+          "base_data": {
+            "id": "reward.Reward_Building_BronzeAge_Collectable_SchoolV2_1_1"
+          }
+        }
+      ],
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.wonder_orb",
+          "amount": "-1",
+          "from_resource_change": true
+        }
+      ]
+    },
+    "order": 2,
+    "wonder_ids": [
+      "wonder.Wonder_Capital_Carcassonne",
+      "wonder.Wonder_Capital_TowerOfPisa",
+      "wonder.Wonder_Capital_Alhambra",
+      "wonder.Wonder_Capital_Lighthouse",
+      "wonder.Wonder_Capital_HangingGardens",
+      "wonder.Wonder_Egypt_AbuSimbel",
+      "wonder.Wonder_China_TerracottaArmy",
+      "wonder.Wonder_Vikings_Yggdrasil",
+      "wonder.Wonder_Vikings_Valhalla",
+      "wonder.Wonder_Vikings_DragonshipEllida"
+    ],
+    "@type": "type.googleapis.com/WonderCollectionDefinitionDTO"
+  },
+  {
+    "id": "wonder_collection.AncientWorld",
+    "buy_chest": {
+      "rewards": [
+        {
+          "@type": "type.googleapis.com/RewardDefinitionDTO",
+          "id": "reward.Reward_Building_BronzeAge_Collectable_SchoolV2_1_1",
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/MysteryChestRewardDTO",
+              "base_data": {
+                "id": "mystery_chest.Reward_Building_BronzeAge_Collectable_SchoolV2_1_1_Id"
+              },
+              "rewards": [
+                {
+                  "@type": "type.googleapis.com/ResourceRewardDTO",
+                  "base_data": {
+                    "id": "Reward_Building_BronzeAge_Collectable_SchoolV2_1_1_1"
+                  },
+                  "resource": "resource.research_points",
+                  "amount": "1"
+                },
+                {
+                  "@type": "type.googleapis.com/ResourceRewardDTO",
+                  "base_data": {
+                    "id": "Reward_Building_BronzeAge_Collectable_SchoolV2_1_1_2"
+                  },
+                  "resource": "resource.research_points",
+                  "amount": "2"
+                }
+              ],
+              "chances": [
+                95,
+                5
+              ],
+              "asset_id": "icon_chest_rp"
+            }
+          ],
+          "base_data": {
+            "id": "reward.Reward_Building_BronzeAge_Collectable_SchoolV2_1_1"
+          }
+        }
+      ],
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.wonder_orb",
+          "amount": "-1",
+          "from_resource_change": true
+        }
+      ]
+    },
+    "wonder_ids": [
+      "wonder.Wonder_Capital_Stonehenge",
+      "wonder.Wonder_Capital_HangingGardens",
+      "wonder.Wonder_Capital_StatueOfZeus",
+      "wonder.Wonder_Capital_TempleOfArtemis",
+      "wonder.Wonder_Capital_Lighthouse",
+      "wonder.Wonder_Capital_Mausoleum",
+      "wonder.Wonder_Capital_Colossus",
+      "wonder.Wonder_Egypt_CheopsPyramid",
+      "wonder.Wonder_Egypt_GreatSphinx",
+      "wonder.Wonder_Egypt_AbuSimbel",
+      "wonder.Wonder_AncientEgyptEvent_AnubisTemple",
+      "wonder.Wonder_Ithaka_PenelopesHearth"
+    ],
+    "@type": "type.googleapis.com/WonderCollectionDefinitionDTO"
+  },
+  {
+    "id": "wonder_collection.GreatEmpires",
+    "buy_chest": {
+      "rewards": [
+        {
+          "@type": "type.googleapis.com/RewardDefinitionDTO",
+          "id": "reward.Reward_Building_BronzeAge_Collectable_SchoolV2_1_1",
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/MysteryChestRewardDTO",
+              "base_data": {
+                "id": "mystery_chest.Reward_Building_BronzeAge_Collectable_SchoolV2_1_1_Id"
+              },
+              "rewards": [
+                {
+                  "@type": "type.googleapis.com/ResourceRewardDTO",
+                  "base_data": {
+                    "id": "Reward_Building_BronzeAge_Collectable_SchoolV2_1_1_1"
+                  },
+                  "resource": "resource.research_points",
+                  "amount": "1"
+                },
+                {
+                  "@type": "type.googleapis.com/ResourceRewardDTO",
+                  "base_data": {
+                    "id": "Reward_Building_BronzeAge_Collectable_SchoolV2_1_1_2"
+                  },
+                  "resource": "resource.research_points",
+                  "amount": "2"
+                }
+              ],
+              "chances": [
+                95,
+                5
+              ],
+              "asset_id": "icon_chest_rp"
+            }
+          ],
+          "base_data": {
+            "id": "reward.Reward_Building_BronzeAge_Collectable_SchoolV2_1_1"
+          }
+        }
+      ],
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.wonder_orb",
+          "amount": "-1",
+          "from_resource_change": true
+        }
+      ]
+    },
+    "order": 1,
+    "wonder_ids": [
+      "wonder.Wonder_Capital_HagiaSophia",
+      "wonder.Wonder_Capital_Colosseum",
+      "wonder.Wonder_Capital_PalaceOfAachen",
+      "wonder.Wonder_Capital_SherwoodForest",
+      "wonder.Wonder_China_TerracottaArmy",
+      "wonder.Wonder_China_ForbiddenCity",
+      "wonder.Wonder_China_GreatWall",
+      "wonder.Wonder_Mayas_SayilPalace",
+      "wonder.Wonder_Mayas_Tikal",
+      "wonder.Wonder_Mayas_ChichenItza"
+    ],
+    "@type": "type.googleapis.com/WonderCollectionDefinitionDTO"
+  }
+]

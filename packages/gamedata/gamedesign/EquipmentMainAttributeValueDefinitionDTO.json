@@ -2,46 +2,6 @@
   {
     "definition_id": "equipment_main_attribute_value.rarity_5",
     "stat_values_by_unit_stat_attribute_definition_id": {
-      "stat_attribute.CritChance": {
-        "progression": [
-          0.0075,
-          0.0105,
-          0.0135,
-          0.018,
-          0.021,
-          0.024,
-          0.027,
-          0.0315,
-          0.036,
-          0.0405,
-          0.045,
-          0.051,
-          0.054,
-          0.057,
-          0.0615,
-          0.0675
-        ]
-      },
-      "stat_attribute.AttackBonus": {
-        "progression": [
-          0.01,
-          0.014,
-          0.018,
-          0.024,
-          0.028,
-          0.032,
-          0.036,
-          0.042,
-          0.048,
-          0.054,
-          0.06,
-          0.068,
-          0.072,
-          0.076,
-          0.082,
-          0.09
-        ]
-      },
       "stat_attribute.MaxHitPointsBonus": {
         "progression": [
           0.0075,
@@ -62,7 +22,167 @@
           0.0675
         ]
       },
+      "stat_attribute.InitialFocusInSecondsBonus": {
+        "progression": [
+          0.225,
+          0.315,
+          0.405,
+          0.54,
+          0.63,
+          0.72,
+          0.81,
+          0.945,
+          1.08,
+          1.215,
+          1.35,
+          1.53,
+          1.62,
+          1.71,
+          1.845,
+          2.0
+        ]
+      },
+      "stat_attribute.BaseDamageBonus": {
+        "progression": [
+          0.0075,
+          0.0105,
+          0.0135,
+          0.018,
+          0.021,
+          0.024,
+          0.027,
+          0.0315,
+          0.036,
+          0.0405,
+          0.045,
+          0.051,
+          0.054,
+          0.057,
+          0.0615,
+          0.0675
+        ]
+      },
+      "stat_attribute.CritDamage": {
+        "progression": [
+          0.0225,
+          0.0315,
+          0.0405,
+          0.054,
+          0.063,
+          0.072,
+          0.081,
+          0.0945,
+          0.108,
+          0.1215,
+          0.135,
+          0.153,
+          0.162,
+          0.171,
+          0.1845,
+          0.2
+        ]
+      },
+      "stat_attribute.AttackSpeed": {
+        "progression": [
+          0.0225,
+          0.0315,
+          0.0405,
+          0.054,
+          0.063,
+          0.072,
+          0.081,
+          0.0945,
+          0.108,
+          0.1215,
+          0.135,
+          0.153,
+          0.162,
+          0.171,
+          0.1845,
+          0.2
+        ]
+      },
+      "stat_attribute.CritChance": {
+        "progression": [
+          0.0075,
+          0.0105,
+          0.0135,
+          0.018,
+          0.021,
+          0.024,
+          0.027,
+          0.0315,
+          0.036,
+          0.0405,
+          0.045,
+          0.051,
+          0.054,
+          0.057,
+          0.0615,
+          0.0675
+        ]
+      },
       "stat_attribute.DefenseBonus": {
+        "progression": [
+          0.01,
+          0.014,
+          0.018,
+          0.024,
+          0.028,
+          0.032,
+          0.036,
+          0.042,
+          0.048,
+          0.054,
+          0.06,
+          0.068,
+          0.072,
+          0.076,
+          0.082,
+          0.09
+        ]
+      },
+      "stat_attribute.Attack": {
+        "progression": [
+          5.0,
+          7.0,
+          9.0,
+          12.0,
+          14.0,
+          16.0,
+          18.0,
+          21.0,
+          24.0,
+          27.0,
+          30.0,
+          34.0,
+          36.0,
+          38.0,
+          41.0,
+          45.0
+        ]
+      },
+      "stat_attribute.Defense": {
+        "progression": [
+          5.0,
+          7.0,
+          9.0,
+          12.0,
+          14.0,
+          16.0,
+          18.0,
+          21.0,
+          24.0,
+          27.0,
+          30.0,
+          34.0,
+          36.0,
+          38.0,
+          41.0,
+          45.0
+        ]
+      },
+      "stat_attribute.AttackBonus": {
         "progression": [
           0.01,
           0.014,
@@ -101,126 +221,6 @@
           308.0,
           338.0
         ]
-      },
-      "stat_attribute.AttackSpeed": {
-        "progression": [
-          0.0225,
-          0.0315,
-          0.0405,
-          0.054,
-          0.063,
-          0.072,
-          0.081,
-          0.0945,
-          0.108,
-          0.1215,
-          0.135,
-          0.153,
-          0.162,
-          0.171,
-          0.1845,
-          0.2
-        ]
-      },
-      "stat_attribute.Attack": {
-        "progression": [
-          5.0,
-          7.0,
-          9.0,
-          12.0,
-          14.0,
-          16.0,
-          18.0,
-          21.0,
-          24.0,
-          27.0,
-          30.0,
-          34.0,
-          36.0,
-          38.0,
-          41.0,
-          45.0
-        ]
-      },
-      "stat_attribute.BaseDamageBonus": {
-        "progression": [
-          0.0075,
-          0.0105,
-          0.0135,
-          0.018,
-          0.021,
-          0.024,
-          0.027,
-          0.0315,
-          0.036,
-          0.0405,
-          0.045,
-          0.051,
-          0.054,
-          0.057,
-          0.0615,
-          0.0675
-        ]
-      },
-      "stat_attribute.Defense": {
-        "progression": [
-          5.0,
-          7.0,
-          9.0,
-          12.0,
-          14.0,
-          16.0,
-          18.0,
-          21.0,
-          24.0,
-          27.0,
-          30.0,
-          34.0,
-          36.0,
-          38.0,
-          41.0,
-          45.0
-        ]
-      },
-      "stat_attribute.InitialFocusInSecondsBonus": {
-        "progression": [
-          0.225,
-          0.315,
-          0.405,
-          0.54,
-          0.63,
-          0.72,
-          0.81,
-          0.945,
-          1.08,
-          1.215,
-          1.35,
-          1.53,
-          1.62,
-          1.71,
-          1.845,
-          2.0
-        ]
-      },
-      "stat_attribute.CritDamage": {
-        "progression": [
-          0.0225,
-          0.0315,
-          0.0405,
-          0.054,
-          0.063,
-          0.072,
-          0.081,
-          0.0945,
-          0.108,
-          0.1215,
-          0.135,
-          0.153,
-          0.162,
-          0.171,
-          0.1845,
-          0.2
-        ]
       }
     },
     "@type": "type.googleapis.com/EquipmentMainAttributeValueDefinitionDTO"
@@ -228,38 +228,6 @@
   {
     "definition_id": "equipment_main_attribute_value.rarity_4",
     "stat_values_by_unit_stat_attribute_definition_id": {
-      "stat_attribute.CritChance": {
-        "progression": [
-          0.006,
-          0.009,
-          0.012,
-          0.0165,
-          0.0195,
-          0.0225,
-          0.0255,
-          0.03,
-          0.0345,
-          0.039,
-          0.0435,
-          0.05
-        ]
-      },
-      "stat_attribute.AttackBonus": {
-        "progression": [
-          0.008,
-          0.012,
-          0.016,
-          0.022,
-          0.026,
-          0.03,
-          0.034,
-          0.04,
-          0.046,
-          0.052,
-          0.058,
-          0.066
-        ]
-      },
       "stat_attribute.MaxHitPointsBonus": {
         "progression": [
           0.006,
@@ -276,7 +244,135 @@
           0.05
         ]
       },
+      "stat_attribute.InitialFocusInSecondsBonus": {
+        "progression": [
+          0.18,
+          0.27,
+          0.36,
+          0.495,
+          0.585,
+          0.675,
+          0.765,
+          0.9,
+          1.035,
+          1.17,
+          1.305,
+          1.5
+        ]
+      },
+      "stat_attribute.BaseDamageBonus": {
+        "progression": [
+          0.006,
+          0.009,
+          0.012,
+          0.0165,
+          0.0195,
+          0.0225,
+          0.0255,
+          0.03,
+          0.0345,
+          0.039,
+          0.0435,
+          0.05
+        ]
+      },
+      "stat_attribute.CritDamage": {
+        "progression": [
+          0.018,
+          0.027,
+          0.036,
+          0.0495,
+          0.0585,
+          0.0675,
+          0.0765,
+          0.09,
+          0.1035,
+          0.117,
+          0.1305,
+          0.15
+        ]
+      },
+      "stat_attribute.AttackSpeed": {
+        "progression": [
+          0.018,
+          0.027,
+          0.036,
+          0.0495,
+          0.0585,
+          0.0675,
+          0.0765,
+          0.09,
+          0.1035,
+          0.117,
+          0.1305,
+          0.15
+        ]
+      },
+      "stat_attribute.CritChance": {
+        "progression": [
+          0.006,
+          0.009,
+          0.012,
+          0.0165,
+          0.0195,
+          0.0225,
+          0.0255,
+          0.03,
+          0.0345,
+          0.039,
+          0.0435,
+          0.05
+        ]
+      },
       "stat_attribute.DefenseBonus": {
+        "progression": [
+          0.008,
+          0.012,
+          0.016,
+          0.022,
+          0.026,
+          0.03,
+          0.034,
+          0.04,
+          0.046,
+          0.052,
+          0.058,
+          0.066
+        ]
+      },
+      "stat_attribute.Attack": {
+        "progression": [
+          4.0,
+          6.0,
+          8.0,
+          11.0,
+          13.0,
+          15.0,
+          17.0,
+          20.0,
+          23.0,
+          26.0,
+          29.0,
+          33.0
+        ]
+      },
+      "stat_attribute.Defense": {
+        "progression": [
+          4.0,
+          6.0,
+          8.0,
+          11.0,
+          13.0,
+          15.0,
+          17.0,
+          20.0,
+          23.0,
+          26.0,
+          29.0,
+          33.0
+        ]
+      },
+      "stat_attribute.AttackBonus": {
         "progression": [
           0.008,
           0.012,
@@ -307,102 +403,6 @@
           217.0,
           250.0
         ]
-      },
-      "stat_attribute.AttackSpeed": {
-        "progression": [
-          0.018,
-          0.027,
-          0.036,
-          0.0495,
-          0.0585,
-          0.0675,
-          0.0765,
-          0.09,
-          0.1035,
-          0.117,
-          0.1305,
-          0.15
-        ]
-      },
-      "stat_attribute.Attack": {
-        "progression": [
-          4.0,
-          6.0,
-          8.0,
-          11.0,
-          13.0,
-          15.0,
-          17.0,
-          20.0,
-          23.0,
-          26.0,
-          29.0,
-          33.0
-        ]
-      },
-      "stat_attribute.BaseDamageBonus": {
-        "progression": [
-          0.006,
-          0.009,
-          0.012,
-          0.0165,
-          0.0195,
-          0.0225,
-          0.0255,
-          0.03,
-          0.0345,
-          0.039,
-          0.0435,
-          0.05
-        ]
-      },
-      "stat_attribute.Defense": {
-        "progression": [
-          4.0,
-          6.0,
-          8.0,
-          11.0,
-          13.0,
-          15.0,
-          17.0,
-          20.0,
-          23.0,
-          26.0,
-          29.0,
-          33.0
-        ]
-      },
-      "stat_attribute.InitialFocusInSecondsBonus": {
-        "progression": [
-          0.18,
-          0.27,
-          0.36,
-          0.495,
-          0.585,
-          0.675,
-          0.765,
-          0.9,
-          1.035,
-          1.17,
-          1.305,
-          1.5
-        ]
-      },
-      "stat_attribute.CritDamage": {
-        "progression": [
-          0.018,
-          0.027,
-          0.036,
-          0.0495,
-          0.0585,
-          0.0675,
-          0.0765,
-          0.09,
-          0.1035,
-          0.117,
-          0.1305,
-          0.15
-        ]
       }
     },
     "@type": "type.googleapis.com/EquipmentMainAttributeValueDefinitionDTO"
@@ -410,30 +410,6 @@
   {
     "definition_id": "equipment_main_attribute_value.rarity_3",
     "stat_values_by_unit_stat_attribute_definition_id": {
-      "stat_attribute.CritChance": {
-        "progression": [
-          0.0045,
-          0.0075,
-          0.0105,
-          0.015,
-          0.018,
-          0.021,
-          0.024,
-          0.0285
-        ]
-      },
-      "stat_attribute.AttackBonus": {
-        "progression": [
-          0.006,
-          0.01,
-          0.014,
-          0.02,
-          0.024,
-          0.028,
-          0.032,
-          0.038
-        ]
-      },
       "stat_attribute.MaxHitPointsBonus": {
         "progression": [
           0.0045,
@@ -446,7 +422,103 @@
           0.0285
         ]
       },
+      "stat_attribute.InitialFocusInSecondsBonus": {
+        "progression": [
+          0.135,
+          0.225,
+          0.315,
+          0.45,
+          0.54,
+          0.63,
+          0.72,
+          0.855
+        ]
+      },
+      "stat_attribute.BaseDamageBonus": {
+        "progression": [
+          0.0045,
+          0.0075,
+          0.0105,
+          0.015,
+          0.018,
+          0.021,
+          0.024,
+          0.0285
+        ]
+      },
+      "stat_attribute.CritDamage": {
+        "progression": [
+          0.0135,
+          0.0225,
+          0.0315,
+          0.045,
+          0.054,
+          0.063,
+          0.072,
+          0.0855
+        ]
+      },
+      "stat_attribute.AttackSpeed": {
+        "progression": [
+          0.0135,
+          0.0225,
+          0.0315,
+          0.045,
+          0.054,
+          0.063,
+          0.072,
+          0.0855
+        ]
+      },
+      "stat_attribute.CritChance": {
+        "progression": [
+          0.0045,
+          0.0075,
+          0.0105,
+          0.015,
+          0.018,
+          0.021,
+          0.024,
+          0.0285
+        ]
+      },
       "stat_attribute.DefenseBonus": {
+        "progression": [
+          0.006,
+          0.01,
+          0.014,
+          0.02,
+          0.024,
+          0.028,
+          0.032,
+          0.038
+        ]
+      },
+      "stat_attribute.Attack": {
+        "progression": [
+          3.0,
+          5.0,
+          7.0,
+          10.0,
+          12.0,
+          14.0,
+          16.0,
+          19.0
+        ]
+      },
+      "stat_attribute.Defense": {
+        "progression": [
+          3.0,
+          5.0,
+          7.0,
+          10.0,
+          12.0,
+          14.0,
+          16.0,
+          19.0
+        ]
+      },
+      "stat_attribute.AttackBonus": {
         "progression": [
           0.006,
           0.01,
@@ -469,78 +541,6 @@
           120.0,
           142.0
         ]
-      },
-      "stat_attribute.AttackSpeed": {
-        "progression": [
-          0.0135,
-          0.0225,
-          0.0315,
-          0.045,
-          0.054,
-          0.063,
-          0.072,
-          0.0855
-        ]
-      },
-      "stat_attribute.Attack": {
-        "progression": [
-          3.0,
-          5.0,
-          7.0,
-          10.0,
-          12.0,
-          14.0,
-          16.0,
-          19.0
-        ]
-      },
-      "stat_attribute.BaseDamageBonus": {
-        "progression": [
-          0.0045,
-          0.0075,
-          0.0105,
-          0.015,
-          0.018,
-          0.021,
-          0.024,
-          0.0285
-        ]
-      },
-      "stat_attribute.Defense": {
-        "progression": [
-          3.0,
-          5.0,
-          7.0,
-          10.0,
-          12.0,
-          14.0,
-          16.0,
-          19.0
-        ]
-      },
-      "stat_attribute.InitialFocusInSecondsBonus": {
-        "progression": [
-          0.135,
-          0.225,
-          0.315,
-          0.45,
-          0.54,
-          0.63,
-          0.72,
-          0.855
-        ]
-      },
-      "stat_attribute.CritDamage": {
-        "progression": [
-          0.0135,
-          0.0225,
-          0.0315,
-          0.045,
-          0.054,
-          0.063,
-          0.072,
-          0.0855
-        ]
       }
     },
     "@type": "type.googleapis.com/EquipmentMainAttributeValueDefinitionDTO"
@@ -548,7 +548,7 @@
   {
     "definition_id": "equipment_main_attribute_value.rarity_2",
     "stat_values_by_unit_stat_attribute_definition_id": {
-      "stat_attribute.CritChance": {
+      "stat_attribute.MaxHitPointsBonus": {
         "progression": [
           0.003,
           0.006,
@@ -556,15 +556,39 @@
           0.0135
         ]
       },
-      "stat_attribute.AttackBonus": {
+      "stat_attribute.InitialFocusInSecondsBonus": {
         "progression": [
-          0.004,
-          0.008,
-          0.012,
-          0.018
+          0.09,
+          0.18,
+          0.27,
+          0.405
         ]
       },
-      "stat_attribute.MaxHitPointsBonus": {
+      "stat_attribute.BaseDamageBonus": {
+        "progression": [
+          0.003,
+          0.006,
+          0.009,
+          0.0135
+        ]
+      },
+      "stat_attribute.CritDamage": {
+        "progression": [
+          0.009,
+          0.018,
+          0.027,
+          0.0405
+        ]
+      },
+      "stat_attribute.AttackSpeed": {
+        "progression": [
+          0.009,
+          0.018,
+          0.027,
+          0.0405
+        ]
+      },
+      "stat_attribute.CritChance": {
         "progression": [
           0.003,
           0.006,
@@ -580,36 +604,12 @@
           0.018
         ]
       },
-      "stat_attribute.MaxHitPoints": {
-        "progression": [
-          15.0,
-          30.0,
-          45.0,
-          67.0
-        ]
-      },
-      "stat_attribute.AttackSpeed": {
-        "progression": [
-          0.009,
-          0.018,
-          0.027,
-          0.0405
-        ]
-      },
       "stat_attribute.Attack": {
         "progression": [
           2.0,
           4.0,
           6.0,
           9.0
-        ]
-      },
-      "stat_attribute.BaseDamageBonus": {
-        "progression": [
-          0.003,
-          0.006,
-          0.009,
-          0.0135
         ]
       },
       "stat_attribute.Defense": {
@@ -620,20 +620,20 @@
           9.0
         ]
       },
-      "stat_attribute.InitialFocusInSecondsBonus": {
+      "stat_attribute.AttackBonus": {
         "progression": [
-          0.09,
-          0.18,
-          0.27,
-          0.405
+          0.004,
+          0.008,
+          0.012,
+          0.018
         ]
       },
-      "stat_attribute.CritDamage": {
+      "stat_attribute.MaxHitPoints": {
         "progression": [
-          0.009,
-          0.018,
-          0.027,
-          0.0405
+          15.0,
+          30.0,
+          45.0,
+          67.0
         ]
       }
     },

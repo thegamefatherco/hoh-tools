@@ -1,0 +1,1120 @@
+[
+  {
+    "definition_id": "relic_recommendation.default",
+    "relics_by_hero_definition_id": {
+      "hero.JuliusCaesar": {
+        "relic_definition_ids": [
+          "relic.RhinocerosOfMapungubwe",
+          "relic.MaskOfTutankhamun",
+          "relic.ScarabBeetle"
+        ]
+      },
+      "hero.HarryHoudini": {
+        "relic_definition_ids": [
+          "relic.RuyiJinguBang",
+          "relic.TheAntikytheraMechanism",
+          "relic.Ouroboros"
+        ]
+      },
+      "hero.Hatshepsut": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.TheLycurgusCup",
+          "relic.RodOfAsclepius"
+        ]
+      },
+      "hero_star_up.AdaLovelaceLegendary": {
+        "relic_definition_ids": [
+          "relic.BernoulliBird",
+          "relic.TorchOfPrometheus",
+          "relic.SherlocksViolin"
+        ]
+      },
+      "hero.WilliamTell": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.TibetanPrayerWheel",
+          "relic.Lyre"
+        ]
+      },
+      "hero.LudwigVanBeethoven": {
+        "relic_definition_ids": [
+          "relic.TheAntikytheraMechanism",
+          "relic.JollyRoger",
+          "relic.RuyiJinguBang"
+        ]
+      },
+      "hero.Mozart": {
+        "relic_definition_ids": [
+          "relic.Lyre",
+          "relic.TheAntikytheraMechanism",
+          "relic.JollyRoger"
+        ]
+      },
+      "hero.Dracula": {
+        "relic_definition_ids": [
+          "relic.Planisphere",
+          "relic.Excalibur",
+          "relic.Lyre"
+        ]
+      },
+      "hero.ShakaZulu": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Lyre",
+          "relic.AquilaStandard"
+        ]
+      },
+      "hero.RagnarLodbrok": {
+        "relic_definition_ids": [
+          "relic.RhinocerosOfMapungubwe",
+          "relic.MaskOfTutankhamun",
+          "relic.UncleSamsCigar"
+        ]
+      },
+      "hero.Hercules": {
+        "relic_definition_ids": [
+          "relic.BookOfTheDead",
+          "relic.TorchOfPrometheus",
+          "relic.Lyre"
+        ]
+      },
+      "hero.ThomasJefferson": {
+        "relic_definition_ids": [
+          "relic.SkyDiscOfNebra",
+          "relic.UncleSamsCigar",
+          "relic.RhinocerosOfMapungubwe"
+        ]
+      },
+      "hero.MarieCurie": {
+        "relic_definition_ids": [
+          "relic.BookOfTheDead",
+          "relic.TorchOfPrometheus",
+          "relic.ArkOfTheCovenant"
+        ]
+      },
+      "hero.SaintNicholas": {
+        "relic_definition_ids": [
+          "relic.HeirloomSealOfTheRealm",
+          "relic.LunarMeteorite",
+          "relic.SantasBoot"
+        ]
+      },
+      "hero.AdaLovelace": {
+        "relic_definition_ids": [
+          "relic.BernoulliBird",
+          "relic.TorchOfPrometheus",
+          "relic.BookOfTheDead"
+        ]
+      },
+      "hero.MiyamotoMusashi": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Lyre",
+          "relic.AquilaStandard"
+        ]
+      },
+      "hero.Sacagawea": {
+        "relic_definition_ids": [
+          "relic.RodOfAsclepius",
+          "relic.NarmerPalette",
+          "relic.TheHolyGrail"
+        ]
+      },
+      "hero.Geisha": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Planisphere",
+          "relic.Lyre"
+        ]
+      },
+      "hero.Spartacus": {
+        "relic_definition_ids": [
+          "relic.Lyre",
+          "relic.Mjolnir",
+          "relic.AquilaStandard"
+        ]
+      },
+      "hero.LouisXIV": {
+        "relic_definition_ids": [
+          "relic.HeirloomSealOfTheRealm",
+          "relic.GoldenRaftOfElDorado",
+          "relic.Didgeridoo"
+        ]
+      },
+      "hero.YiSunSin": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.LunarMeteorite",
+          "relic.Lyre"
+        ]
+      },
+      "hero.QueenSeondeokOfSilla": {
+        "relic_definition_ids": [
+          "relic.GoldenRaftOfElDorado",
+          "relic.HeirloomSealOfTheRealm",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.Nitocris": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.RodOfAsclepius",
+          "relic.TheHolyGrail"
+        ]
+      },
+      "hero.Saladin": {
+        "relic_definition_ids": [
+          "relic.HeirloomSealOfTheRealm",
+          "relic.GoldenRaftOfElDorado",
+          "relic.Didgeridoo"
+        ]
+      },
+      "hero.JapaneseShogun": {
+        "relic_definition_ids": [
+          "relic.MaskOfTutankhamun",
+          "relic.RhinocerosOfMapungubwe",
+          "relic.SkyDiscOfNebra"
+        ]
+      },
+      "hero.AnneBonny": {
+        "relic_definition_ids": [
+          "relic.BookOfTheDead",
+          "relic.NefertitiBust",
+          "relic.TorchOfPrometheus"
+        ]
+      },
+      "hero.IvarTheBoneless": {
+        "relic_definition_ids": [
+          "relic.GoldenRaftOfElDorado",
+          "relic.Didgeridoo",
+          "relic.TibetanPrayerWheel"
+        ]
+      },
+      "hero.OracleOfDephi": {
+        "relic_definition_ids": [
+          "relic.TheSirenVase",
+          "relic.LunarMeteorite",
+          "relic.RuyiJinguBang"
+        ]
+      },
+      "hero.MaoriChief": {
+        "relic_definition_ids": [
+          "relic.HeirloomSealOfTheRealm",
+          "relic.GoldenRaftOfElDorado",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.Odysseus": {
+        "relic_definition_ids": [
+          "relic.OdysseusBow",
+          "relic.Mjolnir",
+          "relic.Lyre"
+        ]
+      },
+      "hero.Leonidas": {
+        "relic_definition_ids": [
+          "relic.BernoulliBird",
+          "relic.BookOfTheDead",
+          "relic.Lyre"
+        ]
+      },
+      "hero_star_up.KingMinosLegendary": {
+        "relic_definition_ids": [
+          "relic.RhinocerosOfMapungubwe",
+          "relic.TheLewisChessmen",
+          "relic.Cornucopia"
+        ]
+      },
+      "hero.Medusa": {
+        "relic_definition_ids": [
+          "relic.TheAntikytheraMechanism",
+          "relic.Planisphere",
+          "relic.HamsaHand"
+        ]
+      },
+      "hero.Menes": {
+        "relic_definition_ids": [
+          "relic.TorchOfPrometheus",
+          "relic.BookOfTheDead",
+          "relic.BernoulliBird"
+        ]
+      },
+      "hero.MayanAstronomer": {
+        "relic_definition_ids": [
+          "relic.BernoulliBird",
+          "relic.BookOfTheDead",
+          "relic.SherlocksViolin"
+        ]
+      },
+      "hero.UlyssesSGrant": {
+        "relic_definition_ids": [
+          "relic.MaskOfTutankhamun",
+          "relic.SkyDiscOfNebra",
+          "relic.RhinocerosOfMapungubwe"
+        ]
+      },
+      "hero.HarunAlRashid": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.RodOfAsclepius",
+          "relic.TheHolyGrail"
+        ]
+      },
+      "hero.LeonardoDaVinci": {
+        "relic_definition_ids": [
+          "relic.TorchOfPrometheus",
+          "relic.BernoulliBird",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.MargaretIOfDenmark": {
+        "relic_definition_ids": [
+          "relic.GoldenRaftOfElDorado",
+          "relic.Didgeridoo",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.Ninja": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Lyre",
+          "relic.Excalibur"
+        ]
+      },
+      "hero.CatherineDeMedici": {
+        "relic_definition_ids": [
+          "relic.Planisphere",
+          "relic.JollyRoger",
+          "relic.RuyiJinguBang"
+        ]
+      },
+      "hero.JaneAusten": {
+        "relic_definition_ids": [
+          "relic.RuyiJinguBang",
+          "relic.Didgeridoo",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.JoanOfArc": {
+        "relic_definition_ids": [
+          "relic.BookOfTheDead",
+          "relic.BernoulliBird",
+          "relic.SherlocksViolin"
+        ]
+      },
+      "hero.MrsHudson": {
+        "relic_definition_ids": [
+          "relic.HeirloomSealOfTheRealm",
+          "relic.GoldenRaftOfElDorado",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.AztecTlacateccatl": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.RodOfAsclepius",
+          "relic.TheHolyGrail"
+        ]
+      },
+      "hero.Scheherazade": {
+        "relic_definition_ids": [
+          "relic.RuyiJinguBang",
+          "relic.LunarMeteorite",
+          "relic.CanopicJar"
+        ]
+      },
+      "hero.Inanna": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Lyre",
+          "relic.OdysseusBow"
+        ]
+      },
+      "hero.MansaMusa": {
+        "relic_definition_ids": [
+          "relic.GoldenRaftOfElDorado",
+          "relic.HeirloomSealOfTheRealm",
+          "relic.Didgeridoo"
+        ]
+      },
+      "hero.QueenElizabethI": {
+        "relic_definition_ids": [
+          "relic.GoldenRaftOfElDorado",
+          "relic.Didgeridoo",
+          "relic.HeirloomSealOfTheRealm"
+        ]
+      },
+      "hero.HowardCarter": {
+        "relic_definition_ids": [
+          "relic.MaskOfTutankhamun",
+          "relic.CanopicJar",
+          "relic.SkyDiscOfNebra"
+        ]
+      },
+      "hero.OdaNobunaga": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.FalconryGlove",
+          "relic.Lyre"
+        ]
+      },
+      "hero.HelenOfTroy": {
+        "relic_definition_ids": [
+          "relic.TheSirenVase",
+          "relic.RuyiJinguBang",
+          "relic.Lyre"
+        ]
+      },
+      "hero.LeifErikson": {
+        "relic_definition_ids": [
+          "relic.RuyiJinguBang",
+          "relic.Abacus",
+          "relic.ScarabBeetle"
+        ]
+      },
+      "hero.LudwigII": {
+        "relic_definition_ids": [
+          "relic.SpaceHelmet",
+          "relic.MaskOfTutankhamun",
+          "relic.UncleSamsCigar"
+        ]
+      },
+      "hero.GiacomoCasanova": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.AquilaStandard",
+          "relic.CanopicJar"
+        ]
+      },
+      "hero.SherlockHolmes": {
+        "relic_definition_ids": [
+          "relic.SherlocksViolin",
+          "relic.BookOfTheDead",
+          "relic.BernoulliBird"
+        ]
+      },
+      "hero.Lagertha": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Lyre",
+          "relic.FalconryGlove"
+        ]
+      },
+      "hero.SirLancelot": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Lyre",
+          "relic.Excalibur"
+        ]
+      },
+      "hero.GeorgeWashington": {
+        "relic_definition_ids": [
+          "relic.RhinocerosOfMapungubwe",
+          "relic.UncleSamsCigar",
+          "relic.ScarabBeetle"
+        ]
+      },
+      "hero.VikingJarl": {
+        "relic_definition_ids": [
+          "relic.GoldenRaftOfElDorado",
+          "relic.HeirloomSealOfTheRealm",
+          "relic.Didgeridoo"
+        ]
+      },
+      "hero.CyrusTheGreat": {
+        "relic_definition_ids": [
+          "relic.BernoulliBird",
+          "relic.TorchOfPrometheus",
+          "relic.BookOfTheDead"
+        ]
+      },
+      "hero.AminaQueenOfZazzau": {
+        "relic_definition_ids": [
+          "relic.Planisphere",
+          "relic.Mjolnir",
+          "relic.Excalibur"
+        ]
+      },
+      "hero.Imhotep": {
+        "relic_definition_ids": [
+          "relic.CanopicJar",
+          "relic.GoldenRaftOfElDorado",
+          "relic.HeirloomSealOfTheRealm"
+        ]
+      },
+      "hero.HermannTheCheruscan": {
+        "relic_definition_ids": [
+          "relic.SkyDiscOfNebra",
+          "relic.MaskOfTutankhamun",
+          "relic.RhinocerosOfMapungubwe"
+        ]
+      },
+      "hero.RomanCenturion": {
+        "relic_definition_ids": [
+          "relic.MaskOfTutankhamun",
+          "relic.RhinocerosOfMapungubwe",
+          "relic.TheLewisChessmen"
+        ]
+      },
+      "hero.TomoeGozen": {
+        "relic_definition_ids": [
+          "relic.BookOfTheDead",
+          "relic.BernoulliBird",
+          "relic.SherlocksViolin"
+        ]
+      },
+      "hero.NubianMercenary": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Lyre",
+          "relic.OdysseusBow"
+        ]
+      },
+      "hero.Achilles": {
+        "relic_definition_ids": [
+          "relic.Lyre",
+          "relic.Mjolnir",
+          "relic.HamsaHand"
+        ]
+      },
+      "hero.CecileFatiman": {
+        "relic_definition_ids": [
+          "relic.Planisphere",
+          "relic.Lyre",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.PhilipIIOfMacedon": {
+        "relic_definition_ids": [
+          "relic.RhinocerosOfMapungubwe",
+          "relic.MaskOfTutankhamun",
+          "relic.UncleSamsCigar"
+        ]
+      },
+      "hero.Kiviuq": {
+        "relic_definition_ids": [
+          "relic.TheLewisChessmen",
+          "relic.RhinocerosOfMapungubwe",
+          "relic.MaskOfTutankhamun"
+        ]
+      },
+      "hero.JohnLocke": {
+        "relic_definition_ids": [
+          "relic.TheAntikytheraMechanism",
+          "relic.Lyre",
+          "relic.RuyiJinguBang"
+        ]
+      },
+      "hero.DArtagnan": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Lyre",
+          "relic.Excalibur"
+        ]
+      },
+      "hero.AttilaTheHun": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Lyre",
+          "relic.Excalibur"
+        ]
+      },
+      "hero.ProfessorJamesMoriarty": {
+        "relic_definition_ids": [
+          "relic.StudyInScarlet",
+          "relic.Planisphere",
+          "relic.MagnifyingGlass"
+        ]
+      },
+      "hero.VincentVanGogh": {
+        "relic_definition_ids": [
+          "relic.NefertitiBust",
+          "relic.BookOfTheDead",
+          "relic.BernoulliBird"
+        ]
+      },
+      "hero.Maiherpri": {
+        "relic_definition_ids": [
+          "relic.Ouroboros",
+          "relic.Lyre",
+          "relic.RuyiJinguBang"
+        ]
+      },
+      "hero.AshokaTheGreat": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.TheLycurgusCup",
+          "relic.RodOfAsclepius"
+        ]
+      },
+      "hero.Jester": {
+        "relic_definition_ids": [
+          "relic.BernoulliBird",
+          "relic.BookOfTheDead",
+          "relic.SherlocksViolin"
+        ]
+      },
+      "hero.SaintLucy": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.RodOfAsclepius",
+          "relic.TheLycurgusCup"
+        ]
+      },
+      "hero.ElCid": {
+        "relic_definition_ids": [
+          "relic.SkyDiscOfNebra",
+          "relic.RhinocerosOfMapungubwe",
+          "relic.MaskOfTutankhamun"
+        ]
+      },
+      "hero.RobinHood": {
+        "relic_definition_ids": [
+          "relic.Lyre",
+          "relic.Mjolnir",
+          "relic.Planisphere"
+        ]
+      },
+      "hero.SiouxShaman": {
+        "relic_definition_ids": [
+          "relic.GoldenRaftOfElDorado",
+          "relic.HeirloomSealOfTheRealm",
+          "relic.Didgeridoo"
+        ]
+      },
+      "hero.SunTzu": {
+        "relic_definition_ids": [
+          "relic.BernoulliBird",
+          "relic.BookOfTheDead",
+          "relic.SherlocksViolin"
+        ]
+      },
+      "hero_star_up.UlyssesSGrantLegendary": {
+        "relic_definition_ids": [
+          "relic.UncleSamsCigar",
+          "relic.MaskOfTutankhamun",
+          "relic.SkyDiscOfNebra"
+        ]
+      },
+      "hero.HuaMulan": {
+        "relic_definition_ids": [
+          "relic.BernoulliBird",
+          "relic.TorchOfPrometheus",
+          "relic.BookOfTheDead"
+        ]
+      },
+      "hero.Telemachus": {
+        "relic_definition_ids": [
+          "relic.BookOfTheDead",
+          "relic.BernoulliBird",
+          "relic.TorchOfPrometheus"
+        ]
+      },
+      "hero.LadySixSky": {
+        "relic_definition_ids": [
+          "relic.TheSirenVase",
+          "relic.ScarabBeetle",
+          "relic.RuyiJinguBang"
+        ]
+      },
+      "hero.VascoDaGama": {
+        "relic_definition_ids": [
+          "relic.TorchOfPrometheus",
+          "relic.Lyre",
+          "relic.NefertitiBust"
+        ]
+      },
+      "hero.WuZetian": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Lyre",
+          "relic.AquilaStandard"
+        ]
+      },
+      "hero.ArtemisiaIOfCaria": {
+        "relic_definition_ids": [
+          "relic.BernoulliBird",
+          "relic.BookOfTheDead",
+          "relic.SherlocksViolin"
+        ]
+      },
+      "hero.Tansen": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.RodOfAsclepius",
+          "relic.TheHolyGrail"
+        ]
+      },
+      "hero.Blackbeard": {
+        "relic_definition_ids": [
+          "relic.TorchOfPrometheus",
+          "relic.Lyre",
+          "relic.BernoulliBird"
+        ]
+      },
+      "hero.IsabellaI": {
+        "relic_definition_ids": [
+          "relic.SkyDiscOfNebra",
+          "relic.MaskOfTutankhamun",
+          "relic.RhinocerosOfMapungubwe"
+        ]
+      },
+      "hero.Cleopatra": {
+        "relic_definition_ids": [
+          "relic.TheSirenVase",
+          "relic.RuyiJinguBang",
+          "relic.CanopicJar"
+        ]
+      },
+      "hero.OttomanGeneral": {
+        "relic_definition_ids": [
+          "relic.MaskOfTutankhamun",
+          "relic.RhinocerosOfMapungubwe",
+          "relic.UncleSamsCigar"
+        ]
+      },
+      "hero.RamsesII": {
+        "relic_definition_ids": [
+          "relic.GoldenRaftOfElDorado",
+          "relic.Didgeridoo",
+          "relic.HeirloomSealOfTheRealm"
+        ]
+      },
+      "hero.IreneAdler": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.MagnifyingGlass",
+          "relic.StudyInScarlet"
+        ]
+      },
+      "hero.BartholomewRoberts": {
+        "relic_definition_ids": [
+          "relic.BernoulliBird",
+          "relic.TibetanPrayerWheel",
+          "relic.BookOfTheDead"
+        ]
+      },
+      "hero.KarlMarx": {
+        "relic_definition_ids": [
+          "relic.LunarMeteorite",
+          "relic.RuyiJinguBang",
+          "relic.Abacus"
+        ]
+      },
+      "hero.MontezumaI": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Lyre",
+          "relic.OdysseusBow"
+        ]
+      },
+      "hero.Penelope": {
+        "relic_definition_ids": [
+          "relic.HeirloomSealOfTheRealm",
+          "relic.Lyre",
+          "relic.Cornucopia"
+        ]
+      },
+      "hero.AhmadIbnMajid": {
+        "relic_definition_ids": [
+          "relic.Lyre",
+          "relic.Mjolnir",
+          "relic.HamsaHand"
+        ]
+      },
+      "hero.BessieColeman": {
+        "relic_definition_ids": [
+          "relic.Lyre",
+          "relic.RuyiJinguBang",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.Gilgamesh": {
+        "relic_definition_ids": [
+          "relic.TheAntikytheraMechanism",
+          "relic.TheSirenVase",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.CatherineTheGreat": {
+        "relic_definition_ids": [
+          "relic.TheSirenVase",
+          "relic.SpaceHelmet",
+          "relic.RuyiJinguBang"
+        ]
+      },
+      "hero_star_up.WilliamTellLegendary": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.LunarMeteorite",
+          "relic.Lyre"
+        ]
+      },
+      "hero.LouisPasteur": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.RodOfAsclepius",
+          "relic.TheHolyGrail"
+        ]
+      },
+      "hero_star_up.MycroftHolmesLegendary": {
+        "relic_definition_ids": [
+          "relic.GoldenRaftOfElDorado",
+          "relic.StudyInScarlet",
+          "relic.Didgeridoo"
+        ]
+      },
+      "hero.Shaolin": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Excalibur",
+          "relic.Lyre"
+        ]
+      },
+      "hero.NapoleonBonaparte": {
+        "relic_definition_ids": [
+          "relic.Lyre",
+          "relic.JollyRoger",
+          "relic.DeerstalkerCap"
+        ]
+      },
+      "hero.BenjaminFranklin": {
+        "relic_definition_ids": [
+          "relic.RuyiJinguBang",
+          "relic.LunarMeteorite",
+          "relic.JapaneseNetsuke"
+        ]
+      },
+      "hero.KingMinos": {
+        "relic_definition_ids": [
+          "relic.RhinocerosOfMapungubwe",
+          "relic.ScarabBeetle",
+          "relic.TheLewisChessmen"
+        ]
+      },
+      "hero.Menelaus": {
+        "relic_definition_ids": [
+          "relic.TheSirenVase",
+          "relic.CalabashPipe",
+          "relic.Cornucopia"
+        ]
+      },
+      "hero.Eurylochus": {
+        "relic_definition_ids": [
+          "relic.Planisphere",
+          "relic.Lyre",
+          "relic.Mjolnir"
+        ]
+      },
+      "hero.JaguarWarrior": {
+        "relic_definition_ids": [
+          "relic.BernoulliBird",
+          "relic.BookOfTheDead",
+          "relic.SherlocksViolin"
+        ]
+      },
+      "hero.Pythagoras": {
+        "relic_definition_ids": [
+          "relic.TorchOfPrometheus",
+          "relic.BernoulliBird",
+          "relic.NefertitiBust"
+        ]
+      },
+      "hero.Ishtar": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Excalibur",
+          "relic.Planisphere"
+        ]
+      },
+      "hero.InspectorLestrade": {
+        "relic_definition_ids": [
+          "relic.RhinocerosOfMapungubwe",
+          "relic.UncleSamsCigar",
+          "relic.MaskOfTutankhamun"
+        ]
+      },
+      "hero.VikingRaider": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.DrakkarFigurehead",
+          "relic.Excalibur"
+        ]
+      },
+      "hero.AmeliaEarhart": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.TheHolyGrail",
+          "relic.TheLycurgusCup"
+        ]
+      },
+      "hero.Tutankhamun": {
+        "relic_definition_ids": [
+          "relic.MaskOfTutankhamun",
+          "relic.ScarabBeetle",
+          "relic.RhinocerosOfMapungubwe"
+        ]
+      },
+      "hero.PakalTheGreat": {
+        "relic_definition_ids": [
+          "relic.HeirloomSealOfTheRealm",
+          "relic.GoldenRaftOfElDorado",
+          "relic.Didgeridoo"
+        ]
+      },
+      "hero.TigerLily": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.TheHolyGrail",
+          "relic.RodOfAsclepius"
+        ]
+      },
+      "hero.WilliamWallace": {
+        "relic_definition_ids": [
+          "relic.TheLewisChessmen",
+          "relic.RhinocerosOfMapungubwe",
+          "relic.UncleSamsCigar"
+        ]
+      },
+      "hero.GreekMathematician": {
+        "relic_definition_ids": [
+          "relic.BookOfTheDead",
+          "relic.SherlocksViolin",
+          "relic.BernoulliBird"
+        ]
+      },
+      "hero.Confucius": {
+        "relic_definition_ids": [
+          "relic.GoldenRaftOfElDorado",
+          "relic.Didgeridoo",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.AlbertEinstein": {
+        "relic_definition_ids": [
+          "relic.BookOfTheDead",
+          "relic.TorchOfPrometheus",
+          "relic.NefertitiBust"
+        ]
+      },
+      "hero_star_up.TribalHealerLegendary": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.TheLycurgusCup",
+          "relic.TheHolyGrail"
+        ]
+      },
+      "hero.MarcoPolo": {
+        "relic_definition_ids": [
+          "relic.BookOfTheDead",
+          "relic.BernoulliBird",
+          "relic.SherlocksViolin"
+        ]
+      },
+      "hero.Charlemagne": {
+        "relic_definition_ids": [
+          "relic.BernoulliBird",
+          "relic.BookOfTheDead",
+          "relic.Lyre"
+        ]
+      },
+      "hero.AlexanderTheGreat": {
+        "relic_definition_ids": [
+          "relic.HeirloomSealOfTheRealm",
+          "relic.Cornucopia",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.RomanPraetor": {
+        "relic_definition_ids": [
+          "relic.RuyiJinguBang",
+          "relic.LunarMeteorite",
+          "relic.JapaneseNetsuke"
+        ]
+      },
+      "hero.Circe": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.RodOfAsclepius",
+          "relic.TheHolyGrail"
+        ]
+      },
+      "hero.Nefertiti": {
+        "relic_definition_ids": [
+          "relic.NefertitiBust",
+          "relic.BookOfTheDead",
+          "relic.BernoulliBird"
+        ]
+      },
+      "hero.ZhengYiSao": {
+        "relic_definition_ids": [
+          "relic.RhinocerosOfMapungubwe",
+          "relic.TheLewisChessmen",
+          "relic.MaskOfTutankhamun"
+        ]
+      },
+      "hero.OttoVonBismarck": {
+        "relic_definition_ids": [
+          "relic.RhinocerosOfMapungubwe",
+          "relic.ScarabBeetle",
+          "relic.BaguaMirror"
+        ]
+      },
+      "hero.MycroftHolmes": {
+        "relic_definition_ids": [
+          "relic.GoldenRaftOfElDorado",
+          "relic.Didgeridoo",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.ThomasAlvaEdison": {
+        "relic_definition_ids": [
+          "relic.Lyre",
+          "relic.BernoulliBird",
+          "relic.BookOfTheDead"
+        ]
+      },
+      "hero.FlorenceNightingale": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.TheHolyGrail",
+          "relic.TheLycurgusCup"
+        ]
+      },
+      "hero.LadyKasuga": {
+        "relic_definition_ids": [
+          "relic.HeirloomSealOfTheRealm",
+          "relic.LunarMeteorite",
+          "relic.GoldenRaftOfElDorado"
+        ]
+      },
+      "hero.AdaBlackjack": {
+        "relic_definition_ids": [
+          "relic.HeirloomSealOfTheRealm",
+          "relic.LunarMeteorite",
+          "relic.GoldenRaftOfElDorado"
+        ]
+      },
+      "hero.MarieLaveau": {
+        "relic_definition_ids": [
+          "relic.Planisphere",
+          "relic.Lyre",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.TribalHealer": {
+        "relic_definition_ids": [
+          "relic.NarmerPalette",
+          "relic.TheHolyGrail",
+          "relic.RodOfAsclepius"
+        ]
+      },
+      "hero.AbrahamLincoln": {
+        "relic_definition_ids": [
+          "relic.GoldenRaftOfElDorado",
+          "relic.LunarMeteorite",
+          "relic.GuardianLion"
+        ]
+      },
+      "hero.QueenVictoria": {
+        "relic_definition_ids": [
+          "relic.RhinocerosOfMapungubwe",
+          "relic.UncleSamsCigar",
+          "relic.MaskOfTutankhamun"
+        ]
+      },
+      "hero.Plato": {
+        "relic_definition_ids": [
+          "relic.RuyiJinguBang",
+          "relic.LunarMeteorite",
+          "relic.Abacus"
+        ]
+      },
+      "hero.Nostradamus": {
+        "relic_definition_ids": [
+          "relic.RuyiJinguBang",
+          "relic.LunarMeteorite",
+          "relic.Lyre"
+        ]
+      },
+      "hero.DrJohnWatson": {
+        "relic_definition_ids": [
+          "relic.WatsonsMedicalBag",
+          "relic.NarmerPalette",
+          "relic.RodOfAsclepius"
+        ]
+      },
+      "hero.Hoplit": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Excalibur",
+          "relic.Lyre"
+        ]
+      },
+      "hero.QueenBoudicca": {
+        "relic_definition_ids": [
+          "relic.Mjolnir",
+          "relic.Lyre",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.QinShiHuang": {
+        "relic_definition_ids": [
+          "relic.BookOfTheDead",
+          "relic.NefertitiBust",
+          "relic.SherlocksViolin"
+        ]
+      },
+      "hero.Hector": {
+        "relic_definition_ids": [
+          "relic.Lyre",
+          "relic.Mjolnir",
+          "relic.TibetanPrayerWheel"
+        ]
+      },
+      "hero.EgyptianVizier": {
+        "relic_definition_ids": [
+          "relic.TheSirenVase",
+          "relic.RuyiJinguBang",
+          "relic.LunarMeteorite"
+        ]
+      },
+      "hero.VanHelsing": {
+        "relic_definition_ids": [
+          "relic.BookOfTheDead",
+          "relic.BernoulliBird",
+          "relic.NefertitiBust"
+        ]
+      }
+    },
+    "best_hero_definition_id_by_relic_definition_id": {
+      "relic.ArkOfTheCovenant": "hero.MarieCurie",
+      "relic.SherlocksViolin": "hero_star_up.SherlockHolmesLegendary",
+      "relic.WatsonsMedicalBag": "hero.DrJohnWatson",
+      "relic.TheSirenVase": "hero.HelenOfTroy",
+      "relic.RhinocerosOfMapungubwe": "hero.ZhengYiSao",
+      "relic.GoldenRaftOfElDorado": "hero.RamsesII",
+      "relic.BookOfTheDead": "hero.JoanOfArc",
+      "relic.TheAntikytheraMechanism": "hero.Medusa",
+      "relic.TorchOfPrometheus": "hero.LeonardoDaVinci",
+      "relic.MaskOfTutankhamun": "hero.Tutankhamun",
+      "relic.TheLewisChessmen": "hero.WilliamWallace",
+      "relic.UncleSamsCigar": "hero_star_up.UlyssesSGrantLegendary",
+      "relic.NefertitiBust": "hero.Nefertiti",
+      "relic.RuyiJinguBang": "hero.BenjaminFranklin",
+      "relic.SkyDiscOfNebra": "hero.IsabellaI",
+      "relic.HeirloomSealOfTheRealm": "hero.Saladin",
+      "relic.TheHolyGrail": "hero.FlorenceNightingale",
+      "relic.Excalibur": "hero.Dracula",
+      "relic.TheLycurgusCup": "hero.FlorenceNightingale",
+      "relic.OdysseusBow": "hero.Odysseus",
+      "relic.BernoulliBird": "hero_star_up.AdaLovelaceLegendary",
+      "relic.NarmerPalette": "hero.HarunAlRashid",
+      "relic.RodOfAsclepius": "hero_star_up.HatshepsutLegendary",
+      "relic.StudyInScarlet": "hero.ProfessorJamesMoriarty",
+      "relic.Mjolnir": "hero.MontezumaI"
+    },
+    "@type": "type.googleapis.com/RelicRecommendationDefinitionDTO"
+  }
+]

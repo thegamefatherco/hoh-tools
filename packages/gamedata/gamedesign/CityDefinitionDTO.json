@@ -289,6 +289,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.00112
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.00112
               }
             ]
           }
@@ -368,6 +372,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.003
               }
             ]
@@ -449,6 +457,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.00125
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.00125
               }
             ]
           }
@@ -528,6 +540,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.0017
               }
             ]
@@ -609,6 +625,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0035
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0035
               }
             ]
           }
@@ -688,6 +708,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.017
               }
             ]
@@ -858,6 +882,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0016
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0016
               }
             ]
           }
@@ -935,6 +963,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.0111
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.0111
               }
             ]
@@ -1239,6 +1271,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.00112
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.00112
               }
             ]
           }
@@ -1318,6 +1354,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.003
               }
             ]
@@ -1399,6 +1439,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.00125
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.00125
               }
             ]
           }
@@ -1478,6 +1522,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.0017
               }
             ]
@@ -1559,6 +1607,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0035
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0035
               }
             ]
           }
@@ -1638,6 +1690,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.017
               }
             ]
@@ -1867,6 +1923,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0008
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0008
               }
             ]
           }
@@ -1944,6 +2004,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.0055
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.0055
               }
             ]
@@ -2023,6 +2087,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.00875
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.00875
               }
             ]
           }
@@ -2101,6 +2169,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0095
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0095
               }
             ]
           }
@@ -2178,6 +2250,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.01225
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.01225
               }
             ]
@@ -2368,6 +2444,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0008
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0008
               }
             ]
           }
@@ -2446,6 +2526,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0015
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0015
               }
             ]
           }
@@ -2523,6 +2607,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.002
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.002
               }
             ]
@@ -2827,6 +2915,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.00112
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.00112
               }
             ]
           }
@@ -2906,6 +2998,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.003
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.003
               }
             ]
@@ -2987,6 +3083,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.00125
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.00125
               }
             ]
           }
@@ -3066,6 +3166,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.0017
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.0017
               }
             ]
@@ -3147,6 +3251,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0035
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0035
               }
             ]
           }
@@ -3226,6 +3334,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.017
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.017
               }
             ]
@@ -3430,6 +3542,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0005
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0005
               }
             ]
           }
@@ -3508,6 +3624,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.005
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.005
               }
             ]
           }
@@ -3585,6 +3705,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.0075
               }
             ]
@@ -3739,6 +3863,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0009
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0009
               }
             ]
           }
@@ -3818,6 +3946,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.0035
               }
             ]
@@ -3899,6 +4031,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0052
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0052
               }
             ]
           }
@@ -3978,6 +4114,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.03
               }
             ]
@@ -4136,6 +4276,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0009
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0009
               }
             ]
           }
@@ -4215,6 +4359,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.0035
               }
             ]
@@ -4296,6 +4444,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0052
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0052
               }
             ]
           }
@@ -4375,6 +4527,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.03
               }
             ]
@@ -4577,6 +4733,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0001309252
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.00012110581
               }
             ]
           }
@@ -4666,6 +4826,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.000236472
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.00020573064
               }
             ]
           }
@@ -4867,6 +5031,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0005
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0005
               }
             ]
           }
@@ -4945,6 +5113,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.005
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.005
               }
             ]
           }
@@ -5022,6 +5194,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.0075
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.0075
               }
             ]
@@ -5177,6 +5353,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0009
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0009
               }
             ]
           }
@@ -5256,6 +5436,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.0035
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.0035
               }
             ]
@@ -5337,6 +5521,10 @@
               {
                 "age": "age.LateGothicEra",
                 "factor": 0.0052
+              },
+              {
+                "age": "age.HanseaticEra",
+                "factor": 0.0052
               }
             ]
           }
@@ -5416,6 +5604,10 @@
               },
               {
                 "age": "age.LateGothicEra",
+                "factor": 0.03
+              },
+              {
+                "age": "age.HanseaticEra",
                 "factor": 0.03
               }
             ]

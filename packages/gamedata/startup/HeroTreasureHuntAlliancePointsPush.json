@@ -1,0 +1,679 @@
+[
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "10201",
+      "name": "No Stress",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 52,
+        "crest_id": 4,
+        "crest_color": 5,
+        "icon_color": 1
+      }
+    },
+    "points": 1425,
+    "updated_at": "2026-12-18T16:28:22.426235Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "4905",
+      "name": "Team Taiwan",
+      "member_count": 12,
+      "banner": {
+        "icon_id": 13,
+        "crest_id": 1,
+        "crest_color": 5,
+        "icon_color": 3
+      }
+    },
+    "points": 1925,
+    "updated_at": "2026-12-18T16:39:25.230257Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "8401",
+      "name": "Furia",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 64,
+        "crest_id": 4,
+        "crest_color": 1,
+        "icon_color": 3
+      }
+    },
+    "points": 2780,
+    "updated_at": "2026-12-18T16:48:22.648812Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "10902",
+      "name": "The Oldies",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 21,
+        "crest_id": 1,
+        "crest_color": 5,
+        "icon_color": 3
+      }
+    },
+    "points": 1455,
+    "updated_at": "2026-12-18T16:13:33.145466Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "12606",
+      "name": "Krigs Kattungen",
+      "member_count": 13,
+      "banner": {
+        "icon_id": 12,
+        "crest_id": 7,
+        "crest_color": 10,
+        "icon_color": 5
+      }
+    },
+    "points": 1870,
+    "updated_at": "2026-12-18T17:08:46.707255Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "11905",
+      "name": "Lightbeam",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 5,
+        "crest_id": 1,
+        "crest_color": 5,
+        "icon_color": 3
+      }
+    },
+    "points": 2010,
+    "updated_at": "2026-12-18T16:43:14.121332Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "3803",
+      "name": "Gears for Fears",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 9,
+        "crest_id": 1,
+        "icon_color": 6
+      }
+    },
+    "points": 3080,
+    "updated_at": "2026-12-18T17:01:41.373281Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "18101",
+      "name": "Skurut Hai CZ",
+      "member_count": 16,
+      "banner": {
+        "icon_id": 9,
+        "crest_id": 6,
+        "crest_color": 3,
+        "icon_color": 3
+      }
+    },
+    "points": 750,
+    "updated_at": "2026-12-18T16:49:17.243576Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "16006",
+      "name": "Execution Squad",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 9,
+        "crest_id": 1,
+        "crest_color": 4,
+        "icon_color": 3
+      }
+    },
+    "points": 1040,
+    "updated_at": "2026-12-18T15:58:19.879379Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "3904",
+      "name": "Sieglar",
+      "member_count": 20,
+      "banner": {
+        "crest_id": 1,
+        "crest_color": 2,
+        "icon_color": 3
+      }
+    },
+    "points": 2625,
+    "updated_at": "2026-12-18T15:51:32.372548Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "15904",
+      "name": "Schatzsucher",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 16,
+        "crest_id": 1,
+        "crest_color": 5,
+        "icon_color": 3
+      }
+    },
+    "points": 2900,
+    "updated_at": "2026-12-18T17:04:52.214817Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "9904",
+      "name": "Velká Morava",
+      "member_count": 19,
+      "banner": {
+        "icon_id": 11,
+        "crest_id": 1,
+        "crest_color": 5,
+        "icon_color": 3
+      }
+    },
+    "points": 2300,
+    "updated_at": "2026-12-18T17:08:33.805527Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "3601",
+      "name": "Clueless II",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 13,
+        "crest_id": 1,
+        "crest_color": 3,
+        "icon_color": 3
+      }
+    },
+    "points": 1275,
+    "updated_at": "2026-12-18T17:08:33.782071Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "12406",
+      "name": "Syddanmark",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 4,
+        "crest_id": 1,
+        "crest_color": 1,
+        "icon_color": 3
+      }
+    },
+    "points": 650,
+    "updated_at": "2026-12-18T17:08:52.549428Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "8802",
+      "name": "Japan Alliance",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 24,
+        "crest_id": 1,
+        "crest_color": 5,
+        "icon_color": 3
+      }
+    },
+    "points": 2645,
+    "updated_at": "2026-12-18T16:39:11.420502Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "16110",
+      "name": "Strange Charm",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 21,
+        "crest_id": 1,
+        "crest_color": 2,
+        "icon_color": 3
+      }
+    },
+    "points": 1685,
+    "updated_at": "2026-12-18T16:48:09.611436Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "14203",
+      "name": "Guerreros",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 8,
+        "crest_id": 1,
+        "crest_color": 5,
+        "icon_color": 3
+      }
+    },
+    "points": 2790,
+    "updated_at": "2026-12-18T16:50:46.121636Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "2901",
+      "name": "Hallo",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 19,
+        "crest_id": 8,
+        "icon_color": 3
+      }
+    },
+    "points": 4210,
+    "updated_at": "2026-12-18T16:49:59.056230Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "18107",
+      "name": "Kampfzwerge",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 8,
+        "crest_id": 1,
+        "crest_color": 3,
+        "icon_color": 3
+      }
+    },
+    "points": 33665,
+    "updated_at": "2026-12-17T11:44:20.918071Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "3903",
+      "name": "TuckFrump",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 25,
+        "crest_id": 6,
+        "crest_color": 5,
+        "icon_color": 3
+      }
+    },
+    "points": 26270,
+    "updated_at": "2026-12-17T06:01:48.489744Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "8006",
+      "name": "Free Play",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 24,
+        "crest_id": 1,
+        "crest_color": 3,
+        "icon_color": 3
+      }
+    },
+    "points": 25350,
+    "updated_at": "2026-12-17T09:27:22.935236Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "4905",
+      "name": "Team Taiwan",
+      "member_count": 12,
+      "banner": {
+        "icon_id": 13,
+        "crest_id": 1,
+        "crest_color": 5,
+        "icon_color": 3
+      }
+    },
+    "points": 26705,
+    "updated_at": "2026-12-17T06:24:53.442862Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "17501",
+      "name": "Neustart",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 2,
+        "crest_id": 1,
+        "crest_color": 2,
+        "icon_color": 3
+      }
+    },
+    "points": 71600,
+    "updated_at": "2026-12-17T11:29:43.900Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "15701",
+      "name": "DUTCHARMY",
+      "member_count": 15,
+      "banner": {
+        "icon_id": 7,
+        "crest_id": 1,
+        "crest_color": 4,
+        "icon_color": 3
+      }
+    },
+    "points": 23285,
+    "updated_at": "2026-12-17T09:53:05.404072Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "16805",
+      "name": "FranceLibre",
+      "member_count": 19,
+      "banner": {
+        "icon_id": 43,
+        "crest_id": 4,
+        "crest_color": 2
+      }
+    },
+    "points": 30865,
+    "updated_at": "2026-12-17T11:28:45.401555Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "14203",
+      "name": "Guerreros",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 8,
+        "crest_id": 1,
+        "crest_color": 5,
+        "icon_color": 3
+      }
+    },
+    "points": 55270,
+    "updated_at": "2026-12-17T09:02:29.594500Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "2901",
+      "name": "Hallo",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 19,
+        "crest_id": 8,
+        "icon_color": 3
+      }
+    },
+    "points": 67830,
+    "updated_at": "2026-12-17T11:32:14.834056Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "18101",
+      "name": "Skurut Hai CZ",
+      "member_count": 16,
+      "banner": {
+        "icon_id": 9,
+        "crest_id": 6,
+        "crest_color": 3,
+        "icon_color": 3
+      }
+    },
+    "points": 27800,
+    "updated_at": "2026-12-17T09:17:48.688036Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "12606",
+      "name": "Krigs Kattungen",
+      "member_count": 13,
+      "banner": {
+        "icon_id": 12,
+        "crest_id": 7,
+        "crest_color": 10,
+        "icon_color": 5
+      }
+    },
+    "points": 36360,
+    "updated_at": "2026-12-17T10:57:21.372046Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "7501",
+      "name": "Pohoda",
+      "member_count": 16,
+      "banner": {
+        "icon_id": 42,
+        "crest_id": 1,
+        "crest_color": 5,
+        "icon_color": 3
+      }
+    },
+    "points": 34635,
+    "updated_at": "2026-12-17T11:32:10.303788Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "12406",
+      "name": "Syddanmark",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 4,
+        "crest_id": 1,
+        "crest_color": 1,
+        "icon_color": 3
+      }
+    },
+    "points": 26725,
+    "updated_at": "2026-12-17T11:51:22.787311Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "8401",
+      "name": "Furia",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 64,
+        "crest_id": 4,
+        "crest_color": 1,
+        "icon_color": 3
+      }
+    },
+    "points": 50875,
+    "updated_at": "2026-12-17T07:41:32.687566Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "8801",
+      "name": "Seiya",
+      "member_count": 14,
+      "banner": {
+        "icon_id": 9,
+        "crest_id": 1,
+        "icon_color": 3
+      }
+    },
+    "points": 33515,
+    "updated_at": "2026-12-17T09:58:05.579866Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "1303",
+      "name": "The Legends",
+      "member_count": 17,
+      "banner": {
+        "icon_id": 50,
+        "crest_id": 9,
+        "crest_color": 10,
+        "icon_color": 5
+      }
+    },
+    "points": 42240,
+    "updated_at": "2026-12-17T10:07:00.776561Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "3803",
+      "name": "Gears for Fears",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 9,
+        "crest_id": 1,
+        "icon_color": 6
+      }
+    },
+    "points": 48270,
+    "updated_at": "2026-12-17T11:20:32.840471Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "alliance": {
+      "alliance_id": "3901",
+      "name": "Beta Varangians",
+      "member_count": 20,
+      "banner": {
+        "icon_id": 8,
+        "crest_id": 1,
+        "crest_color": 4,
+        "icon_color": 2
+      }
+    },
+    "points": 62850,
+    "updated_at": "2026-12-17T11:31:20.495502Z",
+    "league": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntAlliancePointsPush"
+  }
+]

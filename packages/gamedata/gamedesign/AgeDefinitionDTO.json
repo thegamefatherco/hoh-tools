@@ -1,0 +1,122 @@
+[
+  {
+    "id": "age.DawnAge",
+    "order": 1,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.LateGothicEra",
+    "order": 15,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.Arabia",
+    "order": 1004,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.Mayas",
+    "order": 1003,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.MinoanEra",
+    "order": 4,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.IberianEra",
+    "order": 11,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.ByzantineEra",
+    "order": 8,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.ComingSoon",
+    "order": 17,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.FeudalAge",
+    "order": 10,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.StoneAge",
+    "order": 2,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.Vikings",
+    "order": 1002,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.ClassicGreece",
+    "order": 5,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.Ithaka",
+    "order": 1006,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.HanseaticEra",
+    "order": 16,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.KingdomOfSicily",
+    "order": 12,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.BronzeAge",
+    "order": 3,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.EarlyGothicEra",
+    "order": 14,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.HighMiddleAges",
+    "order": 13,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.EarlyRome",
+    "order": 6,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.RomanEmpire",
+    "order": 7,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.AncientEgyptEvent",
+    "order": 1005,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.AgeOfTheFranks",
+    "order": 9,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.China",
+    "order": 1001,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  },
+  {
+    "id": "age.Egypt",
+    "order": 1000,
+    "@type": "type.googleapis.com/AgeDefinitionDTO"
+  }
+]

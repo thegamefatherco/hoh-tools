@@ -1,0 +1,6605 @@
+[
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7733248"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7733248"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "72744960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "13631488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "13631488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "131072000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7208960"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7208960"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "67502080"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "12976128"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "12976128"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "125173760"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "6684672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "6684672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "62259200"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "14286848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "14286848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "136970240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "37355520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "37355520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "333250560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "36700160"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "36700160"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "327680000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "35258368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "35258368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "317194240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "34603008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "34603008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "311623680"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "38010880"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "38010880"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "338821120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "33947648"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "33947648"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "306053120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18874368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18874368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "178257920"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "19529728"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "19529728"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "184156160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18219008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18219008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "172359680"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9830400"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9830400"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "93716480"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9306112"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9306112"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "88473600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "8781824"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "8781824"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "83230720"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "25427968"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "25427968"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "236584960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "36700160"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "36700160"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "327680000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "37355520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "37355520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "333250560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9830400"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9830400"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "93716480"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9306112"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9306112"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "88473600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "38010880"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "38010880"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "338821120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "8781824"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "8781824"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "83230720"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "39452672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "39452672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "350617600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40960000"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40960000"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "362414080"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40239104"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40239104"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "356515840"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16908288"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16908288"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "160563200"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16252928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16252928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "154664960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "15597568"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "15597568"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "148766720"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "14286848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "14286848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "136970240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "13631488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "13631488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "131072000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26411008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26411008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "246415360"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "12976128"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "12976128"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "125173760"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "27394048"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "27394048"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "256245760"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "19529728"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "19529728"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "184156160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18219008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18219008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "172359680"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18874368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18874368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "178257920"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "43384832"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "43384832"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "383385600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "30015488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "30015488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "275906560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "44171264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "44171264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "390594560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "32636928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "32636928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "295567360"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42467328"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42467328"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "375521280"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "31326208"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "31326208"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "285736960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40239104"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40239104"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "356515840"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40960000"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40960000"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "362414080"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "39452672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "39452672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "350617600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11403264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11403264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "109445120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11927552"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11927552"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "114688000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "10878976"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "10878976"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "104202240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "4587520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "4587520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42598400"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7733248"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7733248"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "72744960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5111808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5111808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "47513600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "6684672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "6684672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "62259200"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7208960"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7208960"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "67502080"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "35258368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "35258368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "317194240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "34603008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "34603008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "311623680"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "35258368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "35258368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "317194240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "33947648"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "33947648"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "306053120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5636096"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5636096"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "52428800"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "44171264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "44171264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "390594560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "43384832"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "43384832"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "383385600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42467328"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42467328"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "375521280"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "43384832"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "43384832"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "383385600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42467328"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42467328"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "375521280"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "44171264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "44171264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "390594560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "25427968"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "25427968"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "236584960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26411008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26411008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "246415360"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "27394048"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "27394048"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "256245760"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "15597568"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "15597568"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "148766720"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "15597568"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "15597568"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "148766720"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16252928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16252928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "154664960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16908288"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16908288"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "160563200"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16908288"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16908288"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "160563200"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16252928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16252928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "154664960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "25427968"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "25427968"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "236584960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26411008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26411008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "246415360"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "27394048"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "27394048"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "256245760"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18219008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18219008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "172359680"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "19529728"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "19529728"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "184156160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18874368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18874368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "178257920"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "22478848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "22478848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "208732160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "23461888"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "23461888"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "216924160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "33947648"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "33947648"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "306053120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "34603008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "34603008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "311623680"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "21495808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "21495808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "200540160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "8781824"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "8781824"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "83230720"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "19529728"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "19529728"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "184156160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18874368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18874368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "178257920"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18219008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18219008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "172359680"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40960000"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40960000"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "362414080"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18219008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18219008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "172359680"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40239104"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40239104"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "356515840"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "21495808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "21495808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "200540160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "39452672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "39452672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "350617600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "22478848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "22478848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "208732160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "23461888"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "23461888"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "216924160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9830400"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9830400"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "93716480"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9306112"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9306112"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "88473600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "19529728"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "19529728"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "184156160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_AgeOfTheFranks_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18874368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "18874368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "178257920"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "35258368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "35258368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "317194240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "12976128"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "12976128"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "125173760"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "13631488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "13631488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "131072000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "14286848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "14286848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "136970240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "25427968"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "25427968"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "236584960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "27394048"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "27394048"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "256245760"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "33947648"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "33947648"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "306053120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26411008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26411008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "246415360"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "34603008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "34603008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "311623680"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "31326208"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "31326208"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "285736960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "30015488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "30015488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "275906560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "32636928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "32636928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "295567360"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "4587520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "4587520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42598400"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5111808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5111808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "47513600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5636096"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5636096"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "52428800"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "15597568"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "15597568"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "148766720"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16908288"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16908288"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "160563200"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16252928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16252928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "154664960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16252928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16252928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "154664960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "15597568"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "15597568"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "148766720"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9830400"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9830400"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "93716480"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ByzantineEra_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16908288"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "16908288"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "160563200"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "21495808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "21495808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "200540160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "10878976"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "10878976"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "104202240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11403264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11403264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "109445120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "22478848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "22478848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "208732160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "23461888"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "23461888"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "216924160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11927552"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11927552"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "114688000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "4587520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "4587520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42598400"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "32636928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "32636928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "295567360"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "31326208"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "31326208"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "285736960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5111808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5111808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "47513600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5636096"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5636096"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "52428800"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "13631488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "13631488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "131072000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "12976128"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "12976128"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "125173760"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "14286848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "14286848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "136970240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "30015488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "30015488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "275906560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "10878976"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "10878976"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "104202240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11927552"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11927552"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "114688000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11403264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11403264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "109445120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "36700160"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "36700160"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "327680000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40960000"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40960000"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "362414080"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "38010880"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "38010880"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "338821120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "37355520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "37355520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "333250560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "39452672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "39452672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "350617600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40239104"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40239104"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "356515840"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7208960"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7208960"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "67502080"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7733248"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7733248"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "72744960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "6684672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "6684672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "62259200"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_StoneAge_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "2621440"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "2621440"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26214400"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "23461888"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "23461888"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "216924160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "22478848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "22478848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "208732160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "21495808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "21495808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "200540160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "23461888"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "23461888"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "216924160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "33947648"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "33947648"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "306053120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "34603008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "34603008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "311623680"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9830400"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9830400"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "93716480"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HighMiddleAges_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "35258368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "35258368"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "317194240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9306112"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9306112"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "88473600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "8781824"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "8781824"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "83230720"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11927552"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11927552"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "114688000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "10878976"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "10878976"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "104202240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11403264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11403264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "109445120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "4587520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "4587520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42598400"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "38010880"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "38010880"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "338821120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5111808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5111808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "47513600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "37355520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "37355520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "333250560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5636096"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5636096"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "52428800"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "25427968"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "25427968"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "236584960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "36700160"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "36700160"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "327680000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26411008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26411008"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "246415360"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_IberianEra_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "27394048"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "27394048"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "256245760"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "32636928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "32636928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "295567360"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "22478848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "22478848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "208732160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_FeudalAge_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "21495808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "21495808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "200540160"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "30015488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "30015488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "275906560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "31326208"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "31326208"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "285736960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5636096"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5636096"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "52428800"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42467328"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42467328"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "375521280"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "43384832"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "43384832"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "383385600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "4587520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "4587520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42598400"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "44171264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "44171264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "390594560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_BronzeAge_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5111808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "5111808"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "47513600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "38010880"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "38010880"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "338821120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "37355520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "37355520"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "333250560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyGothicEra_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "36700160"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "36700160"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "327680000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40239104"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40239104"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "356515840"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40960000"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "40960000"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "362414080"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_LateGothicEra_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "39452672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "39452672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "350617600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42467328"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "42467328"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "375521280"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "43384832"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "43384832"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "383385600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_HanseaticEra_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "44171264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "44171264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "390594560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "14286848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "14286848"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "136970240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "13631488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "13631488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "131072000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_RomanEmpire_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "12976128"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "12976128"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "125173760"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_StoneAge_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "2621440"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "2621440"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26214400"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "30015488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "30015488"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "275906560"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "31326208"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "31326208"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "285736960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_KingdomOfSicily_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "32636928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "32636928"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "295567360"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "8781824"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "8781824"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "83230720"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_ClassicGreece_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9306112"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "9306112"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "88473600"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7733248"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7733248"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "72744960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "10878976"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "10878976"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "104202240"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11927552"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11927552"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "114688000"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7208960"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7208960"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "67502080"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_EarlyRome_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11403264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "11403264"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "109445120"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "6684672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "6684672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "62259200"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "6684672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "6684672"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "62259200"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7208960"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7208960"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "67502080"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_StoneAge_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "2621440"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "2621440"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "26214400"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  },
+  {
+    "definition_id": "hero_building_boost.Building_MinoanEra_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "boosts": [
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7733248"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "7733248"
+        }
+      },
+      {
+        "order": 5,
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_BARRACKS",
+        "value": {
+          "raw_value": "72744960"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroBuildingBoostComponentDTO"
+  }
+]

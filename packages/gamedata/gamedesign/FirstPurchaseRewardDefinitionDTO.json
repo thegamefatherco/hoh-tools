@@ -1,0 +1,101 @@
+[
+  {
+    "id": "first_purchase_reward.helen_purchase_rewards",
+    "tiers": [
+      {
+        "id": "first_purchase_reward_tier.helen_purchase_rewards_any",
+        "collect": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+              "base_data": {
+                "id": "FirstPurchaseReward_Helen_Any_Coins"
+              },
+              "dynamic_definition_id": "dynamic_action_change.Dac_Reward_Coins_30",
+              "amount": 1
+            },
+            {
+              "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+              "base_data": {
+                "id": "FirstPurchaseReward_Helen_Any_Food"
+              },
+              "dynamic_definition_id": "dynamic_action_change.Dac_Reward_Food_40",
+              "amount": 1
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.premium",
+              "amount": "50"
+            }
+          ]
+        }
+      },
+      {
+        "id": "first_purchase_reward_tier.helen_purchase_rewards_1499",
+        "min_tier": 15,
+        "min_product_id": "hec_ig_tier_15",
+        "collect": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.hero_xp",
+              "amount": "5000"
+            },
+            {
+              "@type": "type.googleapis.com/SelectionKitRewardDTO",
+              "base_data": {
+                "id": "FirstPurchaseReward_Helen_1499_Crests"
+              },
+              "selection_kit": "selection_kit.SelectionKit_current_era_teslacrests_50",
+              "amount": 1
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.premium",
+              "amount": "100"
+            }
+          ]
+        },
+        "min_browser_product_id": "hec_ig_tier_15_browser"
+      },
+      {
+        "id": "first_purchase_reward_tier.helen_purchase_rewards_3499",
+        "min_tier": 35,
+        "min_product_id": "hec_ig_tier_35",
+        "collect": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_common",
+              "amount": "2"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.mastery_points",
+              "amount": "2000"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_legendary_part",
+              "amount": "4"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.premium",
+              "amount": "200"
+            }
+          ]
+        },
+        "min_browser_product_id": "hec_ig_tier_35_browser"
+      }
+    ],
+    "@type": "type.googleapis.com/FirstPurchaseRewardDefinitionDTO"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "trainings": [
+      {
+        "id": "636973",
+        "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Ranged_1",
+        "building_id": {
+          "bytes": "ZVKZC4MdThud9Tq2lA32PA=="
+        },
+        "hero_definition_id": "hero.AbrahamLincoln",
+        "start_time": "2026-12-17T12:07:20.818612Z"
+      },
+      {
+        "id": "621806",
+        "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Cavalry_1",
+        "building_id": {
+          "bytes": "TWW5/h9CT6KyiOySpwbd8w=="
+        },
+        "hero_definition_id": "hero.AttilaTheHun",
+        "start_time": "2026-12-17T12:07:21.776612Z"
+      },
+      {
+        "id": "588750",
+        "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Infantry_3",
+        "building_id": {
+          "bytes": "6Un9HHsCQZmW379AUbmTPQ=="
+        },
+        "hero_definition_id": "hero.DArtagnan",
+        "start_time": "2026-12-17T12:07:21.285612Z"
+      },
+      {
+        "id": "631891",
+        "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_HeavyInfantry_1",
+        "building_id": {
+          "bytes": "deleKv26Q4uXb4RmcTAunw=="
+        },
+        "hero_definition_id": "hero.InspectorLestrade",
+        "start_time": "2026-12-15T21:00:08.427469Z"
+      },
+      {
+        "id": "627152",
+        "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Siege_1",
+        "building_id": {
+          "bytes": "B9tsbGfQSMGtgBt6cAWmGw=="
+        },
+        "hero_definition_id": "hero.QinShiHuang",
+        "start_time": "2026-12-18T05:13:19.657452Z"
+      }
+    ],
+    "@type": "type.googleapis.com/HeroAbilityTrainingPush"
+  }
+]

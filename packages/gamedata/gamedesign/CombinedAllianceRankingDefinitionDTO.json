@@ -1,0 +1,13 @@
+[
+  {
+    "id": "combined_ranking.alliance-total",
+    "ranking": "AllianceRankingType_TOTAL",
+    "combined_rankings": [
+      {
+        "ranking": "AllianceRankingType_MEMBER_TOTAL",
+        "factor": 1.0
+      }
+    ],
+    "@type": "type.googleapis.com/CombinedAllianceRankingDefinitionDTO"
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "world.TeslaStormPurple",
+    "order": 4,
+    "continent_definition_id": [
+      "continent.TeslaStormPurple"
+    ],
+    "world_type_definition_id": "world_type.tesla_storm",
+    "@type": "type.googleapis.com/WorldDefinitionDTO"
+  },
+  {
+    "id": "world.TeslaStormYellow",
+    "order": 3,
+    "continent_definition_id": [
+      "continent.TeslaStormYellow"
+    ],
+    "world_type_definition_id": "world_type.tesla_storm",
+    "@type": "type.googleapis.com/WorldDefinitionDTO"
+  },
+  {
+    "id": "world.SiegeOfOrleans",
+    "continent_definition_id": [
+      "continent.SiegeOfOrleans"
+    ],
+    "world_type_definition_id": "world_type.historic_battle",
+    "@type": "type.googleapis.com/WorldDefinitionDTO"
+  },
+  {
+    "id": "world.SpartasLastStand",
+    "order": 1,
+    "continent_definition_id": [
+      "continent.SpartasLastStand"
+    ],
+    "world_type_definition_id": "world_type.historic_battle",
+    "@type": "type.googleapis.com/WorldDefinitionDTO"
+  },
+  {
+    "id": "world.TeslaStormBlue",
+    "continent_definition_id": [
+      "continent.TeslaStormBlue"
+    ],
+    "world_type_definition_id": "world_type.tesla_storm",
+    "@type": "type.googleapis.com/WorldDefinitionDTO"
+  },
+  {
+    "id": "world.Starter",
+    "continent_definition_id": [
+      "continent.Panganea",
+      "continent.DesertDelta",
+      "continent.EasternValley",
+      "continent.VolcanicJungle",
+      "continent.FrozenFjord",
+      "continent.EmeraldHighlands"
+    ],
+    "world_type_definition_id": "world_type.campaign",
+    "@type": "type.googleapis.com/WorldDefinitionDTO"
+  },
+  {
+    "id": "world.TeslaStormRed",
+    "order": 2,
+    "continent_definition_id": [
+      "continent.TeslaStormRed"
+    ],
+    "world_type_definition_id": "world_type.tesla_storm",
+    "@type": "type.googleapis.com/WorldDefinitionDTO"
+  },
+  {
+    "id": "world.FallOfTroy",
+    "order": 1,
+    "continent_definition_id": [
+      "continent.FallOfTroy"
+    ],
+    "world_type_definition_id": "world_type.historic_battle",
+    "@type": "type.googleapis.com/WorldDefinitionDTO"
+  },
+  {
+    "id": "world.TeslaStormGreen",
+    "order": 1,
+    "continent_definition_id": [
+      "continent.TeslaStormGreen"
+    ],
+    "world_type_definition_id": "world_type.tesla_storm",
+    "@type": "type.googleapis.com/WorldDefinitionDTO"
+  }
+]

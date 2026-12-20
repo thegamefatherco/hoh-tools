@@ -1,0 +1,79 @@
+[
+  {
+    "payment_target_id": "hero.AdaLovelace",
+    "payment_component_id": "hero_star_up.AdaLovelaceLegendary",
+    "resources": [
+      {
+        "definition_id": "resource.ada_lovelace_legendary_fragment",
+        "amount": "10"
+      }
+    ],
+    "@type": "type.googleapis.com/PartialPaymentProgressDTO"
+  },
+  {
+    "payment_target_id": "technology.Technology_ByzantineEra_PrecisionArmguards",
+    "payment_component_id": "research_component.Research_Technology_ByzantineEra_PrecisionArmguards",
+    "resources": [
+      {
+        "definition_id": "resource.research_points",
+        "amount": "40"
+      }
+    ],
+    "@type": "type.googleapis.com/PartialPaymentProgressDTO"
+  },
+  {
+    "payment_target_id": "hero.UlyssesSGrant",
+    "payment_component_id": "hero_star_up.UlyssesSGrantLegendary",
+    "resources": [
+      {
+        "definition_id": "resource.ulysses_grant_legendary_fragment",
+        "amount": "10"
+      }
+    ],
+    "@type": "type.googleapis.com/PartialPaymentProgressDTO"
+  },
+  {
+    "payment_target_id": "hero.MiyamotoMusashi",
+    "payment_component_id": "hero_star_up.MiyamotoMusashiLegendary",
+    "resources": [
+      {
+        "definition_id": "resource.miyamoto_musashi_legendary_fragment",
+        "amount": "20"
+      }
+    ],
+    "@type": "type.googleapis.com/PartialPaymentProgressDTO"
+  },
+  {
+    "payment_target_id": "technology.Technology_ByzantineEra_Polyculture",
+    "payment_component_id": "research_component.Research_Technology_ByzantineEra_Polyculture",
+    "resources": [
+      {
+        "definition_id": "resource.research_points",
+        "amount": "45"
+      }
+    ],
+    "@type": "type.googleapis.com/PartialPaymentProgressDTO"
+  },
+  {
+    "payment_target_id": "hero.MycroftHolmes",
+    "payment_component_id": "hero_star_up.MycroftHolmesLegendary",
+    "resources": [
+      {
+        "definition_id": "resource.mycroft_holmes_legendary_fragment",
+        "amount": "10"
+      }
+    ],
+    "@type": "type.googleapis.com/PartialPaymentProgressDTO"
+  },
+  {
+    "payment_target_id": "hero.KingMinos",
+    "payment_component_id": "hero_star_up.KingMinosLegendary",
+    "resources": [
+      {
+        "definition_id": "resource.king_minos_legendary_fragment",
+        "amount": "20"
+      }
+    ],
+    "@type": "type.googleapis.com/PartialPaymentProgressDTO"
+  }
+]

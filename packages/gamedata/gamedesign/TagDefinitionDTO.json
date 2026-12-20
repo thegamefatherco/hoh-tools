@@ -1,0 +1,18 @@
+[
+  {
+    "definition_id": "tag.MoriartyLabyrinth_Boss",
+    "@type": "type.googleapis.com/TagDefinitionDTO"
+  },
+  {
+    "definition_id": "tag.MoriartyLabyrinth_Battle",
+    "@type": "type.googleapis.com/TagDefinitionDTO"
+  },
+  {
+    "definition_id": "tag.MoriartyLabyrinth_Elite",
+    "@type": "type.googleapis.com/TagDefinitionDTO"
+  },
+  {
+    "definition_id": "tag.MoriartyLabyrinth_MiniBoss",
+    "@type": "type.googleapis.com/TagDefinitionDTO"
+  }
+]

@@ -1,0 +1,737 @@
+[
+  {
+    "id": "unit_type.Ghost",
+    "fallback_stats": [
+      {
+        "id": "unit_stat_value.hittime_early",
+        "stat_definition_id": "unit_stat.HitTime",
+        "value": {
+          "raw_value": "17498"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ghost_Accuracy",
+        "stat_definition_id": "unit_stat.Accuracy",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ghost_Evasion",
+        "stat_definition_id": "unit_stat.Evasion",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.Ghost_CritChance",
+        "stat_definition_id": "unit_stat.CritChance",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ghost_CritDamage",
+        "stat_definition_id": "unit_stat.CritDamage",
+        "value": {
+          "raw_value": "98304"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ghost_SquadSize",
+        "stat_definition_id": "unit_stat.SquadSize",
+        "value": {
+          "raw_value": "393216"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ghost_AssetRadius",
+        "stat_definition_id": "unit_stat.AssetRadius",
+        "value": {
+          "raw_value": "13107"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ghost_SquadSpacingX",
+        "stat_definition_id": "unit_stat.SquadSpacingX",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ghost_SquadSpacingY",
+        "stat_definition_id": "unit_stat.SquadSpacingY",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "excluded_from_battle_end": true,
+    "@type": "type.googleapis.com/HeroUnitTypeDefinitionDTO"
+  },
+  {
+    "id": "unit_type.Ranged",
+    "fallback_stats": [
+      {
+        "id": "unit_stat_value.hittime_mid",
+        "stat_definition_id": "unit_stat.HitTime",
+        "value": {
+          "raw_value": "34931"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ranged_Accuracy",
+        "stat_definition_id": "unit_stat.Accuracy",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ranged_Evasion",
+        "stat_definition_id": "unit_stat.Evasion",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.Ranged_CritChance",
+        "stat_definition_id": "unit_stat.CritChance",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ranged_CritDamage",
+        "stat_definition_id": "unit_stat.CritDamage",
+        "value": {
+          "raw_value": "98304"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ranged_SquadSize",
+        "stat_definition_id": "unit_stat.SquadSize",
+        "value": {
+          "raw_value": "393216"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ranged_AssetRadius",
+        "stat_definition_id": "unit_stat.AssetRadius",
+        "value": {
+          "raw_value": "13107"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ranged_SquadSpacingX",
+        "stat_definition_id": "unit_stat.SquadSpacingX",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ranged_SquadSpacingY",
+        "stat_definition_id": "unit_stat.SquadSpacingY",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "filterable": true,
+    "@type": "type.googleapis.com/HeroUnitTypeDefinitionDTO"
+  },
+  {
+    "id": "unit_type.HeavyInfantry",
+    "fallback_stats": [
+      {
+        "id": "unit_stat_value.hittime_late",
+        "stat_definition_id": "unit_stat.HitTime",
+        "value": {
+          "raw_value": "43713"
+        }
+      },
+      {
+        "id": "unit_stat_value.HeavyInfantry_Accuracy",
+        "stat_definition_id": "unit_stat.Accuracy",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.HeavyInfantry_Evasion",
+        "stat_definition_id": "unit_stat.Evasion",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.HeavyInfantry_CritChance",
+        "stat_definition_id": "unit_stat.CritChance",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "id": "unit_stat_value.HeavyInfantry_CritDamage",
+        "stat_definition_id": "unit_stat.CritDamage",
+        "value": {
+          "raw_value": "98304"
+        }
+      },
+      {
+        "id": "unit_stat_value.HeavyInfantry_SquadSize",
+        "stat_definition_id": "unit_stat.SquadSize",
+        "value": {
+          "raw_value": "262144"
+        }
+      },
+      {
+        "id": "unit_stat_value.HeavyInfantry_AssetRadius",
+        "stat_definition_id": "unit_stat.AssetRadius",
+        "value": {
+          "raw_value": "13107"
+        }
+      },
+      {
+        "id": "unit_stat_value.HeavyInfantry_SquadSpacingX",
+        "stat_definition_id": "unit_stat.SquadSpacingX",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "id": "unit_stat_value.HeavyInfantry_SquadSpacingY",
+        "stat_definition_id": "unit_stat.SquadSpacingY",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "filterable": true,
+    "@type": "type.googleapis.com/HeroUnitTypeDefinitionDTO"
+  },
+  {
+    "id": "unit_type.AllyZhengYiSao",
+    "fallback_stats": [
+      {
+        "id": "unit_stat_value.hittime_early",
+        "stat_definition_id": "unit_stat.HitTime",
+        "value": {
+          "raw_value": "17498"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyZhengYiSao_Accuracy",
+        "stat_definition_id": "unit_stat.Accuracy",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyZhengYiSao_Evasion",
+        "stat_definition_id": "unit_stat.Evasion",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.AllyZhengYiSao_CritChance",
+        "stat_definition_id": "unit_stat.CritChance",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyZhengYiSao_CritDamage",
+        "stat_definition_id": "unit_stat.CritDamage",
+        "value": {
+          "raw_value": "98304"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyZhengYiSao_SquadSize",
+        "stat_definition_id": "unit_stat.SquadSize",
+        "value": {
+          "raw_value": "393216"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyZhengYiSao_AssetRadius",
+        "stat_definition_id": "unit_stat.AssetRadius",
+        "value": {
+          "raw_value": "13107"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyZhengYiSao_SquadSpacingX",
+        "stat_definition_id": "unit_stat.SquadSpacingX",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyZhengYiSao_SquadSpacingY",
+        "stat_definition_id": "unit_stat.SquadSpacingY",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroUnitTypeDefinitionDTO"
+  },
+  {
+    "id": "unit_type.Spawner",
+    "fallback_stats": [
+      {
+        "id": "unit_stat_value.hittime_early",
+        "stat_definition_id": "unit_stat.HitTime",
+        "value": {
+          "raw_value": "17498"
+        }
+      },
+      {
+        "id": "unit_stat_value.Spawner_Accuracy",
+        "stat_definition_id": "unit_stat.Accuracy",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.Spawner_Evasion",
+        "stat_definition_id": "unit_stat.Evasion",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.Spawner_CritChance",
+        "stat_definition_id": "unit_stat.CritChance",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.Spawner_CritDamage",
+        "stat_definition_id": "unit_stat.CritDamage",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.Spawner_SquadSize",
+        "stat_definition_id": "unit_stat.SquadSize",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.Spawner_AssetRadius",
+        "stat_definition_id": "unit_stat.AssetRadius",
+        "value": {
+          "raw_value": "13107"
+        }
+      },
+      {
+        "id": "unit_stat_value.Spawner_SquadSpacingX",
+        "stat_definition_id": "unit_stat.SquadSpacingX",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "id": "unit_stat_value.Spawner_SquadSpacingY",
+        "stat_definition_id": "unit_stat.SquadSpacingY",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroUnitTypeDefinitionDTO"
+  },
+  {
+    "id": "unit_type.Siege",
+    "fallback_stats": [
+      {
+        "id": "unit_stat_value.hittime_mid",
+        "stat_definition_id": "unit_stat.HitTime",
+        "value": {
+          "raw_value": "34931"
+        }
+      },
+      {
+        "id": "unit_stat_value.Siege_Accuracy",
+        "stat_definition_id": "unit_stat.Accuracy",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.Siege_Evasion",
+        "stat_definition_id": "unit_stat.Evasion",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.Siege_CritChance",
+        "stat_definition_id": "unit_stat.CritChance",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "id": "unit_stat_value.Siege_CritDamage",
+        "stat_definition_id": "unit_stat.CritDamage",
+        "value": {
+          "raw_value": "98304"
+        }
+      },
+      {
+        "id": "unit_stat_value.Siege_SquadSize",
+        "stat_definition_id": "unit_stat.SquadSize",
+        "value": {
+          "raw_value": "131072"
+        }
+      },
+      {
+        "id": "unit_stat_value.Siege_AssetRadius",
+        "stat_definition_id": "unit_stat.AssetRadius",
+        "value": {
+          "raw_value": "26214"
+        }
+      },
+      {
+        "id": "unit_stat_value.Siege_SquadSpacingX",
+        "stat_definition_id": "unit_stat.SquadSpacingX",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "id": "unit_stat_value.Siege_SquadSpacingY",
+        "stat_definition_id": "unit_stat.SquadSpacingY",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "filterable": true,
+    "@type": "type.googleapis.com/HeroUnitTypeDefinitionDTO"
+  },
+  {
+    "id": "unit_type.Ally",
+    "fallback_stats": [
+      {
+        "id": "unit_stat_value.hittime_early",
+        "stat_definition_id": "unit_stat.HitTime",
+        "value": {
+          "raw_value": "17498"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ally_Accuracy",
+        "stat_definition_id": "unit_stat.Accuracy",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ally_Evasion",
+        "stat_definition_id": "unit_stat.Evasion",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.Ally_CritChance",
+        "stat_definition_id": "unit_stat.CritChance",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ally_CritDamage",
+        "stat_definition_id": "unit_stat.CritDamage",
+        "value": {
+          "raw_value": "98304"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ally_SquadSize",
+        "stat_definition_id": "unit_stat.SquadSize",
+        "value": {
+          "raw_value": "393216"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ally_AssetRadius",
+        "stat_definition_id": "unit_stat.AssetRadius",
+        "value": {
+          "raw_value": "13107"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ally_SquadSpacingX",
+        "stat_definition_id": "unit_stat.SquadSpacingX",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "id": "unit_stat_value.Ally_SquadSpacingY",
+        "stat_definition_id": "unit_stat.SquadSpacingY",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroUnitTypeDefinitionDTO"
+  },
+  {
+    "id": "unit_type.Gate",
+    "fallback_stats": [
+      {
+        "id": "unit_stat_value.hittime_early",
+        "stat_definition_id": "unit_stat.HitTime",
+        "value": {
+          "raw_value": "17498"
+        }
+      },
+      {
+        "id": "unit_stat_value.Gate_Accuracy",
+        "stat_definition_id": "unit_stat.Accuracy",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.Gate_Evasion",
+        "stat_definition_id": "unit_stat.Evasion",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.Gate_CritChance",
+        "stat_definition_id": "unit_stat.CritChance",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.Gate_CritDamage",
+        "stat_definition_id": "unit_stat.CritDamage",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.Gate_SquadSize",
+        "stat_definition_id": "unit_stat.SquadSize",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.Gate_AssetRadius",
+        "stat_definition_id": "unit_stat.AssetRadius",
+        "value": {
+          "raw_value": "26214"
+        }
+      },
+      {
+        "id": "unit_stat_value.Gate_SquadSpacingX",
+        "stat_definition_id": "unit_stat.SquadSpacingX",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "id": "unit_stat_value.Gate_SquadSpacingY",
+        "stat_definition_id": "unit_stat.SquadSpacingY",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroUnitTypeDefinitionDTO"
+  },
+  {
+    "id": "unit_type.Cavalry",
+    "fallback_stats": [
+      {
+        "id": "unit_stat_value.hittime_mid",
+        "stat_definition_id": "unit_stat.HitTime",
+        "value": {
+          "raw_value": "34931"
+        }
+      },
+      {
+        "id": "unit_stat_value.Cavalry_Accuracy",
+        "stat_definition_id": "unit_stat.Accuracy",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.Cavalry_Evasion",
+        "stat_definition_id": "unit_stat.Evasion",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.Cavalry_CritChance",
+        "stat_definition_id": "unit_stat.CritChance",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "id": "unit_stat_value.Cavalry_CritDamage",
+        "stat_definition_id": "unit_stat.CritDamage",
+        "value": {
+          "raw_value": "98304"
+        }
+      },
+      {
+        "id": "unit_stat_value.Cavalry_SquadSize",
+        "stat_definition_id": "unit_stat.SquadSize",
+        "value": {
+          "raw_value": "196608"
+        }
+      },
+      {
+        "id": "unit_stat_value.Cavalry_AssetRadius",
+        "stat_definition_id": "unit_stat.AssetRadius",
+        "value": {
+          "raw_value": "13107"
+        }
+      },
+      {
+        "id": "unit_stat_value.Cavalry_SquadSpacingX",
+        "stat_definition_id": "unit_stat.SquadSpacingX",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "id": "unit_stat_value.Cavalry_SquadSpacingY",
+        "stat_definition_id": "unit_stat.SquadSpacingY",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "filterable": true,
+    "@type": "type.googleapis.com/HeroUnitTypeDefinitionDTO"
+  },
+  {
+    "id": "unit_type.Infantry",
+    "fallback_stats": [
+      {
+        "id": "unit_stat_value.hittime_early",
+        "stat_definition_id": "unit_stat.HitTime",
+        "value": {
+          "raw_value": "17498"
+        }
+      },
+      {
+        "id": "unit_stat_value.Infantry_Accuracy",
+        "stat_definition_id": "unit_stat.Accuracy",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.Infantry_Evasion",
+        "stat_definition_id": "unit_stat.Evasion",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.Infantry_CritChance",
+        "stat_definition_id": "unit_stat.CritChance",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "id": "unit_stat_value.Infantry_CritDamage",
+        "stat_definition_id": "unit_stat.CritDamage",
+        "value": {
+          "raw_value": "98304"
+        }
+      },
+      {
+        "id": "unit_stat_value.Infantry_SquadSize",
+        "stat_definition_id": "unit_stat.SquadSize",
+        "value": {
+          "raw_value": "393216"
+        }
+      },
+      {
+        "id": "unit_stat_value.Infantry_AssetRadius",
+        "stat_definition_id": "unit_stat.AssetRadius",
+        "value": {
+          "raw_value": "13107"
+        }
+      },
+      {
+        "id": "unit_stat_value.Infantry_SquadSpacingX",
+        "stat_definition_id": "unit_stat.SquadSpacingX",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "id": "unit_stat_value.Infantry_SquadSpacingY",
+        "stat_definition_id": "unit_stat.SquadSpacingY",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "filterable": true,
+    "@type": "type.googleapis.com/HeroUnitTypeDefinitionDTO"
+  },
+  {
+    "id": "unit_type.AllyNaya",
+    "fallback_stats": [
+      {
+        "id": "unit_stat_value.hittime_early",
+        "stat_definition_id": "unit_stat.HitTime",
+        "value": {
+          "raw_value": "17498"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyNaya_Accuracy",
+        "stat_definition_id": "unit_stat.Accuracy",
+        "value": {
+          "raw_value": "65536"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyNaya_Evasion",
+        "stat_definition_id": "unit_stat.Evasion",
+        "value": {}
+      },
+      {
+        "id": "unit_stat_value.AllyNaya_CritChance",
+        "stat_definition_id": "unit_stat.CritChance",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyNaya_CritDamage",
+        "stat_definition_id": "unit_stat.CritDamage",
+        "value": {
+          "raw_value": "98304"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyNaya_SquadSize",
+        "stat_definition_id": "unit_stat.SquadSize",
+        "value": {
+          "raw_value": "393216"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyNaya_AssetRadius",
+        "stat_definition_id": "unit_stat.AssetRadius",
+        "value": {
+          "raw_value": "13107"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyNaya_SquadSpacingX",
+        "stat_definition_id": "unit_stat.SquadSpacingX",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "id": "unit_stat_value.AllyNaya_SquadSpacingY",
+        "stat_definition_id": "unit_stat.SquadSpacingY",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/HeroUnitTypeDefinitionDTO"
+  }
+]

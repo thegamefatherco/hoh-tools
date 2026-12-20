@@ -3,8 +3,8 @@
     "definition_id": "equipment_slot_pool.Equipment_Reward_Adornment",
     "weights_by_slot_type_definition_id": {
       "equipment_slot_type.Ring": 1,
-      "equipment_slot_type.Neck": 1,
-      "equipment_slot_type.Hat": 1
+      "equipment_slot_type.Hat": 1,
+      "equipment_slot_type.Neck": 1
     },
     "@type": "type.googleapis.com/EquipmentSlotPoolDefinitionDTO"
   },
@@ -54,11 +54,11 @@
   {
     "definition_id": "equipment_slot_pool.mockSlotPool",
     "weights_by_slot_type_definition_id": {
-      "equipment_slot_type.Ring": 1,
-      "equipment_slot_type.Neck": 1,
       "equipment_slot_type.Garment": 1,
+      "equipment_slot_type.Ring": 1,
+      "equipment_slot_type.Hand": 1,
       "equipment_slot_type.Hat": 1,
-      "equipment_slot_type.Hand": 1
+      "equipment_slot_type.Neck": 1
     },
     "@type": "type.googleapis.com/EquipmentSlotPoolDefinitionDTO"
   }

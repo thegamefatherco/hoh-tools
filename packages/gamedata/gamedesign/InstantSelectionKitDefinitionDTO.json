@@ -1,0 +1,62 @@
+[
+  {
+    "id": "instant_selection_kit.Atlantis_Orichalcum_Ingot_PickNow",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Atlantis_Orichalcum_Ingot_PickNow_1"
+        },
+        "resource": "resource.orichalcum_ingot_manipulator",
+        "amount": "1"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Atlantis_Orichalcum_Ingot_PickNow_2"
+        },
+        "resource": "resource.orichalcum_ingot_areaattacker",
+        "amount": "1"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Atlantis_Orichalcum_Ingot_PickNow_3"
+        },
+        "resource": "resource.orichalcum_ingot_singlestriker",
+        "amount": "1"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Atlantis_Orichalcum_Ingot_PickNow_4"
+        },
+        "resource": "resource.orichalcum_ingot_supporter",
+        "amount": "1"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Atlantis_Orichalcum_Ingot_PickNow_5"
+        },
+        "resource": "resource.orichalcum_ingot_defender",
+        "amount": "1"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Atlantis_Orichalcum_Ingot_PickNow_6"
+        },
+        "resource": "resource.orichalcum_ingot_healer",
+        "amount": "1"
+      }
+    ],
+    "asset_id": "icon_selection_kit_ingots_2",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/InstantSelectionKitDefinitionDTO"
+  }
+]

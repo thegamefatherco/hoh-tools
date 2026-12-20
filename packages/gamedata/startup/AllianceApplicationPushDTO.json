@@ -1,0 +1,313 @@
+[
+  {
+    "alliance_id": "12606",
+    "state": "AllianceApplicationState_ACTIVE",
+    "type": "AllianceApplicationType_INVITE",
+    "alliance_with_leader": {
+      "alliance": {
+        "alliance_id": "12606",
+        "members_count": 13,
+        "settings": {
+          "name": "Krigs Kattungen",
+          "description": "Must take part in Treasure Hunt, Battle For Atlantis and other special events. Hopefully we can all have fun and enjoy. \nPepper Krigs Kattungen",
+          "locale": "en_DK",
+          "playstyle": "PlaystyleType_COMPETITIVE",
+          "required_age": "age.EarlyRome",
+          "required_total_power": 100000,
+          "required_treasure_hunt_difficulty": 4,
+          "banner": {
+            "icon_id": 12,
+            "crest_id": 7,
+            "crest_color": 10,
+            "icon_color": 5
+          },
+          "playstyles": [
+            "PlaystyleType_COMPETITIVE"
+          ],
+          "locales": [
+            "en_DK"
+          ]
+        },
+        "rank": 35,
+        "max_members": 20,
+        "woa_wins_by_tier": [
+          0,
+          4,
+          1
+        ],
+        "woa_rating": 1484.285434812065
+      },
+      "leader": {
+        "role": {
+          "definition_id": "role.allianceLeader",
+          "permission": [
+            "MANAGE_APPLICATIONS",
+            "ROLE_CHANGE",
+            "KICK",
+            "SETTINGS_CHANGE",
+            "INVITE",
+            "ROLE_CHANGE_AFFECT_SAME_RANK",
+            "MANAGE_INTERNAL_MESSAGES",
+            "WOA_MAP_MARKER",
+            "SEND_BROADCAST",
+            "PIN_MESSAGE"
+          ],
+          "lower_rank": {
+            "definition_id": "role.allianceMinister",
+            "permission": [
+              "MANAGE_APPLICATIONS",
+              "INVITE",
+              "SETTINGS_CHANGE",
+              "WOA_MAP_MARKER",
+              "PIN_MESSAGE"
+            ],
+            "lower_rank": {
+              "definition_id": "role.allianceTrainee"
+            }
+          }
+        },
+        "last_seen_online_in_seconds": "6358",
+        "player_profile": {
+          "id": "7642",
+          "name": "krigskattungen",
+          "portrait_id": 110,
+          "age": "age.KingdomOfSicily",
+          "locale": "en_DK"
+        },
+        "points": "526164",
+        "joined_at": "2025-08-17T13:15:47.918166Z"
+      }
+    },
+    "inviting_player": {
+      "id": "7642",
+      "name": "krigskattungen",
+      "portrait_id": 110,
+      "age": "age.KingdomOfSicily",
+      "locale": "en_DK"
+    },
+    "created_at": "2026-12-15T12:17:37.705903Z",
+    "applying_player_detailed": {
+      "player": {
+        "id": 28028,
+        "name": "Avenger81",
+        "age": "age.RomanEmpire",
+        "portrait_id": 57,
+        "locale": "en_DK",
+        "public1_on1_allowed": true
+      },
+      "total_hero_power": "82126",
+      "pvp_tier": "pvp_event_tier.PvP_Tier_Silver_1",
+      "ath_difficulty": 4,
+      "pvp_elite_tier": "pvp_event_tier.EliteArena_Tier_Silver_1"
+    },
+    "application_id": "51137",
+    "@type": "type.googleapis.com/AllianceApplicationPushDTO"
+  },
+  {
+    "alliance_id": "12606",
+    "state": "AllianceApplicationState_ACTIVE",
+    "type": "AllianceApplicationType_INVITE",
+    "alliance_with_leader": {
+      "alliance": {
+        "alliance_id": "12606",
+        "members_count": 13,
+        "settings": {
+          "name": "Krigs Kattungen",
+          "description": "Must take part in Treasure Hunt, Battle For Atlantis and other special events. Hopefully we can all have fun and enjoy. \nPepper Krigs Kattungen",
+          "locale": "en_DK",
+          "playstyle": "PlaystyleType_COMPETITIVE",
+          "required_age": "age.EarlyRome",
+          "required_total_power": 100000,
+          "required_treasure_hunt_difficulty": 4,
+          "banner": {
+            "icon_id": 12,
+            "crest_id": 7,
+            "crest_color": 10,
+            "icon_color": 5
+          },
+          "playstyles": [
+            "PlaystyleType_COMPETITIVE"
+          ],
+          "locales": [
+            "en_DK"
+          ]
+        },
+        "rank": 35,
+        "max_members": 20,
+        "woa_wins_by_tier": [
+          0,
+          4,
+          1
+        ],
+        "woa_rating": 1484.285434812065
+      },
+      "leader": {
+        "role": {
+          "definition_id": "role.allianceLeader",
+          "permission": [
+            "MANAGE_APPLICATIONS",
+            "ROLE_CHANGE",
+            "KICK",
+            "SETTINGS_CHANGE",
+            "INVITE",
+            "ROLE_CHANGE_AFFECT_SAME_RANK",
+            "MANAGE_INTERNAL_MESSAGES",
+            "WOA_MAP_MARKER",
+            "SEND_BROADCAST",
+            "PIN_MESSAGE"
+          ],
+          "lower_rank": {
+            "definition_id": "role.allianceMinister",
+            "permission": [
+              "MANAGE_APPLICATIONS",
+              "INVITE",
+              "SETTINGS_CHANGE",
+              "WOA_MAP_MARKER",
+              "PIN_MESSAGE"
+            ],
+            "lower_rank": {
+              "definition_id": "role.allianceTrainee"
+            }
+          }
+        },
+        "last_seen_online_in_seconds": "6358",
+        "player_profile": {
+          "id": "7642",
+          "name": "krigskattungen",
+          "portrait_id": 110,
+          "age": "age.KingdomOfSicily",
+          "locale": "en_DK"
+        },
+        "points": "526164",
+        "joined_at": "2025-08-17T13:15:47.918166Z"
+      }
+    },
+    "inviting_player": {
+      "id": "7642",
+      "name": "krigskattungen",
+      "portrait_id": 110,
+      "age": "age.KingdomOfSicily",
+      "locale": "en_DK"
+    },
+    "created_at": "2026-12-16T12:52:58.968396Z",
+    "applying_player_detailed": {
+      "player": {
+        "id": 26630,
+        "name": "BetaKat",
+        "age": "age.RomanEmpire",
+        "portrait_id": 92,
+        "locale": "en_DK",
+        "public1_on1_allowed": true
+      },
+      "total_hero_power": "96360",
+      "pvp_tier": "pvp_event_tier.PvP_Tier_Bronze_3",
+      "ath_difficulty": 3,
+      "pvp_elite_tier": "pvp_event_tier.EliteArena_Tier_Bronze_3"
+    },
+    "application_id": "51081",
+    "@type": "type.googleapis.com/AllianceApplicationPushDTO"
+  },
+  {
+    "alliance_id": "12606",
+    "state": "AllianceApplicationState_ACTIVE",
+    "type": "AllianceApplicationType_INVITE",
+    "alliance_with_leader": {
+      "alliance": {
+        "alliance_id": "12606",
+        "members_count": 13,
+        "settings": {
+          "name": "Krigs Kattungen",
+          "description": "Must take part in Treasure Hunt, Battle For Atlantis and other special events. Hopefully we can all have fun and enjoy. \nPepper Krigs Kattungen",
+          "locale": "en_DK",
+          "playstyle": "PlaystyleType_COMPETITIVE",
+          "required_age": "age.EarlyRome",
+          "required_total_power": 100000,
+          "required_treasure_hunt_difficulty": 4,
+          "banner": {
+            "icon_id": 12,
+            "crest_id": 7,
+            "crest_color": 10,
+            "icon_color": 5
+          },
+          "playstyles": [
+            "PlaystyleType_COMPETITIVE"
+          ],
+          "locales": [
+            "en_DK"
+          ]
+        },
+        "rank": 35,
+        "max_members": 20,
+        "woa_wins_by_tier": [
+          0,
+          4,
+          1
+        ],
+        "woa_rating": 1484.285434812065
+      },
+      "leader": {
+        "role": {
+          "definition_id": "role.allianceLeader",
+          "permission": [
+            "MANAGE_APPLICATIONS",
+            "ROLE_CHANGE",
+            "KICK",
+            "SETTINGS_CHANGE",
+            "INVITE",
+            "ROLE_CHANGE_AFFECT_SAME_RANK",
+            "MANAGE_INTERNAL_MESSAGES",
+            "WOA_MAP_MARKER",
+            "SEND_BROADCAST",
+            "PIN_MESSAGE"
+          ],
+          "lower_rank": {
+            "definition_id": "role.allianceMinister",
+            "permission": [
+              "MANAGE_APPLICATIONS",
+              "INVITE",
+              "SETTINGS_CHANGE",
+              "WOA_MAP_MARKER",
+              "PIN_MESSAGE"
+            ],
+            "lower_rank": {
+              "definition_id": "role.allianceTrainee"
+            }
+          }
+        },
+        "last_seen_online_in_seconds": "6358",
+        "player_profile": {
+          "id": "7642",
+          "name": "krigskattungen",
+          "portrait_id": 110,
+          "age": "age.KingdomOfSicily",
+          "locale": "en_DK"
+        },
+        "points": "526164",
+        "joined_at": "2025-08-17T13:15:47.918166Z"
+      }
+    },
+    "inviting_player": {
+      "id": "7642",
+      "name": "krigskattungen",
+      "portrait_id": 110,
+      "age": "age.KingdomOfSicily",
+      "locale": "en_DK"
+    },
+    "created_at": "2026-12-12T10:38:34.364522Z",
+    "applying_player_detailed": {
+      "player": {
+        "id": 5562,
+        "name": "Empz",
+        "age": "age.LateGothicEra",
+        "portrait_id": 146,
+        "locale": "en_DK",
+        "public1_on1_allowed": true
+      },
+      "total_hero_power": "1073588",
+      "pvp_tier": "pvp_event_tier.PvP_Tier_Gold_3",
+      "pvp_elite_tier": "pvp_event_tier.EliteArena_Tier_Platinum_1"
+    },
+    "application_id": "50759",
+    "@type": "type.googleapis.com/AllianceApplicationPushDTO"
+  }
+]

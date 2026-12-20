@@ -1,0 +1,691 @@
+[
+  {
+    "questlines": [
+      {
+        "id": "2037141",
+        "definition_id": "questline.Questline_CityBuilding_AgeOfTheFranks",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_CityBuilding_AgeOfTheFranks_Quest1",
+        "progress": {
+          "Questline_CityBuilding_AgeOfTheFranks_Quest1_Task1": "0"
+        },
+        "last_updated": "2026-11-25T08:36:51.650628Z",
+        "accepted_at": "2026-11-25T08:36:51.650628Z"
+      },
+      {
+        "id": "1306317",
+        "definition_id": "questline.Questline_BronzeAge_CityQuest2",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_BronzeAge_CityQuest2_Quest3",
+        "progress": {
+          "Questline_BronzeAge_CityQuest2_Quest3_Task1": "20"
+        },
+        "last_updated": "2026-05-06T16:48:10.919581Z",
+        "accepted_at": "2026-05-06T13:23:31.160720Z"
+      },
+      {
+        "id": "1306568",
+        "definition_id": "questline.Questline_BronzeAge_CityQuest4",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_BronzeAge_CityQuest4_Quest5",
+        "progress": {
+          "Questline_BronzeAge_CityQuest4_Quest5_Task1": "24"
+        },
+        "last_updated": "2026-05-07T08:16:57.334504Z",
+        "accepted_at": "2026-05-06T16:49:07.127581Z"
+      },
+      {
+        "id": "1306567",
+        "definition_id": "questline.Questline_BronzeAge_CityQuest3",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_BronzeAge_CityQuest3_Quest5",
+        "progress": {
+          "Questline_BronzeAge_CityQuest3_Quest5_Task2": "1",
+          "Questline_BronzeAge_CityQuest3_Quest5_Task1": "1"
+        },
+        "last_updated": "2026-05-06T16:48:59.511581Z",
+        "accepted_at": "2026-05-06T16:48:24.224581Z"
+      },
+      {
+        "id": "1296516",
+        "definition_id": "questline.Questline_CampaignMap_Continent1",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_CampaignMap_Continent1_Quest15",
+        "progress": {
+          "Questline_CampaignMap_Continent1_Quest15_Task1": "1"
+        },
+        "last_updated": "2026-05-09T09:06:06.053026Z",
+        "accepted_at": "2026-05-02T20:24:32.180649Z"
+      },
+      {
+        "id": "1296517",
+        "definition_id": "questline.Questline_CollectStars_Continent1",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_CollectStars_Continent1_Quest1",
+        "progress": {
+          "Questline_CollectStars_Continent1_Quest1_Task1": "110"
+        },
+        "last_updated": "2026-05-04T18:35:51.336610Z",
+        "accepted_at": "2026-05-02T20:24:31.647649Z"
+      },
+      {
+        "id": "1298025",
+        "definition_id": "questline.Questline_BronzeAge_CityQuest1",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_BronzeAge_CityQuest1_Quest6",
+        "progress": {
+          "Questline_BronzeAge_CityQuest1_Quest6_Task1": "1"
+        },
+        "last_updated": "2026-05-06T13:23:21.046720Z",
+        "accepted_at": "2026-05-03T13:45:41.258725Z"
+      },
+      {
+        "id": "1527335",
+        "definition_id": "questline.Questline_CampaignMap_Continent4",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_CampaignMap_Continent4_Quest16",
+        "progress": {
+          "Questline_CampaignMap_Continent4_Quest16_Task1": "1"
+        },
+        "last_updated": "2026-10-30T14:23:18.372855Z",
+        "accepted_at": "2026-07-09T18:58:29.033598Z"
+      },
+      {
+        "id": "1326024",
+        "definition_id": "questline.Questline_CampaignMap_Continent2",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_CampaignMap_Continent2_Quest16",
+        "progress": {
+          "Questline_CampaignMap_Continent2_Quest16_Task1": "1"
+        },
+        "last_updated": "2026-06-01T18:12:13.141465Z",
+        "accepted_at": "2026-05-09T09:12:35.817026Z"
+      },
+      {
+        "id": "1326030",
+        "definition_id": "questline.Questline_CollectStars_Continent2",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_CollectStars_Continent2_Quest5",
+        "progress": {
+          "Questline_CollectStars_Continent2_Quest5_Task1": "211"
+        },
+        "last_updated": "2026-11-20T08:28:52.351289Z",
+        "accepted_at": "2026-05-09T09:15:51.914026Z"
+      },
+      {
+        "id": "1290646",
+        "definition_id": "questline.Questline_StoneAge_BuildingACommunity",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_StoneAge_BuildingACommunity_Quest4",
+        "progress": {
+          "Questline_StoneAge_BuildingACommunity_Quest4_Task1": "4"
+        },
+        "last_updated": "2026-05-01T15:09:53.663966Z",
+        "accepted_at": "2026-05-01T15:08:47.112966Z"
+      },
+      {
+        "id": "1290632",
+        "definition_id": "questline.Questline_StoneAge_ConquerAndExpand",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_StoneAge_ConquerAndExpand_Quest3",
+        "progress": {
+          "Questline_StoneAge_ConquerAndExpand_Quest3_Task1": "1"
+        },
+        "last_updated": "2026-05-01T15:08:04.953071Z",
+        "accepted_at": "2026-05-01T15:06:50.537071Z"
+      },
+      {
+        "id": "1290536",
+        "definition_id": "questline.Questline_StoneAge_Foundations",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_StoneAge_Foundations_Quest2",
+        "progress": {
+          "Questline_StoneAge_Foundations_Quest2_Task1": "3",
+          "Questline_StoneAge_Foundations_Quest2_Task2": "2"
+        },
+        "last_updated": "2026-05-01T15:06:46.861071Z",
+        "accepted_at": "2026-05-01T15:04:58.195071Z"
+      },
+      {
+        "id": "1290650",
+        "definition_id": "questline.Questline_StoneAge_TheHerosJourney",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_StoneAge_TheHerosJourney_Quest5",
+        "progress": {
+          "Questline_StoneAge_TheHerosJourney_Quest5_Task1": "1"
+        },
+        "last_updated": "2026-05-01T15:15:39.884966Z",
+        "accepted_at": "2026-05-01T15:09:56.463966Z"
+      },
+      {
+        "id": "1290651",
+        "definition_id": "questline.Questline_StoneAge_CultureIntroduction",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_StoneAge_CultureIntroduction_Quest3",
+        "progress": {
+          "Questline_StoneAge_CultureIntroduction_Quest3_Task2": "3",
+          "Questline_StoneAge_CultureIntroduction_Quest3_Task1": "2"
+        },
+        "last_updated": "2026-05-01T15:12:34.001966Z",
+        "accepted_at": "2026-05-01T15:09:58.288966Z"
+      },
+      {
+        "id": "1290678",
+        "definition_id": "questline.Questline_StoneAge_KingOfTheBeasts",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_StoneAge_KingOfTheBeasts_Quest6",
+        "progress": {
+          "Questline_StoneAge_KingOfTheBeasts_Quest6_Task1": "1"
+        },
+        "last_updated": "2026-05-01T15:19:29.843966Z",
+        "accepted_at": "2026-05-01T15:16:23.490966Z"
+      },
+      {
+        "id": "1290801",
+        "definition_id": "questline.Questline_StoneAge_BattleTactics",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_StoneAge_BattleTactics_Quest7",
+        "progress": {
+          "Questline_StoneAge_BattleTactics_Quest7_Task1": "4",
+          "Questline_StoneAge_BattleTactics_Quest7_Task2": "1"
+        },
+        "last_updated": "2026-05-01T20:41:56.264714Z",
+        "accepted_at": "2026-05-01T15:20:14.176966Z"
+      },
+      {
+        "id": "1290802",
+        "definition_id": "questline.Questline_StoneAge_MediumFarm",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_StoneAge_MediumFarm_Quest4",
+        "progress": {
+          "Questline_StoneAge_MediumFarm_Quest4_Task2": "1",
+          "Questline_StoneAge_MediumFarm_Quest4_Task1": "1"
+        },
+        "last_updated": "2026-05-01T20:08:40.690714Z",
+        "accepted_at": "2026-05-01T15:20:13.034966Z"
+      },
+      {
+        "id": "1320004",
+        "definition_id": "questline.Questline_MinoanEra_BarracksUpgrade",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_MinoanEra_BarracksUpgrade_Quest5",
+        "progress": {
+          "Questline_MinoanEra_BarracksUpgrade_Quest5_Task1": "5"
+        },
+        "last_updated": "2026-08-13T06:10:50.085196Z",
+        "accepted_at": "2026-05-08T04:05:17.426349Z"
+      },
+      {
+        "id": "1320006",
+        "definition_id": "questline.Questline_CityBuilding_MinoanEra",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_CityBuilding_MinoanEra_Quest3",
+        "progress": {
+          "Questline_CityBuilding_MinoanEra_Quest3_Task1": "45"
+        },
+        "last_updated": "2026-05-22T05:01:21.556424Z",
+        "accepted_at": "2026-05-08T04:05:21.919349Z"
+      },
+      {
+        "id": "1320005",
+        "definition_id": "questline.Questline_Research_MinoanEra",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_Research_MinoanEra_Quest6",
+        "progress": {
+          "Questline_Research_MinoanEra_Quest6_Task1": "30"
+        },
+        "last_updated": "2026-05-18T20:12:37.276575Z",
+        "accepted_at": "2026-05-08T04:05:23.760349Z"
+      },
+      {
+        "id": "1331314",
+        "definition_id": "questline.Questline_MinoanEra_HeroAcademy",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_MinoanEra_HeroAcademy_Quest2",
+        "progress": {
+          "Questline_MinoanEra_HeroAcademy_Quest2_Task1": "0"
+        },
+        "last_updated": "2026-05-20T02:53:54.197721Z",
+        "accepted_at": "2026-05-11T13:36:16.384911Z"
+      },
+      {
+        "id": "1292434",
+        "definition_id": "questline.Questline_StoneAge_Agriculture",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_StoneAge_Agriculture_Quest5",
+        "progress": {
+          "Questline_StoneAge_Agriculture_Quest5_Task1": "5"
+        },
+        "last_updated": "2026-05-01T20:09:40.943714Z",
+        "accepted_at": "2026-05-01T20:08:45.421714Z"
+      },
+      {
+        "id": "1292550",
+        "definition_id": "questline.Questline_TeslaStorm_SolveStages1",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_TeslaStorm_SolveStages1_Quest3",
+        "progress": {
+          "Questline_TeslaStorm_SolveStages1_Quest3_Task1": "1"
+        },
+        "last_updated": "2026-05-02T05:18:48.750283Z",
+        "accepted_at": "2026-05-01T20:47:39.413714Z"
+      },
+      {
+        "id": "1292554",
+        "definition_id": "questline.Questline_StoneAge_TheBrink",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_StoneAge_TheBrink_Quest4",
+        "progress": {
+          "Questline_StoneAge_TheBrink_Quest4_Task2": "1",
+          "Questline_StoneAge_TheBrink_Quest4_Task1": "5"
+        },
+        "last_updated": "2026-05-02T20:24:11.672649Z",
+        "accepted_at": "2026-05-01T20:47:42.263714Z"
+      },
+      {
+        "id": "1292555",
+        "definition_id": "questline.Questline_StoneAge_CityPlanning",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_StoneAge_CityPlanning_Quest4",
+        "progress": {
+          "Questline_StoneAge_CityPlanning_Quest4_Task2": "50",
+          "Questline_StoneAge_CityPlanning_Quest4_Task1": "15"
+        },
+        "last_updated": "2026-05-01T20:57:58.053714Z",
+        "accepted_at": "2026-05-01T20:47:43.904714Z"
+      },
+      {
+        "id": "1292574",
+        "definition_id": "questline.Questline_StoneAge_DawnOfANewAge",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_StoneAge_DawnOfANewAge_Quest5",
+        "progress": {
+          "Questline_StoneAge_DawnOfANewAge_Quest5_Task1": "1"
+        },
+        "last_updated": "2026-05-03T13:45:34.960725Z",
+        "accepted_at": "2026-05-01T20:58:21.875714Z"
+      },
+      {
+        "id": "1293621",
+        "definition_id": "questline.Questline_Alliances_JoinAlliance",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_Alliances_JoinAlliance_Quest2",
+        "progress": {
+          "Questline_Alliances_JoinAlliance_Quest2_Task1": "3"
+        },
+        "last_updated": "2026-05-06T13:16:41.331720Z",
+        "accepted_at": "2026-05-02T05:09:49.890283Z"
+      },
+      {
+        "id": "1293615",
+        "definition_id": "questline.Questline_Player_ChangeName",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_Event_BrowserLogin_Start_Quest1",
+        "progress": {
+          "Questline_Event_BrowserLogin_Start_Quest1_Task1": "1"
+        },
+        "last_updated": "2026-05-02T05:08:43.547283Z",
+        "accepted_at": "2026-05-02T05:08:37.285283Z"
+      },
+      {
+        "id": "1293623",
+        "definition_id": "questline.Questline_BronzeAge_AbilityTraining",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_BronzeAge_AbilityTraining_Quest4",
+        "progress": {
+          "Questline_BronzeAge_AbilityTraining_Quest4_Task1": "1",
+          "Questline_BronzeAge_AbilityTraining_Quest4_Task2": "1"
+        },
+        "last_updated": "2026-05-03T19:17:50.108633Z",
+        "accepted_at": "2026-05-02T05:09:52.306283Z"
+      },
+      {
+        "id": "1293634",
+        "definition_id": "questline.Questline_TeslaStorm_SolveStages2",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_TeslaStorm_SolveStages2_Quest5",
+        "progress": {
+          "Questline_TeslaStorm_SolveStages2_Quest5_Task1": "5"
+        },
+        "last_updated": "2026-05-04T19:14:18.435610Z",
+        "accepted_at": "2026-05-02T05:19:11.501283Z"
+      },
+      {
+        "id": "1610177",
+        "definition_id": "questline.Questline_Research_RomanEmpire",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_Research_RomanEmpire_Quest6",
+        "progress": {
+          "Questline_Research_RomanEmpire_Quest6_Task1": "29"
+        },
+        "last_updated": "2026-10-23T05:57:40.532753Z",
+        "accepted_at": "2026-08-07T21:38:19.170121Z"
+      },
+      {
+        "id": "1531732",
+        "definition_id": "questline.Questline_CollectStars_Continent4",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_CollectStars_Continent4_Quest5",
+        "progress": {
+          "Questline_CollectStars_Continent4_Quest5_Task1": "199"
+        },
+        "last_updated": "2026-10-30T14:23:18.372855Z",
+        "accepted_at": "2026-07-10T16:54:47.104405Z"
+      },
+      {
+        "id": "1301637",
+        "definition_id": "questline.Questline_CollectStars_Continent1_Part3",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_CollectStars_Continent1_Part3_Quest1",
+        "progress": {
+          "Questline_CollectStars_Continent1_Part3_Quest1_Task1": "213"
+        },
+        "last_updated": "2026-11-14T20:03:35.215007Z",
+        "accepted_at": "2026-05-04T18:37:54.793610Z"
+      },
+      {
+        "id": "1301705",
+        "definition_id": "questline.Questline_TeslaStorm_SolveStages3",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_TeslaStorm_SolveStages3_Quest5",
+        "progress": {
+          "Questline_TeslaStorm_SolveStages3_Quest5_Task1": "5"
+        },
+        "last_updated": "2026-09-02T03:59:24.244184Z",
+        "accepted_at": "2026-05-04T19:16:55.706610Z"
+      },
+      {
+        "id": "1399050",
+        "definition_id": "questline.Questline_Equipment_Tasks",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_Equipment_Tasks_Quest5",
+        "progress": {
+          "Questline_Equipment_Tasks_Quest5_Task1": "5",
+          "Questline_Equipment_Tasks_Quest5_Task2": "5"
+        },
+        "last_updated": "2026-05-29T17:26:33.119657Z",
+        "accepted_at": "2026-05-29T08:41:11.305422Z"
+      },
+      {
+        "id": "1784155",
+        "definition_id": "questline.Questline_CityBuilding_ByzantineEra",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_CityBuilding_ByzantineEra_Quest3",
+        "progress": {
+          "Questline_CityBuilding_ByzantineEra_Quest3_Task1": "60"
+        },
+        "last_updated": "2026-11-25T08:36:44.185628Z",
+        "accepted_at": "2026-09-25T16:58:30.349779Z"
+      },
+      {
+        "id": "1356177",
+        "definition_id": "questline.Questline_Research_ClassicGreece",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_Research_ClassicGreece_Quest6",
+        "progress": {
+          "Questline_Research_ClassicGreece_Quest6_Task1": "29"
+        },
+        "last_updated": "2026-06-01T18:32:04.875465Z",
+        "accepted_at": "2026-05-18T20:12:45.117575Z"
+      },
+      {
+        "id": "1374935",
+        "definition_id": "questline.Questline_CityBuilding_ClassicGreece",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_CityBuilding_ClassicGreece_Quest3",
+        "progress": {
+          "Questline_CityBuilding_ClassicGreece_Quest3_Task1": "50"
+        },
+        "last_updated": "2026-06-07T02:28:07.487337Z",
+        "accepted_at": "2026-05-22T05:04:26.092424Z"
+      },
+      {
+        "id": "2117946",
+        "definition_id": "questline.Questline_EventCity_Arabia_Petra_Start",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_EventCity_Arabia_Petra_Start_Quest3",
+        "progress": {
+          "Questline_EventCity_Arabia_Petra_Start_Quest3_Task2": "8",
+          "Questline_EventCity_Arabia_Petra_Start_Quest3_Task1": "10"
+        },
+        "last_updated": "2026-12-18T05:12:32.657452Z",
+        "accepted_at": "2026-12-18T05:10:01.857452Z",
+        "event_id": "98754"
+      },
+      {
+        "id": "1307643",
+        "definition_id": "questline.Questline_BronzeAge_CityQuest5",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_BronzeAge_CityQuest5_Quest5",
+        "progress": {
+          "Questline_BronzeAge_CityQuest5_Quest5_Task1": "36",
+          "Questline_BronzeAge_CityQuest5_Quest5_Task2": "5"
+        },
+        "last_updated": "2026-05-16T05:36:51.854956Z",
+        "accepted_at": "2026-05-07T08:17:06.130504Z"
+      },
+      {
+        "id": "1430349",
+        "definition_id": "questline.Questline_CityBuilding_EarlyRome",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_CityBuilding_EarlyRome_Quest3",
+        "progress": {
+          "Questline_CityBuilding_EarlyRome_Quest3_Task1": "55"
+        },
+        "last_updated": "2026-09-02T15:28:59.406544Z",
+        "accepted_at": "2026-06-07T02:28:24.279337Z"
+      },
+      {
+        "id": "1407465",
+        "definition_id": "questline.Questline_ChronoShop",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_ChronoShop_Quest3",
+        "progress": {
+          "Questline_ChronoShop_Quest3_Task1": "10000"
+        },
+        "last_updated": "2026-09-07T14:25:28.499487Z",
+        "accepted_at": "2026-06-02T15:53:02.490371Z"
+      },
+      {
+        "id": "1931222",
+        "definition_id": "questline.Questline_CollectStars_Continent5",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_CollectStars_Continent5_Quest3",
+        "progress": {
+          "Questline_CollectStars_Continent5_Quest3_Task1": "47"
+        },
+        "last_updated": "2026-12-10T11:17:29.988997Z",
+        "accepted_at": "2026-10-30T14:30:39.826855Z"
+      },
+      {
+        "id": "1931242",
+        "definition_id": "questline.Questline_CampaignMap_Continent5",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_CampaignMap_Continent5_Quest4",
+        "progress": {
+          "Questline_CampaignMap_Continent5_Quest4_Task1": "0"
+        },
+        "last_updated": "2026-11-25T06:33:22.628697Z",
+        "accepted_at": "2026-10-30T14:30:40.673855Z"
+      },
+      {
+        "id": "1406638",
+        "definition_id": "questline.Questline_CampaignMap_Continent3",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_CampaignMap_Continent3_Quest16",
+        "progress": {
+          "Questline_CampaignMap_Continent3_Quest16_Task1": "1"
+        },
+        "last_updated": "2026-07-09T18:58:13.428598Z",
+        "accepted_at": "2026-06-01T18:29:00.048465Z"
+      },
+      {
+        "id": "1406641",
+        "definition_id": "questline.Questline_Research_EarlyRome",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_Research_EarlyRome_Quest6",
+        "progress": {
+          "Questline_Research_EarlyRome_Quest6_Task1": "30"
+        },
+        "last_updated": "2026-08-07T21:38:09.437121Z",
+        "accepted_at": "2026-06-01T18:32:14.888465Z"
+      },
+      {
+        "id": "1896135",
+        "definition_id": "questline.Questline_Research_ByzantineEra",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_Research_ByzantineEra_Quest4",
+        "progress": {
+          "Questline_Research_ByzantineEra_Quest4_Task1": "15"
+        },
+        "last_updated": "2026-12-18T05:13:01.755452Z",
+        "accepted_at": "2026-10-23T05:57:46.967753Z"
+      },
+      {
+        "id": "1702369",
+        "definition_id": "questline.Questline_TeslaStorm_SolveStages4",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_TeslaStorm_SolveStages4_Quest3",
+        "progress": {
+          "Questline_TeslaStorm_SolveStages4_Quest3_Task1": "4"
+        },
+        "last_updated": "2026-11-20T14:08:15.566084Z",
+        "accepted_at": "2026-09-02T03:59:44.801184Z"
+      },
+      {
+        "id": "1406966",
+        "definition_id": "questline.Questline_CollectStars_Continent3",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_CollectStars_Continent3_Quest5",
+        "progress": {
+          "Questline_CollectStars_Continent3_Quest5_Task1": "183"
+        },
+        "last_updated": "2026-08-12T15:32:22.776011Z",
+        "accepted_at": "2026-06-02T05:19:37.605783Z"
+      },
+      {
+        "id": "1702753",
+        "definition_id": "questline.Questline_CityBuilding_RomanEmpire",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_CityBuilding_RomanEmpire_Quest3",
+        "progress": {
+          "Questline_CityBuilding_RomanEmpire_Quest3_Task1": "55"
+        },
+        "last_updated": "2026-09-25T16:58:25.382779Z",
+        "accepted_at": "2026-09-02T15:29:12.085544Z"
+      },
+      {
+        "id": "2137127",
+        "definition_id": "questline.Questline_EventCity_Arabia_Workshop_Incense_Petra",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_EventCity_Arabia_Workshop_Incense_Petra_Quest3",
+        "progress": {
+          "Questline_EventCity_Arabia_Workshop_Incense_Petra_Quest3_Task2": "15",
+          "Questline_EventCity_Arabia_Workshop_Incense_Petra_Quest3_Task1": "2"
+        },
+        "last_updated": "2026-12-18T05:21:01.282452Z",
+        "accepted_at": "2026-12-18T05:15:54.921452Z",
+        "event_id": "98754"
+      },
+      {
+        "id": "2137121",
+        "definition_id": "questline.Questline_EventCity_Arabia_Bazaar_Petra",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_EventCity_Arabia_Bazaar_Petra_Quest5",
+        "progress": {
+          "Questline_EventCity_Arabia_Bazaar_Petra_Quest5_Task1": "1"
+        },
+        "last_updated": "2026-12-18T05:15:47.639452Z",
+        "accepted_at": "2026-12-18T05:12:35.120452Z",
+        "event_id": "98754"
+      },
+      {
+        "id": "2137138",
+        "definition_id": "questline.Questline_EventCity_Arabia_WonderProgress_Petra_1",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_EventCity_Arabia_WonderProgress_Petra_1_Quest3",
+        "progress": {
+          "Questline_EventCity_Arabia_WonderProgress_Petra_1_Quest3_Task1": "0"
+        },
+        "last_updated": "2026-12-18T05:29:44.164452Z",
+        "accepted_at": "2026-12-18T05:21:08.190452Z",
+        "event_id": "98754"
+      },
+      {
+        "id": "2137136",
+        "definition_id": "questline.Questline_EventCity_Arabia_MoreWorkers_Petra",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_EventCity_Arabia_MoreWorkers_Petra_Quest3",
+        "progress": {
+          "Questline_EventCity_Arabia_MoreWorkers_Petra_Quest3_Task1": "100"
+        },
+        "last_updated": "2026-12-18T05:21:13.822452Z",
+        "accepted_at": "2026-12-18T05:21:05.648452Z",
+        "event_id": "98754"
+      },
+      {
+        "id": "2137140",
+        "definition_id": "questline.Questline_EventCity_Arabia_RepairTheBridge",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_EventCity_Arabia_RepairTheBridge_Quest1",
+        "progress": {
+          "Questline_EventCity_Arabia_RepairTheBridge_Quest1_Task1": "0"
+        },
+        "last_updated": "2026-12-18T05:21:16.615452Z",
+        "accepted_at": "2026-12-18T05:21:16.615452Z",
+        "event_id": "98754"
+      },
+      {
+        "id": "2137137",
+        "definition_id": "questline.Questline_EventCity_Arabia_Irrigation_Petra",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_EventCity_Arabia_Irrigation_Petra_Quest4",
+        "progress": {
+          "Questline_EventCity_Arabia_Irrigation_Petra_Quest4_Task1": "5"
+        },
+        "last_updated": "2026-12-18T05:23:22.353452Z",
+        "accepted_at": "2026-12-18T05:21:06.931452Z",
+        "event_id": "98754"
+      },
+      {
+        "id": "2137139",
+        "definition_id": "questline.Questline_EventCity_Arabia_BazaarExtensions_Petra",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_EventCity_Arabia_BazaarExtensions_Petra_Quest2",
+        "progress": {
+          "Questline_EventCity_Arabia_BazaarExtensions_Petra_Quest2_Task2": "12",
+          "Questline_EventCity_Arabia_BazaarExtensions_Petra_Quest2_Task1": "1"
+        },
+        "last_updated": "2026-12-18T10:42:23.595778Z",
+        "accepted_at": "2026-12-18T05:21:17.773452Z",
+        "event_id": "98754"
+      },
+      {
+        "id": "2137126",
+        "definition_id": "questline.Questline_EventCity_Arabia_Workshop_Coffee_Petra",
+        "state": "QuestlineState_COMPLETED",
+        "quest_component_id": "Questline_EventCity_Arabia_Workshop_Coffee_Petra_Quest3",
+        "progress": {
+          "Questline_EventCity_Arabia_Workshop_Coffee_Petra_Quest3_Task2": "30",
+          "Questline_EventCity_Arabia_Workshop_Coffee_Petra_Quest3_Task1": "2"
+        },
+        "last_updated": "2026-12-18T05:21:01.282452Z",
+        "accepted_at": "2026-12-18T05:15:53.804452Z",
+        "event_id": "98754"
+      },
+      {
+        "id": "2137147",
+        "definition_id": "questline.Questline_EventCity_Arabia_ProgressTier1_Petra",
+        "state": "QuestlineState_ACCEPTED",
+        "quest_component_id": "Questline_EventCity_Arabia_ProgressTier1_Petra_Quest4",
+        "progress": {
+          "Questline_EventCity_Arabia_ProgressTier1_Petra_Quest4_Task1": "0"
+        },
+        "last_updated": "2026-12-18T06:49:52.523704Z",
+        "accepted_at": "2026-12-18T05:23:28.328452Z",
+        "event_id": "98754"
+      }
+    ],
+    "@type": "type.googleapis.com/QuestlinesDTO"
+  }
+]

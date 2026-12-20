@@ -1,0 +1,499 @@
+[
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_DhanaDesert",
+    "start": "Battlefield_DhanaDesert",
+    "middle": "Battlefield_DhanaDesert",
+    "end": "Battlefield_DhanaDesert",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Desert_Set_02",
+    "start": "Battlefield_DhanaDesert",
+    "middle": "Battlefield_DhanaDesert",
+    "end": "Battlefield_DhanaDesert",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Riverside_Elite",
+    "start": "Battlefield_Sherlock_Bridge_Start",
+    "middle": "Battlefield_Sherlock_Bridge_Medium",
+    "end": "Battlefield_Sherlock_Bridge_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_DirtRoad",
+    "start": "Battlefield_Sherlock_DirtRoad_Start",
+    "middle": "Battlefield_Sherlock_DirtRoad_Medium",
+    "end": "Battlefield_Sherlock_DirtRoad_Medium",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_JoystickCity",
+    "start": "Battlefield_JoystickCity",
+    "middle": "Battlefield_JoystickCity",
+    "end": "Battlefield_JoystickCity",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Church_Elite",
+    "start": "Battlefield_Sherlock_Churchyard_Start",
+    "middle": "Battlefield_Sherlock_Churchyard_Start",
+    "end": "Battlefield_Sherlock_Churchyard_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_SherlockIntro",
+    "start": "Battlefield_SherlockIntro",
+    "middle": "Battlefield_SherlockIntro",
+    "end": "Battlefield_SherlockIntro",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Park",
+    "start": "Battlefield_Sherlock_Churchyard_Start",
+    "middle": "Battlefield_Sherlock_Churchyard_Start",
+    "end": "Battlefield_Sherlock_Churchyard_Start",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Forest_Stage03",
+    "start": "Battlefield_TreasureHunt_Forest_Mid_Stage03",
+    "middle": "Battlefield_TreasureHunt_Forest_Mid_Stage03",
+    "end": "Battlefield_TreasureHunt_Forest_Mid_Stage03",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Forest_Stage04",
+    "start": "Battlefield_TreasureHunt_Forest_Mid_Stage04",
+    "middle": "Battlefield_TreasureHunt_Forest_Mid_Stage04",
+    "end": "Battlefield_TreasureHunt_Forest_Mid_Stage04",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Forest_Stage02",
+    "start": "Battlefield_TreasureHunt_Forest_Mid_Stage02",
+    "middle": "Battlefield_TreasureHunt_Forest_Mid_Stage02",
+    "end": "Battlefield_TreasureHunt_Forest_Mid_Stage02",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Park_Elite",
+    "start": "Battlefield_Sherlock_Churchyard_Start",
+    "middle": "Battlefield_Sherlock_Churchyard_Start",
+    "end": "Battlefield_Sherlock_Churchyard_Start",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Glacier_Average",
+    "start": "Battlefield_Glacier_Average_Medium",
+    "middle": "Battlefield_Glacier_Average_Medium",
+    "end": "Battlefield_Glacier_Average_Medium",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_RaiderCamp",
+    "start": "Battlefield_RaiderCamp_Start",
+    "middle": "Battlefield_RaiderCamp_Medium",
+    "end": "Battlefield_RaiderCamp_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Sewer",
+    "start": "Battlefield_Sherlock_Sewer_Medium",
+    "middle": "Battlefield_Sherlock_Sewer_Medium",
+    "end": "Battlefield_Sherlock_Sewer_Medium",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Museum",
+    "start": "Battlefield_Sherlock_Sewer_End",
+    "middle": "Battlefield_Sherlock_Sewer_End",
+    "end": "Battlefield_Sherlock_Sewer_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Street",
+    "start": "Battlefield_Sherlock_DirtRoad_Start",
+    "middle": "Battlefield_Sherlock_DirtRoad_Start",
+    "end": "Battlefield_Sherlock_DirtRoad_Start",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Ice_Set_02",
+    "start": "Battlefield_Glacier_Small",
+    "middle": "Battlefield_Glacier_Small",
+    "end": "Battlefield_Glacier_Small",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Ice_Set_01",
+    "start": "Battlefield_FrozenFjord_Glacier",
+    "middle": "Battlefield_FrozenFjord_Glacier",
+    "end": "Battlefield_FrozenFjord_Glacier",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Province",
+    "start": "Battlefield_Province_Start",
+    "middle": "Battlefield_Province_Medium",
+    "end": "Battlefield_Province_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_FrozenFjord",
+    "start": "Battlefield_FrozenFjord",
+    "middle": "Battlefield_FrozenFjord",
+    "end": "Battlefield_FrozenFjord",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Moriarty",
+    "start": "Battlefield_Moriarty",
+    "middle": "Battlefield_Moriarty",
+    "end": "Battlefield_Moriarty",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Palace",
+    "start": "Battlefield_Sherlock_Sewer_Medium",
+    "middle": "Battlefield_Sherlock_Sewer_Medium",
+    "end": "Battlefield_Sherlock_Sewer_Medium",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Snow_Day",
+    "start": "Battlefield_Snow_Day_Start",
+    "middle": "Battlefield_Snow_Day_Medium",
+    "end": "Battlefield_Snow_Day_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.TeslaStorm_Yellow",
+    "start": "Battlefield_TeslaStorm_Yellow",
+    "middle": "Battlefield_TeslaStorm_Yellow",
+    "end": "Battlefield_TeslaStorm_Yellow",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Bridge",
+    "start": "Battlefield_Sherlock_Bridge_Start",
+    "middle": "Battlefield_Sherlock_Bridge_Medium",
+    "end": "Battlefield_Sherlock_Bridge_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_SewerMedium",
+    "start": "Battlefield_Sherlock_Sewer_Medium",
+    "middle": "Battlefield_Sherlock_Sewer_Medium",
+    "end": "Battlefield_Sherlock_Sewer_Medium",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Jungle_Stage02",
+    "start": "Battlefield_TreasureHunt_Jungle_Start_Stage02",
+    "middle": "Battlefield_TreasureHunt_Jungle_Mid_Stage02",
+    "end": "Battlefield_TreasureHunt_Jungle_End_Stage02",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Jungle_Stage01",
+    "start": "Battlefield_TreasureHunt_Jungle_Start_Stage01",
+    "middle": "Battlefield_TreasureHunt_Jungle_Mid_Stage01",
+    "end": "Battlefield_TreasureHunt_Jungle_End_Stage01",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Jungle_Stage04",
+    "start": "Battlefield_TreasureHunt_Jungle_Start_Stage04",
+    "middle": "Battlefield_TreasureHunt_Jungle_Mid_Stage04",
+    "end": "Battlefield_TreasureHunt_Jungle_End_Stage04",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Riverside",
+    "start": "Battlefield_Sherlock_Bridge_Medium",
+    "middle": "Battlefield_Sherlock_Bridge_Medium",
+    "end": "Battlefield_Sherlock_Bridge_Medium",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Jungle_Stage03",
+    "start": "Battlefield_TreasureHunt_Jungle_Start_Stage03",
+    "middle": "Battlefield_TreasureHunt_Jungle_Mid_Stage03",
+    "end": "Battlefield_TreasureHunt_Jungle_End_Stage03",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.BattleField_Grass_River",
+    "start": "BattleField_Grass_River_Start",
+    "middle": "BattleField_Grass_River_Medium",
+    "end": "BattleField_Grass_River_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_PVP_Arena",
+    "start": "Battlefield_PVP_Arena",
+    "middle": "Battlefield_PVP_Arena",
+    "end": "Battlefield_PVP_Arena",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Establishment",
+    "start": "Battlefield_Sherlock_Alley_1_Medium",
+    "middle": "Battlefield_Sherlock_Alley_1_Medium",
+    "end": "Battlefield_Sherlock_Alley_1_Medium",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_China_Medium",
+    "start": "Battlefield_China_Medium_Start",
+    "middle": "Battlefield_China_Medium",
+    "end": "Battlefield_China_Medium_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_PVP_EliteArena",
+    "start": "Battlefield_PVP_EliteArena",
+    "middle": "Battlefield_PVP_EliteArena",
+    "end": "Battlefield_PVP_EliteArena",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Churchyard",
+    "start": "Battlefield_Sherlock_Churchyard_Medium",
+    "middle": "Battlefield_Sherlock_Churchyard_Medium",
+    "end": "Battlefield_Sherlock_Churchyard_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.TeslaStorm",
+    "start": "Battlefield_TeslaStorm",
+    "middle": "Battlefield_TeslaStorm",
+    "end": "Battlefield_TeslaStorm",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Street_Elite",
+    "start": "Battlefield_Sherlock_DirtRoad_Start",
+    "middle": "Battlefield_Sherlock_DirtRoad_Start",
+    "end": "Battlefield_Sherlock_DirtRoad_Medium",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.TeslaStorm_Red",
+    "start": "Battlefield_TeslaStorm_Red",
+    "middle": "Battlefield_TeslaStorm_Red",
+    "end": "Battlefield_TeslaStorm_Red",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Museum_Elite",
+    "start": "Battlefield_Sherlock_Sewer_End",
+    "middle": "Battlefield_Sherlock_Sewer_End",
+    "end": "Battlefield_Sherlock_Sewer_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Desert_Medium",
+    "start": "Battlefield_Desert_Medium",
+    "middle": "Battlefield_Desert_Medium",
+    "end": "Battlefield_Desert_Medium",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Anubis",
+    "start": "Battlefield_Anubis",
+    "middle": "Battlefield_Anubis",
+    "end": "Battlefield_Anubis",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_HistoricBattle_FallOfTroy",
+    "start": "Battlefield_HistoricBattle_FallOfTroy",
+    "middle": "Battlefield_HistoricBattle_FallOfTroy",
+    "end": "Battlefield_HistoricBattle_FallOfTroy",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Station_Elite",
+    "start": "Battlefield_Sherlock_DirtRoad_Start",
+    "middle": "Battlefield_Sherlock_DirtRoad_Start",
+    "end": "Battlefield_Sherlock_DirtRoad_Medium",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Beach_Stage01",
+    "start": "Battlefield_TreasureHunt_Beach_Start_Stage01",
+    "middle": "BattleField_TreasureHunt_Beach_Mid_Stage01",
+    "end": "BattleField_TreasureHunt_Beach_End_Stage01",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Beach_Stage02",
+    "start": "Battlefield_TreasureHunt_Beach_Start_Stage02",
+    "middle": "Battlefield_TreasureHunt_Beach_Mid_Stage02",
+    "end": "Battlefield_TreasureHunt_Beach_End_Stage02",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Beach_Stage03",
+    "start": "Battlefield_TreasureHunt_Beach_Start_Stage03",
+    "middle": "Battlefield_TreasureHunt_Beach_Mid_Stage03",
+    "end": "Battlefield_TreasureHunt_Beach_End_Stage03",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_HistoricBattle_SpartasLastStand",
+    "start": "Battlefield_HistoricBattle_SpartasLastStand",
+    "middle": "Battlefield_HistoricBattle_SpartasLastStand",
+    "end": "Battlefield_HistoricBattle_SpartasLastStand",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Beach_Stage04",
+    "start": "Battlefield_TreasureHunt_Beach_Start_Stage04",
+    "middle": "Battlefield_TreasureHunt_Beach_Mid_Stage04",
+    "end": "Battlefield_TreasureHunt_Beach_End_Stage04",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_SnowyIsle_Glacier",
+    "start": "Battlefield_SnowyIsle_Glacier",
+    "middle": "Battlefield_SnowyIsle_Glacier",
+    "end": "Battlefield_SnowyIsle_Glacier",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Establishment_Elite",
+    "start": "Battlefield_Sherlock_Alley_1_Start",
+    "middle": "Battlefield_Sherlock_Alley_1_Medium",
+    "end": "Battlefield_Sherlock_Alley_1_Medium",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Station",
+    "start": "Battlefield_Sherlock_DirtRoad_Medium",
+    "middle": "Battlefield_Sherlock_DirtRoad_Start",
+    "end": "Battlefield_Sherlock_DirtRoad_Start",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.TeslaStorm_Blue",
+    "start": "Battlefield_TeslaStorm_Blue",
+    "middle": "Battlefield_TeslaStorm_Blue",
+    "end": "Battlefield_TeslaStorm_Blue",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Alley",
+    "start": "Battlefield_Sherlock_Alley_1_Start",
+    "middle": "Battlefield_Sherlock_Alley_1_Start",
+    "end": "Battlefield_Sherlock_Alley_1_Start",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Snow_Night",
+    "start": "Battlefield_Snow_Night_Start",
+    "middle": "Battlefield_Snow_Night_Medium",
+    "end": "Battlefield_Snow_Night_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Scylla",
+    "start": "Battlefield_Scylla",
+    "middle": "Battlefield_Scylla",
+    "end": "Battlefield_Scylla",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Grass_Medium",
+    "start": "Battlefield_Grass_Medium_Start",
+    "middle": "Battlefield_Grass_Medium",
+    "end": "Battlefield_Grass_Medium_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Lava_Stage03",
+    "start": "Battlefield_TreasureHunt_Lava_Mid_Stage03",
+    "middle": "Battlefield_TreasureHunt_Lava_Mid_Stage03",
+    "end": "Battlefield_TreasureHunt_Lava_Mid_Stage03",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_HistoricBattle_SiegeOfOrleans",
+    "start": "Battlefield_HistoricBattle_SiegeOfOrleans",
+    "middle": "Battlefield_HistoricBattle_SiegeOfOrleans",
+    "end": "Battlefield_HistoricBattle_SiegeOfOrleans",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Lava_Stage02",
+    "start": "Battlefield_TreasureHunt_Lava_Mid_Stage02",
+    "middle": "Battlefield_TreasureHunt_Lava_Mid_Stage02",
+    "end": "Battlefield_TreasureHunt_Lava_Mid_Stage02",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Grass_Fjord",
+    "start": "Battlefield_Grass_Fjord_Start",
+    "middle": "Battlefield_Grass_Fjord_Medium",
+    "end": "Battlefield_Grass_Fjord_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.TeslaStorm_Purple",
+    "start": "Battlefield_TeslaStorm_Purple",
+    "middle": "Battlefield_TeslaStorm_Purple",
+    "end": "Battlefield_TeslaStorm_Purple",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Lava_Stage04",
+    "start": "Battlefield_TreasureHunt_Lava_Mid_Stage04",
+    "middle": "Battlefield_TreasureHunt_Lava_Mid_Stage04",
+    "end": "Battlefield_TreasureHunt_Lava_Mid_Stage04",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Lava_Stage01",
+    "start": "Battlefield_TreasureHuntLava_Medium_Stage01",
+    "middle": "Battlefield_TreasureHuntLava_Medium_Stage01",
+    "end": "Battlefield_TreasureHuntLava_Medium_Stage01",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_PVP_AtlantisArena",
+    "start": "Battlefield_PVP_AtlantisArena",
+    "middle": "Battlefield_PVP_AtlantisArena",
+    "end": "Battlefield_PVP_AtlantisArena",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Palace_Elite",
+    "start": "Battlefield_Sherlock_Sewer_Medium",
+    "middle": "Battlefield_Sherlock_Sewer_Medium",
+    "end": "Battlefield_Sherlock_Sewer_Medium",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_JoystickBattle",
+    "start": "Battlefield_JoystickBattle",
+    "middle": "Battlefield_JoystickBattle",
+    "end": "Battlefield_JoystickBattle",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_Sherlock_Church",
+    "start": "Battlefield_Sherlock_Churchyard_End",
+    "middle": "Battlefield_Sherlock_Churchyard_End",
+    "end": "Battlefield_Sherlock_Churchyard_End",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  },
+  {
+    "definition_id": "battlefield_asset_set.Battlefield_TreasureHunt_Forest_Medium_Stage01",
+    "start": "Battlefield_TreasureHunt_Forest_Medium_Stage01",
+    "middle": "Battlefield_TreasureHunt_Forest_Medium_Stage01",
+    "end": "Battlefield_TreasureHunt_Forest_Medium_Stage01",
+    "@type": "type.googleapis.com/BattleFieldAssetSetDefinitionDTO"
+  }
+]

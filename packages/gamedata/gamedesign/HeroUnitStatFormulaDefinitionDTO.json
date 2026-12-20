@@ -16,7 +16,15 @@
       "ascension_level_factor": {}
     },
     "formula_by_rarity": {
-      "unit_rarity.2": {
+      "unit_rarity.5": {
+        "level_factor": {
+          "raw_value": "2949"
+        },
+        "ascension_level_factor": {
+          "raw_value": "13107"
+        }
+      },
+      "unit_rarity.4": {
         "level_factor": {
           "raw_value": "2949"
         },
@@ -32,15 +40,7 @@
           "raw_value": "13107"
         }
       },
-      "unit_rarity.5": {
-        "level_factor": {
-          "raw_value": "2949"
-        },
-        "ascension_level_factor": {
-          "raw_value": "13107"
-        }
-      },
-      "unit_rarity.4": {
+      "unit_rarity.2": {
         "level_factor": {
           "raw_value": "2949"
         },
@@ -60,7 +60,15 @@
       "ascension_level_factor": {}
     },
     "formula_by_rarity": {
-      "unit_rarity.2": {
+      "unit_rarity.5": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      },
+      "unit_rarity.4": {
         "level_factor": {
           "raw_value": "2621"
         },
@@ -76,15 +84,7 @@
           "raw_value": "3932"
         }
       },
-      "unit_rarity.5": {
-        "level_factor": {
-          "raw_value": "2621"
-        },
-        "ascension_level_factor": {
-          "raw_value": "3932"
-        }
-      },
-      "unit_rarity.4": {
+      "unit_rarity.2": {
         "level_factor": {
           "raw_value": "2621"
         },
@@ -104,7 +104,15 @@
       "ascension_level_factor": {}
     },
     "formula_by_rarity": {
-      "unit_rarity.2": {
+      "unit_rarity.5": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      },
+      "unit_rarity.4": {
         "level_factor": {
           "raw_value": "2621"
         },
@@ -120,15 +128,7 @@
           "raw_value": "3932"
         }
       },
-      "unit_rarity.5": {
-        "level_factor": {
-          "raw_value": "2621"
-        },
-        "ascension_level_factor": {
-          "raw_value": "3932"
-        }
-      },
-      "unit_rarity.4": {
+      "unit_rarity.2": {
         "level_factor": {
           "raw_value": "2621"
         },
@@ -148,7 +148,15 @@
       "ascension_level_factor": {}
     },
     "formula_by_rarity": {
-      "unit_rarity.2": {
+      "unit_rarity.5": {
+        "level_factor": {
+          "raw_value": "2949"
+        },
+        "ascension_level_factor": {
+          "raw_value": "13107"
+        }
+      },
+      "unit_rarity.4": {
         "level_factor": {
           "raw_value": "2949"
         },
@@ -164,15 +172,7 @@
           "raw_value": "13107"
         }
       },
-      "unit_rarity.5": {
-        "level_factor": {
-          "raw_value": "2949"
-        },
-        "ascension_level_factor": {
-          "raw_value": "13107"
-        }
-      },
-      "unit_rarity.4": {
+      "unit_rarity.2": {
         "level_factor": {
           "raw_value": "2949"
         },
@@ -192,7 +192,15 @@
       "ascension_level_factor": {}
     },
     "formula_by_rarity": {
-      "unit_rarity.2": {
+      "unit_rarity.5": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      },
+      "unit_rarity.4": {
         "level_factor": {
           "raw_value": "2621"
         },
@@ -208,15 +216,7 @@
           "raw_value": "3932"
         }
       },
-      "unit_rarity.5": {
-        "level_factor": {
-          "raw_value": "2621"
-        },
-        "ascension_level_factor": {
-          "raw_value": "3932"
-        }
-      },
-      "unit_rarity.4": {
+      "unit_rarity.2": {
         "level_factor": {
           "raw_value": "2621"
         },

@@ -1,0 +1,416 @@
+[
+  {
+    "id": "unit_stat.DefenseBuffGivenAmp",
+    "hidden": true,
+    "order": 56,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.DefenseBuffTakenAmp",
+    "hidden": true,
+    "order": 52,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.DefenseDebuffTakenAmp",
+    "hidden": true,
+    "order": 53,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.AttackBuffTakenAmp",
+    "hidden": true,
+    "order": 51,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.AttackRange",
+    "order": 18,
+    "group": "offensive",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.SquadRows",
+    "hidden": true,
+    "order": 30,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.AoeDamageAmp",
+    "order": 9,
+    "group": "ability",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.BleedDamageAmp",
+    "hidden": true,
+    "order": 41,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.Focus",
+    "tracked_between_waves": true,
+    "order": 4,
+    "group": "ability",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.BleedDamageTakenAmp",
+    "hidden": true,
+    "order": 45,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.MaxFocus",
+    "hidden": true,
+    "order": 5,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.DefenseDebuffGivenAmp",
+    "hidden": true,
+    "order": 54,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.BasicAttackDamageTakenAmp",
+    "order": 48,
+    "visibility": "VisibleIfNonZero",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.StunDurationTakenAmp",
+    "hidden": true,
+    "order": 50,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.SquadSize",
+    "hidden": true,
+    "order": 29,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.Accuracy",
+    "hidden": true,
+    "order": 28,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.BurnDamageTakenAmp",
+    "hidden": true,
+    "order": 43,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.ExpectedSquadSize",
+    "hidden": true,
+    "order": 37,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.CritChance",
+    "order": 20,
+    "group": "offensive",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.ShieldTakenAmp",
+    "order": 25,
+    "group": "defensive",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.SquadSpacingX",
+    "hidden": true,
+    "order": 31,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.AoeDamageTakenAmp",
+    "hidden": true,
+    "order": 49,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.SquadSpacingY",
+    "hidden": true,
+    "order": 32,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.StormcastDamageTakenAmp",
+    "hidden": true,
+    "order": 57,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.AttackBuffGivenAmp",
+    "hidden": true,
+    "order": 55,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.PoisonDamageAmp",
+    "hidden": true,
+    "order": 47,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.CritDamage",
+    "order": 21,
+    "group": "offensive",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.HealTakenAmp",
+    "order": 24,
+    "group": "defensive",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.ShieldGivenAmp",
+    "order": 15,
+    "group": "ability",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.StunDurationAmp",
+    "hidden": true,
+    "order": 39,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.HealGivenAmp",
+    "order": 14,
+    "group": "ability",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.HitTime",
+    "hidden": true,
+    "order": 34,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.LightningDamageTakenAmp",
+    "hidden": true,
+    "order": 61,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.StormcastDamageAmp",
+    "hidden": true,
+    "order": 58,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.LightningDamageAmp",
+    "order": 11,
+    "group": "ability",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.InitialFocusInSecondsBonus",
+    "order": 7,
+    "group": "ability",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.MoveSpeed",
+    "order": 22,
+    "group": "defensive",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.BaseDamage",
+    "order": 16,
+    "group": "primary",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.CritHealChance",
+    "hidden": true,
+    "order": 59,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.PoisonDamageTakenAmp",
+    "hidden": true,
+    "order": 46,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.AuraRangeAmp",
+    "hidden": true,
+    "tracked_between_waves": true,
+    "order": 60,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.SingleTargetDamageTakenAmp",
+    "hidden": true,
+    "order": 42,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.HitPoints",
+    "hidden": true,
+    "tracked_between_waves": true,
+    "order": 2,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.Attack",
+    "group": "primary",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.StatusEffectDurationAmp",
+    "hidden": true,
+    "order": 40,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.AssetRadius",
+    "hidden": true,
+    "order": 27,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.FocusRegen",
+    "order": 6,
+    "group": "ability",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.BurnDamageAmp",
+    "hidden": true,
+    "order": 38,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.FrostDamageAmp",
+    "hidden": true,
+    "order": 12,
+    "group": "ability",
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.SingleTargetDamageAmp",
+    "order": 8,
+    "group": "ability",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.Defense",
+    "order": 1,
+    "group": "primary",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.AttackSpeed",
+    "order": 19,
+    "group": "offensive",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.DotDamageAmp",
+    "order": 10,
+    "group": "ability",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.MaxHitPoints",
+    "order": 3,
+    "group": "primary",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.AttackRadius",
+    "hidden": true,
+    "order": 26,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.BasicAttackDamageAmp",
+    "order": 17,
+    "group": "offensive",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.FrostDamageTakenAmp",
+    "hidden": true,
+    "order": 62,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.SplashDamageDivisor",
+    "hidden": true,
+    "order": 36,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.DotDamageTakenAmp",
+    "hidden": true,
+    "order": 44,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.Shield",
+    "hidden": true,
+    "order": 35,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.ProjectileSpeed",
+    "hidden": true,
+    "order": 33,
+    "visibility": "NeverVisible",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  },
+  {
+    "id": "unit_stat.Evasion",
+    "order": 23,
+    "group": "defensive",
+    "@type": "type.googleapis.com/HeroUnitStatDefinitionDTO"
+  }
+]

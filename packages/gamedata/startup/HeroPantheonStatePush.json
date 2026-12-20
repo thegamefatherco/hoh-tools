@@ -1,0 +1,247 @@
+[
+  {
+    "hero_states": [
+      {
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "activated_nodes": [
+          {
+            "node_definition_id": "pantheon_node.layer4_node3_AreaAttacker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer2_node1_AreaAttacker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer3_node4_AreaAttacker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer3_node2_AreaAttacker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer4_node1_AreaAttacker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer1_node1_AreaAttacker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer1_node2_AreaAttacker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer2_node4_AreaAttacker",
+            "level": 1
+          }
+        ]
+      },
+      {
+        "hero_definition_id": "hero.Odysseus",
+        "activated_nodes": [
+          {
+            "node_definition_id": "pantheon_node.layer3_node1_SingleStriker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer4_node1_SingleStriker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer1_node1_SingleStriker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer1_node2_SingleStriker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer2_node1_SingleStriker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer2_node4_SingleStriker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer3_node3_SingleStriker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer4_node3_SingleStriker",
+            "level": 1
+          }
+        ]
+      },
+      {
+        "hero_definition_id": "hero.Hatshepsut",
+        "activated_nodes": [
+          {
+            "node_definition_id": "pantheon_node.layer1_node1_Healer",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer1_node2_Healer",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer2_node4_Healer",
+            "level": 1
+          }
+        ]
+      },
+      {
+        "hero_definition_id": "hero.Tutankhamun",
+        "activated_nodes": [
+          {
+            "node_definition_id": "pantheon_node.layer1_node1_Defender",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer3_node4_Defender",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer3_node3_Defender",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer4_node2_Defender",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer4_node4_Defender",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer1_node3_Defender",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer2_node4_Defender",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer2_node1_Defender",
+            "level": 1
+          }
+        ]
+      },
+      {
+        "hero_definition_id": "hero.Achilles",
+        "activated_nodes": [
+          {
+            "node_definition_id": "pantheon_node.layer2_node4_SingleStriker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer2_node1_SingleStriker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer3_node2_SingleStriker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer1_node1_SingleStriker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer1_node2_SingleStriker",
+            "level": 1
+          },
+          {
+            "node_definition_id": "pantheon_node.layer3_node3_SingleStriker",
+            "level": 1
+          }
+        ]
+      },
+      {
+        "hero_definition_id": "hero.HuaMulan",
+        "activated_nodes": [
+          {
+            "node_definition_id": "pantheon_node.layer1_node2_AreaAttacker",
+            "level": 1
+          }
+        ]
+      }
+    ],
+    "free_nodes": [
+      {
+        "hero_definition_id": "hero.Tutankhamun",
+        "layer": 4
+      },
+      {
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "layer": 1
+      },
+      {
+        "hero_definition_id": "hero.Odysseus",
+        "layer": 4
+      },
+      {
+        "hero_definition_id": "hero.Tutankhamun",
+        "layer": 1
+      },
+      {
+        "hero_definition_id": "hero.Odysseus",
+        "layer": 2
+      },
+      {
+        "hero_definition_id": "hero.HuaMulan",
+        "layer": 1
+      },
+      {
+        "hero_definition_id": "hero.Achilles",
+        "layer": 2
+      },
+      {
+        "hero_definition_id": "hero.Hatshepsut",
+        "layer": 1
+      },
+      {
+        "hero_definition_id": "hero.Tutankhamun",
+        "layer": 2
+      },
+      {
+        "hero_definition_id": "hero.Achilles",
+        "layer": 3
+      },
+      {
+        "hero_definition_id": "hero.Hatshepsut",
+        "layer": 2
+      },
+      {
+        "hero_definition_id": "hero.Tutankhamun",
+        "layer": 3
+      },
+      {
+        "hero_definition_id": "hero.Odysseus",
+        "layer": 1
+      },
+      {
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "layer": 4
+      },
+      {
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "layer": 2
+      },
+      {
+        "hero_definition_id": "hero.Odysseus",
+        "layer": 3
+      },
+      {
+        "hero_definition_id": "hero.Achilles",
+        "layer": 1
+      },
+      {
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "layer": 3
+      }
+    ],
+    "@type": "type.googleapis.com/HeroPantheonStatePush"
+  }
+]

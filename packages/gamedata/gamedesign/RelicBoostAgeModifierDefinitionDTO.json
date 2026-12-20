@@ -1,0 +1,59 @@
+[
+  {
+    "definition_id": "relic_boost_age_modifier.relic_age_modifier",
+    "modifier_by_age_definition_id": {
+      "age.RomanEmpire": {
+        "raw_value": "75760"
+      },
+      "age.DawnAge": {
+        "raw_value": "65536"
+      },
+      "age.IberianEra": {
+        "raw_value": "142803"
+      },
+      "age.StoneAge": {
+        "raw_value": "65536"
+      },
+      "age.ClassicGreece": {
+        "raw_value": "65536"
+      },
+      "age.FeudalAge": {
+        "raw_value": "124649"
+      },
+      "age.AgeOfTheFranks": {
+        "raw_value": "102367"
+      },
+      "age.HighMiddleAges": {
+        "raw_value": "187040"
+      },
+      "age.BronzeAge": {
+        "raw_value": "65536"
+      },
+      "age.LateGothicEra": {
+        "raw_value": "230123"
+      },
+      "age.EarlyRome": {
+        "raw_value": "65536"
+      },
+      "age.HanseaticEra": {
+        "raw_value": "251416"
+      },
+      "age.MinoanEra": {
+        "raw_value": "65536"
+      },
+      "age.EarlyGothicEra": {
+        "raw_value": "212828"
+      },
+      "age.ByzantineEra": {
+        "raw_value": "87818"
+      },
+      "age.KingdomOfSicily": {
+        "raw_value": "165085"
+      }
+    },
+    "fallback": {
+      "raw_value": "251416"
+    },
+    "@type": "type.googleapis.com/RelicBoostAgeModifierDefinitionDTO"
+  }
+]

@@ -1,0 +1,455 @@
+[
+  {
+    "entries": [
+      {
+        "amount": "5",
+        "definition_id": "resource.orichalcum_shard"
+      },
+      {
+        "amount": "10",
+        "definition_id": "resource.passage_ticket"
+      },
+      {
+        "amount": "1",
+        "definition_id": "resource.pulled_five_star_token"
+      },
+      {
+        "amount": "100",
+        "definition_id": "resource.relic_dust"
+      },
+      {
+        "amount": "17",
+        "definition_id": "resource.opal"
+      },
+      {
+        "amount": "5",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/GameRegeneratingTraitDataDTO",
+            "last_update": "2026-12-18T15:43:48.439120566Z",
+            "remaining_time": "5109.456290972s",
+            "completed": true,
+            "start_time": "1970-01-01T00:00:00Z"
+          }
+        ],
+        "definition_id": "resource.pvp_energy"
+      },
+      {
+        "amount": "268",
+        "definition_id": "resource.blue_crest_superior"
+      },
+      {
+        "amount": "1",
+        "definition_id": "resource.amethyst"
+      },
+      {
+        "amount": "23120",
+        "definition_id": "resource.myrrh"
+      },
+      {
+        "amount": "615",
+        "definition_id": "resource.planks"
+      },
+      {
+        "amount": "13",
+        "definition_id": "resource.jasper"
+      },
+      {
+        "amount": "41",
+        "definition_id": "resource.elite_arena_medals"
+      },
+      {
+        "amount": "27650",
+        "definition_id": "resource.coffee_beans"
+      },
+      {
+        "amount": "5",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/GameRegeneratingTraitDataDTO",
+            "last_update": "2026-12-18T16:57:14.249071Z",
+            "remaining_time": "703.646340538s",
+            "completed": true,
+            "start_time": "1970-01-01T00:00:00Z"
+          }
+        ],
+        "definition_id": "resource.woa_stamina"
+      },
+      {
+        "amount": "29976",
+        "definition_id": "resource.gold_fal"
+      },
+      {
+        "amount": "634471",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/StorageCapTraitDataDTO",
+            "from_rewards": "2725000"
+          }
+        ],
+        "definition_id": "resource.food"
+      },
+      {
+        "amount": "2",
+        "definition_id": "resource.charta_terrestre"
+      },
+      {
+        "amount": "17",
+        "definition_id": "resource.event_ranking_points"
+      },
+      {
+        "amount": "150",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/GameRegeneratingTraitDataDTO",
+            "last_update": "2026-12-18T17:08:22.961520Z",
+            "remaining_time": "34.933891538s",
+            "completed": true,
+            "from_rewards": "50",
+            "start_time": "1970-01-01T00:00:00Z"
+          }
+        ],
+        "definition_id": "resource.campaign_energy"
+      },
+      {
+        "amount": "55",
+        "definition_id": "resource.coffee"
+      },
+      {
+        "amount": "515",
+        "definition_id": "resource.premium"
+      },
+      {
+        "amount": "22",
+        "definition_id": "resource.purple_crest_enhanced"
+      },
+      {
+        "amount": "33",
+        "definition_id": "resource.incense"
+      },
+      {
+        "amount": "2",
+        "definition_id": "resource.minoan_frescoes"
+      },
+      {
+        "amount": "12784",
+        "definition_id": "resource.cape"
+      },
+      {
+        "amount": "98",
+        "definition_id": "resource.red_crest_enhanced"
+      },
+      {
+        "amount": "1",
+        "definition_id": "resource.yellow_crest_enhanced"
+      },
+      {
+        "amount": "2700",
+        "definition_id": "resource.chrono_crystals"
+      },
+      {
+        "amount": "647458",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/StorageCapTraitDataDTO",
+            "from_rewards": "4225000"
+          }
+        ],
+        "definition_id": "resource.coins"
+      },
+      {
+        "amount": "1",
+        "definition_id": "resource.rift_relics_token_common_part"
+      },
+      {
+        "amount": "8530",
+        "definition_id": "resource.brass"
+      },
+      {
+        "amount": "3",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/StorageCapTraitDataDTO",
+            "from_rewards": "1200"
+          }
+        ],
+        "definition_id": "resource.camel"
+      },
+      {
+        "amount": "13",
+        "definition_id": "resource.petroglyph"
+      },
+      {
+        "amount": "154",
+        "definition_id": "resource.purple_crest_superior"
+      },
+      {
+        "amount": "3",
+        "definition_id": "resource.agate"
+      },
+      {
+        "amount": "5",
+        "definition_id": "resource.hematite"
+      },
+      {
+        "amount": "695",
+        "definition_id": "resource.doubloons"
+      },
+      {
+        "amount": "3",
+        "definition_id": "resource.event_city_progress"
+      },
+      {
+        "amount": "110",
+        "definition_id": "resource.seasonpass_progress"
+      },
+      {
+        "amount": "5",
+        "definition_id": "resource.shadow_dial"
+      },
+      {
+        "amount": "18",
+        "definition_id": "resource.emerald"
+      },
+      {
+        "amount": "151",
+        "definition_id": "resource.arena_medals"
+      },
+      {
+        "amount": "21",
+        "definition_id": "resource.BuildingPiece|Building_MinoanEra_Collectable_MinoanWatchtower_1"
+      },
+      {
+        "amount": "5",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/CronRegeneratingTraitDataDTO",
+            "last_update": "2026-12-18T05:07:30.465669Z",
+            "next_update": "2026-12-19T00:00:00Z"
+          }
+        ],
+        "definition_id": "resource.wonder_help_actions"
+      },
+      {
+        "amount": "17",
+        "definition_id": "resource.rift_token_common_part"
+      },
+      {
+        "amount": "14",
+        "definition_id": "resource.lapis_lazuli"
+      },
+      {
+        "amount": "138",
+        "definition_id": "resource.green_crest_superior"
+      },
+      {
+        "amount": "14491",
+        "definition_id": "resource.mosaic"
+      },
+      {
+        "amount": "9",
+        "definition_id": "resource.byzantine_ewer"
+      },
+      {
+        "amount": "1",
+        "definition_id": "resource.roman_cameo_ring"
+      },
+      {
+        "amount": "364",
+        "definition_id": "resource.event_stamina_trophies"
+      },
+      {
+        "amount": "12",
+        "definition_id": "resource.herbal_poultice"
+      },
+      {
+        "amount": "65",
+        "definition_id": "resource.red_crest_superior"
+      },
+      {
+        "amount": "4260",
+        "definition_id": "resource.embers"
+      },
+      {
+        "amount": "5",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/GameRegeneratingTraitDataDTO",
+            "last_update": "2026-12-18T13:53:36.974957185Z",
+            "remaining_time": "11720.920454353s",
+            "completed": true,
+            "start_time": "1970-01-01T00:00:00Z"
+          }
+        ],
+        "definition_id": "resource.elite_arena_energy"
+      },
+      {
+        "amount": "50465",
+        "definition_id": "resource.hero_xp"
+      },
+      {
+        "amount": "40",
+        "definition_id": "resource.yellow_crest_common"
+      },
+      {
+        "amount": "10171",
+        "definition_id": "resource.goblet"
+      },
+      {
+        "amount": "27630",
+        "definition_id": "resource.mastery_points"
+      },
+      {
+        "amount": "33",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/GameRegeneratingTraitDataDTO",
+            "last_update": "2026-12-18T17:08:28.828380566Z",
+            "remaining_time": "29.067030972s",
+            "completed": true,
+            "start_time": "1970-01-01T00:00:00Z"
+          }
+        ],
+        "definition_id": "resource.research_points"
+      },
+      {
+        "amount": "21",
+        "definition_id": "resource.folio_of_enlightenment"
+      },
+      {
+        "amount": "3",
+        "definition_id": "resource.red_crest_common"
+      },
+      {
+        "amount": "123",
+        "definition_id": "resource.yellow_crest_superior"
+      },
+      {
+        "amount": "30",
+        "definition_id": "resource.event_diogenes_chits"
+      },
+      {
+        "amount": "5",
+        "definition_id": "resource.purple_crest_common"
+      },
+      {
+        "amount": "7",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/GameRegeneratingTraitDataDTO",
+            "last_update": "2026-12-18T16:43:36.875604Z",
+            "remaining_time": "1521.019807538s",
+            "completed": true,
+            "start_time": "1970-01-01T00:00:00Z"
+          }
+        ],
+        "definition_id": "resource.time_keys"
+      },
+      {
+        "amount": "29",
+        "definition_id": "resource.event_victorian_sherlock_grand_prize_progress"
+      },
+      {
+        "amount": "1283",
+        "definition_id": "resource.pepper"
+      },
+      {
+        "amount": "7",
+        "definition_id": "resource.blue_crest_common"
+      },
+      {
+        "amount": "4762",
+        "definition_id": "resource.parchment"
+      },
+      {
+        "amount": "47710",
+        "definition_id": "resource.dirham"
+      },
+      {
+        "amount": "34",
+        "definition_id": "resource.BuildingPiece|Building_ClassicGreece_Collectable_ArchitectsStudio_1"
+      },
+      {
+        "amount": "1",
+        "definition_id": "selection_kit.Selection_Kit_Anniversary_2_StarUp_HeroFragments_5"
+      },
+      {
+        "amount": "20",
+        "definition_id": "resource.green_crest_common"
+      },
+      {
+        "amount": "16",
+        "definition_id": "resource.amber"
+      },
+      {
+        "amount": "3",
+        "definition_id": "resource.crested_guidon"
+      },
+      {
+        "amount": "4",
+        "definition_id": "resource.medieval_tapestry"
+      },
+      {
+        "amount": "16",
+        "definition_id": "resource.frankish_fibula"
+      },
+      {
+        "amount": "8",
+        "traits": [
+          {
+            "@type": "type.googleapis.com/GameRegeneratingTraitDataDTO",
+            "last_update": "2026-12-18T16:30:28.379778Z",
+            "remaining_time": "0s",
+            "start_time": "1970-01-01T00:00:00Z"
+          }
+        ],
+        "definition_id": "resource.treasure_hunt_attempt"
+      },
+      {
+        "amount": "3",
+        "definition_id": "resource.EvolutionToken|Building_TreasureHunt_Evolving_FountainOfYouth_1"
+      },
+      {
+        "amount": "10",
+        "definition_id": "resource.woa_healing_item"
+      },
+      {
+        "amount": "6",
+        "definition_id": "resource.blue_crest_enhanced"
+      },
+      {
+        "amount": "19",
+        "definition_id": "resource.spessartine"
+      },
+      {
+        "amount": "8",
+        "definition_id": "resource.green_crest_enhanced"
+      },
+      {
+        "amount": "21",
+        "definition_id": "resource.ambrosia"
+      },
+      {
+        "amount": "6",
+        "definition_id": "resource.rift_token_quantum_part"
+      },
+      {
+        "amount": "1",
+        "definition_id": "resource.tesla_core"
+      },
+      {
+        "amount": "388",
+        "definition_id": "resource.campaign_battle_ticket"
+      },
+      {
+        "amount": "185",
+        "definition_id": "resource.tritons"
+      },
+      {
+        "amount": "5",
+        "definition_id": "resource.king_minos_legendary_fragment"
+      }
+    ],
+    "@type": "type.googleapis.com/InventoryDTO"
+  }
+]

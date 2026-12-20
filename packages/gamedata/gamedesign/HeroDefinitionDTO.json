@@ -265,9 +265,6 @@
         "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
       },
       {
-        "@type": "type.googleapis.com/HeroHiddenComponentDTO"
-      },
-      {
         "@type": "type.googleapis.com/HeroProgressionComponentDTO",
         "hero_progression_definition_id": "hero_progression.Star_5",
         "hero_progression_cost_definition_id": "hero_progression_cost.Cost_Star_5",
@@ -2390,9 +2387,6 @@
         "@type": "type.googleapis.com/GameDesignReference",
         "id": "hero_battle_ability.MrsHudson",
         "dto_type_url": "type.googleapis.com/HeroBattleAbilityComponentDTO"
-      },
-      {
-        "@type": "type.googleapis.com/HeroHiddenComponentDTO"
       },
       {
         "@type": "type.googleapis.com/HeroProgressionComponentDTO",

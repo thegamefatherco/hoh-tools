@@ -1,0 +1,338 @@
+[
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "3841",
+      "name": "Player 1",
+      "portrait_id": 53,
+      "age": "age.KingdomOfSicily",
+      "locale": "en_DK"
+    },
+    "points": 135,
+    "alliance_points": 1870,
+    "updated_at": "2026-12-18T17:08:46.707254994Z",
+    "difficulty": 7,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "7543",
+      "name": "J.Pint",
+      "portrait_id": 73,
+      "age": "age.FeudalAge",
+      "locale": "en_DK"
+    },
+    "points": 225,
+    "alliance_points": 1870,
+    "updated_at": "2026-12-18T15:21:50.154159341Z",
+    "difficulty": 7,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "7642",
+      "name": "krigskattungen",
+      "portrait_id": 110,
+      "age": "age.KingdomOfSicily",
+      "locale": "en_DK"
+    },
+    "points": 350,
+    "alliance_points": 1870,
+    "updated_at": "2026-12-18T15:41:54.660628471Z",
+    "difficulty": 8,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "14794",
+      "name": "Lutyens",
+      "portrait_id": 140,
+      "age": "age.AgeOfTheFranks",
+      "locale": "en_DK"
+    },
+    "points": 240,
+    "alliance_points": 1870,
+    "updated_at": "2026-12-18T16:48:39.434123014Z",
+    "difficulty": 6,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "15533",
+      "name": "Lledroc",
+      "portrait_id": 142,
+      "age": "age.HighMiddleAges",
+      "locale": "en_DK"
+    },
+    "points": 250,
+    "alliance_points": 1870,
+    "updated_at": "2026-12-18T12:07:11.374431879Z",
+    "difficulty": 8,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "16542",
+      "name": "Morgana",
+      "portrait_id": 151,
+      "age": "age.IberianEra",
+      "locale": "en_DK"
+    },
+    "points": 200,
+    "alliance_points": 1870,
+    "updated_at": "2026-12-18T14:32:33.575055801Z",
+    "difficulty": 6,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "24690",
+      "name": "Justification",
+      "portrait_id": 159,
+      "age": "age.AgeOfTheFranks",
+      "locale": "en_DK"
+    },
+    "points": 320,
+    "alliance_points": 1870,
+    "updated_at": "2026-12-18T14:00:04.689799204Z",
+    "difficulty": 6,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98906",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "32159",
+      "name": "GG GRANNY",
+      "portrait_id": 91,
+      "age": "age.ByzantineEra",
+      "locale": "en_DK"
+    },
+    "points": 150,
+    "alliance_points": 1870,
+    "updated_at": "2026-12-18T14:16:24.907931688Z",
+    "difficulty": 3,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "3841",
+      "name": "Player 1",
+      "portrait_id": 53,
+      "age": "age.KingdomOfSicily",
+      "locale": "en_DK"
+    },
+    "points": 3600,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-16T17:23:15.417529142Z",
+    "difficulty": 7,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "7028",
+      "name": "wonder",
+      "portrait_id": 149,
+      "age": "age.KingdomOfSicily",
+      "locale": "en_DK"
+    },
+    "points": 900,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-13T01:51:07.757028786Z",
+    "difficulty": 7,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "7642",
+      "name": "krigskattungen",
+      "portrait_id": 110,
+      "age": "age.KingdomOfSicily",
+      "locale": "en_DK"
+    },
+    "points": 3600,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-16T06:54:14.378475737Z",
+    "difficulty": 7,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "8809",
+      "name": "BootyScratchr",
+      "portrait_id": 100,
+      "age": "age.FeudalAge",
+      "locale": "en_DK"
+    },
+    "points": 2800,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-16T17:29:13.169197936Z",
+    "difficulty": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "14794",
+      "name": "Lutyens",
+      "portrait_id": 140,
+      "age": "age.AgeOfTheFranks",
+      "locale": "en_DK"
+    },
+    "points": 2660,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-16T17:23:58.311996804Z",
+    "difficulty": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "15533",
+      "name": "Lledroc",
+      "portrait_id": 142,
+      "age": "age.HighMiddleAges",
+      "locale": "en_DK"
+    },
+    "points": 4000,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-16T05:26:57.873080683Z",
+    "difficulty": 8,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "16542",
+      "name": "Morgana",
+      "portrait_id": 151,
+      "age": "age.IberianEra",
+      "locale": "en_DK"
+    },
+    "points": 3200,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-15T12:11:03.677985779Z",
+    "difficulty": 6,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "24690",
+      "name": "Justification",
+      "portrait_id": 159,
+      "age": "age.AgeOfTheFranks",
+      "locale": "en_DK"
+    },
+    "points": 3200,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-16T13:23:03.713344218Z",
+    "difficulty": 6,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "25777",
+      "name": "WailaWonder",
+      "portrait_id": 142,
+      "age": "age.FeudalAge",
+      "locale": "de_DE"
+    },
+    "points": 3200,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-17T10:57:21.372046323Z",
+    "difficulty": 6,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "26667",
+      "name": "Phil 3?",
+      "portrait_id": 83,
+      "age": "age.RomanEmpire",
+      "locale": "en_DK"
+    },
+    "points": 2000,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-17T04:49:07.780211285Z",
+    "difficulty": 3,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "26820",
+      "name": "facelessvoid",
+      "portrait_id": 88,
+      "age": "age.ByzantineEra",
+      "locale": "en_DK"
+    },
+    "points": 2800,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-16T13:05:38.824222190Z",
+    "difficulty": 5,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "31404",
+      "name": "CaperNB",
+      "portrait_id": 147,
+      "age": "age.RomanEmpire",
+      "locale": "en_DK"
+    },
+    "points": 2400,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-16T19:03:29.938202754Z",
+    "difficulty": 4,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  },
+  {
+    "event_id": "98250",
+    "component": "hero_treasure_hunt.TreasureHunt",
+    "player": {
+      "id": "32159",
+      "name": "GG GRANNY",
+      "portrait_id": 91,
+      "age": "age.ByzantineEra",
+      "locale": "en_DK"
+    },
+    "points": 2000,
+    "alliance_points": 36360,
+    "updated_at": "2026-12-16T11:14:30.471320500Z",
+    "difficulty": 3,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerPointsPush"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": {
+      "bytes": "9axBjvuSQiWd1baBeN8zCw=="
+    },
+    "alliance": {
+      "alliance_id": "12606",
+      "members_count": 13,
+      "settings": {
+        "name": "Krigs Kattungen",
+        "description": "Must take part in Treasure Hunt, Battle For Atlantis and other special events. Hopefully we can all have fun and enjoy. \nPepper Krigs Kattungen",
+        "locale": "en_DK",
+        "playstyle": "PlaystyleType_COMPETITIVE",
+        "required_age": "age.EarlyRome",
+        "required_total_power": 100000,
+        "required_treasure_hunt_difficulty": 4,
+        "banner": {
+          "icon_id": 12,
+          "crest_id": 7,
+          "crest_color": 10,
+          "icon_color": 5
+        },
+        "playstyles": [
+          "PlaystyleType_COMPETITIVE"
+        ],
+        "locales": [
+          "en_DK"
+        ]
+      },
+      "rank": 35,
+      "max_members": 20,
+      "woa_wins_by_tier": [
+        0,
+        4,
+        1
+      ],
+      "woa_rating": 1484.285434812065
+    },
+    "@type": "type.googleapis.com/AlliancePush"
+  }
+]

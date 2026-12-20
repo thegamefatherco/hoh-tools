@@ -1,0 +1,12 @@
+[
+  {
+    "group": "elitearena",
+    "max_points_reached": 1228,
+    "@type": "type.googleapis.com/PvpMaxTierDTO"
+  },
+  {
+    "group": "pvp",
+    "max_points_reached": 1191,
+    "@type": "type.googleapis.com/PvpMaxTierDTO"
+  }
+]

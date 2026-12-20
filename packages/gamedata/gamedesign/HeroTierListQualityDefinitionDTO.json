@@ -1,0 +1,26 @@
+[
+  {
+    "id": "hero_tier_list_quality.D",
+    "@type": "type.googleapis.com/HeroTierListQualityDefinitionDTO"
+  },
+  {
+    "id": "hero_tier_list_quality.C",
+    "@type": "type.googleapis.com/HeroTierListQualityDefinitionDTO"
+  },
+  {
+    "id": "hero_tier_list_quality.S",
+    "@type": "type.googleapis.com/HeroTierListQualityDefinitionDTO"
+  },
+  {
+    "id": "hero_tier_list_quality.B",
+    "@type": "type.googleapis.com/HeroTierListQualityDefinitionDTO"
+  },
+  {
+    "id": "hero_tier_list_quality.A",
+    "@type": "type.googleapis.com/HeroTierListQualityDefinitionDTO"
+  },
+  {
+    "id": "hero_tier_list_quality.F",
+    "@type": "type.googleapis.com/HeroTierListQualityDefinitionDTO"
+  }
+]

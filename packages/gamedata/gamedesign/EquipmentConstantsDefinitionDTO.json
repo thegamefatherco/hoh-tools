@@ -2,6 +2,16 @@
   {
     "definition_id": "equipment_constants.default",
     "progression_by_rarity_definition_id": {
+      "equipment_rarity.5": {
+        "equipment_progression_setup_definition_id": "equipment_progression_setup.rarity_5",
+        "equipment_progression_cost_definition_id": "equipment_progression_cost.rarity_5",
+        "equipment_main_attribute_value_definition_id": "equipment_main_attribute_value.rarity_5"
+      },
+      "equipment_rarity.4": {
+        "equipment_progression_setup_definition_id": "equipment_progression_setup.rarity_4",
+        "equipment_progression_cost_definition_id": "equipment_progression_cost.rarity_4",
+        "equipment_main_attribute_value_definition_id": "equipment_main_attribute_value.rarity_4"
+      },
       "equipment_rarity.3": {
         "equipment_progression_setup_definition_id": "equipment_progression_setup.rarity_3",
         "equipment_progression_cost_definition_id": "equipment_progression_cost.rarity_3",
@@ -11,23 +21,13 @@
         "equipment_progression_setup_definition_id": "equipment_progression_setup.rarity_2",
         "equipment_progression_cost_definition_id": "equipment_progression_cost.rarity_2",
         "equipment_main_attribute_value_definition_id": "equipment_main_attribute_value.rarity_2"
-      },
-      "equipment_rarity.4": {
-        "equipment_progression_setup_definition_id": "equipment_progression_setup.rarity_4",
-        "equipment_progression_cost_definition_id": "equipment_progression_cost.rarity_4",
-        "equipment_main_attribute_value_definition_id": "equipment_main_attribute_value.rarity_4"
-      },
-      "equipment_rarity.5": {
-        "equipment_progression_setup_definition_id": "equipment_progression_setup.rarity_5",
-        "equipment_progression_cost_definition_id": "equipment_progression_cost.rarity_5",
-        "equipment_main_attribute_value_definition_id": "equipment_main_attribute_value.rarity_5"
       }
     },
     "sale_definition_id_by_rarity_definition_id": {
-      "equipment_rarity.3": "equipment_sale.rarity_3",
-      "equipment_rarity.2": "equipment_sale.rarity_2",
+      "equipment_rarity.5": "equipment_sale.rarity_5",
       "equipment_rarity.4": "equipment_sale.rarity_4",
-      "equipment_rarity.5": "equipment_sale.rarity_5"
+      "equipment_rarity.3": "equipment_sale.rarity_3",
+      "equipment_rarity.2": "equipment_sale.rarity_2"
     },
     "@type": "type.googleapis.com/EquipmentConstantsDefinitionDTO"
   }

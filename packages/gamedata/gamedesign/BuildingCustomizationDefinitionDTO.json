@@ -1,0 +1,814 @@
+[
+  {
+    "id": "building_customization.BuildingCustomization_EventWorldFair2024_Home_Average",
+    "duration": "1728000s",
+    "building_group": "averageHome",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_EventWorldFair2024_Home_Average",
+        "type": "inGameEvent",
+        "name": "WorldFair_2024"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_EventWorldFair2024_Home_Average",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_common_part",
+              "amount": "1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_TropicalFruitFarm",
+    "duration": "604800s",
+    "building_group": "ruralFarm",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_TropicalFruitFarm",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_TreasureHunt_TropicalFruitFarm",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.research_points",
+              "amount": "1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "order": 9,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_SparklingFortune",
+    "duration": "604800s",
+    "building_group": "moderateCulture",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_SparklingFortune",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/BoostResourceComponentDTO",
+        "id": "resource_boost.Boost1_BuildingCustomization_TreasureHunt_SparklingFortune",
+        "modifier": 0.05,
+        "resource_definition_id": "resource.coins",
+        "cities": [
+          "city.City_Capital"
+        ]
+      }
+    ],
+    "order": 15,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_JollyRoger",
+    "duration": "604800s",
+    "building_group": "littleCulture",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_JollyRoger",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/CultureBoostComponentDTO",
+        "id": "CultureBoost_BuildingCustomization_TreasureHunt_JollyRoger",
+        "culture_boost": 0.5
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_TreasureHunt_JollyRoger",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_BuildingCustomization_TreasureHunt_LongNine"
+        }
+      }
+    ],
+    "order": 12,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_EventWorldFair2024_CultureSite_Moderate",
+    "duration": "1728000s",
+    "building_group": "moderateCulture",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_EventWorldFair2024_CultureSite_Moderate",
+        "type": "inGameEvent",
+        "name": "WorldFair_2024"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_EventWorldFair2024_CultureSite_Moderate",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.campaign_battle_ticket",
+              "amount": "1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "order": 7,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_TreasureTrove",
+    "duration": "604800s",
+    "building_group": "compactCulture",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_TreasureTrove",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/BoostResourceComponentDTO",
+        "id": "resource_boost.Boost1_BuildingCustomization_TreasureHunt_TreasureTrove",
+        "modifier": 0.05,
+        "resource_type": "good",
+        "cities": [
+          "city.City_Capital"
+        ]
+      }
+    ],
+    "order": 14,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_EventWinter_Home_Small",
+    "duration": "1728000s",
+    "building_group": "smallHome",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_EventWinter_Home_Small",
+        "type": "inGameEvent",
+        "name": "Event_Winter"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_EventWinter_Home_Small",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_common_part",
+              "amount": "1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "order": 1,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_RobberCrab",
+    "duration": "604800s",
+    "building_group": "moderateCulture",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_RobberCrab",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/CultureBoostComponentDTO",
+        "id": "CultureBoost_BuildingCustomization_TreasureHunt_RobberCrab",
+        "culture_boost": 0.5
+      }
+    ],
+    "order": 7,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_EventWinter_Farm_Rural",
+    "duration": "1728000s",
+    "building_group": "ruralFarm",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_EventWinter_Farm_Rural",
+        "type": "inGameEvent",
+        "name": "Event_Winter"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_EventWinter_Farm_Rural",
+        "auto": true,
+        "duration": "172800s",
+        "min_collection_period": "172800s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_Reward_AscensionMaterials_100"
+        }
+      }
+    ],
+    "order": 3,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_EventWinter_Farm_Domestic",
+    "duration": "1728000s",
+    "building_group": "domesticFarm",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_EventWinter_Farm_Domestic",
+        "type": "inGameEvent",
+        "name": "Event_Winter"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_EventWinter_Farm_Domestic",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_legendary_part",
+              "amount": "1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_CrowsInn",
+    "duration": "604800s",
+    "building_group": "domesticFarm",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_CrowsInn",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/BoostResourceComponentDTO",
+        "id": "resource_boost.Boost1_BuildingCustomization_TreasureHunt_CrowsInn",
+        "modifier": 0.05,
+        "resource_definition_id": "resource.food",
+        "cities": [
+          "city.City_Capital"
+        ]
+      }
+    ],
+    "order": 10,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_PirateDen",
+    "duration": "604800s",
+    "building_group": "smallHome",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_PirateDen",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_TreasureHunt_PirateDen",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_BuildingCustomization_TreasureHunt_PirateDen"
+        }
+      }
+    ],
+    "order": 1,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_SkullHome",
+    "duration": "604800s",
+    "building_group": "smallHome",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_SkullHome",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_TreasureHunt_SkullHome",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_BuildingCustomization_TreasureHunt_SkullHome"
+        }
+      }
+    ],
+    "order": 8,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_EventWorldFair2024_Home_Small",
+    "duration": "1728000s",
+    "building_group": "smallHome",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_EventWorldFair2024_Home_Small",
+        "type": "inGameEvent",
+        "name": "WorldFair_2024"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_EventWorldFair2024_Home_Small",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_Customization_EventWorldFair2024_Home_Small"
+        }
+      }
+    ],
+    "order": 1,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_EventWorldFair2024_Farm_Domestic",
+    "duration": "1728000s",
+    "building_group": "domesticFarm",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_EventWorldFair2024_Farm_Domestic",
+        "type": "inGameEvent",
+        "name": "WorldFair_2024"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_EventWorldFair2024_Farm_Domestic",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_legendary_part",
+              "amount": "1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_EventWinter_Home_Average",
+    "duration": "1728000s",
+    "building_group": "averageHome",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_EventWinter_Home_Average",
+        "type": "inGameEvent",
+        "name": "Event_Winter"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_EventWinter_Home_Average",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_common_part",
+              "amount": "3",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_CoconutTree",
+    "duration": "604800s",
+    "building_group": "littleCulture",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_CoconutTree",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/CultureBoostComponentDTO",
+        "id": "CultureBoost_BuildingCustomization_TreasureHunt_CoconutTree",
+        "culture_boost": 0.5
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_TreasureHunt_CoconutTree",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_BuildingCustomization_TreasureHunt_CoconutTree"
+        }
+      }
+    ],
+    "order": 5,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_BelltowerCottage",
+    "duration": "604800s",
+    "building_group": "averageHome",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_BelltowerCottage",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_TreasureHunt_BelltowerCottage",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_BuildingCustomization_TreasureHunt_BelltowerCottage"
+        }
+      }
+    ],
+    "order": 2,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_HammockTrees",
+    "duration": "604800s",
+    "building_group": "compactCulture",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_HammockTrees",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/CultureBoostComponentDTO",
+        "id": "CultureBoost_BuildingCustomization_TreasureHunt_HammockTrees",
+        "culture_boost": 0.5
+      }
+    ],
+    "order": 6,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_VoodooHead",
+    "duration": "604800s",
+    "building_group": "littleCulture",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_VoodooHead",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/CultureBoostComponentDTO",
+        "id": "CultureBoost_BuildingCustomization_TreasureHunt_VoodooHead",
+        "culture_boost": 0.5
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_TreasureHunt_VoodooHead",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_BuildingCustomization_TreasureHunt_VoodooHead"
+        }
+      }
+    ],
+    "order": 11,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_EventWorldFair2024_Farm_Rural",
+    "duration": "1728000s",
+    "building_group": "ruralFarm",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_EventWorldFair2024_Farm_Rural",
+        "type": "inGameEvent",
+        "name": "WorldFair_2024"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_EventWorldFair2024_Farm_Rural",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_Customization_EventWorldFair2024_Farm_Rural"
+        }
+      }
+    ],
+    "order": 3,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_SugarcaneDistillery",
+    "duration": "604800s",
+    "building_group": "ruralFarm",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_SugarcaneDistillery",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_TreasureHunt_SugarcaneDistillery",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_BuildingCustomization_TreasureHunt_SugarcaneDistillery"
+        }
+      }
+    ],
+    "order": 3,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_ScallywagsShanty",
+    "duration": "604800s",
+    "building_group": "domesticFarm",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_ScallywagsShanty",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_TreasureHunt_ScallywagsShanty",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_BuildingCustomization_TreasureHunt_ScallywagsShanty"
+        }
+      }
+    ],
+    "order": 4,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_EventWinter_CultureSite_Little",
+    "duration": "1728000s",
+    "building_group": "littleCulture",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_EventWinter_CultureSite_Little",
+        "type": "inGameEvent",
+        "name": "Event_Winter"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_EventWinter_CultureSite_Little",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_Reward_Goods_10"
+        }
+      }
+    ],
+    "order": 5,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_EventWinter_CultureSite_Compact",
+    "duration": "1728000s",
+    "building_group": "compactCulture",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_EventWinter_CultureSite_Compact",
+        "type": "inGameEvent",
+        "name": "Event_Winter"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_EventWinter_CultureSite_Compact",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.campaign_battle_ticket",
+              "amount": "1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "order": 6,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_TreasureHunt_LongNine",
+    "duration": "604800s",
+    "building_group": "compactCulture",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_TreasureHunt_LongNine",
+        "type": "feature",
+        "name": "TreasureHunt"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_TreasureHunt_LongNine",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_BuildingCustomization_TreasureHunt_LongNine"
+        }
+      }
+    ],
+    "order": 13,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  },
+  {
+    "id": "building_customization.BuildingCustomization_EventWinter_CultureSite_Moderate",
+    "duration": "1728000s",
+    "building_group": "moderateCulture",
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_BuildingCustomization_EventWinter_CultureSite_Moderate",
+        "type": "inGameEvent",
+        "name": "Event_Winter"
+      },
+      {
+        "@type": "type.googleapis.com/ProductionComponentDTO",
+        "id": "production.Production1_BuildingCustomization_EventWinter_CultureSite_Moderate",
+        "auto": true,
+        "duration": "86400s",
+        "min_collection_period": "86400s",
+        "skip_price_per_minute": 1.0,
+        "start": {},
+        "finish": {
+          "dynamic_change_definition_id": "dynamic_action_change.Dac_Reward_TeslaCrests_Superior_30"
+        }
+      }
+    ],
+    "order": 7,
+    "city_definition_id": "city.City_Capital",
+    "@type": "type.googleapis.com/BuildingCustomizationDefinitionDTO"
+  }
+]

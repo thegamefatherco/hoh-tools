@@ -1,0 +1,13 @@
+[
+  {
+    "id": "difficulty.Hard",
+    "boost": {},
+    "order": 1,
+    "@type": "type.googleapis.com/DifficultyDefinitionDTO"
+  },
+  {
+    "id": "difficulty.Normal",
+    "boost": {},
+    "@type": "type.googleapis.com/DifficultyDefinitionDTO"
+  }
+]

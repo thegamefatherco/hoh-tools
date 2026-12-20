@@ -1,0 +1,41 @@
+[
+  {
+    "id": "browser_registration_prompt.FirstOptional",
+    "requirements": [
+      {
+        "@type": "type.googleapis.com/HaveHeroCountRequirementDTO",
+        "count": 2
+      }
+    ],
+    "story_id": "story.BrowserRegistrationPrompt_FirstOptional",
+    "closable": true,
+    "@type": "type.googleapis.com/BrowserRegistrationPromptDefinitionDTO"
+  },
+  {
+    "id": "browser_registration_prompt.SecondOptional",
+    "requirements": [
+      {
+        "@type": "type.googleapis.com/EncounterUnlockedRequirementDTO",
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_2_1",
+        "required_stars": 1
+      }
+    ],
+    "story_id": "story.BrowserRegistrationPrompt_SecondOptional",
+    "closable": true,
+    "@type": "type.googleapis.com/BrowserRegistrationPromptDefinitionDTO"
+  },
+  {
+    "id": "browser_registration_prompt.Mandatory",
+    "requirements": [
+      {
+        "@type": "type.googleapis.com/EncounterUnlockedRequirementDTO",
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_2_5",
+        "required_stars": 1
+      }
+    ],
+    "story_id": "story.BrowserRegistrationPrompt_Mandatory",
+    "@type": "type.googleapis.com/BrowserRegistrationPromptDefinitionDTO"
+  }
+]

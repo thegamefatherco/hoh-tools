@@ -1,0 +1,2326 @@
+[
+  {
+    "definition_id": "hero_progression_cost.Cost_Star_3",
+    "level_up_costs": {
+      "1": {
+        "xp": 65,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.08
+      },
+      "2": {
+        "xp": 80,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.19
+      },
+      "3": {
+        "xp": 90,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.28
+      },
+      "4": {
+        "xp": 100,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.35
+      },
+      "5": {
+        "xp": 110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.45
+      },
+      "6": {
+        "xp": 120,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.54
+      },
+      "7": {
+        "xp": 120,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.71
+      },
+      "8": {
+        "xp": 130,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.77
+      },
+      "9": {
+        "xp": 140,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.93
+      },
+      "10": {
+        "xp": 140,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 1.21
+      },
+      "11": {
+        "xp": 140,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 2.29
+      },
+      "12": {
+        "xp": 140,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 3.57
+      },
+      "13": {
+        "xp": 140,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 5.14
+      },
+      "14": {
+        "xp": 140,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 6.93
+      },
+      "15": {
+        "xp": 140,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 9.0
+      },
+      "16": {
+        "xp": 150,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 10.0
+      },
+      "17": {
+        "xp": 150,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 13.0
+      },
+      "18": {
+        "xp": 150,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 16.0
+      },
+      "19": {
+        "xp": 160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 18.0
+      },
+      "20": {
+        "xp": 160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 22.0
+      },
+      "21": {
+        "xp": 160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 26.0
+      },
+      "22": {
+        "xp": 160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 30.0
+      },
+      "23": {
+        "xp": 160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 35.0
+      },
+      "24": {
+        "xp": 160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 40.0
+      },
+      "25": {
+        "xp": 160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 46.0
+      },
+      "26": {
+        "xp": 170,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 47.0
+      },
+      "27": {
+        "xp": 170,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 53.0
+      },
+      "28": {
+        "xp": 170,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 59.0
+      },
+      "29": {
+        "xp": 170,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 67.0
+      },
+      "30": {
+        "xp": 260,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 50.0
+      },
+      "31": {
+        "xp": 270,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 51.0
+      },
+      "32": {
+        "xp": 270,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 55.0
+      },
+      "33": {
+        "xp": 270,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 58.0
+      },
+      "34": {
+        "xp": 270,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 62.0
+      },
+      "35": {
+        "xp": 280,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 65.0
+      },
+      "36": {
+        "xp": 280,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 68.0
+      },
+      "37": {
+        "xp": 290,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 70.0
+      },
+      "38": {
+        "xp": 290,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 75.0
+      },
+      "39": {
+        "xp": 290,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 79.0
+      },
+      "40": {
+        "xp": 410,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 71.0
+      },
+      "41": {
+        "xp": 440,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 75.0
+      },
+      "42": {
+        "xp": 460,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 81.0
+      },
+      "43": {
+        "xp": 490,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 84.0
+      },
+      "44": {
+        "xp": 510,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 89.0
+      },
+      "45": {
+        "xp": 540,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 92.0
+      },
+      "46": {
+        "xp": 570,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 95.0
+      },
+      "47": {
+        "xp": 590,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "48": {
+        "xp": 620,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 103.0
+      },
+      "49": {
+        "xp": 640,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 106.0
+      },
+      "50": {
+        "xp": 850,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 99.0
+      },
+      "51": {
+        "xp": 870,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "52": {
+        "xp": 900,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "53": {
+        "xp": 940,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "54": {
+        "xp": 970,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "55": {
+        "xp": 1000,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "56": {
+        "xp": 1030,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "57": {
+        "xp": 1060,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "58": {
+        "xp": 1090,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "59": {
+        "xp": 1120,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "60": {
+        "xp": 1160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      }
+    },
+    "@type": "type.googleapis.com/HeroProgressionCostDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_progression_cost.Cost_Star_2",
+    "level_up_costs": {
+      "1": {
+        "xp": 50,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.1
+      },
+      "2": {
+        "xp": 60,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.17
+      },
+      "3": {
+        "xp": 70,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.29
+      },
+      "4": {
+        "xp": 80,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.38
+      },
+      "5": {
+        "xp": 85,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.47
+      },
+      "6": {
+        "xp": 90,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.56
+      },
+      "7": {
+        "xp": 95,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.68
+      },
+      "8": {
+        "xp": 100,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.8
+      },
+      "9": {
+        "xp": 110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.91
+      },
+      "10": {
+        "xp": 110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 1.18
+      },
+      "11": {
+        "xp": 110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 2.27
+      },
+      "12": {
+        "xp": 110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 3.55
+      },
+      "13": {
+        "xp": 110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 5.0
+      },
+      "14": {
+        "xp": 110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 6.82
+      },
+      "15": {
+        "xp": 110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 8.82
+      },
+      "16": {
+        "xp": 120,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 10.0
+      },
+      "17": {
+        "xp": 120,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 12.0
+      },
+      "18": {
+        "xp": 120,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 15.0
+      },
+      "19": {
+        "xp": 120,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 19.0
+      },
+      "20": {
+        "xp": 120,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 22.0
+      },
+      "21": {
+        "xp": 120,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 27.0
+      },
+      "22": {
+        "xp": 130,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 29.0
+      },
+      "23": {
+        "xp": 130,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 33.0
+      },
+      "24": {
+        "xp": 130,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 38.0
+      },
+      "25": {
+        "xp": 130,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 44.0
+      },
+      "26": {
+        "xp": 130,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 48.0
+      },
+      "27": {
+        "xp": 130,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 53.0
+      },
+      "28": {
+        "xp": 130,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 59.0
+      },
+      "29": {
+        "xp": 130,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 67.0
+      },
+      "30": {
+        "xp": 200,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 50.0
+      },
+      "31": {
+        "xp": 210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 51.0
+      },
+      "32": {
+        "xp": 210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 54.0
+      },
+      "33": {
+        "xp": 210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 58.0
+      },
+      "34": {
+        "xp": 210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 61.0
+      },
+      "35": {
+        "xp": 220,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 63.0
+      },
+      "36": {
+        "xp": 220,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 67.0
+      },
+      "37": {
+        "xp": 220,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 71.0
+      },
+      "38": {
+        "xp": 220,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 76.0
+      },
+      "39": {
+        "xp": 230,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 77.0
+      },
+      "40": {
+        "xp": 320,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 70.0
+      }
+    },
+    "@type": "type.googleapis.com/HeroProgressionCostDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_progression_cost.Cost_Star_5",
+    "level_up_costs": {
+      "1": {
+        "xp": 100,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.1
+      },
+      "2": {
+        "xp": 120,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.17
+      },
+      "3": {
+        "xp": 140,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.25
+      },
+      "4": {
+        "xp": 160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.34
+      },
+      "5": {
+        "xp": 170,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.44
+      },
+      "6": {
+        "xp": 180,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.56
+      },
+      "7": {
+        "xp": 190,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.68
+      },
+      "8": {
+        "xp": 200,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.8
+      },
+      "9": {
+        "xp": 210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.95
+      },
+      "10": {
+        "xp": 210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 1.24
+      },
+      "11": {
+        "xp": 210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 2.33
+      },
+      "12": {
+        "xp": 210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 3.67
+      },
+      "13": {
+        "xp": 220,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 5.0
+      },
+      "14": {
+        "xp": 220,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 6.77
+      },
+      "15": {
+        "xp": 220,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 8.82
+      },
+      "16": {
+        "xp": 230,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 10.0
+      },
+      "17": {
+        "xp": 230,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 13.0
+      },
+      "18": {
+        "xp": 230,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 16.0
+      },
+      "19": {
+        "xp": 240,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 19.0
+      },
+      "20": {
+        "xp": 240,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 22.0
+      },
+      "21": {
+        "xp": 240,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 27.0
+      },
+      "22": {
+        "xp": 250,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 30.0
+      },
+      "23": {
+        "xp": 250,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 35.0
+      },
+      "24": {
+        "xp": 250,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 40.0
+      },
+      "25": {
+        "xp": 250,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 46.0
+      },
+      "26": {
+        "xp": 260,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 48.0
+      },
+      "27": {
+        "xp": 260,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 53.0
+      },
+      "28": {
+        "xp": 260,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 59.0
+      },
+      "29": {
+        "xp": 260,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 67.0
+      },
+      "30": {
+        "xp": 400,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 50.0
+      },
+      "31": {
+        "xp": 410,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 52.0
+      },
+      "32": {
+        "xp": 410,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 56.0
+      },
+      "33": {
+        "xp": 420,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 58.0
+      },
+      "34": {
+        "xp": 420,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 61.0
+      },
+      "35": {
+        "xp": 430,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 65.0
+      },
+      "36": {
+        "xp": 430,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 68.0
+      },
+      "37": {
+        "xp": 440,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 71.0
+      },
+      "38": {
+        "xp": 440,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 76.0
+      },
+      "39": {
+        "xp": 450,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 78.0
+      },
+      "40": {
+        "xp": 630,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 71.0
+      },
+      "41": {
+        "xp": 670,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 76.0
+      },
+      "42": {
+        "xp": 710,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 80.0
+      },
+      "43": {
+        "xp": 750,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 84.0
+      },
+      "44": {
+        "xp": 790,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 88.0
+      },
+      "45": {
+        "xp": 830,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 92.0
+      },
+      "46": {
+        "xp": 870,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 96.0
+      },
+      "47": {
+        "xp": 910,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "48": {
+        "xp": 950,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 103.0
+      },
+      "49": {
+        "xp": 990,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 106.0
+      },
+      "50": {
+        "xp": 1300,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "51": {
+        "xp": 1340,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "52": {
+        "xp": 1390,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "53": {
+        "xp": 1440,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "54": {
+        "xp": 1490,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "55": {
+        "xp": 1540,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "56": {
+        "xp": 1590,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "57": {
+        "xp": 1630,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "58": {
+        "xp": 1680,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "59": {
+        "xp": 1730,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "60": {
+        "xp": 1780,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "61": {
+        "xp": 1820,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "62": {
+        "xp": 1870,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 104.0
+      },
+      "63": {
+        "xp": 1920,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 104.0
+      },
+      "64": {
+        "xp": 1960,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 104.0
+      },
+      "65": {
+        "xp": 2010,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 104.0
+      },
+      "66": {
+        "xp": 2060,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 106.0
+      },
+      "67": {
+        "xp": 2110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 106.0
+      },
+      "68": {
+        "xp": 2150,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 106.0
+      },
+      "69": {
+        "xp": 2200,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 109.0
+      },
+      "70": {
+        "xp": 2240,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 109.0
+      },
+      "71": {
+        "xp": 2290,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 109.0
+      },
+      "72": {
+        "xp": 2340,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 111.0
+      },
+      "73": {
+        "xp": 2380,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 111.0
+      },
+      "74": {
+        "xp": 2430,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 113.0
+      },
+      "75": {
+        "xp": 2480,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 112.0
+      },
+      "76": {
+        "xp": 2520,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 115.0
+      },
+      "77": {
+        "xp": 2570,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 114.0
+      },
+      "78": {
+        "xp": 2610,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 116.0
+      },
+      "79": {
+        "xp": 2660,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 118.0
+      },
+      "80": {
+        "xp": 2700,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 118.0
+      },
+      "81": {
+        "xp": 2750,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 120.0
+      },
+      "82": {
+        "xp": 2800,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 119.0
+      },
+      "83": {
+        "xp": 2840,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 121.0
+      },
+      "84": {
+        "xp": 2890,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 122.0
+      },
+      "85": {
+        "xp": 2930,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 124.0
+      },
+      "86": {
+        "xp": 2980,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 124.0
+      },
+      "87": {
+        "xp": 3020,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 125.0
+      },
+      "88": {
+        "xp": 3070,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 127.0
+      },
+      "89": {
+        "xp": 3110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 128.0
+      },
+      "90": {
+        "xp": 3610,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 126.0
+      },
+      "91": {
+        "xp": 3640,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 130.0
+      },
+      "92": {
+        "xp": 3680,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 134.0
+      },
+      "93": {
+        "xp": 3720,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 138.0
+      },
+      "94": {
+        "xp": 3760,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 142.0
+      },
+      "95": {
+        "xp": 3790,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 146.0
+      },
+      "96": {
+        "xp": 3830,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 150.0
+      },
+      "97": {
+        "xp": 3870,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 153.0
+      },
+      "98": {
+        "xp": 3900,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 157.0
+      },
+      "99": {
+        "xp": 3940,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 162.0
+      },
+      "100": {
+        "xp": 3980,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 165.0
+      },
+      "101": {
+        "xp": 4010,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 170.0
+      },
+      "102": {
+        "xp": 4050,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 172.0
+      },
+      "103": {
+        "xp": 4080,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 183.0
+      },
+      "104": {
+        "xp": 4120,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 182.0
+      },
+      "105": {
+        "xp": 4160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 192.0
+      },
+      "106": {
+        "xp": 4190,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 190.0
+      },
+      "107": {
+        "xp": 4230,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 189.0
+      },
+      "108": {
+        "xp": 4260,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 199.0
+      },
+      "109": {
+        "xp": 4300,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 197.0
+      },
+      "110": {
+        "xp": 4330,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 207.0
+      },
+      "111": {
+        "xp": 4370,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 217.0
+      },
+      "112": {
+        "xp": 4400,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 215.0
+      },
+      "113": {
+        "xp": 4440,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 225.0
+      },
+      "114": {
+        "xp": 4470,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 223.0
+      },
+      "115": {
+        "xp": 4510,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 232.0
+      },
+      "116": {
+        "xp": 4540,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 231.0
+      },
+      "117": {
+        "xp": 4580,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 240.0
+      },
+      "118": {
+        "xp": 4610,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 238.0
+      },
+      "119": {
+        "xp": 4650,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 247.0
+      },
+      "120": {
+        "xp": 4680,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 256.0
+      },
+      "121": {
+        "xp": 4720,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 254.0
+      },
+      "122": {
+        "xp": 4750,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 263.0
+      },
+      "123": {
+        "xp": 4790,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 260.0
+      },
+      "124": {
+        "xp": 4820,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 269.0
+      },
+      "125": {
+        "xp": 4860,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 277.0
+      },
+      "126": {
+        "xp": 4890,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 276.0
+      },
+      "127": {
+        "xp": 4920,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 284.0
+      },
+      "128": {
+        "xp": 4960,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 282.0
+      },
+      "129": {
+        "xp": 4990,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 290.0
+      },
+      "130": {
+        "xp": 5530,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 289.0
+      },
+      "131": {
+        "xp": 5560,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 297.0
+      },
+      "132": {
+        "xp": 5590,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 304.0
+      },
+      "133": {
+        "xp": 5630,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 311.0
+      },
+      "134": {
+        "xp": 5660,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 309.0
+      },
+      "135": {
+        "xp": 5690,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 316.0
+      },
+      "136": {
+        "xp": 5730,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 323.0
+      },
+      "137": {
+        "xp": 5760,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 330.0
+      },
+      "138": {
+        "xp": 5790,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 337.0
+      },
+      "139": {
+        "xp": 5830,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 343.0
+      },
+      "140": {
+        "xp": 5860,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 350.0
+      },
+      "141": {
+        "xp": 5890,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 357.0
+      },
+      "142": {
+        "xp": 5930,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 363.0
+      },
+      "143": {
+        "xp": 5960,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 369.0
+      },
+      "144": {
+        "xp": 5990,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 367.0
+      },
+      "145": {
+        "xp": 6030,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 373.0
+      },
+      "146": {
+        "xp": 6060,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 380.0
+      },
+      "147": {
+        "xp": 6090,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 386.0
+      },
+      "148": {
+        "xp": 6130,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 392.0
+      },
+      "149": {
+        "xp": 6160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 398.0
+      },
+      "150": {
+        "xp": 6190,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 404.0
+      },
+      "151": {
+        "xp": 6220,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 418.0
+      },
+      "152": {
+        "xp": 6260,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 423.0
+      },
+      "153": {
+        "xp": 6290,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 429.0
+      },
+      "154": {
+        "xp": 6320,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 435.0
+      },
+      "155": {
+        "xp": 6350,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 441.0
+      },
+      "156": {
+        "xp": 6390,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 446.0
+      },
+      "157": {
+        "xp": 6420,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 452.0
+      },
+      "158": {
+        "xp": 6450,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 457.0
+      },
+      "159": {
+        "xp": 6480,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 463.0
+      },
+      "160": {
+        "xp": 6690,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 478.0
+      },
+      "161": {
+        "xp": 6720,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 484.0
+      },
+      "162": {
+        "xp": 6760,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 488.0
+      },
+      "163": {
+        "xp": 6790,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 501.0
+      },
+      "164": {
+        "xp": 6830,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 505.0
+      },
+      "165": {
+        "xp": 6860,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 510.0
+      },
+      "166": {
+        "xp": 6900,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 522.0
+      },
+      "167": {
+        "xp": 6930,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 527.0
+      },
+      "168": {
+        "xp": 6970,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 531.0
+      },
+      "169": {
+        "xp": 7000,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 536.0
+      },
+      "170": {
+        "xp": 7040,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 547.0
+      },
+      "171": {
+        "xp": 7070,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 552.0
+      },
+      "172": {
+        "xp": 7110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 556.0
+      },
+      "173": {
+        "xp": 7140,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 567.0
+      },
+      "174": {
+        "xp": 7180,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 571.0
+      },
+      "175": {
+        "xp": 7210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 583.0
+      },
+      "176": {
+        "xp": 7250,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 586.0
+      },
+      "177": {
+        "xp": 7280,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 591.0
+      },
+      "178": {
+        "xp": 7320,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 601.0
+      },
+      "179": {
+        "xp": 7350,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 605.0
+      },
+      "180": {
+        "xp": 10000,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 500.0
+      },
+      "181": {
+        "xp": 13400,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 623.0
+      },
+      "182": {
+        "xp": 16800,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 714.0
+      },
+      "183": {
+        "xp": 20200,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 767.0
+      },
+      "184": {
+        "xp": 23600,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 805.0
+      },
+      "185": {
+        "xp": 27000,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 833.0
+      },
+      "186": {
+        "xp": 30400,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 855.0
+      },
+      "187": {
+        "xp": 33900,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 885.0
+      },
+      "188": {
+        "xp": 37400,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 896.0
+      },
+      "189": {
+        "xp": 40800,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 919.0
+      },
+      "190": {
+        "xp": 44300,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 937.0
+      },
+      "191": {
+        "xp": 47800,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 952.0
+      },
+      "192": {
+        "xp": 51400,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 963.0
+      },
+      "193": {
+        "xp": 54900,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 984.0
+      },
+      "194": {
+        "xp": 58400,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 993.0
+      },
+      "195": {
+        "xp": 62000,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 1008.0
+      },
+      "196": {
+        "xp": 65600,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 1014.0
+      },
+      "197": {
+        "xp": 69200,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 1026.0
+      },
+      "198": {
+        "xp": 72800,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 1037.0
+      },
+      "199": {
+        "xp": 76400,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 1054.0
+      },
+      "200": {
+        "xp": 80000,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 1063.0
+      }
+    },
+    "@type": "type.googleapis.com/HeroProgressionCostDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_progression_cost.Cost_Star_4",
+    "level_up_costs": {
+      "1": {
+        "xp": 80,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.1
+      },
+      "2": {
+        "xp": 95,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.16
+      },
+      "3": {
+        "xp": 110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.27
+      },
+      "4": {
+        "xp": 130,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.35
+      },
+      "5": {
+        "xp": 140,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.43
+      },
+      "6": {
+        "xp": 140,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.57
+      },
+      "7": {
+        "xp": 150,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.67
+      },
+      "8": {
+        "xp": 160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.81
+      },
+      "9": {
+        "xp": 170,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 0.94
+      },
+      "10": {
+        "xp": 170,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 1.24
+      },
+      "11": {
+        "xp": 170,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 2.29
+      },
+      "12": {
+        "xp": 170,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 3.65
+      },
+      "13": {
+        "xp": 180,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 4.89
+      },
+      "14": {
+        "xp": 180,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 6.61
+      },
+      "15": {
+        "xp": 180,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 8.61
+      },
+      "16": {
+        "xp": 180,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 11.0
+      },
+      "17": {
+        "xp": 180,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 13.0
+      },
+      "18": {
+        "xp": 180,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 16.0
+      },
+      "19": {
+        "xp": 190,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 19.0
+      },
+      "20": {
+        "xp": 190,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 22.0
+      },
+      "21": {
+        "xp": 190,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 27.0
+      },
+      "22": {
+        "xp": 200,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 30.0
+      },
+      "23": {
+        "xp": 200,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 35.0
+      },
+      "24": {
+        "xp": 200,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 40.0
+      },
+      "25": {
+        "xp": 200,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 46.0
+      },
+      "26": {
+        "xp": 210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 47.0
+      },
+      "27": {
+        "xp": 210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 53.0
+      },
+      "28": {
+        "xp": 210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 59.0
+      },
+      "29": {
+        "xp": 210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 66.0
+      },
+      "30": {
+        "xp": 320,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 50.0
+      },
+      "31": {
+        "xp": 330,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 52.0
+      },
+      "32": {
+        "xp": 330,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 55.0
+      },
+      "33": {
+        "xp": 340,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 57.0
+      },
+      "34": {
+        "xp": 340,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 61.0
+      },
+      "35": {
+        "xp": 340,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 65.0
+      },
+      "36": {
+        "xp": 340,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 69.0
+      },
+      "37": {
+        "xp": 350,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 72.0
+      },
+      "38": {
+        "xp": 350,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 76.0
+      },
+      "39": {
+        "xp": 360,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 78.0
+      },
+      "40": {
+        "xp": 500,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 72.0
+      },
+      "41": {
+        "xp": 540,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 75.0
+      },
+      "42": {
+        "xp": 570,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 80.0
+      },
+      "43": {
+        "xp": 600,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 84.0
+      },
+      "44": {
+        "xp": 630,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 88.0
+      },
+      "45": {
+        "xp": 660,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 93.0
+      },
+      "46": {
+        "xp": 700,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 96.0
+      },
+      "47": {
+        "xp": 730,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 99.0
+      },
+      "48": {
+        "xp": 760,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 103.0
+      },
+      "49": {
+        "xp": 790,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 106.0
+      },
+      "50": {
+        "xp": 1040,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "51": {
+        "xp": 1070,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "52": {
+        "xp": 1110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "53": {
+        "xp": 1150,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "54": {
+        "xp": 1190,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "55": {
+        "xp": 1230,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "56": {
+        "xp": 1270,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 100.0
+      },
+      "57": {
+        "xp": 1300,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "58": {
+        "xp": 1340,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "59": {
+        "xp": 1380,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "60": {
+        "xp": 1420,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "61": {
+        "xp": 1460,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 101.0
+      },
+      "62": {
+        "xp": 1500,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 104.0
+      },
+      "63": {
+        "xp": 1540,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 103.0
+      },
+      "64": {
+        "xp": 1570,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 104.0
+      },
+      "65": {
+        "xp": 1610,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 104.0
+      },
+      "66": {
+        "xp": 1650,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 106.0
+      },
+      "67": {
+        "xp": 1690,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 106.0
+      },
+      "68": {
+        "xp": 1720,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 106.0
+      },
+      "69": {
+        "xp": 1760,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 109.0
+      },
+      "70": {
+        "xp": 1790,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 109.0
+      },
+      "71": {
+        "xp": 1830,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 109.0
+      },
+      "72": {
+        "xp": 1870,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 111.0
+      },
+      "73": {
+        "xp": 1900,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 111.0
+      },
+      "74": {
+        "xp": 1940,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 113.0
+      },
+      "75": {
+        "xp": 1980,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 113.0
+      },
+      "76": {
+        "xp": 2020,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 114.0
+      },
+      "77": {
+        "xp": 2060,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 114.0
+      },
+      "78": {
+        "xp": 2090,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 116.0
+      },
+      "79": {
+        "xp": 2130,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 118.0
+      },
+      "80": {
+        "xp": 2160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 118.0
+      },
+      "81": {
+        "xp": 2200,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 120.0
+      },
+      "82": {
+        "xp": 2240,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 119.0
+      },
+      "83": {
+        "xp": 2270,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 121.0
+      },
+      "84": {
+        "xp": 2310,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 122.0
+      },
+      "85": {
+        "xp": 2340,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 124.0
+      },
+      "86": {
+        "xp": 2380,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 124.0
+      },
+      "87": {
+        "xp": 2420,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 125.0
+      },
+      "88": {
+        "xp": 2460,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 126.0
+      },
+      "89": {
+        "xp": 2490,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 128.0
+      },
+      "90": {
+        "xp": 2890,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 125.0
+      },
+      "91": {
+        "xp": 2910,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 130.0
+      },
+      "92": {
+        "xp": 2940,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 134.0
+      },
+      "93": {
+        "xp": 2980,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 138.0
+      },
+      "94": {
+        "xp": 3010,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 142.0
+      },
+      "95": {
+        "xp": 3030,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 146.0
+      },
+      "96": {
+        "xp": 3060,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 150.0
+      },
+      "97": {
+        "xp": 3100,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 153.0
+      },
+      "98": {
+        "xp": 3120,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 157.0
+      },
+      "99": {
+        "xp": 3150,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 162.0
+      },
+      "100": {
+        "xp": 3180,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 166.0
+      },
+      "101": {
+        "xp": 3210,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 170.0
+      },
+      "102": {
+        "xp": 3240,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 172.0
+      },
+      "103": {
+        "xp": 3260,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 184.0
+      },
+      "104": {
+        "xp": 3300,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 181.0
+      },
+      "105": {
+        "xp": 3330,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 192.0
+      },
+      "106": {
+        "xp": 3350,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 191.0
+      },
+      "107": {
+        "xp": 3380,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 189.0
+      },
+      "108": {
+        "xp": 3410,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 199.0
+      },
+      "109": {
+        "xp": 3440,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 198.0
+      },
+      "110": {
+        "xp": 3460,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 208.0
+      },
+      "111": {
+        "xp": 3500,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 217.0
+      },
+      "112": {
+        "xp": 3520,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 216.0
+      },
+      "113": {
+        "xp": 3550,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 225.0
+      },
+      "114": {
+        "xp": 3580,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 223.0
+      },
+      "115": {
+        "xp": 3610,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 233.0
+      },
+      "116": {
+        "xp": 3630,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 231.0
+      },
+      "117": {
+        "xp": 3660,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 240.0
+      },
+      "118": {
+        "xp": 3690,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 238.0
+      },
+      "119": {
+        "xp": 3720,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 247.0
+      },
+      "120": {
+        "xp": 3740,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 257.0
+      },
+      "121": {
+        "xp": 3780,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 254.0
+      },
+      "122": {
+        "xp": 3800,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 263.0
+      },
+      "123": {
+        "xp": 3830,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 261.0
+      },
+      "124": {
+        "xp": 3860,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 269.0
+      },
+      "125": {
+        "xp": 3890,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 278.0
+      },
+      "126": {
+        "xp": 3910,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 276.0
+      },
+      "127": {
+        "xp": 3940,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 284.0
+      },
+      "128": {
+        "xp": 3970,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 282.0
+      },
+      "129": {
+        "xp": 3990,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 291.0
+      },
+      "130": {
+        "xp": 4420,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 290.0
+      },
+      "131": {
+        "xp": 4450,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 297.0
+      },
+      "132": {
+        "xp": 4470,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 304.0
+      },
+      "133": {
+        "xp": 4500,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 311.0
+      },
+      "134": {
+        "xp": 4530,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 309.0
+      },
+      "135": {
+        "xp": 4550,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 316.0
+      },
+      "136": {
+        "xp": 4580,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 323.0
+      },
+      "137": {
+        "xp": 4610,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 330.0
+      },
+      "138": {
+        "xp": 4630,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 337.0
+      },
+      "139": {
+        "xp": 4660,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 343.0
+      },
+      "140": {
+        "xp": 4690,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 350.0
+      },
+      "141": {
+        "xp": 4710,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 357.0
+      },
+      "142": {
+        "xp": 4740,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 363.0
+      },
+      "143": {
+        "xp": 4770,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 369.0
+      },
+      "144": {
+        "xp": 4790,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 367.0
+      },
+      "145": {
+        "xp": 4820,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 373.0
+      },
+      "146": {
+        "xp": 4850,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 379.0
+      },
+      "147": {
+        "xp": 4870,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 386.0
+      },
+      "148": {
+        "xp": 4900,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 392.0
+      },
+      "149": {
+        "xp": 4930,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 398.0
+      },
+      "150": {
+        "xp": 4950,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 404.0
+      },
+      "151": {
+        "xp": 4980,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 418.0
+      },
+      "152": {
+        "xp": 5010,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 423.0
+      },
+      "153": {
+        "xp": 5030,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 429.0
+      },
+      "154": {
+        "xp": 5060,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 435.0
+      },
+      "155": {
+        "xp": 5080,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 441.0
+      },
+      "156": {
+        "xp": 5110,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 446.0
+      },
+      "157": {
+        "xp": 5140,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 451.0
+      },
+      "158": {
+        "xp": 5160,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 457.0
+      },
+      "159": {
+        "xp": 5180,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 463.0
+      },
+      "160": {
+        "xp": 5350,
+        "cost_resource_definition_id": "resource.food",
+        "cost_per_xp": 479.0
+      }
+    },
+    "@type": "type.googleapis.com/HeroProgressionCostDefinitionDTO"
+  }
+]

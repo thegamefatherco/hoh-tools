@@ -1,0 +1,7 @@
+[
+  {
+    "building_definition_id": "building.Building_TreasureHunt_Evolving_FountainOfYouth_1",
+    "age_definition_id": "age.ByzantineEra",
+    "@type": "type.googleapis.com/BuildingPinnedAgeDTO"
+  }
+]

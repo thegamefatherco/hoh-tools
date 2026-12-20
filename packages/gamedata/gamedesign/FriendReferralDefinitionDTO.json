@@ -1,0 +1,78 @@
+[
+  {
+    "referral_bonus": {
+      "rewards": [
+        {
+          "@type": "type.googleapis.com/ResourceRewardDTO",
+          "base_data": {},
+          "resource": "resource.research_points",
+          "amount": "5",
+          "from_resource_change": true
+        }
+      ]
+    },
+    "milestones": {
+      "1": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.rift_token_common",
+            "amount": "1"
+          }
+        ]
+      },
+      "9": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.rift_token_legendary",
+            "amount": "1"
+          }
+        ]
+      },
+      "3": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.rift_token_common",
+            "amount": "1"
+          }
+        ]
+      },
+      "12": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.rift_token_common",
+            "amount": "1"
+          }
+        ]
+      },
+      "6": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.rift_token_common",
+            "amount": "1"
+          }
+        ]
+      },
+      "15": {
+        "rewards": [
+          {
+            "@type": "type.googleapis.com/ResourceRewardDTO",
+            "base_data": {},
+            "resource": "resource.rift_token_legendary",
+            "amount": "1"
+          }
+        ]
+      }
+    },
+    "@type": "type.googleapis.com/FriendReferralDefinitionDTO"
+  }
+]

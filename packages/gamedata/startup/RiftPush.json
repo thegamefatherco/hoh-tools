@@ -1,0 +1,31 @@
+[
+  {
+    "rift": [
+      {
+        "id": "408673",
+        "rift_definition_id": "rift.Arabia",
+        "valid_from": "2026-12-17T12:06:57.977099Z",
+        "valid_until": "1970-01-01T00:00:00Z"
+      },
+      {
+        "id": "404259",
+        "rift_definition_id": "rift.Mayas",
+        "valid_from": "2026-12-11T04:11:58.369334Z",
+        "valid_until": "2026-12-17T12:00:00Z"
+      },
+      {
+        "id": "388928",
+        "rift_definition_id": "rift.SeasonPass_31",
+        "valid_from": "2026-11-18T14:14:49.220111Z",
+        "valid_until": "2026-12-16T10:00:00Z"
+      },
+      {
+        "id": "406285",
+        "rift_definition_id": "rift.SeasonPass_32",
+        "valid_from": "2026-12-16T13:00:39.375404Z",
+        "valid_until": "1970-01-01T00:00:00Z"
+      }
+    ],
+    "@type": "type.googleapis.com/RiftPush"
+  }
+]

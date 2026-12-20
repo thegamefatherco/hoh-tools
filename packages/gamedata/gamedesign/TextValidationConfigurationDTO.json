@@ -1,0 +1,73 @@
+[
+  {
+    "type": "text_validation_configurations.WOA_MARKER_TEXT",
+    "max_length": 48,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  },
+  {
+    "type": "text_validation_configurations.USERNAME",
+    "min_length": 4,
+    "max_length": 24,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  },
+  {
+    "type": "text_validation_configurations.REQUEST_MESSAGE",
+    "max_length": 250,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  },
+  {
+    "type": "text_validation_configurations.ALLIANCE_NAME",
+    "min_length": 3,
+    "max_length": 15,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  },
+  {
+    "type": "text_validation_configurations.AFFRONT",
+    "max_length": 256,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  },
+  {
+    "type": "text_validation_configurations.BROADCAST_CHAT_MESSAGE",
+    "min_length": 1,
+    "max_length": 150,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  },
+  {
+    "type": "text_validation_configurations.ALLIANCE_DESCRIPTION",
+    "max_length": 150,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  },
+  {
+    "type": "text_validation_configurations.REQUEST_REJECTION_MESSAGE",
+    "max_length": 250,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  },
+  {
+    "type": "text_validation_configurations.CHAT_MESSAGE",
+    "min_length": 1,
+    "max_length": 750,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  },
+  {
+    "type": "text_validation_configurations.PASSWORD",
+    "min_length": 6,
+    "max_length": 256,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  },
+  {
+    "type": "text_validation_configurations.BROADCAST_MESSAGE",
+    "min_length": 1,
+    "max_length": 250,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  },
+  {
+    "type": "text_validation_configurations.INVITE_REJECTION_MESSAGE",
+    "max_length": 250,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  },
+  {
+    "type": "text_validation_configurations.INVITE_MESSAGE",
+    "max_length": 250,
+    "@type": "type.googleapis.com/TextValidationConfigurationDTO"
+  }
+]

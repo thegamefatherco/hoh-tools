@@ -1,0 +1,5913 @@
+[
+  {
+    "id": "196677",
+    "definition_id": "city.City_Capital",
+    "name": "City_Capital",
+    "buildings": [
+      {
+        "id": {
+          "id": {
+            "bytes": "Xv/QYPI7RYeYgMkX0ItKag=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 46,
+        "y": 29,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "iztK7zkIRHWQH9QawtQSxQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 41,
+        "y": 40,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "pI1xC5LOS8ush+dw+wAcKA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 29,
+        "y": 47,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "sLYTnd+/SAS3ti8KbwdvJQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 26,
+        "y": 31,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "YVU98VB0SxWs3a+efCa55Q=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 39,
+        "y": 41,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "FxBs64+TRdOwmiTyNmLHNA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 29,
+        "y": 41,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "rZ6m4Qa5SFahqx1FeJRhdg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 41,
+        "y": 32,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "or7BK1RqQqerOrViXxjeLw=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 46,
+        "y": 39,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "Y9Cl8ZTJR9KEZXriL9Pwgw=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 35,
+        "y": 41,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "K49Wl/QPT1qdIc29+AnrLA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 39,
+        "y": 32,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "CzsWWsi0ROemOCwHkQGpAw=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 41,
+        "y": 36,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "TfMcfzQMTIuSKiT0R18Xjw=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 35,
+        "y": 29,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "9su5GAZ9TUKMbAfEqPEZGw=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 23,
+        "y": 45,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "8CkY7N2CTkO/zvwK5DF4tw=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 19,
+        "y": 39,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "skoD7BAZSpeLqRUExLd5TQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 41,
+        "y": 46,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "v1jXF+mhTwGqSqnNEceseQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 31,
+        "y": 41,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "amlanL6bSrKBKy7+7wDdIQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 46,
+        "y": 44,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "qkLbE1HnTGqP4iwtT2M8pg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 46,
+        "y": 32,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "f0oqG+aiQZu6jT6O7cqnWA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 27,
+        "y": 41,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "S5RaKMR8R2CXSfWMExhsjQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 21,
+        "y": 33,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "kjiEs1tUT86PG+kf95zzGA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 37,
+        "y": 41,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "6ix1GEzPR16Vr+ik2LuMIg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Moderate_1",
+        "x": 31,
+        "y": 29,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "aAtOegikSx2xxTA2LGp+zA=="
+          }
+        },
+        "definition_id": "building.Building_TreasureHunt_Evolving_FountainOfYouth_1",
+        "x": 25,
+        "y": 35,
+        "productions": [
+          {
+            "id": "84487042",
+            "definition_id": "production.Production1_Building_TreasureHunt_Evolving_FountainOfYouth_1",
+            "started_at": "2026-12-18T05:08:10.599452Z",
+            "is_started": true,
+            "duration": 86400
+          },
+          {
+            "id": "84487043",
+            "definition_id": "production.Production7_Building_TreasureHunt_Evolving_FountainOfYouth_1",
+            "started_at": "2026-12-18T05:08:10.599452Z",
+            "is_started": true,
+            "duration": 86400
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 14,
+        "happiness_changes": [
+          {
+            "at": "2026-05-12T17:26:37.326803600Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "efZNobYESYCtuaYvqyHqYg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Compact_1",
+        "x": 21,
+        "y": 43,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "S2siOf1QSqGUQIwTYucNqg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Compact_1",
+        "x": 36,
+        "y": 36,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "ZcvZSKRJQdijkHuizbIlnw=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Compact_1",
+        "x": 46,
+        "y": 47,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "M9wSbX5xTuyLeyElLm77gQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Compact_1",
+        "x": 46,
+        "y": 50,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "ZyMsWcoVQraSgiaBATvfNg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Compact_1",
+        "x": 46,
+        "y": 38,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "ofHyvRzCRp+DlUYiqeDaMA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Compact_1",
+        "x": 46,
+        "y": 35,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "idnl6A37TYWBwH++hyXlQw=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Compact_1",
+        "x": 41,
+        "y": 48,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "aDkSLMXBQ3G04PVmBKs1Fg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Compact_1",
+        "x": 41,
+        "y": 31,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "jSIdDgGZTO6Z50cjeXUhvQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Compact_1",
+        "x": 27,
+        "y": 28,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "StPMtmR+RcG9qK4Hmoiy/Q=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Compact_1",
+        "x": 46,
+        "y": 46,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "TYJeH70UTki9sdEka7SP7w=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_CultureSite_Compact_1",
+        "x": 21,
+        "y": 41,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 7
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "oohuYG7HQi+scgEeclIHAw=="
+          }
+        },
+        "definition_id": "building.Building_MinoanEra_Collectable_MinoanWatchtowerV2_1",
+        "x": 23,
+        "y": 39,
+        "city_id": "196677",
+        "age": "age.MinoanEra",
+        "level": 1
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "6FIRDjYCQV+SAdm8eaCMhg=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_CultureSite_Compact_1",
+        "x": 46,
+        "y": 43,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 6
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "d/RC+E+eQb6neZkRDGf/Lw=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_CultureSite_Compact_1",
+        "x": 29,
+        "y": 28,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 6
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "g7uvj5LUTyuBewWNQovFNA=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_CultureSite_Compact_1",
+        "x": 34,
+        "y": 36,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 6
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "CY4XfpphQtmc5CR0Y2fkaA=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_CultureSite_Compact_1",
+        "x": 28,
+        "y": 31,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 6
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "K6dmGof8RWKZOAthn7NsMg=="
+          }
+        },
+        "definition_id": "building.Building_EarlyRome_CultureSite_Compact_1",
+        "x": 46,
+        "y": 34,
+        "city_id": "196677",
+        "age": "age.EarlyRome",
+        "level": 5
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "jSxXJhuaTtav2BGT7WPqpg=="
+          }
+        },
+        "definition_id": "building.Building_EarlyRome_CultureSite_Compact_1",
+        "x": 46,
+        "y": 31,
+        "city_id": "196677",
+        "age": "age.EarlyRome",
+        "level": 5
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "t+T/GRsDSyOgnR+a8H435g=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_CultureSite_Little_1",
+        "x": 40,
+        "y": 31,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 6
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "f38ASgHyT1uSQoHlDdKLaA=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_CultureSite_Little_1",
+        "x": 39,
+        "y": 31,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 6
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "X7u7Etj2Tle8x2SFTeuEEA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 46,
+        "y": 36,
+        "productions": [
+          {
+            "id": "81841641",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-14T11:14:53.000340400Z",
+            "change": 1600
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "ECb34j2SSi28O1rGARfAfQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 20,
+        "y": 35,
+        "productions": [
+          {
+            "id": "81829411",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z",
+            "change": 1110
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "iDSTYkXVRq+LP7VR/puulA=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 46,
+        "y": 27,
+        "productions": [
+          {
+            "id": "69310799",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-24T22:13:21.829417800Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "ScmGs+2rT0asMQsiwoKpLg=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Farm_Domestic_3",
+        "x": 37,
+        "y": 43,
+        "productions": [
+          {
+            "id": "75816037",
+            "definition_id": "production.Production1_Building_RomanEmpire_Farm_Domestic_3",
+            "started_at": "2026-12-18T06:45:36.122704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 18,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T16:15:44.098886400Z",
+            "change": 3800
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "Z5stZyhxQsKWzl3tVCa4Ow=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 41,
+        "y": 42,
+        "productions": [
+          {
+            "id": "81601679",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-11-23T16:31:23.495444700Z",
+            "change": 1520
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "ftMLhIcwQJK0dnC0gjMiWQ=="
+          }
+        },
+        "definition_id": "building.Building_BronzeAge_Collectable_SchoolV2_2",
+        "x": 28,
+        "y": 23,
+        "productions": [
+          {
+            "id": "85939777",
+            "definition_id": "production.Production2_Building_BronzeAge_Collectable_SchoolV2_2",
+            "started_at": "2026-12-18T05:08:09.301452Z",
+            "production_type": "ProductionType_WORKER",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 28800
+          }
+        ],
+        "slots": 1,
+        "city_id": "196677",
+        "age": "age.BronzeAge",
+        "level": 2,
+        "happiness_changes": [
+          {
+            "at": "2026-05-11T04:14:56.481446Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "05FlIG+1Rm6yn73OJYL79g=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 29,
+        "y": 29,
+        "productions": [
+          {
+            "id": "81499888",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-14T15:22:06.554337900Z",
+            "change": 2640
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "/4GrTGG+QHaOOc0m5tMkPA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 33,
+        "y": 27,
+        "productions": [
+          {
+            "id": "81531270",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-03T18:19:51.980306Z",
+            "change": 1520
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "0wp3UFNWTEitr70X0q1R7g=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 23,
+        "y": 33,
+        "productions": [
+          {
+            "id": "81499887",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-10T10:50:22.837996800Z",
+            "change": 2060
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "gYDQU1I8RYOVniALGizkDw=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Workshop_Tailor_1",
+        "x": 43,
+        "y": 31,
+        "productions": [
+          {
+            "id": "72113052",
+            "definition_id": "production.Production10_Building_RomanEmpire_Workshop_Tailor_1",
+            "started_at": "2026-12-18T06:45:34.056704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 14400
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 5,
+        "happiness_changes": [
+          {
+            "at": "2026-12-14T11:14:56.491340400Z",
+            "change": 4460
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "xY0ua9P+R7O0z9bVbxVLQQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 27,
+        "y": 33,
+        "productions": [
+          {
+            "id": "81531269",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-14T13:06:42.858635700Z",
+            "change": 1650
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "czPJa/UZS2u3zGO5hCmWbQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Farm_Rural_1",
+        "x": 22,
+        "y": 35,
+        "productions": [
+          {
+            "id": "75830360",
+            "definition_id": "production.Production1_Building_ByzantineEra_Farm_Rural_1",
+            "started_at": "2026-12-18T06:45:36.122704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-10T10:50:24.387996800Z",
+            "change": 2410
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "580hbDbaTXi3wzGjO5eXWg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 41,
+        "y": 34,
+        "productions": [
+          {
+            "id": "76879393",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-11-22T07:06:14.272897400Z",
+            "change": 2280
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "SR3Vrw+IQdaljcnv70FrVA=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 21,
+        "y": 47,
+        "productions": [
+          {
+            "id": "69306756",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-30T17:38:17.761226700Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "8vWw5nYrRAS265BxlfR9KQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Farm_Rural_1",
+        "x": 48,
+        "y": 27,
+        "productions": [
+          {
+            "id": "75830359",
+            "definition_id": "production.Production1_Building_ByzantineEra_Farm_Rural_1",
+            "started_at": "2026-12-18T06:45:36.122704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-11-25T23:58:36.685423500Z",
+            "change": 1810
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "VgPYa4ZtTJuDpecbdaHJzA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 41,
+        "y": 38,
+        "productions": [
+          {
+            "id": "76879394",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-11-22T07:06:14.272897400Z",
+            "change": 2280
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "PmGuKWNTQPK7K3Ma16ZTJQ=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 23,
+        "y": 29,
+        "productions": [
+          {
+            "id": "69502810",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "cAqz4BrhQFGlq4RllTTsfA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 41,
+        "y": 44,
+        "productions": [
+          {
+            "id": "81638509",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-11-23T18:37:06.960326600Z",
+            "change": 1520
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "oveAsx6NQrOcSdEHc0pbzA=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Workshop_StoneMason_1",
+        "x": 43,
+        "y": 27,
+        "productions": [
+          {
+            "id": "72113062",
+            "definition_id": "production.Production10_Building_RomanEmpire_Workshop_StoneMason_1",
+            "started_at": "2026-12-18T06:45:34.056704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 14400
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 5,
+        "happiness_changes": [
+          {
+            "at": "2026-12-07T14:59:32.968349900Z",
+            "change": 2990
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "I8algaDiTq6rK7QUShoHxg=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Farm_Domestic_3",
+        "x": 33,
+        "y": 43,
+        "productions": [
+          {
+            "id": "75602905",
+            "definition_id": "production.Production1_Building_RomanEmpire_Farm_Domestic_3",
+            "started_at": "2026-12-18T06:45:36.122704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 18,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T16:15:44.098886400Z",
+            "change": 2280
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "weM/gSiuRae9YpdyUp6F5A=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 21,
+        "y": 49,
+        "productions": [
+          {
+            "id": "69673754",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T06:01:31.367463200Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "P+GAYmnXSwOYrDO7Um4e+A=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 19,
+        "y": 43,
+        "productions": [
+          {
+            "id": "81837643",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z",
+            "change": 1190
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "4izYs/KDSAG4qyOMEAxd4A=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 19,
+        "y": 33,
+        "productions": [
+          {
+            "id": "81797714",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "cl61rHfKRA+3wChAKwqLPA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Farm_Rural_1",
+        "x": 48,
+        "y": 47,
+        "productions": [
+          {
+            "id": "76268489",
+            "definition_id": "production.Production1_Building_ByzantineEra_Farm_Rural_1",
+            "started_at": "2026-12-18T06:45:36.122704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-08T10:12:49.514541900Z",
+            "change": 2020
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "Wsw69A+zSFuxQQWibUp9yw=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 29,
+        "y": 26,
+        "productions": [
+          {
+            "id": "81837644",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-14T15:22:06.554337900Z",
+            "change": 1530
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "rGXMXckMSIKxnb2tQkKqmw=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Farm_Domestic_3",
+        "x": 25,
+        "y": 43,
+        "productions": [
+          {
+            "id": "75129262",
+            "definition_id": "production.Production1_Building_RomanEmpire_Farm_Domestic_3",
+            "started_at": "2026-12-18T06:45:36.122704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 18,
+        "happiness_changes": [
+          {
+            "at": "2026-12-04T21:22:57.851504Z",
+            "change": 3390
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "I3xHg9qPSOORSD9MrNtQqA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 25,
+        "y": 41,
+        "productions": [
+          {
+            "id": "81309426",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z",
+            "change": 1110
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "mMgQ8vINSxGsTU7MMNKS3A=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 41,
+        "y": 49,
+        "productions": [
+          {
+            "id": "81847780",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-04T21:22:54.709504Z",
+            "change": 1180
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "pkDsGVYZTeK8Z1aUjgndsQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 35,
+        "y": 27,
+        "productions": [
+          {
+            "id": "81839235",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-03T18:19:51.980306Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "n9a65x9wQkmI5TiZ0D4lDQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 33,
+        "y": 29,
+        "productions": [
+          {
+            "id": "81847779",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-03T18:19:51.980306Z",
+            "change": 1520
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "svIldHdcReG48yjJexxJuQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 39,
+        "y": 47,
+        "productions": [
+          {
+            "id": "81839236",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-04T21:22:54.709504Z",
+            "change": 1180
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "bZnsiK7/R5CFyWnN1prhzw=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 41,
+        "y": 27,
+        "productions": [
+          {
+            "id": "68563488",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-12-03T18:19:51.980306Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "ZVKZC4MdThud9Tq2lA32PA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Barracks_Ranged_1",
+        "x": 38,
+        "y": 36,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 17,
+        "happiness_changes": [
+          {
+            "at": "2026-12-02T12:00:21.055227Z",
+            "change": 4220
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "6Un9HHsCQZmW379AUbmTPQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Barracks_Infantry_2",
+        "x": 34,
+        "y": 37,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 18,
+        "happiness_changes": [
+          {
+            "at": "2026-12-17T12:07:21.285612Z",
+            "change": 3810
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "DT5h7OyAQJyg1BWzo7Cn/g=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Farm_Rural_1",
+        "x": 48,
+        "y": 39,
+        "productions": [
+          {
+            "id": "75839452",
+            "definition_id": "production.Production1_Building_ByzantineEra_Farm_Rural_1",
+            "started_at": "2026-12-18T06:45:36.122704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-14T11:14:55.232340400Z",
+            "change": 2290
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "ilhlatMYRoi13za5XlprYg=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 19,
+        "y": 49,
+        "productions": [
+          {
+            "id": "69732134",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T06:01:31.367463200Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "LNXcKm2wQRu+dlvGMx8MMg=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 19,
+        "y": 27,
+        "productions": [
+          {
+            "id": "69732133",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "0Q/AOeurSDe/lX/ia7Mo+g=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Farm_Rural_1",
+        "x": 48,
+        "y": 31,
+        "productions": [
+          {
+            "id": "75819360",
+            "definition_id": "production.Production1_Building_ByzantineEra_Farm_Rural_1",
+            "started_at": "2026-12-18T06:45:36.122704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-14T11:14:55.232340400Z",
+            "change": 2520
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "I80u7ET9SmSHscrLlH86aA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 39,
+        "y": 49,
+        "productions": [
+          {
+            "id": "81848661",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-04T21:22:54.709504Z",
+            "change": 1180
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "8OhPq5tFTEWVrufxOekKRg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Farm_Rural_1",
+        "x": 48,
+        "y": 35,
+        "productions": [
+          {
+            "id": "76268488",
+            "definition_id": "production.Production1_Building_ByzantineEra_Farm_Rural_1",
+            "started_at": "2026-12-18T06:45:36.122704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-14T11:14:55.232340400Z",
+            "change": 2650
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "irTSc5RKSU+VHcr+EwDaYQ=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 25,
+        "y": 49,
+        "productions": [
+          {
+            "id": "69692754",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T06:01:31.367463200Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "f8PPoSeJS2ioTfCFmCZyhw=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 27,
+        "y": 49,
+        "productions": [
+          {
+            "id": "63232548",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T16:25:59.185886400Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "K/G5+WZvROWuRU/UbCuLdg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Workshop_SpiceMerchant_1",
+        "x": 43,
+        "y": 47,
+        "productions": [
+          {
+            "id": "84487017",
+            "definition_id": "production.Production1_Building_ByzantineEra_Workshop_SpiceMerchant_1",
+            "started_at": "2026-12-18T06:45:34.056704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 14400
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 1,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T15:56:43.616026600Z",
+            "change": 3200
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "V14pkOTtTFS35HVhBaTWpA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 24,
+        "y": 31,
+        "productions": [
+          {
+            "id": "81832014",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z",
+            "change": 1520
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "7eOgMrWvS/yRCcs9VRzwUg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 25,
+        "y": 29,
+        "productions": [
+          {
+            "id": "81743326",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-11-24T04:10:33.619917900Z",
+            "change": 1180
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "deleKv26Q4uXb4RmcTAunw=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Barracks_HeavyInfantry_1",
+        "x": 34,
+        "y": 31,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 17,
+        "happiness_changes": [
+          {
+            "at": "2026-12-15T21:00:08.427469Z",
+            "change": 3240
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "udbhAh+PQu6b2vFe+ZepEQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 21,
+        "y": 45,
+        "productions": [
+          {
+            "id": "81743325",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-11-24T09:22:57.188008800Z",
+            "change": 1180
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "HL/UH5frRU6vJtbg1GsKZQ=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 21,
+        "y": 27,
+        "productions": [
+          {
+            "id": "70013228",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "gvfusl33R6uZu+l9+f7jiQ=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 31,
+        "y": 49,
+        "productions": [
+          {
+            "id": "69308554",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T16:25:59.185886400Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "H6DY3oY4SXyHDWYB4IW4Aw=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 29,
+        "y": 49,
+        "productions": [
+          {
+            "id": "68058423",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T16:25:59.185886400Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "TVi58CfKRtW1XGukIpn1KQ=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 46,
+        "y": 48,
+        "productions": [
+          {
+            "id": "66144637",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-12-08T10:12:46.805541900Z",
+            "change": 840
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "iyN4uGlUQvmXooS1snu9zQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 46,
+        "y": 41,
+        "productions": [
+          {
+            "id": "81572740",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-11T10:38:48.296422400Z",
+            "change": 1870
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "UTQS8jklR9aWMnCZWxv01g=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 27,
+        "y": 47,
+        "productions": [
+          {
+            "id": "68058422",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T16:25:59.185886400Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "YddDrbl4RHGA7NyDI2bJFg=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 19,
+        "y": 47,
+        "productions": [
+          {
+            "id": "64191171",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T06:01:31.367463200Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "T37bLtdsRJCeYc20kNlIcQ=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 19,
+        "y": 29,
+        "productions": [
+          {
+            "id": "72106070",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "7fA5WDJgSU+1K4xW+hZdBQ=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 20,
+        "y": 31,
+        "productions": [
+          {
+            "id": "69880143",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "0QT6TcaqRZCro9Lc1K4gHA=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 22,
+        "y": 31,
+        "productions": [
+          {
+            "id": "72106069",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "WJAvAUx2TTKRL6AGrls0zg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 41,
+        "y": 29,
+        "productions": [
+          {
+            "id": "81207489",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-08T09:55:28.964541900Z",
+            "change": 2130
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "C1xnJAJhRMq8CM+4Es9VBg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 19,
+        "y": 45,
+        "productions": [
+          {
+            "id": "81834680",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z",
+            "change": 420
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "B9tsbGfQSMGtgBt6cAWmGw=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Barracks_Siege_1",
+        "x": 29,
+        "y": 35,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 17,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T05:13:19.657452Z",
+            "change": 3930
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "ksO50kKoS+GSIzJz+WcxcA=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Workshop_StoneMason_1",
+        "x": 43,
+        "y": 39,
+        "productions": [
+          {
+            "id": "72113063",
+            "definition_id": "production.Production10_Building_RomanEmpire_Workshop_StoneMason_1",
+            "started_at": "2026-12-18T06:45:34.056704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 14400
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 5,
+        "happiness_changes": [
+          {
+            "at": "2026-12-14T11:14:56.491340400Z",
+            "change": 3810
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "oYFdRvGtR8qYfvwGkKQbjQ=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Workshop_Artisan_1",
+        "x": 43,
+        "y": 43,
+        "productions": [
+          {
+            "id": "72113049",
+            "definition_id": "production.Production10_Building_RomanEmpire_Workshop_Artisan_1",
+            "started_at": "2026-12-18T06:45:34.056704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 14400
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 5,
+        "happiness_changes": [
+          {
+            "at": "2026-12-11T10:40:10.976019900Z",
+            "change": 3470
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "7/zIvRjHR02/zI9wGBvt0w=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 19,
+        "y": 41,
+        "productions": [
+          {
+            "id": "81834681",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z",
+            "change": 1950
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "lJ+X1lVmThiMb/wX4zWs+w=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 25,
+        "y": 47,
+        "productions": [
+          {
+            "id": "68563489",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-30T17:38:17.761226700Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "rE88qVNsT6e53Jy1LS7siA=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 23,
+        "y": 49,
+        "productions": [
+          {
+            "id": "66329383",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T06:01:31.367463200Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "9inbAWcgT6WK6x/HOdhHBQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Farm_Rural_1",
+        "x": 22,
+        "y": 41,
+        "productions": [
+          {
+            "id": "75823720",
+            "definition_id": "production.Production1_Building_ByzantineEra_Farm_Rural_1",
+            "started_at": "2026-12-18T06:45:36.122704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:05.272403300Z",
+            "change": 2710
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "+YMedboxQleWVWibc0AU4Q=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 25,
+        "y": 39,
+        "productions": [
+          {
+            "id": "81309424",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-10T10:50:22.837996800Z",
+            "change": 1650
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "Rw3TXh3eQU6GJudFgtn8dA=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 25,
+        "y": 33,
+        "productions": [
+          {
+            "id": "66535690",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-12-10T10:50:22.837996800Z",
+            "change": 1300
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "H/85nQs3Qc6cO9OoNAAlvQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_City_CityHall_1",
+        "x": 23,
+        "y": 23,
+        "productions": [
+          {
+            "id": "75530858",
+            "definition_id": "production.Production1_Building_ByzantineEra_City_CityHall_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 28800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 8,
+        "happiness_changes": [
+          {
+            "at": "2026-05-01T15:09:35.095965800Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "ngbZ6yjZTfK7WpRzAH8yiQ=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 27,
+        "y": 39,
+        "productions": [
+          {
+            "id": "77014899",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-10T10:50:22.837996800Z",
+            "change": 2410
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "cv3bQGu9RveHIz/U/rg6hA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 39,
+        "y": 34,
+        "productions": [
+          {
+            "id": "77014898",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-11-22T07:06:14.272897400Z",
+            "change": 2280
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "XgR7DJ3ASLGY6qmGgEHPFg=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 33,
+        "y": 47,
+        "productions": [
+          {
+            "id": "69787115",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-24T22:13:21.829417800Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "32yoPMw0RAyDK6FXyEUgUw=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 31,
+        "y": 27,
+        "productions": [
+          {
+            "id": "81845731",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-14T15:22:06.554337900Z",
+            "change": 1110
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "V+fcyBXmSqCy5W9Nz15fjg=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 33,
+        "y": 41,
+        "productions": [
+          {
+            "id": "66329381",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T16:15:42.548886400Z",
+            "change": 1520
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "TxrVobGkRiegS5q8GEnJwg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Special_Furnace_1",
+        "x": 35,
+        "y": 47,
+        "productions": [
+          {
+            "id": "85003925",
+            "definition_id": "production.Production1_Building_ByzantineEra_Special_Furnace_1",
+            "started_at": "2026-12-18T05:08:13.090452Z",
+            "is_started": true,
+            "duration": 86400
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 4,
+        "happiness_changes": [
+          {
+            "at": "2026-05-30T13:05:07.302649100Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "2qAE06XzThSFRXpHvSS7Zw=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Workshop_Artisan_1",
+        "x": 48,
+        "y": 43,
+        "productions": [
+          {
+            "id": "72113050",
+            "definition_id": "production.Production10_Building_RomanEmpire_Workshop_Artisan_1",
+            "started_at": "2026-12-18T06:45:34.056704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 14400
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 5,
+        "happiness_changes": [
+          {
+            "at": "2026-12-11T10:40:10.976019900Z",
+            "change": 1950
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "J5/wrQmtTjenq38+EF7LHQ=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Workshop_Tailor_1",
+        "x": 37,
+        "y": 28,
+        "productions": [
+          {
+            "id": "72113055",
+            "definition_id": "production.Production10_Building_RomanEmpire_Workshop_Tailor_1",
+            "started_at": "2026-12-18T06:45:34.056704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 14400
+          }
+        ],
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 5,
+        "happiness_changes": [
+          {
+            "at": "2026-12-07T14:59:32.968349900Z",
+            "change": 3080
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "TWW5/h9CT6KyiOySpwbd8w=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Barracks_Cavalry_1",
+        "x": 29,
+        "y": 31,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 17,
+        "happiness_changes": [
+          {
+            "at": "2026-12-17T12:07:21.776612Z",
+            "change": 3170
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "omvgGOoKSy2Ewc+cJzwq1A=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 31,
+        "y": 47,
+        "productions": [
+          {
+            "id": "69590140",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-27T16:25:59.185886400Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "zIGw+V5ZTnSbrCx0t8VK5A=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 23,
+        "y": 47,
+        "productions": [
+          {
+            "id": "72092915",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-11-30T17:38:17.761226700Z",
+            "change": 760
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "yxe2c7EdS1mDjPdDHs2rkA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 20,
+        "y": 37,
+        "productions": [
+          {
+            "id": "78105726",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z",
+            "change": 1110
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "2MknW+lBTzGgJCtRkTGBWw=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Farm_Domestic_3",
+        "x": 29,
+        "y": 43,
+        "productions": [
+          {
+            "id": "75229866",
+            "definition_id": "production.Production1_Building_RomanEmpire_Farm_Domestic_3",
+            "started_at": "2026-12-18T06:45:36.122704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 18,
+        "happiness_changes": [
+          {
+            "at": "2026-12-04T21:22:57.851504Z",
+            "change": 3040
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "bOSq4qBhSgqbBmPiIV8Fnw=="
+          }
+        },
+        "definition_id": "building.Building_RomanEmpire_Home_Small_1",
+        "x": 21,
+        "y": 29,
+        "productions": [
+          {
+            "id": "69092545",
+            "definition_id": "production.Production1_Building_RomanEmpire_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.RomanEmpire",
+        "level": 16,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "dotSfnMMSMKVweWWAjMHwg=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 21,
+        "y": 39,
+        "productions": [
+          {
+            "id": "78105725",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-09T12:01:02.888403300Z",
+            "change": 1530
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "zE9h+8+ZSaGl94yM2BlflA=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Workshop_Scribe_1",
+        "x": 43,
+        "y": 35,
+        "productions": [
+          {
+            "id": "82995928",
+            "definition_id": "production.Production1_Building_ByzantineEra_Workshop_Scribe_1",
+            "started_at": "2026-12-18T06:45:34.056704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 14400
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "slots": 3,
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 1,
+        "happiness_changes": [
+          {
+            "at": "2026-12-14T11:14:56.491340400Z",
+            "change": 4930
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "7pvTcKgtSg6Uif1s12a+6A=="
+          }
+        },
+        "definition_id": "building.Building_ByzantineEra_Home_Small_1",
+        "x": 27,
+        "y": 29,
+        "productions": [
+          {
+            "id": "81475228",
+            "definition_id": "production.Production1_Building_ByzantineEra_Home_Small_1",
+            "started_at": "2026-12-18T06:45:34.548704Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 10800
+          }
+        ],
+        "city_id": "196677",
+        "age": "age.ByzantineEra",
+        "level": 19,
+        "happiness_changes": [
+          {
+            "at": "2026-12-14T15:22:06.554337900Z",
+            "change": 1880
+          }
+        ]
+      }
+    ],
+    "workers": [
+      {
+        "id": {
+          "bytes": "kqdGoo41RlijEbmXoWpv5w=="
+        },
+        "location": {
+          "id": {
+            "bytes": "oYFdRvGtR8qYfvwGkKQbjQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "vPNLNXa4SUmyGThrIyc01w=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "qNHozNfySsWBr6a+2Cu16Q=="
+        },
+        "location": {
+          "id": {
+            "bytes": "zE9h+8+ZSaGl94yM2BlflA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "kFL7rNxqSKyIHAUPEQFMoA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "8OhPq5tFTEWVrufxOekKRg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "dxYEWYWKRWKzNjSyU6jXwg=="
+        },
+        "location": {
+          "id": {
+            "bytes": "oYFdRvGtR8qYfvwGkKQbjQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "fOl0YuYiRbuE5sX0pyycFw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "8OhPq5tFTEWVrufxOekKRg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "Q9tbPj1HRUCEANL1KJ5Cbw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "rGXMXckMSIKxnb2tQkKqmw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "wkw3/GKXQxSh2+78LPMn1A=="
+        },
+        "location": {
+          "id": {
+            "bytes": "rGXMXckMSIKxnb2tQkKqmw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "JfJbNM5vRjyPtX3qt3iIjA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "cl61rHfKRA+3wChAKwqLPA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "0IDM+g98TsKgTmic9dwihg=="
+        },
+        "location": {
+          "id": {
+            "bytes": "ksO50kKoS+GSIzJz+WcxcA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "wU/f96wJSrm/5FHpV9yvyA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "8vWw5nYrRAS265BxlfR9KQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "V7cUspklSV2LxLNWBxNJKQ=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "n9BQOgHJTxm8T3YczundUA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "2qAE06XzThSFRXpHvSS7Zw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "iGq7vQodQTG42sKFT6C5+g=="
+        },
+        "location": {
+          "id": {
+            "bytes": "ScmGs+2rT0asMQsiwoKpLg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "Dm5KEmxUSCSlnBsJy2RxaQ=="
+        },
+        "location": {
+          "id": {
+            "bytes": "J5/wrQmtTjenq38+EF7LHQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "EUaVOD/wRIG1mjB1sPKnMQ=="
+        },
+        "location": {
+          "id": {
+            "bytes": "rGXMXckMSIKxnb2tQkKqmw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "3R3pVzWPSjWu9PAoOOTctA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "ScmGs+2rT0asMQsiwoKpLg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "0sn0Ov8bROGObaEd+FA78w=="
+        },
+        "location": {
+          "id": {
+            "bytes": "J5/wrQmtTjenq38+EF7LHQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "SeUuU0SVQmONh0WGPpCXzA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "ksO50kKoS+GSIzJz+WcxcA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "CBpnwwX7TYya/pmIFJHlJw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "2MknW+lBTzGgJCtRkTGBWw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "uA5pqN4/QMSCuWi26jh0Kg=="
+        },
+        "location": {
+          "id": {
+            "bytes": "2MknW+lBTzGgJCtRkTGBWw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "MlCB4KtwTf2eLJ2shUBLvQ=="
+        },
+        "location": {
+          "id": {
+            "bytes": "ksO50kKoS+GSIzJz+WcxcA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "rTRDtBuxTAyTM93CnDzYTQ=="
+        },
+        "location": {
+          "id": {
+            "bytes": "oveAsx6NQrOcSdEHc0pbzA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "MwX6/gpuTnGWi9HmbrOygw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "2MknW+lBTzGgJCtRkTGBWw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "EVaDYh4TSDqaBzfjAXRMuw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "ScmGs+2rT0asMQsiwoKpLg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "qbZBenhFSAOlKFW7aib6tg=="
+        },
+        "location": {
+          "id": {
+            "bytes": "I8algaDiTq6rK7QUShoHxg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "ykXWCTqUTkKwQuWD5wB49g=="
+        },
+        "location": {
+          "id": {
+            "bytes": "gYDQU1I8RYOVniALGizkDw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "bzXnCrz0QIug/C0fePAyPA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "cl61rHfKRA+3wChAKwqLPA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "Wvt6lt1dQH+ByNDYmRpPJA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "ScmGs+2rT0asMQsiwoKpLg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "uTb4XYiESJ6NLHbWbpxWJg=="
+        },
+        "location": {
+          "id": {
+            "bytes": "I8algaDiTq6rK7QUShoHxg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "bERSAFHhTo2RoAPV4Zyw1g=="
+        },
+        "location": {
+          "id": {
+            "bytes": "2MknW+lBTzGgJCtRkTGBWw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "z2mfHVCJTSWMJNcUzqfjog=="
+        },
+        "location": {
+          "id": {
+            "bytes": "I8algaDiTq6rK7QUShoHxg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "d8Ee1HHzTfy6wpIf8ikCCw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "9inbAWcgT6WK6x/HOdhHBQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "k5BeenB4SQG/1vW+H94xHQ=="
+        },
+        "location": {
+          "id": {
+            "bytes": "rGXMXckMSIKxnb2tQkKqmw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "6SmcQRNOSmG5Vv6fg560yg=="
+        },
+        "location": {
+          "id": {
+            "bytes": "I8algaDiTq6rK7QUShoHxg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "7XHMy9kgTj67j43I+/1iKw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "0Q/AOeurSDe/lX/ia7Mo+g=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "DYepRtHPTou1zv5WDZBQgw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "9inbAWcgT6WK6x/HOdhHBQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "05a2n47uTVe+bZZEc9qIdg=="
+        },
+        "location": {
+          "id": {
+            "bytes": "oYFdRvGtR8qYfvwGkKQbjQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "iBmZ3jbrSa2k3tPW8nIPnQ=="
+        },
+        "location": {
+          "id": {
+            "bytes": "zE9h+8+ZSaGl94yM2BlflA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "1Y1iO1giRDO/Ir9dw79Sgw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "0Q/AOeurSDe/lX/ia7Mo+g=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "pn0Q+YwvQzOvoHlp2QRrtA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "oveAsx6NQrOcSdEHc0pbzA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "4pIlCXfsRZmzCRwdaaZhFQ=="
+        },
+        "location": {
+          "id": {
+            "bytes": "8vWw5nYrRAS265BxlfR9KQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "bndZyO9SS+OiZaD0LlxQng=="
+        },
+        "location": {
+          "id": {
+            "bytes": "K/G5+WZvROWuRU/UbCuLdg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "hnGCpjgvRJ2vs0E/ZZYmMA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "oveAsx6NQrOcSdEHc0pbzA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "GaLjMBKmSPWcMMmi2/W4aw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "2qAE06XzThSFRXpHvSS7Zw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "IzQ9vKDUQXqQqK7B73D0Ew=="
+        },
+        "location": {
+          "id": {
+            "bytes": "2qAE06XzThSFRXpHvSS7Zw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "flLaOgGlRdSo0M321JBNBQ=="
+        },
+        "location": {
+          "id": {
+            "bytes": "gYDQU1I8RYOVniALGizkDw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "wVk/5xrqR96wpxOE5ZIAsw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "K/G5+WZvROWuRU/UbCuLdg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "sP/uQmWRTWuOIiSUjYpfGg=="
+        },
+        "location": {
+          "id": {
+            "bytes": "gYDQU1I8RYOVniALGizkDw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "t3NjG3VARhirDzTWOiYOnw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "zE9h+8+ZSaGl94yM2BlflA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "9dyd1lZnR8SGEyEPUjSyEw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "K/G5+WZvROWuRU/UbCuLdg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "8NnlhlvAS2eon3GYLNnEFA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "czPJa/UZS2u3zGO5hCmWbQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "ZxXlW06/SwCNqpK/AR9YFg=="
+        },
+        "location": {
+          "id": {
+            "bytes": "czPJa/UZS2u3zGO5hCmWbQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "QRb/DPmTTFG0MvvfWMn2RA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "J5/wrQmtTjenq38+EF7LHQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "YoShXAlwRJSZUVSDBwzGjA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "K/G5+WZvROWuRU/UbCuLdg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "qG8GBatLQGaZn1NEddfVag=="
+        },
+        "location": {
+          "id": {
+            "bytes": "K/G5+WZvROWuRU/UbCuLdg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "dIRc4uDtTReklzMEmWbfRQ=="
+        },
+        "location": {
+          "id": {
+            "bytes": "DT5h7OyAQJyg1BWzo7Cn/g=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "qLNZVlsqQzWiMlbvsUjKww=="
+        },
+        "location": {
+          "id": {
+            "bytes": "DT5h7OyAQJyg1BWzo7Cn/g=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "/O0lGlNiSOWPFOlw+K8bLA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "zE9h+8+ZSaGl94yM2BlflA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "/C5kN1W+R4i0yLbe/tcsTQ=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "Tgr/qswlSw2QpwlNT/GQ/w=="
+        },
+        "location": {
+          "id": {
+            "bytes": "zE9h+8+ZSaGl94yM2BlflA=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "WqSKCRQSR2CZmWDNX7Oazg=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "oHfgrb4HSSuvtDzaZldgTQ=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "RmnpDq5WStKtXS1aD54h0g=="
+        }
+      }
+    ],
+    "grid": [
+      {
+        "city_id": "196677",
+        "x": 47,
+        "y": 47,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "2jiejKwMSii0krVTD6UYBQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_1"
+      },
+      {
+        "city_id": "196677",
+        "x": 35,
+        "y": 47,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "NEw3IeXBSGe84snXbTZZ0g=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_10"
+      },
+      {
+        "city_id": "196677",
+        "x": 35,
+        "y": 43,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "fk+w5CLnRque7wK5lvCBoQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_11"
+      },
+      {
+        "city_id": "196677",
+        "x": 35,
+        "y": 39,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "IK2/NXdHQgiIividiwy22Q=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_12"
+      },
+      {
+        "city_id": "196677",
+        "x": 35,
+        "y": 35,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "OLvgyEBOSIePEfvDOd+Csg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_13"
+      },
+      {
+        "city_id": "196677",
+        "x": 39,
+        "y": 35,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "2kTmGzRURi29dQnJAQETJQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_14"
+      },
+      {
+        "city_id": "196677",
+        "x": 43,
+        "y": 35,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "hF2hTpRtSvGVgaaiQMk9WQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_15"
+      },
+      {
+        "city_id": "196677",
+        "x": 47,
+        "y": 35,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "yVKygFt+QBKDpasN+yMLgg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_16"
+      },
+      {
+        "city_id": "196677",
+        "x": 31,
+        "y": 47,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "6EmV6iyZRwGIKqJGGZBloQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_17"
+      },
+      {
+        "city_id": "196677",
+        "x": 31,
+        "y": 43,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "bNgVwrgdRFilST0D8DKNYA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_18"
+      },
+      {
+        "city_id": "196677",
+        "x": 31,
+        "y": 39,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "EOrTrJKdQ82qo5Ar+Zf45A=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_19"
+      },
+      {
+        "city_id": "196677",
+        "x": 43,
+        "y": 47,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "wB3fD8DOT4+wAvPFQr22oQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_2"
+      },
+      {
+        "city_id": "196677",
+        "x": 31,
+        "y": 35,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "GWSQcY0RT4OuBugPS9iO7Q=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_20"
+      },
+      {
+        "city_id": "196677",
+        "x": 31,
+        "y": 31,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "QH7I8obJRNGprDAkGDCkgw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_21"
+      },
+      {
+        "city_id": "196677",
+        "x": 35,
+        "y": 31,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "YpwLkyUvSBSEkJQD2pUfPg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_22"
+      },
+      {
+        "city_id": "196677",
+        "x": 39,
+        "y": 31,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "ocl4SsUCQIC/ifvYe5FwPA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_23"
+      },
+      {
+        "city_id": "196677",
+        "x": 43,
+        "y": 31,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "yxhCT5VrSYSaPzrOEF1rlw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_24"
+      },
+      {
+        "city_id": "196677",
+        "x": 47,
+        "y": 31,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "Peh1p35gRZeqmQOQtgXa9g=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_25"
+      },
+      {
+        "city_id": "196677",
+        "x": 27,
+        "y": 47,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "WU/dkGM5SdKjqZiQeG4dMg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_26"
+      },
+      {
+        "city_id": "196677",
+        "x": 27,
+        "y": 43,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "fgRg3onbSRCTiRx/vJ4RSQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_27"
+      },
+      {
+        "city_id": "196677",
+        "x": 27,
+        "y": 39,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "NlFTzm8PTR2lbiTAB4rfuQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_28"
+      },
+      {
+        "city_id": "196677",
+        "x": 27,
+        "y": 35,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "PbAT/0pmSZyLvnDAOe9aHQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_29"
+      },
+      {
+        "city_id": "196677",
+        "x": 43,
+        "y": 43,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "40BlYUztTJKfclpnVxzfrg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_3"
+      },
+      {
+        "city_id": "196677",
+        "x": 27,
+        "y": 31,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "MD7RK3axTBixRMLAz6xXqA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_30"
+      },
+      {
+        "city_id": "196677",
+        "x": 27,
+        "y": 27,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "EhfMGEB7SMWy3gBjdLsYpg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_31"
+      },
+      {
+        "city_id": "196677",
+        "x": 31,
+        "y": 27,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "gYSD9Wl2REu9yxhHHX++Xg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_32"
+      },
+      {
+        "city_id": "196677",
+        "x": 35,
+        "y": 27,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "mSJfkoJNRtiayPpZz2Okvw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_33"
+      },
+      {
+        "city_id": "196677",
+        "x": 39,
+        "y": 27,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "YIHr1ulHQ7eybCNtoiFYFA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_34"
+      },
+      {
+        "city_id": "196677",
+        "x": 43,
+        "y": 27,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "dMWdSdCfTF+Xjz49KVg7SQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_35"
+      },
+      {
+        "city_id": "196677",
+        "x": 47,
+        "y": 27,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "WwJzNJdVTtqiLhjnTYX2Zg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_36"
+      },
+      {
+        "city_id": "196677",
+        "x": 23,
+        "y": 47,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "DtWE77xxSQyILHjur9wCDg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_37"
+      },
+      {
+        "city_id": "196677",
+        "x": 23,
+        "y": 43,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "G+Q0o29xTiandjezDzL+Ug=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_38"
+      },
+      {
+        "city_id": "196677",
+        "x": 23,
+        "y": 39,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "xepd94WORP2AKwt7po1hyQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_39"
+      },
+      {
+        "city_id": "196677",
+        "x": 47,
+        "y": 43,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "UU+58WT8Q12P5zaPLj5glw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_4"
+      },
+      {
+        "city_id": "196677",
+        "x": 23,
+        "y": 35,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "+j1nyybrQBed7t0RB0AZlA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_40"
+      },
+      {
+        "city_id": "196677",
+        "x": 23,
+        "y": 31,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "mMctrBBPQHextyNVW7Bilg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_41"
+      },
+      {
+        "city_id": "196677",
+        "x": 23,
+        "y": 27,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "eC8ZhBGITFygW0kExQKvFw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_42"
+      },
+      {
+        "city_id": "196677",
+        "x": 23,
+        "y": 23,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "AHHy7IPwS/y5JgEzjXT5oQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_43"
+      },
+      {
+        "city_id": "196677",
+        "x": 27,
+        "y": 23,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "xVF9x5IiSnu2edlgV2xkWg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_44"
+      },
+      {
+        "city_id": "196677",
+        "x": 39,
+        "y": 47,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "m7LxlLmJTKCT1oXKL2z4Ug=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_5"
+      },
+      {
+        "city_id": "196677",
+        "x": 19,
+        "y": 47,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "tSOx3XLcR1u6mdkvxMN6yw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_50"
+      },
+      {
+        "city_id": "196677",
+        "x": 19,
+        "y": 43,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "7FZXgAlPTJuN7vCkTIf7sw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_51"
+      },
+      {
+        "city_id": "196677",
+        "x": 19,
+        "y": 39,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "GSrGfLcMT5qHuvZ+6wGiTA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_52"
+      },
+      {
+        "city_id": "196677",
+        "x": 19,
+        "y": 35,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "Qvvy7KLpTmyqsZpBIWLY9w=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_53"
+      },
+      {
+        "city_id": "196677",
+        "x": 19,
+        "y": 31,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "Kc3PRY1jQcqdAqxQk5L5kQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_54"
+      },
+      {
+        "city_id": "196677",
+        "x": 19,
+        "y": 27,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "3tMDp6XrTwCkvz0xfCzJoQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_55"
+      },
+      {
+        "city_id": "196677",
+        "x": 39,
+        "y": 43,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "vAwGZFV3SlSvm2opYPbnmw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_6"
+      },
+      {
+        "city_id": "196677",
+        "x": 39,
+        "y": 39,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "vOkiuhKhSZq236TGCoLBig=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_7"
+      },
+      {
+        "city_id": "196677",
+        "x": 43,
+        "y": 39,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "lJpfJ3vQS++WP4XZxkfA/w=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_8"
+      },
+      {
+        "city_id": "196677",
+        "x": 47,
+        "y": 39,
+        "width": 4,
+        "height": 4,
+        "id": {
+          "bytes": "dA3rOjSRSiWi67RMrS5tOA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Capital_9"
+      }
+    ],
+    "building_limits": {
+      "limits_by_group": [
+        {
+          "group": "siegeBarracks",
+          "amount": 1
+        },
+        {
+          "group": "collectableSchoolV2",
+          "amount": 1
+        },
+        {
+          "group": "collectableArchitectsStudioV2",
+          "amount": 1
+        },
+        {
+          "group": "collectableMinoanWatchtowerV2",
+          "amount": 1
+        },
+        {
+          "group": "furnace",
+          "amount": 1
+        },
+        {
+          "group": "premiumFarm",
+          "amount": 3
+        },
+        {
+          "group": "evolvingGarden",
+          "amount": 1
+        },
+        {
+          "group": "cavalryBarracks",
+          "amount": 1
+        },
+        {
+          "group": "evolvingFountainOfYouth",
+          "amount": 1
+        },
+        {
+          "group": "heroAcademy",
+          "amount": 2
+        },
+        {
+          "group": "heavyInfantryBarracks",
+          "amount": 1
+        },
+        {
+          "group": "rangedBarracks",
+          "amount": 1
+        },
+        {
+          "group": "infantryBarracks",
+          "amount": 1
+        }
+      ]
+    },
+    "expansion_info": {
+      "expansion_size": 4,
+      "unlocking_infos": [
+        {
+          "unlocked": 41
+        },
+        {
+          "unlocking_type": "ExpansionUnlockingType_PREMIUM",
+          "available": 18
+        },
+        {
+          "expansion_sub_type": "ExpansionSubType_WATER"
+        },
+        {
+          "unlocking_type": "ExpansionUnlockingType_PREMIUM",
+          "expansion_sub_type": "ExpansionSubType_WATER"
+        }
+      ]
+    },
+    "@type": "type.googleapis.com/CityDTO"
+  },
+  {
+    "id": "322961",
+    "definition_id": "city.City_Arabia_Petra",
+    "name": "Wonder_Arabia_Petra",
+    "buildings": [
+      {
+        "id": {
+          "id": {
+            "bytes": "HS84ZKD5QxqquH3EAABoxA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Oasis_2",
+        "x": 39,
+        "y": 39,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "upgrade": {
+          "id": "7999246",
+          "definition_id": "upgrade.Upgrade_Building_Arabia_Irrigation_Oasis_2",
+          "started": true,
+          "started_at": "2026-12-18T10:42:12.913778Z",
+          "completed": true,
+          "complete_at": "2026-12-18T10:45:12.913778Z"
+        },
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "mx0+LB9LTtaj6OW3AABoxA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Noria_1",
+        "x": 27,
+        "y": 33,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 1
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "slLe+Rr1SL22HWWrt6MLnQ=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Small_2",
+        "x": 39,
+        "y": 37,
+        "upgrade": {
+          "id": "8000560",
+          "definition_id": "upgrade.Upgrade_Building_Arabia_Irrigation_Small_2",
+          "started": true,
+          "started_at": "2026-12-18T10:42:38.108778Z",
+          "completed": true,
+          "complete_at": "2026-12-18T10:44:38.108778Z"
+        },
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "VnlDJ9i+SK6mrYc+1g3E6A=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Small_2",
+        "x": 33,
+        "y": 43,
+        "upgrade": {
+          "id": "7999410",
+          "definition_id": "upgrade.Upgrade_Building_Arabia_Irrigation_Small_2",
+          "started": true,
+          "started_at": "2026-12-18T10:42:37.909778Z",
+          "completed": true,
+          "complete_at": "2026-12-18T10:44:37.909778Z"
+        },
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "/A0nWoNMSXGyrcny5paDKg=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Small_2",
+        "x": 33,
+        "y": 41,
+        "upgrade": {
+          "id": "7999239",
+          "definition_id": "upgrade.Upgrade_Building_Arabia_Irrigation_Small_2",
+          "started": true,
+          "started_at": "2026-12-18T10:42:37.675778Z",
+          "completed": true,
+          "complete_at": "2026-12-18T10:44:37.675778Z"
+        },
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "fvz4lxgSS76OyOvlpVbdiw=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Small_2",
+        "x": 45,
+        "y": 36,
+        "upgrade": {
+          "id": "8000524",
+          "definition_id": "upgrade.Upgrade_Building_Arabia_Irrigation_Small_2",
+          "started": true,
+          "started_at": "2026-12-18T10:42:38.259778Z",
+          "completed": true,
+          "complete_at": "2026-12-18T10:44:38.259778Z"
+        },
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "yyLx/W5MRY6V3x+EmLCgXg=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Small_2",
+        "x": 33,
+        "y": 39,
+        "upgrade": {
+          "id": "8000523",
+          "definition_id": "upgrade.Upgrade_Building_Arabia_Irrigation_Small_2",
+          "started": true,
+          "started_at": "2026-12-18T10:42:37.492778Z",
+          "completed": true,
+          "complete_at": "2026-12-18T10:44:37.492778Z"
+        },
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "FEnH5h7/R5igQeKkuV4sOQ=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Small_2",
+        "x": 33,
+        "y": 37,
+        "upgrade": {
+          "id": "8000527",
+          "definition_id": "upgrade.Upgrade_Building_Arabia_Irrigation_Small_2",
+          "started": true,
+          "started_at": "2026-12-18T10:42:37.142778Z",
+          "completed": true,
+          "complete_at": "2026-12-18T10:44:37.142778Z"
+        },
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "nGdbpUNyRce9yFV9EGdOhA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Home_Medium_3",
+        "x": 37,
+        "y": 34,
+        "productions": [
+          {
+            "id": "85957635",
+            "definition_id": "production.Production1_Building_Arabia_Home_Medium_3",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 3,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:42:45.301778Z",
+            "change": 100
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "1iV2reM7QMmwWRRqFRxWEQ=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Merchant_Average_2",
+        "x": 30,
+        "y": 44,
+        "productions": [
+          {
+            "id": "85941832",
+            "definition_id": "production.Production1_Building_Arabia_Merchant_Average_2",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:42:45.301778Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "Vxx0rmpDTQeGgICyr/jHCA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Home_Medium_3",
+        "x": 37,
+        "y": 45,
+        "productions": [
+          {
+            "id": "85943952",
+            "definition_id": "production.Production1_Building_Arabia_Home_Medium_3",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 3,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:42:45.301778Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "1X/qkUwxS1q08VzNQMlhjg=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_City_CityHall_1",
+        "x": 45,
+        "y": 45,
+        "productions": [
+          {
+            "id": "85557446",
+            "definition_id": "production.Production1_Building_Arabia_City_CityHall_1",
+            "started_at": "2026-12-18T10:40:13.671778Z",
+            "is_started": true,
+            "duration": 28800
+          }
+        ],
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 1,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T05:09:57.582452200Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "0gJdaGxTS2ax7tiY3g9+Mg=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Home_Medium_3",
+        "x": 41,
+        "y": 45,
+        "productions": [
+          {
+            "id": "85956533",
+            "definition_id": "production.Production1_Building_Arabia_Home_Medium_3",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 3,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:42:45.301778Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "kR1B1Ne8TVeJFBY23KBxpQ=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_CamelFarm_Average_2",
+        "x": 42,
+        "y": 38,
+        "slots": 3,
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T06:50:58.758704Z",
+            "change": 260
+          },
+          {
+            "at": "2026-12-18T10:41:28.467778Z",
+            "change": -60
+          },
+          {
+            "at": "2026-12-18T10:42:12.913778Z",
+            "change": -140
+          },
+          {
+            "at": "2026-12-18T10:42:38.259778Z",
+            "change": -60
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "lTz+q3ffT8qKHvfj4davrw=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Merchant_Average_2",
+        "x": 30,
+        "y": 40,
+        "productions": [
+          {
+            "id": "85941833",
+            "definition_id": "production.Production1_Building_Arabia_Merchant_Average_2",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:42:45.301778Z",
+            "change": 100
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "sI4nAHDCRsi+992sRN7yOQ=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Home_Medium_3",
+        "x": 30,
+        "y": 36,
+        "productions": [
+          {
+            "id": "85943748",
+            "definition_id": "production.Production1_Building_Arabia_Home_Medium_3",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 3,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:42:45.301778Z",
+            "change": 100
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "SgAJvK3AS5S+VdEbADiHog=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Home_Medium_3",
+        "x": 47,
+        "y": 36,
+        "productions": [
+          {
+            "id": "85957236",
+            "definition_id": "production.Production1_Building_Arabia_Home_Medium_3",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 3,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:42:45.301778Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "Z8bJvUGrR1iAbr8dPVeJIw=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Merchant_Average_2",
+        "x": 33,
+        "y": 45,
+        "productions": [
+          {
+            "id": "85943325",
+            "definition_id": "production.Production1_Building_Arabia_Merchant_Average_2",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:42:45.301778Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "aUSX997+TdSFtCLnrOBNnA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Home_Medium_3",
+        "x": 30,
+        "y": 33,
+        "productions": [
+          {
+            "id": "85957235",
+            "definition_id": "production.Production1_Building_Arabia_Home_Medium_3",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 3,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:41:29.121778Z",
+            "change": 200
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "kIOt+q86SNWsNeePViNz6g=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Home_Medium_3",
+        "x": 47,
+        "y": 39,
+        "productions": [
+          {
+            "id": "85944372",
+            "definition_id": "production.Production1_Building_Arabia_Home_Medium_3",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 3,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:41:29.121778Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "+gOlwvznRmOBh+4I8j8yVg=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Workshop_Incense_2",
+        "x": 35,
+        "y": 37,
+        "slots": 3,
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T05:24:29.967452Z",
+            "change": 200
+          },
+          {
+            "at": "2026-12-18T10:42:12.913778Z",
+            "change": -140
+          },
+          {
+            "at": "2026-12-18T10:42:37.142778Z",
+            "change": -60
+          },
+          {
+            "at": "2026-12-18T10:42:37.492778Z",
+            "change": -60
+          },
+          {
+            "at": "2026-12-18T10:42:37.675778Z",
+            "change": -60
+          },
+          {
+            "at": "2026-12-18T10:42:38.108778Z",
+            "change": -60
+          },
+          {
+            "at": "2026-12-18T05:30:52.025452200Z",
+            "change": 60
+          },
+          {
+            "at": "2026-12-18T05:32:40.166452200Z",
+            "change": 40
+          },
+          {
+            "at": "2026-12-18T05:33:43.821452200Z",
+            "change": 60
+          },
+          {
+            "at": "2026-12-18T05:35:20.121452200Z",
+            "change": -60
+          },
+          {
+            "at": "2026-12-18T06:46:44.160703700Z",
+            "change": -100
+          },
+          {
+            "at": "2026-12-18T06:48:12.173703700Z",
+            "change": 90
+          },
+          {
+            "at": "2026-12-18T06:48:26.615703700Z",
+            "change": -30
+          },
+          {
+            "at": "2026-12-18T06:49:47.176703700Z",
+            "change": -30
+          },
+          {
+            "at": "2026-12-18T06:49:52.523703700Z",
+            "change": 60
+          },
+          {
+            "at": "2026-12-18T06:49:57.241703700Z",
+            "change": -30
+          },
+          {
+            "at": "2026-12-18T06:50:26.398703700Z",
+            "change": 30
+          },
+          {
+            "at": "2026-12-18T06:50:29.941703700Z",
+            "change": 60
+          },
+          {
+            "at": "2026-12-18T06:50:31.178703700Z",
+            "change": -30
+          },
+          {
+            "at": "2026-12-18T06:51:01.774703700Z",
+            "change": 60
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "q5L2ADIzTBqsXvxUvtW7cQ=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Workshop_Coffee_2",
+        "x": 35,
+        "y": 41,
+        "slots": 3,
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T05:24:29.001452Z",
+            "change": 300
+          },
+          {
+            "at": "2026-12-18T10:42:12.913778Z",
+            "change": -140
+          },
+          {
+            "at": "2026-12-18T10:42:37.492778Z",
+            "change": -60
+          },
+          {
+            "at": "2026-12-18T10:42:37.675778Z",
+            "change": -60
+          },
+          {
+            "at": "2026-12-18T10:42:37.909778Z",
+            "change": -60
+          },
+          {
+            "at": "2026-12-18T05:30:52.025452200Z",
+            "change": -100
+          },
+          {
+            "at": "2026-12-18T05:31:39.913452200Z",
+            "change": 30
+          },
+          {
+            "at": "2026-12-18T05:32:40.166452200Z",
+            "change": -30
+          },
+          {
+            "at": "2026-12-18T05:33:42.817452200Z",
+            "change": -60
+          },
+          {
+            "at": "2026-12-18T05:33:43.821452200Z",
+            "change": 60
+          },
+          {
+            "at": "2026-12-18T06:46:44.160703700Z",
+            "change": 60
+          },
+          {
+            "at": "2026-12-18T06:48:12.173703700Z",
+            "change": 30
+          },
+          {
+            "at": "2026-12-18T06:49:57.241703700Z",
+            "change": -30
+          },
+          {
+            "at": "2026-12-18T06:50:29.941703700Z",
+            "change": 60
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "xfH3NCslR4melahlyucMEQ=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Home_Medium_2",
+        "x": 47,
+        "y": 42,
+        "upgrade": {
+          "id": "8004863",
+          "definition_id": "upgrade.Upgrade_Building_Arabia_Home_Medium_2",
+          "started": true,
+          "started_at": "2026-12-18T10:42:27.329778Z",
+          "completed": true,
+          "complete_at": "2026-12-18T10:43:27.329778Z"
+        },
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "hZkODEGDTe6tSRwAjDx3Qg=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_CamelFarm_Average_2",
+        "x": 41,
+        "y": 34,
+        "slots": 3,
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T06:50:59.608704Z",
+            "change": 260
+          },
+          {
+            "at": "2026-12-18T10:41:28.467778Z",
+            "change": 100
+          },
+          {
+            "at": "2026-12-18T10:42:12.913778Z",
+            "change": -140
+          },
+          {
+            "at": "2026-12-18T10:42:38.108778Z",
+            "change": -60
+          },
+          {
+            "at": "2026-12-18T10:42:38.259778Z",
+            "change": -60
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "rUbw3o5aTW2+191WlZGZLg=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Merchant_Average_2",
+        "x": 39,
+        "y": 30,
+        "productions": [
+          {
+            "id": "85957294",
+            "definition_id": "production.Production1_Building_Arabia_Merchant_Average_2",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:41:29.121778Z",
+            "change": 200
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "zdjFRU46QKyW76fuLDC4xQ=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Merchant_Average_2",
+        "x": 42,
+        "y": 30,
+        "productions": [
+          {
+            "id": "85957405",
+            "definition_id": "production.Production1_Building_Arabia_Merchant_Average_2",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 2,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:41:29.121778Z",
+            "change": 100
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "gdpZ/AD5SHa6p2rYZT/t0w=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Home_Medium_3",
+        "x": 42,
+        "y": 42,
+        "productions": [
+          {
+            "id": "85957469",
+            "definition_id": "production.Production1_Building_Arabia_Home_Medium_3",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 3,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:42:45.301778Z"
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "hizBrpTsT3mFDctNju2dvA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Home_Medium_3",
+        "x": 34,
+        "y": 33,
+        "productions": [
+          {
+            "id": "85957468",
+            "definition_id": "production.Production1_Building_Arabia_Home_Medium_3",
+            "started_at": "2026-12-18T10:42:45.301778Z",
+            "is_complete": true,
+            "is_started": true,
+            "duration": 21600
+          }
+        ],
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 3,
+        "happiness_changes": [
+          {
+            "at": "2026-12-18T10:42:45.301778Z",
+            "change": 100
+          }
+        ]
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "stjzoV58TGmfjk0+AABoxA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Noria_1",
+        "x": 36,
+        "y": 21,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 1,
+        "linked_expansion_definition_id": "expansion.Expansion_Arabia_Petra_146"
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "yOey01KkS06LOVYiAABoxA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Oasis_1",
+        "x": 15,
+        "y": 39,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 1,
+        "linked_expansion_definition_id": "expansion.Expansion_Arabia_Petra_49"
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "jjsMeidlTSmfpnGzAABoxA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Oasis_1",
+        "x": 9,
+        "y": 30,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 1,
+        "linked_expansion_definition_id": "expansion.Expansion_Arabia_Petra_104"
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "D3otm52KSj63yaQlAABoxA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Oasis_1",
+        "x": 24,
+        "y": 15,
+        "rotation": "BuildingRotationType_ROTATION_90",
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 1,
+        "linked_expansion_definition_id": "expansion.Expansion_Arabia_Petra_172"
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "fyoLkTTIT5yp1aIXAABoxA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Oasis_1",
+        "x": 21,
+        "y": 45,
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 1,
+        "linked_expansion_definition_id": "expansion.Expansion_Arabia_Petra_21"
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "Om+eHVicQxW68CcVAABoxA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Oasis_1",
+        "x": 36,
+        "y": 9,
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 1,
+        "linked_expansion_definition_id": "expansion.Expansion_Arabia_Petra_206"
+      },
+      {
+        "id": {
+          "id": {
+            "bytes": "4naz8DxdT3qLH9LJAABoxA=="
+          }
+        },
+        "definition_id": "building.Building_Arabia_Irrigation_Oasis_1",
+        "x": 21,
+        "y": 9,
+        "city_id": "322961",
+        "age": "age.Arabia",
+        "level": 1,
+        "linked_expansion_definition_id": "expansion.Expansion_Arabia_Petra_201"
+      }
+    ],
+    "workers": [
+      {
+        "id": {
+          "bytes": "CvWtzAIMRLKPrJSlRQ1R8Q=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "fZwErbVbSd67Ajf1NRpCCw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "1iV2reM7QMmwWRRqFRxWEQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "6FKutkqjQXKf7db14KmoqA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "1iV2reM7QMmwWRRqFRxWEQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "+scGgq2iT52B1e4dtf9PpA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "lTz+q3ffT8qKHvfj4davrw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "R006EMbnTei/+V11x0KemA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "lTz+q3ffT8qKHvfj4davrw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "nW5bTK7ESISz83ywifp32Q=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "FMlp9zmeS4GOQriscpu6gQ=="
+        },
+        "location": {
+          "id": {
+            "bytes": "rUbw3o5aTW2+191WlZGZLg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "zi4R76poR12zyJhFzx3kOA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "rUbw3o5aTW2+191WlZGZLg=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "ZMlhGp4aRrOhbgWN184Q+A=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "23aJ5cfXQSmmWGcpXWlvTw=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "r54qnZnlTRWrNuEEpgy2Nw=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "fHKREjpiQnC2QQd/Pi2VEw=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "8sgp4ddaSZuygJfbYchF9Q=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "S0j3GSpxRVm6Spnqdqcqhw=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "IO2L/PtkTEi790Bgx3cR/Q=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "a5N6cOILTei5v67u8Lr9Rg=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "C/uKfeQCSMCEmxvR09jyWw=="
+        },
+        "location": {
+          "id": {
+            "bytes": "Z8bJvUGrR1iAbr8dPVeJIw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "+7jb8PdPSSyjRH0/w2KwMA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "Z8bJvUGrR1iAbr8dPVeJIw=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "olEG2FRLS4u+KzlYVS6enA=="
+        },
+        "location": {
+          "id": {
+            "bytes": "zdjFRU46QKyW76fuLDC4xQ=="
+          }
+        }
+      },
+      {
+        "id": {
+          "bytes": "GI3VevakTnOqvCEFHAdqqw=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "LIk6wINaTBqQx8NE5P+7fw=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "SgrXldL8Q2aatZEIxVhd6Q=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "YQnByHg+SB+z9qvezTbXeg=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "FmZXkUqHRgytuyi7s88iMg=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "13k4DoE9SBm3pQ6/6lZqlg=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "kVkafL1qRUqceX5fCA406Q=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "8D2m/NRPRyuPI3bPKw96uQ=="
+        }
+      },
+      {
+        "id": {
+          "bytes": "AAMO/AKZRAyJHPIV3Uo9Xg=="
+        },
+        "location": {
+          "id": {
+            "bytes": "zdjFRU46QKyW76fuLDC4xQ=="
+          }
+        }
+      }
+    ],
+    "grid": [
+      {
+        "city_id": "322961",
+        "x": 48,
+        "y": 48,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "pBBXuRtuQPufLLVpZw2Giw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_1"
+      },
+      {
+        "city_id": "322961",
+        "x": 45,
+        "y": 36,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "YSZumCizS5+HKyd8vW4ddA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_10"
+      },
+      {
+        "city_id": "322961",
+        "x": 42,
+        "y": 36,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "MSK4uigWRFKr51rYMeKtcg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_11"
+      },
+      {
+        "city_id": "322961",
+        "x": 42,
+        "y": 33,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "+WED6QhwQMWXuJB4ABHfQw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_12"
+      },
+      {
+        "city_id": "322961",
+        "x": 42,
+        "y": 30,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "cWqrC+krTyCVlQuailS9AQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_13"
+      },
+      {
+        "city_id": "322961",
+        "x": 42,
+        "y": 39,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "1bvtxariQpW7mN0hG3zyJg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_14"
+      },
+      {
+        "city_id": "322961",
+        "x": 42,
+        "y": 42,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "bCkoZ96HQySLc2JWR8sKDQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_15"
+      },
+      {
+        "city_id": "322961",
+        "x": 42,
+        "y": 45,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "ilqSUHLFS+63ChQ6NGSQcQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_16"
+      },
+      {
+        "city_id": "322961",
+        "x": 45,
+        "y": 48,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "l7VzgEjUQY2K6Pfa5HLggQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_2"
+      },
+      {
+        "city_id": "322961",
+        "x": 30,
+        "y": 45,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "jOTx5mEDT5e06kNiZg9KJg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_24"
+      },
+      {
+        "city_id": "322961",
+        "x": 33,
+        "y": 45,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "AtOL/0moQfagEbFGH4HimA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_25"
+      },
+      {
+        "city_id": "322961",
+        "x": 36,
+        "y": 45,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "aLh6xOKARv+mRWJfWpE40A=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_26"
+      },
+      {
+        "city_id": "322961",
+        "x": 39,
+        "y": 45,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "rJ/yU8wfTnex6HWPaZo+rw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_27"
+      },
+      {
+        "city_id": "322961",
+        "x": 48,
+        "y": 45,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "PneOG9JkTjq/02kJZ6GbDg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_3"
+      },
+      {
+        "city_id": "322961",
+        "x": 39,
+        "y": 42,
+        "unlocking_type": "ExpansionUnlockingType_FREE",
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "r4L52Tl5Qt2CDBGcYP4T7Q=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_34"
+      },
+      {
+        "city_id": "322961",
+        "x": 36,
+        "y": 42,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "H8JmzBygQS6sBxlZ4ZOHxg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_35"
+      },
+      {
+        "city_id": "322961",
+        "x": 33,
+        "y": 42,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "liSQVH9YT86d8sWmGdl+Rg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_36"
+      },
+      {
+        "city_id": "322961",
+        "x": 30,
+        "y": 42,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "tcwzyQGOSjWvTHq+jZWSAA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_37"
+      },
+      {
+        "city_id": "322961",
+        "x": 45,
+        "y": 45,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "JvOhjiBlTxqoZmXM0cxb0A=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_4"
+      },
+      {
+        "city_id": "322961",
+        "x": 48,
+        "y": 42,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "OKTz/h9uRrqm36i8eoAbyg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_5"
+      },
+      {
+        "city_id": "322961",
+        "x": 30,
+        "y": 39,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "N/+7rsFeRHWIT/58lVaeOQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_54"
+      },
+      {
+        "city_id": "322961",
+        "x": 33,
+        "y": 39,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "jrvvg4g4Sz+F5/sJE/Y5Qg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_55"
+      },
+      {
+        "city_id": "322961",
+        "x": 36,
+        "y": 39,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "b5I9zIFUSjOL/bSryBGdmw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_56"
+      },
+      {
+        "city_id": "322961",
+        "x": 39,
+        "y": 39,
+        "unlocking_type": "ExpansionUnlockingType_CONNECTOR",
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "FMR05WYKT9irTVG1RUNy7w=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_57"
+      },
+      {
+        "city_id": "322961",
+        "x": 45,
+        "y": 42,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "wXuW42pxR1SIYhpkMf8n5A=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_6"
+      },
+      {
+        "city_id": "322961",
+        "x": 39,
+        "y": 36,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "Q3D4YFDRQRW4M90+jrh2tg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_64"
+      },
+      {
+        "city_id": "322961",
+        "x": 36,
+        "y": 36,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "ZoAuMgA4TuuOdfMLwCnieA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_65"
+      },
+      {
+        "city_id": "322961",
+        "x": 33,
+        "y": 36,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "KuHmZhRsRVKtfOrp1bkSAg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_66"
+      },
+      {
+        "city_id": "322961",
+        "x": 30,
+        "y": 36,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "ltpxncjnQVGIqK5Risk/Yg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_67"
+      },
+      {
+        "city_id": "322961",
+        "x": 27,
+        "y": 36,
+        "unlocking_type": "ExpansionUnlockingType_FREE",
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "rFSDPzGNSombZfwK6rUHIQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_68"
+      },
+      {
+        "city_id": "322961",
+        "x": 48,
+        "y": 39,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "a+Pbzl09T96IgdA57sGV4A=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_7"
+      },
+      {
+        "city_id": "322961",
+        "x": 45,
+        "y": 39,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "RvRemogaT9etVlU8/CE2aQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_8"
+      },
+      {
+        "city_id": "322961",
+        "x": 27,
+        "y": 33,
+        "unlocking_type": "ExpansionUnlockingType_CONNECTOR",
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "savHbCFDQaSw1x5v/jS/OA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_83"
+      },
+      {
+        "city_id": "322961",
+        "x": 30,
+        "y": 33,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "DP16PNucRVC6rawgQze/kw=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_84"
+      },
+      {
+        "city_id": "322961",
+        "x": 33,
+        "y": 33,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "sVki/PCzTgGGMYqQu+3gdQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_85"
+      },
+      {
+        "city_id": "322961",
+        "x": 36,
+        "y": 33,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "sisEF8xrQMCxfgiEiWfzDg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_86"
+      },
+      {
+        "city_id": "322961",
+        "x": 39,
+        "y": 33,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "NOXsS42ZQQefRQq71pyaYA=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_87"
+      },
+      {
+        "city_id": "322961",
+        "x": 48,
+        "y": 36,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "97DRmm1hS4aYa+gSKMhAHQ=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_9"
+      },
+      {
+        "city_id": "322961",
+        "x": 39,
+        "y": 30,
+        "width": 3,
+        "height": 3,
+        "id": {
+          "bytes": "mH0KYv/sTCi+htSEDYsDLg=="
+        },
+        "expansion_definition_id": "expansion.Expansion_Arabia_Petra_94"
+      }
+    ],
+    "building_limits": {},
+    "expansion_info": {
+      "expansion_size": 3,
+      "unlocking_infos": [
+        {
+          "unlocked": 19
+        },
+        {
+          "unlocking_type": "ExpansionUnlockingType_PREMIUM",
+          "available": 35
+        },
+        {
+          "expansion_sub_type": "ExpansionSubType_WATER"
+        },
+        {
+          "unlocking_type": "ExpansionUnlockingType_PREMIUM",
+          "expansion_sub_type": "ExpansionSubType_WATER"
+        }
+      ]
+    },
+    "@type": "type.googleapis.com/CityDTO"
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "unit_color.neutral",
+    "damage_factors": {
+      "unit_color.yellow": {
+        "raw_value": "65536"
+      },
+      "unit_color.green": {
+        "raw_value": "65536"
+      },
+      "unit_color.purple": {
+        "raw_value": "65536"
+      },
+      "unit_color.red": {
+        "raw_value": "65536"
+      },
+      "unit_color.blue": {
+        "raw_value": "65536"
+      }
+    },
+    "@type": "type.googleapis.com/HeroUnitColorDefinitionDTO"
+  },
+  {
+    "id": "unit_color.purple",
+    "damage_factors": {
+      "unit_color.purple": {
+        "raw_value": "49152"
+      },
+      "unit_color.yellow": {
+        "raw_value": "81920"
+      }
+    },
+    "@type": "type.googleapis.com/HeroUnitColorDefinitionDTO"
+  },
+  {
+    "id": "unit_color.yellow",
+    "damage_factors": {
+      "unit_color.purple": {
+        "raw_value": "81920"
+      },
+      "unit_color.yellow": {
+        "raw_value": "49152"
+      }
+    },
+    "@type": "type.googleapis.com/HeroUnitColorDefinitionDTO"
+  },
+  {
+    "id": "unit_color.blue",
+    "damage_factors": {
+      "unit_color.green": {
+        "raw_value": "49152"
+      },
+      "unit_color.red": {
+        "raw_value": "81920"
+      }
+    },
+    "@type": "type.googleapis.com/HeroUnitColorDefinitionDTO"
+  },
+  {
+    "id": "unit_color.red",
+    "damage_factors": {
+      "unit_color.green": {
+        "raw_value": "81920"
+      },
+      "unit_color.blue": {
+        "raw_value": "49152"
+      }
+    },
+    "@type": "type.googleapis.com/HeroUnitColorDefinitionDTO"
+  },
+  {
+    "id": "unit_color.green",
+    "damage_factors": {
+      "unit_color.red": {
+        "raw_value": "49152"
+      },
+      "unit_color.blue": {
+        "raw_value": "81920"
+      }
+    },
+    "@type": "type.googleapis.com/HeroUnitColorDefinitionDTO"
+  }
+]

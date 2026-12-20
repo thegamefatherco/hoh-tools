@@ -1,0 +1,743 @@
+[
+  {
+    "id": "boost.Boost_Wonder_TowerOfPisa_1_RpCapIncrement",
+    "boost_type": {
+      "@type": "type.googleapis.com/RegenerationTraitBoostDTO",
+      "id": "Boost_Wonder_TowerOfPisa_1_RpCapIncrement_RegenerationTraitBoost",
+      "resource_definition_id": "resource.research_points"
+    },
+    "modifier": {
+      "@type": "type.googleapis.com/BuildingLevelDynamicChangeDTO",
+      "values": [
+        {
+          "when": "1",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 15.0
+          }
+        },
+        {
+          "when": "2",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 16.0
+          }
+        },
+        {
+          "when": "3",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 17.0
+          }
+        },
+        {
+          "when": "4",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 18.0
+          }
+        },
+        {
+          "when": "5",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 20.0
+          }
+        },
+        {
+          "when": "6",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 21.0
+          }
+        },
+        {
+          "when": "7",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 22.0
+          }
+        },
+        {
+          "when": "8",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 23.0
+          }
+        },
+        {
+          "when": "9",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 24.0
+          }
+        },
+        {
+          "when": "10",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 25.0
+          }
+        },
+        {
+          "when": "11",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 26.0
+          }
+        },
+        {
+          "when": "12",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 27.0
+          }
+        },
+        {
+          "when": "13",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 28.0
+          }
+        },
+        {
+          "when": "14",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 29.0
+          }
+        },
+        {
+          "when": "15",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 32.0
+          }
+        },
+        {
+          "when": "16",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 33.0
+          }
+        },
+        {
+          "when": "17",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 34.0
+          }
+        },
+        {
+          "when": "18",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 35.0
+          }
+        },
+        {
+          "when": "19",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 36.0
+          }
+        },
+        {
+          "when": "20",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 37.0
+          }
+        },
+        {
+          "when": "21",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 38.0
+          }
+        },
+        {
+          "when": "22",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 39.0
+          }
+        },
+        {
+          "when": "23",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 40.0
+          }
+        },
+        {
+          "when": "24",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 41.0
+          }
+        },
+        {
+          "when": "25",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 42.0
+          }
+        },
+        {
+          "when": "26",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 43.0
+          }
+        },
+        {
+          "when": "27",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 44.0
+          }
+        },
+        {
+          "when": "28",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 45.0
+          }
+        },
+        {
+          "when": "29",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 46.0
+          }
+        },
+        {
+          "when": "30",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 52.0
+          }
+        }
+      ]
+    },
+    "@type": "type.googleapis.com/BoostDefinitionDTO"
+  },
+  {
+    "id": "boost.Boost_WonderMaterial_Naval_WonderContributionBoost",
+    "boost_type": {
+      "@type": "type.googleapis.com/WonderContributionBoostDTO",
+      "id": "Boost_WonderMaterial_Naval_WonderContributionBoost_WonderContributionBoost"
+    },
+    "modifier": {
+      "@type": "type.googleapis.com/WonderTagDynamicChangeDTO",
+      "values": [
+        {
+          "when": "0",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO"
+          }
+        },
+        {
+          "when": "1",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.05
+          }
+        },
+        {
+          "when": "2",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.1
+          }
+        },
+        {
+          "when": "3",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.15
+          }
+        },
+        {
+          "when": "4",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.2
+          }
+        },
+        {
+          "when": "5",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.25
+          }
+        },
+        {
+          "when": "6",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.3
+          }
+        },
+        {
+          "when": "7",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.35
+          }
+        }
+      ],
+      "tag": "Naval"
+    },
+    "@type": "type.googleapis.com/BoostDefinitionDTO"
+  },
+  {
+    "id": "boost.Boost_Wonder_Colossus_1_WonderContributionBoost",
+    "boost_type": {
+      "@type": "type.googleapis.com/WonderContributionBoostDTO",
+      "id": "Boost_Wonder_Colossus_1_WonderContributionBoost_WonderContributionBoost"
+    },
+    "modifier": {
+      "@type": "type.googleapis.com/BuildingLevelDynamicChangeDTO",
+      "values": [
+        {
+          "when": "1",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.05
+          }
+        },
+        {
+          "when": "2",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.09
+          }
+        },
+        {
+          "when": "3",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.12
+          }
+        },
+        {
+          "when": "4",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.15
+          }
+        },
+        {
+          "when": "5",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.17
+          }
+        },
+        {
+          "when": "6",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.18
+          }
+        },
+        {
+          "when": "7",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.19
+          }
+        },
+        {
+          "when": "8",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.2
+          }
+        },
+        {
+          "when": "9",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.21
+          }
+        },
+        {
+          "when": "10",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.22
+          }
+        },
+        {
+          "when": "11",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.23
+          }
+        },
+        {
+          "when": "12",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.24
+          }
+        },
+        {
+          "when": "13",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.25
+          }
+        },
+        {
+          "when": "14",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.26
+          }
+        },
+        {
+          "when": "15",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.27
+          }
+        },
+        {
+          "when": "16",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.28
+          }
+        },
+        {
+          "when": "17",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.29
+          }
+        },
+        {
+          "when": "18",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.3
+          }
+        },
+        {
+          "when": "19",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.31
+          }
+        },
+        {
+          "when": "20",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.32
+          }
+        },
+        {
+          "when": "21",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.33
+          }
+        },
+        {
+          "when": "22",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.34
+          }
+        },
+        {
+          "when": "23",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.35
+          }
+        },
+        {
+          "when": "24",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.36
+          }
+        },
+        {
+          "when": "25",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.37
+          }
+        },
+        {
+          "when": "26",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.38
+          }
+        },
+        {
+          "when": "27",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.39
+          }
+        },
+        {
+          "when": "28",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.4
+          }
+        },
+        {
+          "when": "29",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.41
+          }
+        },
+        {
+          "when": "30",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.42
+          }
+        }
+      ]
+    },
+    "@type": "type.googleapis.com/BoostDefinitionDTO"
+  },
+  {
+    "id": "boost.Boost_Wonder_TowerOfPisa_2_RpRegenarationBoost",
+    "boost_type": {
+      "@type": "type.googleapis.com/RegenerationTraitBoostDTO",
+      "id": "Boost_Wonder_TowerOfPisa_2_RpRegenarationBoost_RegenerationTraitBoost",
+      "modifier": "RegenerationTraitBoostModifier_DURATION",
+      "resource_definition_id": "resource.research_points"
+    },
+    "modifier": {
+      "@type": "type.googleapis.com/BuildingLevelDynamicChangeDTO",
+      "values": [
+        {
+          "when": "1",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.9
+          }
+        },
+        {
+          "when": "2",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.877
+          }
+        },
+        {
+          "when": "3",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.861
+          }
+        },
+        {
+          "when": "4",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.848
+          }
+        },
+        {
+          "when": "5",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.8
+          }
+        },
+        {
+          "when": "6",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.791
+          }
+        },
+        {
+          "when": "7",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.783
+          }
+        },
+        {
+          "when": "8",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.775
+          }
+        },
+        {
+          "when": "9",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.769
+          }
+        },
+        {
+          "when": "10",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.762
+          }
+        },
+        {
+          "when": "11",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.757
+          }
+        },
+        {
+          "when": "12",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.751
+          }
+        },
+        {
+          "when": "13",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.746
+          }
+        },
+        {
+          "when": "14",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.741
+          }
+        },
+        {
+          "when": "15",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.7
+          }
+        },
+        {
+          "when": "16",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.695
+          }
+        },
+        {
+          "when": "17",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.691
+          }
+        },
+        {
+          "when": "18",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.687
+          }
+        },
+        {
+          "when": "19",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.683
+          }
+        },
+        {
+          "when": "20",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.679
+          }
+        },
+        {
+          "when": "21",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.676
+          }
+        },
+        {
+          "when": "22",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.672
+          }
+        },
+        {
+          "when": "23",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.669
+          }
+        },
+        {
+          "when": "24",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.666
+          }
+        },
+        {
+          "when": "25",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.662
+          }
+        },
+        {
+          "when": "26",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.659
+          }
+        },
+        {
+          "when": "27",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.656
+          }
+        },
+        {
+          "when": "28",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.653
+          }
+        },
+        {
+          "when": "29",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.65
+          }
+        },
+        {
+          "when": "30",
+          "then": {
+            "@type": "type.googleapis.com/BoostDefinitionModifierDTO",
+            "modifier": 0.6
+          }
+        }
+      ]
+    },
+    "@type": "type.googleapis.com/BoostDefinitionDTO"
+  }
+]

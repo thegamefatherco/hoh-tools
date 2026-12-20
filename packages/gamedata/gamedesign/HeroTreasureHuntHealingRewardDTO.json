@@ -1,0 +1,11 @@
+[
+  {
+    "definition_id": "hero_treasure_hunt_healing_reward.Heal_TreasureHunt_50",
+    "base_data": {
+      "id": "hero_treasure_hunt_healing_reward.Heal_TreasureHunt_50"
+    },
+    "stat_definition_id": "unit_stat.HitPoints",
+    "healed": 0.5,
+    "@type": "type.googleapis.com/HeroTreasureHuntHealingRewardDTO"
+  }
+]

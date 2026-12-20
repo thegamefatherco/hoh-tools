@@ -1,0 +1,22 @@
+[
+  {
+    "event_id": "98413",
+    "pvp_event_component_id": "pvp_event.EliteArena",
+    "points": 1197,
+    "wins_as_attacker": 6,
+    "losses_as_attacker": 2,
+    "wins_as_defender": 7,
+    "losses_as_defender": 3,
+    "@type": "type.googleapis.com/PvpParticipationPush"
+  },
+  {
+    "event_id": "98416",
+    "pvp_event_component_id": "pvp_event.PvP",
+    "points": 1133,
+    "wins_as_attacker": 14,
+    "losses_as_attacker": 1,
+    "wins_as_defender": 8,
+    "losses_as_defender": 19,
+    "@type": "type.googleapis.com/PvpParticipationPush"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "wonders": [
+      {
+        "definition": "wonder.Wonder_Arabia_Petra",
+        "is_active": true,
+        "level": 3,
+        "contributions": [
+          {
+            "id": "65869967",
+            "owner": {
+              "id": 26820,
+              "name": "facelessvoid",
+              "age": "age.ByzantineEra",
+              "portrait_id": 88,
+              "alliance_id": "12606",
+              "alliance_name": "Krigs Kattungen",
+              "locale": "en_DK",
+              "alliance_banner": {
+                "icon_id": 12,
+                "crest_id": 7,
+                "crest_color": 10,
+                "icon_color": 5
+              },
+              "public1_on1_allowed": true
+            },
+            "contributor": {
+              "id": 26820,
+              "name": "facelessvoid",
+              "age": "age.ByzantineEra",
+              "portrait_id": 88,
+              "alliance_id": "12606",
+              "alliance_name": "Krigs Kattungen",
+              "locale": "en_DK",
+              "alliance_banner": {
+                "icon_id": 12,
+                "crest_id": 7,
+                "crest_color": 10,
+                "icon_color": 5
+              },
+              "public1_on1_allowed": true
+            },
+            "wonder_definition_id": "wonder.Wonder_Arabia_Petra",
+            "crate_id": "GreatEmpires_Arabia_Crate_4_2",
+            "state": "WonderContributionState_PAID_BY_OWNER",
+            "resource_definition_id": "resource.incense",
+            "wonder_level": 3
+          },
+          {
+            "id": "65869968",
+            "owner": {
+              "id": 26820,
+              "name": "facelessvoid",
+              "age": "age.ByzantineEra",
+              "portrait_id": 88,
+              "alliance_id": "12606",
+              "alliance_name": "Krigs Kattungen",
+              "locale": "en_DK",
+              "alliance_banner": {
+                "icon_id": 12,
+                "crest_id": 7,
+                "crest_color": 10,
+                "icon_color": 5
+              },
+              "public1_on1_allowed": true
+            },
+            "contributor": {
+              "id": 26820,
+              "name": "facelessvoid",
+              "age": "age.ByzantineEra",
+              "portrait_id": 88,
+              "alliance_id": "12606",
+              "alliance_name": "Krigs Kattungen",
+              "locale": "en_DK",
+              "alliance_banner": {
+                "icon_id": 12,
+                "crest_id": 7,
+                "crest_color": 10,
+                "icon_color": 5
+              },
+              "public1_on1_allowed": true
+            },
+            "wonder_definition_id": "wonder.Wonder_Arabia_Petra",
+            "crate_id": "GreatEmpires_Arabia_Crate_4_2",
+            "state": "WonderContributionState_PAID_BY_OWNER",
+            "resource_definition_id": "resource.incense",
+            "wonder_level": 3
+          },
+          {
+            "id": "65869969",
+            "owner": {
+              "id": 26820,
+              "name": "facelessvoid",
+              "age": "age.ByzantineEra",
+              "portrait_id": 88,
+              "alliance_id": "12606",
+              "alliance_name": "Krigs Kattungen",
+              "locale": "en_DK",
+              "alliance_banner": {
+                "icon_id": 12,
+                "crest_id": 7,
+                "crest_color": 10,
+                "icon_color": 5
+              },
+              "public1_on1_allowed": true
+            },
+            "contributor": {
+              "id": 26820,
+              "name": "facelessvoid",
+              "age": "age.ByzantineEra",
+              "portrait_id": 88,
+              "alliance_id": "12606",
+              "alliance_name": "Krigs Kattungen",
+              "locale": "en_DK",
+              "alliance_banner": {
+                "icon_id": 12,
+                "crest_id": 7,
+                "crest_color": 10,
+                "icon_color": 5
+              },
+              "public1_on1_allowed": true
+            },
+            "wonder_definition_id": "wonder.Wonder_Arabia_Petra",
+            "crate_id": "GreatEmpires_Arabia_Crate_4_1",
+            "state": "WonderContributionState_PAID_BY_OWNER",
+            "resource_definition_id": "resource.coffee",
+            "wonder_level": 3
+          },
+          {
+            "id": "65869970",
+            "owner": {
+              "id": 26820,
+              "name": "facelessvoid",
+              "age": "age.ByzantineEra",
+              "portrait_id": 88,
+              "alliance_id": "12606",
+              "alliance_name": "Krigs Kattungen",
+              "locale": "en_DK",
+              "alliance_banner": {
+                "icon_id": 12,
+                "crest_id": 7,
+                "crest_color": 10,
+                "icon_color": 5
+              },
+              "public1_on1_allowed": true
+            },
+            "contributor": {
+              "id": 26820,
+              "name": "facelessvoid",
+              "age": "age.ByzantineEra",
+              "portrait_id": 88,
+              "alliance_id": "12606",
+              "alliance_name": "Krigs Kattungen",
+              "locale": "en_DK",
+              "alliance_banner": {
+                "icon_id": 12,
+                "crest_id": 7,
+                "crest_color": 10,
+                "icon_color": 5
+              },
+              "public1_on1_allowed": true
+            },
+            "wonder_definition_id": "wonder.Wonder_Arabia_Petra",
+            "crate_id": "GreatEmpires_Arabia_Crate_4_1",
+            "state": "WonderContributionState_PAID_BY_OWNER",
+            "resource_definition_id": "resource.coffee",
+            "wonder_level": 3
+          },
+          {
+            "id": "65869971",
+            "owner": {
+              "id": 26820,
+              "name": "facelessvoid",
+              "age": "age.ByzantineEra",
+              "portrait_id": 88,
+              "alliance_id": "12606",
+              "alliance_name": "Krigs Kattungen",
+              "locale": "en_DK",
+              "alliance_banner": {
+                "icon_id": 12,
+                "crest_id": 7,
+                "crest_color": 10,
+                "icon_color": 5
+              },
+              "public1_on1_allowed": true
+            },
+            "contributor": {
+              "id": 26820,
+              "name": "facelessvoid",
+              "age": "age.ByzantineEra",
+              "portrait_id": 88,
+              "alliance_id": "12606",
+              "alliance_name": "Krigs Kattungen",
+              "locale": "en_DK",
+              "alliance_banner": {
+                "icon_id": 12,
+                "crest_id": 7,
+                "crest_color": 10,
+                "icon_color": 5
+              },
+              "public1_on1_allowed": true
+            },
+            "wonder_definition_id": "wonder.Wonder_Arabia_Petra",
+            "crate_id": "GreatEmpires_Arabia_Crate_4_1",
+            "state": "WonderContributionState_PAID_BY_OWNER",
+            "resource_definition_id": "resource.coffee",
+            "wonder_level": 3
+          }
+        ],
+        "frontend_id": {
+          "bytes": "Zy8i/pg2Q+CDGP/xNMlErw=="
+        },
+        "source": "source_allied"
+      }
+    ],
+    "@type": "type.googleapis.com/ReworkedWondersDTO"
+  }
+]

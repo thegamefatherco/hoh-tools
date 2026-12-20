@@ -1,0 +1,6651 @@
+[
+  {
+    "id": "pantheon_node.layer6_node2_Defender",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "655"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "2621"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3932"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "4588"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5243"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5898"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_vital_ascent",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node1_Supporter",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE",
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_sharpened_gear",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node1_Supporter",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node4_Manipulator",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.MalevolentTouch"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_malevolent_touch",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node3_Supporter",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node1_SingleStriker",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.HunterTriumph"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_hunter_triumph",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node3_Manipulator",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.StripEnchantment"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_strip_enchantment",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node3_Supporter",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.InspiredOnslaught"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_inspired_onslaught",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node3_SingleStriker",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.SingleTargetDamageAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2621"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node2_Manipulator",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.BaseDamage",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node3_Defender",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.ShockCommand"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_shock_command",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer6_node1_SingleStriker",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "655"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "2621"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3932"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "4588"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5243"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5898"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_might_ascent",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node1_Manipulator",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.InitialFocusInSecondsBonus",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "65536"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "1311"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node3_SingleStriker",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_RELICS"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_relic_fury",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node1_Defender",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2490"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node2_Healer",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.BaseDamage",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node3_Manipulator",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_RELICS"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_relic_fury",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node2_Healer",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE",
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_armored",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node1_AreaAttacker",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.Bloodlust"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_bloodlust",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node2_Manipulator",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE",
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_armored",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node3_AreaAttacker",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_RELICS"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_relic_fury",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node4_Healer",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.OverflowBarrier"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_overflow_barrier",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node1_Manipulator",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE",
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_sharpened_gear",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node4_Healer",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_RELICS"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_relic_bulwark",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node4_AreaAttacker",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.MomentumSurge"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_momentum_surge",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node3_SingleStriker",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MoveSpeed",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "16384"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "1638"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_swift_march",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node4_Supporter",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.VitalityInspiration"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_vitality_aura",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node3_AreaAttacker",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.AoeDamageAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2621"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node2_AreaAttacker",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.CritDamage",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "13107"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node4_Supporter",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.Evasion",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer6_node1_AreaAttacker",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "655"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "2621"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3932"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "4588"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5243"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5898"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_might_ascent",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node1_SingleStriker",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE",
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_sharpened_gear",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node2_AreaAttacker",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE",
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_armored",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node1_AreaAttacker",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2490"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node2_AreaAttacker",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.SplitStrike"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_split_strike",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node1_AreaAttacker",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.CritChance",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node4_Defender",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_RELICS"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_relic_bulwark",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node2_Manipulator",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.WeakeningPresence"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_weakening_presence",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node1_Manipulator",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.CrumblingPresence"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_crumbling_presence",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node2_Supporter",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE",
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_armored",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node2_Supporter",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.ShieldGivenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "1311"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node3_Defender",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_RELICS"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_relic_fury",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node3_Manipulator",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.ExposedWeakness"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_exposed_weakness",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node4_Defender",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.IronWill"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_iron_will",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node4_Manipulator",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.WitheringPresence"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_withering_aura",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer6_node1_Manipulator",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "655"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "2621"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3932"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "4588"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5243"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5898"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_might_ascent",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node3_Supporter",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node3_SingleStriker",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.BasicAttackDamageAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "852"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer6_node1_Defender",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "655"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "2621"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3932"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "4588"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5243"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5898"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_ironascent",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node2_Supporter",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.ShieldTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2490"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node2_SingleStriker",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.ShieldTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2490"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node4_Defender",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node2_Supporter",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.RallyingInspiration"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_rallying_aura",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node1_SingleStriker",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.InitialFocusInSecondsBonus",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "65536"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "1311"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node4_AreaAttacker",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.Evasion",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node3_Supporter",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_RELICS"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_relic_fury",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node2_Defender",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.LifeDrinker"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_life_drinker",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node4_Supporter",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.EmpoweringWords"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_empowering_words",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node3_Manipulator",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node4_Manipulator",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node1_Manipulator",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.CritChance",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node3_Healer",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.ClingToLife"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_cling_to_life",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node1_Healer",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2490"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node1_Healer",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE",
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_sharpened_gear",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node3_Healer",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.BlessedHands"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_blessed_hands",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node2_Manipulator",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.CritDamage",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "13107"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node1_Supporter",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.InitialFocusInSecondsBonus",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "65536"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "1311"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node3_Defender",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer6_node1_Supporter",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "655"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "2621"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3932"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "4588"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5243"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5898"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_ironascent",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer6_node1_Healer",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "655"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "2621"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3932"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "4588"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5243"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5898"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_ironascent",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node1_Defender",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE",
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_sharpened_gear",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node1_SingleStriker",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2490"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node2_Defender",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.BaseDamage",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node2_SingleStriker",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.CritDamage",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "13107"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node2_Defender",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.BaseDamage",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node4_SingleStriker",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.Evasion",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer6_node2_Supporter",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "655"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "2621"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3932"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "4588"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5243"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5898"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_might_ascent",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node2_Supporter",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.BaseDamage",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node2_SingleStriker",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE",
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_armored",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node2_SingleStriker",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.FrenzyStrike"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "asset_id": "icon_unit_stat_AttackSpeed",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node4_AreaAttacker",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.AttackSpeed",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node4_Defender",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.Evasion",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node1_SingleStriker",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.CritChance",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node3_Healer",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node4_Healer",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node2_Healer",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.BaseDamage",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node4_Defender",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.DeathThroes"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_death_throes",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node3_Supporter",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.TimelyPurge"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_timely_purge",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node3_AreaAttacker",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.HeavySwings"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_heavy_swings",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node1_AreaAttacker",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE",
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_sharpened_gear",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node4_Healer",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.DivineIntervention"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_divine_intervention",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node2_Healer",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.ShieldTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2490"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node4_AreaAttacker",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_RELICS"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_relic_bulwark",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node4_AreaAttacker",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.DeadlyAim"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_deadly_aim",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node2_AreaAttacker",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.ShieldTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2490"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node3_AreaAttacker",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer6_node2_Healer",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "655"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "2621"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3932"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "4588"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5243"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5898"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_vital_ascent",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node2_SingleStriker",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.BaseDamage",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer6_node2_AreaAttacker",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "655"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "2621"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3932"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "4588"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5243"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5898"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_vital_ascent",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node1_AreaAttacker",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.InitialFocusInSecondsBonus",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "65536"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "1311"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node2_Healer",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.RapidRelief"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_rapid_relief",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node2_AreaAttacker",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.BaseDamage",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node1_Defender",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "721"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node1_Supporter",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2490"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer6_node2_Manipulator",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "655"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "2621"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3932"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "4588"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5243"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5898"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_vital_ascent",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node4_SingleStriker",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.AttackSpeed",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node3_Defender",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.LastRites",
+          "ability.LastRitesMarker"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_last_rites",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node1_Supporter",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.FortifyingInspiration"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_fortifying_aura",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node1_Defender",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.InitialFocusInSecondsBonus",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "65536"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "1311"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node3_AreaAttacker",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.BasicAttackDamageAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "852"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node4_Healer",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.Evasion",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node4_SingleStriker",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.DeadlyAim"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_deadly_aim",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node1_Healer",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.HealGivenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "1638"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node3_Healer",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_RELICS"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_relic_fury",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node3_Healer",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node1_Defender",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.UnyieldingWall"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_unyielding_wall",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node4_Manipulator",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_RELICS"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_relic_bulwark",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node1_Healer",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.InitialFocusInSecondsBonus",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "65536"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "1311"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node2_Defender",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_MAIN_ATTRIBUTE",
+              "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SUB_ATTRIBUTE"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_armored",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer3_node4_SingleStriker",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 3,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.VictorMomentum"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_victor_momentum",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node1_Healer",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.GuardianPrayer"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2294"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_guardian_prayer",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node4_Manipulator",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.Evasion",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node4_SingleStriker",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_RELICS"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_relic_bulwark",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer5_node3_SingleStriker",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 5,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "ability_ids": [
+          "ability.HeavySwings"
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "asset_id": "icon_pantheon_heavy_swings",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node2_Manipulator",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.ShieldTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2490"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node2_Defender",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.ShieldTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2490"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer4_node4_Supporter",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 4,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "calculation": "SOURCE_MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Defense",
+            "source_stats": [
+              "UNIT_STAT_BOOST_SOURCE_RELICS"
+            ],
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "32768"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_relic_bulwark",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node4_Supporter",
+    "position": 4,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.Attack",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node3_Manipulator",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer6_node2_SingleStriker",
+    "position": 2,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "655"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1311"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "2621"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3277"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "3932"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "4588"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5243"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "5898"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      },
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 6,
+              "max_nodes": 2147483647,
+              "max_node_levels": 20
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "asset_id": "icon_pantheon_vital_ascent",
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer1_node3_Defender",
+    "position": 3,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 1,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 1,
+            "calculation": "MULTIPLY",
+            "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "1966"
+            }
+          }
+        ],
+        "combat_power_coefficient": {}
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  },
+  {
+    "id": "pantheon_node.layer2_node1_Manipulator",
+    "position": 1,
+    "levels": [
+      {
+        "select_action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+              "layer_index": 2,
+              "max_nodes": 2147483647,
+              "max_node_levels": 1
+            }
+          ]
+        },
+        "stat_boosts": [
+          {
+            "order": 100,
+            "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+            "source": "UNIT_STAT_BOOST_SOURCE_PANTHEON",
+            "value": {
+              "raw_value": "6554"
+            }
+          }
+        ],
+        "combat_power_coefficient": {
+          "raw_value": "2490"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonNodeDefinitionDTO"
+  }
+]

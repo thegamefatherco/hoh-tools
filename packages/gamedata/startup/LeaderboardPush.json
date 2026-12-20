@@ -1,0 +1,813 @@
+[
+  {
+    "leaderboard": {
+      "group_id": "936701",
+      "participants": [
+        {
+          "points": "1508",
+          "updated_at": "2026-12-18T16:09:42.985422Z",
+          "player": {
+            "id": 15545,
+            "name": "karl",
+            "age": "age.AgeOfTheFranks",
+            "portrait_id": 73,
+            "alliance_id": "21207",
+            "alliance_name": "Nordlichter",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "icon_id": 16,
+              "crest_id": 1,
+              "crest_color": 5,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "1499",
+          "updated_at": "2026-12-18T13:13:02.868011Z",
+          "player": {
+            "id": 6223,
+            "name": "slyfirst",
+            "age": "age.FeudalAge",
+            "portrait_id": 53,
+            "alliance_id": "21601",
+            "alliance_name": "Normands",
+            "locale": "fr_FR",
+            "alliance_banner": {
+              "icon_id": 8,
+              "crest_id": 4,
+              "crest_color": 9,
+              "icon_color": 6
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "1472",
+          "updated_at": "2026-12-18T16:24:33.330393Z",
+          "player": {
+            "id": 9988,
+            "name": "mitch",
+            "age": "age.ByzantineEra",
+            "portrait_id": 74,
+            "alliance_id": "16114",
+            "alliance_name": "pandora heart",
+            "locale": "fr_FR",
+            "alliance_banner": {
+              "icon_id": 16,
+              "crest_id": 1,
+              "crest_color": 5,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "1285",
+          "updated_at": "2026-12-18T15:18:25.090080Z",
+          "player": {
+            "id": 30099,
+            "name": "gandalfito",
+            "age": "age.AgeOfTheFranks",
+            "portrait_id": 53,
+            "alliance_id": "302",
+            "alliance_name": "The Golden Age",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 5,
+              "crest_id": 1,
+              "crest_color": 4,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "1192",
+          "updated_at": "2026-12-18T15:01:18.442572Z",
+          "player": {
+            "id": 9278,
+            "name": "tacto prew",
+            "age": "age.HighMiddleAges",
+            "portrait_id": 117,
+            "alliance_id": "1303",
+            "alliance_name": "The Legends",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 50,
+              "crest_id": 9,
+              "crest_color": 10,
+              "icon_color": 5
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "1172",
+          "updated_at": "2026-12-18T15:26:38.373686Z",
+          "player": {
+            "id": 6959,
+            "name": "Wylhelm",
+            "age": "age.HighMiddleAges",
+            "portrait_id": 80,
+            "alliance_id": "4302",
+            "alliance_name": "NEW AGE FR",
+            "locale": "fr_FR",
+            "alliance_banner": {
+              "icon_id": 4,
+              "crest_id": 1,
+              "crest_color": 4,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "1168",
+          "updated_at": "2026-12-18T15:24:10.926241Z",
+          "player": {
+            "id": 21698,
+            "name": "Ray E",
+            "age": "age.AgeOfTheFranks",
+            "portrait_id": 157,
+            "alliance_id": "9201",
+            "alliance_name": "20 HEROES",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 55,
+              "crest_id": 4,
+              "crest_color": 1
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "1128",
+          "updated_at": "2026-12-18T14:12:23.083228Z",
+          "player": {
+            "id": 29866,
+            "name": "ama sani",
+            "age": "age.ByzantineEra",
+            "portrait_id": 94,
+            "alliance_id": "11905",
+            "alliance_name": "Lightbeam",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "icon_id": 5,
+              "crest_id": 1,
+              "crest_color": 5,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "1092",
+          "updated_at": "2026-12-18T15:33:13.889202Z",
+          "player": {
+            "id": 13815,
+            "name": "on essaie",
+            "age": "age.IberianEra",
+            "portrait_id": 8,
+            "alliance_id": "13102",
+            "alliance_name": "Héros Du Québec",
+            "locale": "fr_FR",
+            "alliance_banner": {
+              "icon_id": 13,
+              "crest_id": 1,
+              "crest_color": 2,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "1088",
+          "updated_at": "2026-12-18T14:42:24.066799Z",
+          "player": {
+            "id": 13516,
+            "name": "caesar",
+            "age": "age.RomanEmpire",
+            "portrait_id": 61,
+            "alliance_id": "7903",
+            "alliance_name": "SPQR",
+            "locale": "it_IT",
+            "alliance_banner": {
+              "crest_id": 1,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "1054",
+          "updated_at": "2026-12-18T16:20:35.125305Z",
+          "player": {
+            "id": 20266,
+            "name": "JURKO",
+            "age": "age.FeudalAge",
+            "portrait_id": 152,
+            "alliance_id": "8401",
+            "alliance_name": "Furia",
+            "locale": "pl_PL",
+            "alliance_banner": {
+              "icon_id": 64,
+              "crest_id": 4,
+              "crest_color": 1,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "1017",
+          "updated_at": "2026-12-18T16:58:22.580794Z",
+          "player": {
+            "id": 8311,
+            "name": "County",
+            "age": "age.AgeOfTheFranks",
+            "portrait_id": 142,
+            "alliance_id": "11821",
+            "alliance_name": "Black Phoenix",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "crest_id": 1,
+              "crest_color": 2,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "992",
+          "updated_at": "2026-12-18T15:55:46.218839Z",
+          "player": {
+            "id": 13718,
+            "name": "Horst",
+            "age": "age.EarlyRome",
+            "portrait_id": 6,
+            "alliance_id": "42126",
+            "alliance_name": "StarWarriors",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "icon_id": 22,
+              "crest_id": 4,
+              "crest_color": 5,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "920",
+          "updated_at": "2026-12-18T00:52:55.980486Z",
+          "player": {
+            "id": 9313,
+            "name": "Nertus",
+            "age": "age.ByzantineEra",
+            "portrait_id": 121,
+            "alliance_id": "18201",
+            "alliance_name": "Magyar csapat",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 23,
+              "crest_id": 1,
+              "crest_color": 1,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "900",
+          "updated_at": "2026-12-18T09:29:20.944673Z",
+          "player": {
+            "id": 7859,
+            "name": "Chablis",
+            "age": "age.KingdomOfSicily",
+            "portrait_id": 91,
+            "alliance_id": "11819",
+            "alliance_name": "The Exiles",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 63,
+              "crest_id": 2
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "900",
+          "updated_at": "2026-12-18T11:29:32.183567Z",
+          "player": {
+            "id": 1320,
+            "name": "Tirra Beta",
+            "age": "age.EarlyGothicEra",
+            "portrait_id": 51,
+            "alliance_id": "1303",
+            "alliance_name": "The Legends",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 50,
+              "crest_id": 9,
+              "crest_color": 10,
+              "icon_color": 5
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "900",
+          "updated_at": "2026-12-18T16:06:49.528157Z",
+          "player": {
+            "id": 1810,
+            "name": "#1810",
+            "age": "age.KingdomOfSicily",
+            "portrait_id": 86,
+            "alliance_id": "3201",
+            "alliance_name": "Forge of Games",
+            "locale": "ja_JP",
+            "alliance_banner": {
+              "icon_id": 22,
+              "crest_id": 1,
+              "crest_color": 2,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "817",
+          "updated_at": "2026-12-18T15:50:33.479790Z",
+          "player": {
+            "id": 7769,
+            "name": "aufAchse",
+            "age": "age.FeudalAge",
+            "portrait_id": 74,
+            "alliance_id": "11905",
+            "alliance_name": "Lightbeam",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "icon_id": 5,
+              "crest_id": 1,
+              "crest_color": 5,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "812",
+          "updated_at": "2026-12-18T14:43:51.574345Z",
+          "player": {
+            "id": 19862,
+            "name": "question",
+            "age": "age.IberianEra",
+            "portrait_id": 157,
+            "alliance_id": "15814",
+            "alliance_name": "Dune",
+            "locale": "fr_FR",
+            "alliance_banner": {
+              "crest_id": 1,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "748",
+          "updated_at": "2026-12-18T14:41:55.827485Z",
+          "player": {
+            "id": 7242,
+            "name": "Dr. Jones",
+            "age": "age.AgeOfTheFranks",
+            "portrait_id": 152,
+            "alliance_id": "13105",
+            "alliance_name": "German Heroes",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "icon_id": 8,
+              "crest_id": 10,
+              "crest_color": 1,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "736",
+          "updated_at": "2026-12-18T11:01:50.068129Z",
+          "player": {
+            "id": 19396,
+            "name": "renrew",
+            "age": "age.AgeOfTheFranks",
+            "portrait_id": 83,
+            "alliance_id": "20201",
+            "alliance_name": "Enter here",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 20,
+              "crest_id": 1,
+              "crest_color": 3,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "720",
+          "updated_at": "2026-12-18T12:39:28.260227Z",
+          "player": {
+            "id": 28135,
+            "name": "Dave",
+            "age": "age.EarlyRome",
+            "portrait_id": 157,
+            "alliance_id": "15923",
+            "alliance_name": "Beta barbarians",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 2,
+              "crest_id": 1,
+              "crest_color": 4,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "708",
+          "updated_at": "2026-12-18T15:16:51.927303Z",
+          "player": {
+            "id": 14147,
+            "name": "#14147",
+            "age": "age.ByzantineEra",
+            "portrait_id": 144,
+            "alliance_id": "15914",
+            "alliance_name": "KämpflingeTII",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "crest_id": 1,
+              "crest_color": 5,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "690",
+          "updated_at": "2026-12-18T05:48:23.743179Z",
+          "player": {
+            "id": 10539,
+            "name": "GODFREY",
+            "age": "age.AgeOfTheFranks",
+            "portrait_id": 76,
+            "alliance_id": "16006",
+            "alliance_name": "Execution Squad",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 9,
+              "crest_id": 1,
+              "crest_color": 4,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "680",
+          "updated_at": "2026-12-18T12:10:37.322651Z",
+          "player": {
+            "id": 27016,
+            "name": "Held",
+            "age": "age.AgeOfTheFranks",
+            "portrait_id": 157,
+            "alliance_id": "27102",
+            "alliance_name": "Heinz43",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "crest_id": 1,
+              "crest_color": 10,
+              "icon_color": 3
+            }
+          }
+        },
+        {
+          "points": "672",
+          "updated_at": "2026-12-18T08:26:04.032046Z",
+          "player": {
+            "id": 18580,
+            "name": "#18580",
+            "age": "age.ByzantineEra",
+            "portrait_id": 58,
+            "alliance_id": "18901",
+            "alliance_name": "RoguesTF2",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 25,
+              "crest_id": 1,
+              "crest_color": 2,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "516",
+          "updated_at": "2026-12-18T15:15:33.885718Z",
+          "player": {
+            "id": 15135,
+            "name": "Christos",
+            "age": "age.FeudalAge",
+            "alliance_id": "15002",
+            "alliance_name": "WELSH COMMANDOS",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 15,
+              "crest_id": 1,
+              "crest_color": 3,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "364",
+          "updated_at": "2026-12-18T05:25:44.894693Z",
+          "player": {
+            "id": 26820,
+            "name": "facelessvoid",
+            "age": "age.ByzantineEra",
+            "portrait_id": 88,
+            "alliance_id": "12606",
+            "alliance_name": "Krigs Kattungen",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 12,
+              "crest_id": 7,
+              "crest_color": 10,
+              "icon_color": 5
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "296",
+          "updated_at": "2026-12-18T13:39:42.697351Z",
+          "player": {
+            "id": 19955,
+            "name": "erec",
+            "age": "age.FeudalAge",
+            "portrait_id": 129,
+            "alliance_id": "19102",
+            "alliance_name": "Gryffondor",
+            "locale": "fr_FR",
+            "alliance_banner": {
+              "icon_id": 17,
+              "crest_id": 7,
+              "crest_color": 1,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "280",
+          "updated_at": "2026-12-18T15:23:58.820331Z",
+          "player": {
+            "id": 3742,
+            "name": "Lisandra",
+            "age": "age.FeudalAge",
+            "portrait_id": 149,
+            "alliance_id": "5104",
+            "alliance_name": "Oase der Ruhe",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "icon_id": 19,
+              "crest_id": 1,
+              "crest_color": 5,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "280",
+          "updated_at": "2026-12-18T16:25:46.430953Z",
+          "player": {
+            "id": 601,
+            "name": "Big boss",
+            "age": "age.ByzantineEra",
+            "portrait_id": 157,
+            "alliance_id": "1001",
+            "alliance_name": "česká aliance",
+            "locale": "cs_CZ",
+            "alliance_banner": {
+              "icon_id": 20,
+              "crest_id": 4,
+              "crest_color": 4,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "235",
+          "updated_at": "2026-12-16T18:09:35.573804Z",
+          "player": {
+            "id": 7524,
+            "name": "Snagglepuss",
+            "age": "age.AgeOfTheFranks",
+            "portrait_id": 110,
+            "alliance_id": "11808",
+            "alliance_name": "Pink Claw",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 17,
+              "crest_id": 1,
+              "crest_color": 1,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "216",
+          "updated_at": "2026-12-16T12:21:05.470592Z",
+          "player": {
+            "id": 30608,
+            "name": "KlausXlll",
+            "age": "age.EarlyRome",
+            "portrait_id": 129,
+            "alliance_id": "39601",
+            "alliance_name": "Falange",
+            "locale": "es_ES",
+            "alliance_banner": {
+              "icon_id": 56,
+              "crest_id": 2,
+              "crest_color": 2,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "46",
+          "updated_at": "2026-12-17T07:18:46.711230Z",
+          "player": {
+            "id": 30548,
+            "name": "Klein LiliCat",
+            "age": "age.BronzeAge",
+            "portrait_id": 75,
+            "alliance_id": "6504",
+            "alliance_name": "VillaKunterbunt",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "icon_id": 14,
+              "crest_id": 1,
+              "crest_color": 5,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "points": "16",
+          "updated_at": "2026-12-17T18:08:35.578251Z",
+          "player": {
+            "id": 32017,
+            "name": "wp-foto",
+            "age": "age.ClassicGreece",
+            "portrait_id": 157,
+            "alliance_id": "18801",
+            "alliance_name": "Senioren",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "icon_id": 15,
+              "crest_id": 8,
+              "crest_color": 5,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "updated_at": "2026-12-16T13:15:37.035217Z",
+          "player": {
+            "id": 5189,
+            "name": "Borax",
+            "age": "age.ByzantineEra",
+            "portrait_id": 74,
+            "alliance_id": "26002",
+            "alliance_name": "History buffs",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 62,
+              "crest_id": 4,
+              "crest_color": 8,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "updated_at": "2026-12-16T17:25:10.532547Z",
+          "player": {
+            "id": 29208,
+            "name": "Berberyn",
+            "age": "age.ClassicGreece",
+            "portrait_id": 94,
+            "locale": "es_ES",
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "updated_at": "2026-12-16T23:50:11.199955Z",
+          "player": {
+            "id": 14869,
+            "name": "Icefairy",
+            "age": "age.KingdomOfSicily",
+            "portrait_id": 75,
+            "locale": "de_DE",
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "updated_at": "2026-12-17T05:22:02.489447Z",
+          "player": {
+            "id": 7909,
+            "name": "Ratoner",
+            "age": "age.ByzantineEra",
+            "portrait_id": 152,
+            "alliance_id": "11307",
+            "alliance_name": "Die Tapferen",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "icon_id": 15,
+              "crest_id": 1,
+              "crest_color": 5,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "updated_at": "2026-12-17T13:13:34.879411Z",
+          "player": {
+            "id": 12362,
+            "name": "#12362",
+            "age": "age.ClassicGreece",
+            "portrait_id": 79,
+            "alliance_id": "21206",
+            "alliance_name": "Berserker",
+            "locale": "de_DE",
+            "alliance_banner": {
+              "icon_id": 12,
+              "crest_id": 1,
+              "crest_color": 1,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "updated_at": "2026-12-17T16:58:56.771680Z",
+          "player": {
+            "id": 30301,
+            "name": "Really Trying",
+            "age": "age.RomanEmpire",
+            "portrait_id": 40,
+            "alliance_id": "36405",
+            "alliance_name": "Feather Quill",
+            "locale": "en_DK",
+            "alliance_banner": {
+              "icon_id": 38,
+              "crest_id": 7,
+              "crest_color": 2
+            },
+            "public1_on1_allowed": true
+          }
+        },
+        {
+          "updated_at": "2026-12-18T07:11:15.707888Z",
+          "player": {
+            "id": 10595,
+            "name": "Yessa",
+            "age": "age.RomanEmpire",
+            "portrait_id": 81,
+            "alliance_id": "7903",
+            "alliance_name": "SPQR",
+            "locale": "it_IT",
+            "alliance_banner": {
+              "crest_id": 1,
+              "icon_color": 3
+            },
+            "public1_on1_allowed": true
+          }
+        }
+      ],
+      "definition_id": "event_leaderboard_player_resource.LeaderboardEvent_VictorianSherlock_1_StaminaRush_1"
+    },
+    "@type": "type.googleapis.com/LeaderboardPush"
+  }
+]
