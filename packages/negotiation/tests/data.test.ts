@@ -133,8 +133,10 @@ describe("resolution", () => {
 });
 
 describe("helpers", () => {
-  test("67 icons are required", () => {
-    expect(requiredIconNames().length).toBe(67);
+  // Hanseatic Era added 5 (baltic_flint, cloak_brooch, marine_sandglass, merchant_scale,
+  // vermilion) that have no source PNG yet, so `build:icons` lists them as missing.
+  test("72 icons are required", () => {
+    expect(requiredIconNames().length).toBe(72);
   });
 
   test("matching an encounter across difficulties", () => {

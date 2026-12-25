@@ -1,4 +1,4 @@
-/** The 14 ages in game order. An age index is a position in this list. */
+/** The 15 ages in game order. An age index is a position in this list. */
 export const AGE_IDS = [
   "StoneAge",
   "BronzeAge",
@@ -14,6 +14,7 @@ export const AGE_IDS = [
   "HighMiddleAges",
   "EarlyGothicEra",
   "LateGothicEra",
+  "HanseaticEra",
 ] as const;
 
 export const AGE_LABELS = [
@@ -31,6 +32,7 @@ export const AGE_LABELS = [
   "High Middle Ages",
   "Early Gothic Era",
   "Late Gothic Era",
+  "Hanseatic Era",
 ] as const;
 
 export const AGE_COUNT = AGE_IDS.length;
