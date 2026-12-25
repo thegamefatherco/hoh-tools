@@ -1,0 +1,30 @@
+{
+  "name": "@hoh-tools/events-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./event-calendar": "./src/event-calendar.tsx"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "test": "bun test",
+    "build:icons": "bun scripts/build-icons.ts"
+  },
+  "dependencies": {
+    "@hoh-tools/gamedata": "workspace:*",
+    "@hoh-tools/ui": "workspace:*",
+    "lucide-react": "^1.56.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@hoh-tools/config": "workspace:*",
+    "@types/bun": "latest",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "sharp": "^0.35.5",
+    "typescript": "^6.0.3",
+    "vite": "^8.3.4"
+  }
+}

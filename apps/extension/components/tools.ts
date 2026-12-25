@@ -56,6 +56,15 @@ export const TOOLS: readonly Tool[] = [
     id: "treasure-hunt",
     label: "Treasure Hunt planner",
   },
+  {
+    component: lazy(async () => {
+      const { EventsTool } = await import("./events-tool");
+      return { default: EventsTool };
+    }),
+    description: "Every running and upcoming event on a timeline.",
+    id: "events",
+    label: "Event calendar",
+  },
 ];
 
 const [DEFAULT_TOOL] = TOOLS;
