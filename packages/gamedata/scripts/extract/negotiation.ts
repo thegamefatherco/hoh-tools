@@ -76,20 +76,29 @@ const source = sourceReader("negotiation");
 const MAIN_CITY = "city.City_Capital";
 const DIGITS = /\d+/gu;
 
-const giftRows = (mapping: RawMapping): GiftRow[] =>
+/**
+ * Age index of a band's `when`. An age missing from AGE_IDS would be written as -1, which the
+ * solver's band lookup treats as "from the start", so it fails here instead.
+ */
+const bandAgeIndex = (when: string, owner: string): number => {
+  const index = ageIndexOf(when);
+  if (index < 0) {
+    throw new Error(
+      `${owner} has a band for ${when}, which is not in AGE_IDS (src/negotiation/ages.ts)`
+    );
+  }
+  return index;
+};
+
+const giftRows = (mapping: RawMapping, giftId: string): GiftRow[] =>
   mapping.values.map(({ when, then }): GiftRow => {
     const { gift } = then;
+    const age = bandAgeIndex(when, `Gift ${giftId}`);
     if (gift.resource_id !== undefined) {
-      return [ageIndexOf(when), "r", shortId(gift.resource_id), gift.amount];
+      return [age, "r", shortId(gift.resource_id), gift.amount];
     }
     // Good gift: only the good's number and an age offset relative to the player's age.
-    return [
-      ageIndexOf(when),
-      "g",
-      gift.number ?? 0,
-      gift.offset ?? 0,
-      gift.amount,
-    ];
+    return [age, "g", gift.number ?? 0, gift.offset ?? 0, gift.amount];
   });
 
 const numbersIn = (id: string): number[] =>
@@ -133,7 +142,7 @@ const buildGames = (
         const giftId = shortId(gift.id);
         // A gift may carry its own definition when it is missing from the gifts export.
         if (gifts[giftId] === undefined && gift.mapping !== undefined) {
-          gifts[giftId] = giftRows(gift.mapping);
+          gifts[giftId] = giftRows(gift.mapping, giftId);
         }
         if (gifts[giftId] === undefined) {
           throw new Error(
@@ -142,7 +151,7 @@ const buildGames = (
         }
         return [giftId, factor];
       });
-      return [ageIndexOf(when), then.turns, pool];
+      return [bandAgeIndex(when, `Game ${game.id}`), then.turns, pool];
     });
     return [shortId(game.id), bands];
   });
@@ -217,7 +226,8 @@ const [rawGames, rawGifts, rawResources, rawDiffs] = await Promise.all([
 
 const gifts: Record<string, GiftRow[]> = {};
 for (const gift of rawGifts) {
-  gifts[shortId(gift.id)] = giftRows(gift.mapping);
+  const giftId = shortId(gift.id);
+  gifts[giftId] = giftRows(gift.mapping, giftId);
 }
 const games = buildGames(rawGames, gifts);
 const data: GameData = {

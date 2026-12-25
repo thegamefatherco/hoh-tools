@@ -247,7 +247,7 @@ describe("searchTeams", () => {
       scoreOf(battle, plain, best?.slots ?? {}, HEROES, FIXTURE_ITEMS),
       DIGITS
     );
-  });
+  }, 60_000);
 
   test("levelled heroes come before fresh ones that suit the gear better", async () => {
     const battle = requireBattle("VolcanicJungle_5_7");

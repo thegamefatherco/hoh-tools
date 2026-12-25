@@ -15604,6 +15604,11 @@
     "age": "LateGothicEra",
     "resourceId": "resource.coins",
     "amount": 23000
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.coins",
+    "amount": 25000
    }
   ],
   "NegotiationGift_ATH_Food_1": [
@@ -15676,6 +15681,11 @@
     "age": "LateGothicEra",
     "resourceId": "resource.food",
     "amount": 19500
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.food",
+    "amount": 21500
    }
   ],
   "NegotiationGift_ATH_Good_1_Current": [
@@ -15747,6 +15757,11 @@
    {
     "age": "LateGothicEra",
     "resourceId": "resource.niello_embellishment",
+    "amount": 50
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.cloak_brooch",
     "amount": 50
    }
   ],
@@ -15820,6 +15835,11 @@
     "age": "LateGothicEra",
     "resourceId": "resource.illuminated_locket",
     "amount": 50
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.niello_embellishment",
+    "amount": 50
    }
   ],
   "NegotiationGift_ATH_Good_2_Current": [
@@ -15891,6 +15911,11 @@
    {
     "age": "LateGothicEra",
     "resourceId": "resource.ceramic_crucible",
+    "amount": 50
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.vermilion",
     "amount": 50
    }
   ],
@@ -15964,6 +15989,11 @@
     "age": "LateGothicEra",
     "resourceId": "resource.retort",
     "amount": 50
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.ceramic_crucible",
+    "amount": 50
    }
   ],
   "NegotiationGift_ATH_Good_3_Current": [
@@ -16035,6 +16065,11 @@
    {
     "age": "LateGothicEra",
     "resourceId": "resource.prunted_beaker",
+    "amount": 50
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.marine_sandglass",
     "amount": 50
    }
   ],
@@ -16108,6 +16143,11 @@
     "age": "LateGothicEra",
     "resourceId": "resource.lead_glass",
     "amount": 50
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.prunted_beaker",
+    "amount": 50
    }
   ],
   "NegotiationGift_ATH_ResearchPoints_1": [
@@ -16178,6 +16218,11 @@
    },
    {
     "age": "LateGothicEra",
+    "resourceId": "resource.research_points",
+    "amount": 1
+   },
+   {
+    "age": "HanseaticEra",
     "resourceId": "resource.research_points",
     "amount": 1
    }
@@ -16252,6 +16297,11 @@
     "age": "LateGothicEra",
     "resourceId": "resource.aventurine",
     "amount": 1
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.baltic_flint",
+    "amount": 1
    }
   ],
   "NegotiationGift_ATH_TechMaterial_T1_Previous2": [
@@ -16323,6 +16373,11 @@
    {
     "age": "LateGothicEra",
     "resourceId": "resource.garnet",
+    "amount": 1
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.aventurine",
     "amount": 1
    }
   ],
@@ -16396,6 +16451,11 @@
     "age": "LateGothicEra",
     "resourceId": "resource.rose_window",
     "amount": 1
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.merchant_scale",
+    "amount": 1
    }
   ],
   "NegotiationGift_ATH_TechMaterial_T2_Previous2": [
@@ -16468,6 +16528,11 @@
     "age": "LateGothicEra",
     "resourceId": "resource.cloisonne_enamel",
     "amount": 1
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.rose_window",
+    "amount": 1
    }
   ],
   "NegotiationGift_SeasonPass_Coins_1": [
@@ -16538,6 +16603,11 @@
    },
    {
     "age": "LateGothicEra",
+    "resourceId": "resource.coins",
+    "amount": 29500
+   },
+   {
+    "age": "HanseaticEra",
     "resourceId": "resource.coins",
     "amount": 29500
    }
@@ -16612,6 +16682,11 @@
     "age": "LateGothicEra",
     "resourceId": "resource.food",
     "amount": 21700
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.food",
+    "amount": 21700
    }
   ],
   "NegotiationGift_SeasonPass_Good_1_Current": [
@@ -16683,6 +16758,11 @@
    {
     "age": "LateGothicEra",
     "resourceId": "resource.niello_embellishment",
+    "amount": 20
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.cloak_brooch",
     "amount": 20
    }
   ],
@@ -16760,6 +16840,11 @@
     "age": "LateGothicEra",
     "resourceId": "resource.illuminated_locket",
     "amount": 31
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.niello_embellishment",
+    "amount": 31
    }
   ],
   "NegotiationGift_SeasonPass_Good_2_Current": [
@@ -16831,6 +16916,11 @@
    {
     "age": "LateGothicEra",
     "resourceId": "resource.ceramic_crucible",
+    "amount": 20
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.vermilion",
     "amount": 20
    }
   ],
@@ -16908,6 +16998,11 @@
     "age": "LateGothicEra",
     "resourceId": "resource.retort",
     "amount": 31
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.ceramic_crucible",
+    "amount": 31
    }
   ],
   "NegotiationGift_SeasonPass_Good_3_Current": [
@@ -16979,6 +17074,11 @@
    {
     "age": "LateGothicEra",
     "resourceId": "resource.prunted_beaker",
+    "amount": 20
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.marine_sandglass",
     "amount": 20
    }
   ],
@@ -17056,6 +17156,11 @@
     "age": "LateGothicEra",
     "resourceId": "resource.lead_glass",
     "amount": 31
+   },
+   {
+    "age": "HanseaticEra",
+    "resourceId": "resource.prunted_beaker",
+    "amount": 31
    }
   ],
   "NegotiationGift_SeasonPass_ResearchPoints_1": [
@@ -17126,6 +17231,11 @@
    },
    {
     "age": "LateGothicEra",
+    "resourceId": "resource.research_points",
+    "amount": 1
+   },
+   {
+    "age": "HanseaticEra",
     "resourceId": "resource.research_points",
     "amount": 1
    }
