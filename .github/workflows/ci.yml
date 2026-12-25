@@ -44,8 +44,9 @@ jobs:
       - name: Type-check
         run: bun run check-types
 
+      # Two suites at a time: more would starve the tests that run against a clock.
       - name: Test
-        run: bun run test
+        run: bun run test --concurrency=2 --continue
 
       - name: Build
         run: bun run build

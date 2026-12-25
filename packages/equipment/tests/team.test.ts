@@ -15,7 +15,8 @@ import { FIXTURE_HEROES, FIXTURE_ITEMS } from "./fixture.ts";
 
 const DIGITS = 9;
 const TIE = 1e-6;
-const MAX_TEAM_MS = 200;
+/** Search nodes per group, far below the default: a work limit that no slow machine can break. */
+const TEAM_NODE_BUDGET = 50_000;
 const SMALL_POOL_PER_SLOT = 3;
 
 const member = (hero: OwnedHero, priority = 1): TeamMember => ({
@@ -221,14 +222,15 @@ describe("allocateTeam", () => {
     expect(taking.total).toBeGreaterThanOrEqual(plan.total - TIE);
   });
 
-  test("six heroes take well under the time budget", () => {
+  test("six heroes are proven well under the node budget", () => {
     const members = [0, 1, 2, 3, 4, 5].map((index) =>
       member(requireHero(index))
     );
-    const start = performance.now();
-    const plan = allocateTeam(members, FIXTURE_ITEMS, { mode: "potential" });
-    const elapsed = performance.now() - start;
+    const plan = allocateTeam(members, FIXTURE_ITEMS, {
+      mode: "potential",
+      nodeBudget: TEAM_NODE_BUDGET,
+    });
     expect(plan.members).toHaveLength(6);
-    expect(elapsed).toBeLessThan(MAX_TEAM_MS);
+    expect(plan.exact).toBe(true);
   });
 });
