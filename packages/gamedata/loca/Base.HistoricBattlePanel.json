@@ -1,0 +1,53 @@
+{
+  "Base.HistoricBattlePanel.Adversaries": [
+    "Adversaries"
+  ],
+  "Base.HistoricBattlePanel.AllowedClasses": [
+    "Allowed Classes:"
+  ],
+  "Base.HistoricBattlePanel.CurrentStage": [
+    "Current Stage"
+  ],
+  "Base.HistoricBattlePanel.DropDescr": [
+    "Random equipment from these rarities:"
+  ],
+  "Base.HistoricBattlePanel.DropInfo": [
+    "Drops random equipment of these sets:"
+  ],
+  "Base.HistoricBattlePanel.Drops": [
+    "Drops"
+  ],
+  "Base.HistoricBattlePanel.DropsSubline": [
+    "Random equipment from the following"
+  ],
+  "Base.HistoricBattlePanel.FirstTimeReward": [
+    "First Time Reward"
+  ],
+  "Base.HistoricBattlePanel.HistoricBattle": [
+    "Historic Battles"
+  ],
+  "Base.HistoricBattlePanel.InventoryFull": [
+    "Your inventory is full"
+  ],
+  "Base.HistoricBattlePanel.InventoryFullDescription": [
+    "You have no space in your equipment inventory left, sell equipment to enter a historic battle."
+  ],
+  "Base.HistoricBattlePanel.RecommendedClass": [
+    "Recommended Class:"
+  ],
+  "Base.HistoricBattlePanel.RecommendedHeroes": [
+    "Recommended Heroes"
+  ],
+  "Base.HistoricBattlePanel.SellEquipment": [
+    "Sell Equipment"
+  ],
+  "Base.HistoricBattlePanel.StageNumber": [
+    "Stage {0}"
+  ],
+  "Base.HistoricBattlePanel.SuggestedBattlePower": [
+    "Suggested BP:"
+  ],
+  "Base.HistoricBattlePanel.UnequipInventoryFullDescription": [
+    "You have no space in your equipment inventory left to unequip this item"
+  ]
+}

@@ -1,0 +1,3353 @@
+[
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_7790"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_4_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.JollyRoger",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Ranking_Event_ForgeOfVulcan_6_Bracket_4_RankingReward_5"
+    },
+    "relic_definition_id": "relic.TheLycurgusCup",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_25_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_1930"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CincoDeMayo2026_RallyOfHeroes_1_Reward_120",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_9630_5_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_7790_4_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_9630"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_3_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Didgeridoo",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Lyre",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_1_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.GuardianLion",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_11500"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_1_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_1",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_4",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.CanopicJar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_5",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_2",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_3",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.BaguaMirror",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Odyssey_1_StaminaRush_1_Reward_1050"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_8",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_9",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.GuardianLion",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_6",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Didgeridoo",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_7",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.DrakkarFigurehead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_2_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_780_5_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_Odyssey_1_RallyOfHeroes_1_Reward_600"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_1_Checkpoint_9_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Rank_3_Reward_2"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Rank_3_Reward_1"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_Checkpoint_15_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_ForgeOfVulcan_1_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Reward_900"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Odyssey_1_SummonOfTheStars_1_Reward_8800_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_4_Checkpoint_15_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.NefertitiBust",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_11500_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_JourneyOfTheTitanic_2_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.Didgeridoo",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_Checkpoint_19_PremiumReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_1930"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_1_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_Checkpoint_1_CycleReward_0",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_9630"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_6_Checkpoint_1_CycleReward_0",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheLycurgusCup",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_1_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_1_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.LunarMeteorite",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_1_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.DrakkarFigurehead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_700_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_55"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_OdysseyEvent_ScyllaDungeon_1_Reward_1650"
+    },
+    "relic_definition_id": "relic.TorchOfPrometheus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.SkyDiscOfNebra",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_ForgeOfVulcan_3_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.DrakkarFigurehead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_4_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.GuardianLion",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_70"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_11500_5_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_ForgeOfVulcan_4_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.JollyRoger",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_740_4_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_1_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_Checkpoint_13_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Planisphere",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_1930"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_70"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_6180_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Winter_3_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.SantasBoot",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Winter_3_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.ArkOfTheCovenant",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_780_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_Moonlanding_3_RallyOfHeroes_1_Reward_4000"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_1_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.GuardianLion",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_1_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_11500_4_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.TheAntikytheraMechanism",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_6180"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_1_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_9630_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_170"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Odyssey_1_SummonOfTheStars_1_Reward_8800"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Epic_Event_Chain_Offer_5_Reward_2"
+    },
+    "relic_definition_id": "relic.Excalibur",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_2_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_2_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.BaguaMirror",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_2_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Anniversary_2026_Day14"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_4_Checkpoint_13_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_1_Checkpoint_15_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_JourneyOfTheTitanic_1_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.GuardianLion",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_Checkpoint_20_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.DrakkarFigurehead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_Checkpoint_13_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Rank_2_Reward_1"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Rank_2_Reward_2"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Rank_2_Reward_3"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_2_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Moonlanding_3_SummonOfTheStars_1_Reward_7000"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_7790"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_4_Checkpoint_20_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_11",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.RodOfAsclepius",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_13",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.SkyDiscOfNebra",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_12",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.RuyiJinguBang",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_15",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheHolyGrail",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_14",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheAntikytheraMechanism",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_17",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheSirenVase",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_16",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_18",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TorchOfPrometheus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_1_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.HamsaHand",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_18"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Rank_1_Reward_6"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AncientEgyptOpening2026_RallyOfHeroes_1_Reward_20"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Rank_1_Reward_2"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_9630_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Rank_1_Reward_3"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Rank_1_Reward_4"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Rank_1_Reward_5"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_2_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Didgeridoo",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Rank_1_Reward_1"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_2_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_7790_4_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_Checkpoint_10_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_3_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.DrakkarFigurehead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_25"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_2_Checkpoint_1_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.Excalibur",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_400"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_3_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.BookOfTheDead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.TorchOfPrometheus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_3_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.BaguaMirror",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_1_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_7790_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_3_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_1_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_3_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.Didgeridoo",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_1_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_6180_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_1_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_780_6_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_4800"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_2_Checkpoint_9_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CincoDeMayo2026_RallyOfHeroes_1_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_11500_6_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_1_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.GuardianLion",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_Moonlanding_3_RallyOfHeroes_1_Reward_470"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AncientEgypt2026_Tutankhamun_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.MaskOfTutankhamun",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_2_Checkpoint_9_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_3_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.DrakkarFigurehead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_Checkpoint_15_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_880"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_9",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_664"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_6",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Moonlanding_3_StaminaRush_1_Reward_1050"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_5",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.MaskOfTutankhamun",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_8",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.NefertitiBust",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_7",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_880"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_4800"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_780"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_664_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_1_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_627_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_2",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.Excalibur",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.BookOfTheDead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_4",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.HeirloomSealOfTheRealm",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_4800_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Legendary_3",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.GoldenRaftOfElDorado",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_9630_4_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_530"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_1_Checkpoint_15_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.DrakkarFigurehead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Ranking_Event_ForgeOfVulcan_6_Bracket_5_RankingReward_5_1"
+    },
+    "relic_definition_id": "relic.TheLycurgusCup",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_JourneyThroughSahara_2_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Ranking_Event_ForgeOfVulcan_6_Bracket_5_RankingReward_5_2"
+    },
+    "relic_definition_id": "relic.TheLycurgusCup",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_312"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Reward_60"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Rank_2_Reward_3"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Rank_2_Reward_1"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Rank_2_Reward_2"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_530"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_700_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_2_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Planisphere",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_2_Checkpoint_9_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_LunarNewYear2026_RallyOfHeroes_1_Reward_1280"
+    },
+    "relic_definition_id": "relic.HamsaHand",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_3_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_Checkpoint_19_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_2_Checkpoint_1_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheHolyGrail",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_1090"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_11500_5_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Ranking_Event_Winter_3_Bracket_5_RankingReward_5_2"
+    },
+    "relic_definition_id": "relic.ArkOfTheCovenant",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Ranking_Event_Winter_3_Bracket_5_RankingReward_5_1"
+    },
+    "relic_definition_id": "relic.ArkOfTheCovenant",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Moonlanding_3_SummonOfTheStars_1_Reward_7000_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_4_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.NefertitiBust",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_83"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_LunarNewYear2026_RallyOfHeroes_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.HeirloomSealOfTheRealm",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_LunarNewYear2026_RallyOfHeroes_1_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.HamsaHand",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_4_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_Checkpoint_19_PremiumReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_11500_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_4_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.CanopicJar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.DrakkarFigurehead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_4_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_6_Checkpoint_1_CycleRewardPremium_0",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.JapaneseNetsuke",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.BattleEvent_OdysseyEvent_ScyllaDungeon_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.TorchOfPrometheus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.BigBeat_SherlockHolmes_Day7"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_4_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.RuyiJinguBang",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_4_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.GuardianLion",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_214"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_4_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.JollyRoger",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_7790_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_4_Checkpoint_1_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.RuyiJinguBang",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_4_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.Didgeridoo",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_457"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_2_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Ranking_Event_Winter_3_Bracket_4_RankingReward_5"
+    },
+    "relic_definition_id": "relic.ArkOfTheCovenant",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_670"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_740_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.BigBeat_SherlockHolmes_Day14"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_OdysseyEvent_ScyllaDungeon_1_Reward_800"
+    },
+    "relic_definition_id": "relic.TorchOfPrometheus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_11500_4_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_4_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.CanopicJar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_25_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_9630_4_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_JourneyThroughSahara_1_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_320"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_4_Checkpoint_13_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.GuardianLion",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_Odyssey_1_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.Lyre",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_4_Checkpoint_20_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.LunarMeteorite",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_9630_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_6180"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_2_Checkpoint_1_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.RodOfAsclepius",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Lyre",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Planisphere",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_4800_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_3_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.BaguaMirror",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_1230"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_780_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_AncientEgyptEvent_AnubisDungeon_1_Reward_1450"
+    },
+    "relic_definition_id": "relic.BookOfTheDead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_220"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_2_Checkpoint_20_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.BaguaMirror",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_1_Checkpoint_9_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_AncientEgyptEvent_AnubisDungeon_1_Rank_1_Reward_3"
+    },
+    "relic_definition_id": "relic.BookOfTheDead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_1230"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Reward_135"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.SpaceHelmet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_14",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_13",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Lyre",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Odyssey_1_SummonOfTheStars_1_Reward_2500"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_670"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_12",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.LunarMeteorite",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_7790_4_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_11",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.JollyRoger",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_1370"
+    },
+    "relic_definition_id": "relic.DeerstalkerCap",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_10",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.HamsaHand",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Moonlanding_3_SummonOfTheStars_1_Reward_2000"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_1_Checkpoint_1_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TorchOfPrometheus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Reward_225"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_1_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_700"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_4_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.LunarMeteorite",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Moonlanding_3_SummonOfTheStars_1_Rank_1_Reward_2"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AncientEgypt2026_Tutankhamun_Reward_125"
+    },
+    "relic_definition_id": "relic.MaskOfTutankhamun",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_880"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_20",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.SantasBoot",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_700_4_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_19",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.JapaneseNetsuke",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_18",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.TibetanPrayerWheel",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_17",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.SpaceHelmet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_16",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Rare_15",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Planisphere",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_1230"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_2_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Didgeridoo",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Rank_1_Reward_3"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Rank_1_Reward_4"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Rank_1_Reward_2"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Winter_3_Checkpoint_1_CycleReward_0",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.ArkOfTheCovenant",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_2_Checkpoint_1_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_Checkpoint_10_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_11500_6_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Rank_1_Reward_7"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_530"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_664_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Rank_1_Reward_5"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Rank_1_Reward_6"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.BattleEvent_AncientEgyptEvent_AnubisDungeon_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.BookOfTheDead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_1_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_1_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_4_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_2_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Planisphere",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.MaskOfTutankhamun",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_1_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Reward_60"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_9630_5_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_LunarNewYear2026_RallyOfHeroes_1_Reward_20"
+    },
+    "relic_definition_id": "relic.HeirloomSealOfTheRealm",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_740_5_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Moonlanding_3_SummonOfTheStars_1_Reward_2000_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_Moonlanding_2_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.Planisphere",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_220"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.DrakkarFigurehead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.Lyre",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_670"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_1_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_11500_5_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_Moonlanding_1_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.LunarMeteorite",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_9630_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_4_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.CanopicJar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_3_Checkpoint_9_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.GuardianLion",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Odyssey_1_SummonOfTheStars_1_Rank_1_Reward_2"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.SpaceHelmet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_4_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.JollyRoger",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_11500"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Reward_135"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.DeerstalkerCap",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_11500_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_7790_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_320"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_740"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_Odyssey_1_RallyOfHeroes_1_Reward_5000"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.Planisphere",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_320"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_3_Checkpoint_20_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Didgeridoo",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_3_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.BaguaMirror",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_AncientEgyptEvent_AnubisDungeon_1_Reward_710"
+    },
+    "relic_definition_id": "relic.BookOfTheDead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_780_4_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.SpaceHelmet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_1_Reward_225"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_OdysseyOpening2026_RallyOfHeroes_1_Reward_25"
+    },
+    "relic_definition_id": "relic.TheSirenVase",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.HamsaHand",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_740_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_6180_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_1_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_2_Checkpoint_13_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_2_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_9630_5_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_6180_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_3_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_3_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.GuardianLion",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_3_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.DrakkarFigurehead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_3_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.GoldenRaftOfElDorado",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_11500_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_2_Checkpoint_15_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmes2027_Sherlock_Reward_627"
+    },
+    "relic_definition_id": "relic.StudyInScarlet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_JourneyThroughSahara_3_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.BaguaMirror",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_1_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_OdysseyOpening2026_RallyOfHeroes_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.TheSirenVase",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_220"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_6180"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_Checkpoint_20_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.HamsaHand",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_2_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Ranking_Event_Moonlanding_3_Bracket_5_RelicUpgradeWithRelics_RankingReward_5_1"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_70"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_3_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.GuardianLion",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_2_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_1090"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_3_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_2_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.Planisphere",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_2_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_9630_4_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_1_Checkpoint_1_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.SkyDiscOfNebra",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_2_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.BaguaMirror",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_2_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_7790_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Ranking_Event_Moonlanding_3_Bracket_5_RelicUpgradeWithRelics_RankingReward_5_2"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_1_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_1090"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_6180_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_1_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.DrakkarFigurehead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_3_Checkpoint_13_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_4_Checkpoint_4_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_11500"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_11500_4_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Ranking_Event_Odyssey_1_Bracket_5_RelicUpgradeWithRelics_RankingReward_5_1"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_Moonlanding_3_RallyOfHeroes_1_Reward_4000_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_11500_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Legendary_2",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheLycurgusCup",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_2_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.RodOfAsclepius",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Legendary_1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.RhinocerosOfMapungubwe",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_2_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.Didgeridoo",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_1_Checkpoint_15_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_2_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Legendary_Legendary_3",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.ArkOfTheCovenant",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_2_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_4_Checkpoint_1_CycleReward_0",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.NefertitiBust",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Ranking_Event_Odyssey_1_Bracket_5_RelicUpgradeWithRelics_RankingReward_5_2"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_1_Checkpoint_11_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.LunarMeteorite",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_2_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_Moonlanding_3_RallyOfHeroes_1_Reward_1000"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_2_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_2_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_1_Checkpoint_3_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.LunarMeteorite",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_Odyssey_1_RallyOfHeroes_1_Reward_5000_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_2_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.TheHolyGrail",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_9630_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_1_Checkpoint_1_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheAntikytheraMechanism",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_1_Checkpoint_15_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_JourneyThroughSahara_4_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.CanopicJar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Anniversary_2026_Day7"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_4800"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_2_Checkpoint_15_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_3_Checkpoint_15_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_Odyssey_1_SummonOfTheStars_1_Reward_2500_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_7790"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_2_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_OdysseyEvent_ScyllaDungeon_1_Rank_1_Reward_3"
+    },
+    "relic_definition_id": "relic.TorchOfPrometheus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_CommonPromoOverride_Legendary_4",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyOfTheTitanic_2_Checkpoint_15_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_CommonPromoOverride_Legendary_1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.RhinocerosOfMapungubwe",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_CommonPromoOverride_Legendary_2",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.BernoulliBird",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_Odyssey_1_RallyOfHeroes_1_Reward_1250"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_CommonPromoOverride_Legendary_3",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheLycurgusCup",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_1_Checkpoint_9_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_9630_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_1_Checkpoint_1_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.MaskOfTutankhamun",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_2_PromotedReward_3"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_2_PromotedReward_2"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_2_PromotedReward_4"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_2_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.Excalibur",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_6180_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_11500_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_17",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.SpaceHelmet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Rank_3_Reward_2"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_16",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.ScarabBeetle",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.LeaderboardEvent_GoldenSpike_1_ExcavationRally_1_Rank_3_Reward_1"
+    },
+    "relic_definition_id": "relic.UncleSamsCigar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_15",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Planisphere",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_1_Checkpoint_9_RegularReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Odyssey_1_Checkpoint_1_CycleReward_0",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.OdysseusBow",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_2_Checkpoint_16_PremiumReward1",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_JourneyThroughSahara_3_Checkpoint_1_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.BookOfTheDead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AncientEgyptOpening2026_RallyOfHeroes_1_PromotedReward_1"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_ForgeOfVulcan_3_Checkpoint_1_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.GoldenRaftOfElDorado",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Reward_7790_3_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.NarmerPalette",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_1",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Abacus",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_Moonlanding_3_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.SpaceHelmet",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Moonlanding_3_Checkpoint_19_RegularReward1",
+      "rarity": "Rarity_LEGENDARY"
+    },
+    "relic_definition_id": "relic.TheLewisChessmen",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_4",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.CanopicJar",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_5",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Cornucopia",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_2",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.AquilaStandard",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_3",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.BaguaMirror",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.EventPass_ForgeOfVulcan_2_Unlock_1_Reward_2"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_4800_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Reward_7790_2_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.Mjolnir",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_9630"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Event_Winter_3_Checkpoint_1_CycleRewardPremium_0",
+      "rarity": "Rarity_RARE"
+    },
+    "relic_definition_id": "relic.SantasBoot",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_14",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Ouroboros",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_8",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.FalconryGlove",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_13",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Lyre",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_9",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.GuardianLion",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_12",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.LunarMeteorite",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_6",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.Didgeridoo",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_11",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.JollyRoger",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_7",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.DrakkarFigurehead",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.Rift_Relics_Common_Rare_10",
+      "rarity": "Rarity_EPIC"
+    },
+    "relic_definition_id": "relic.HamsaHand",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  },
+  {
+    "base_data": {
+      "id": "relic_reward.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Reward_11500_6_RelicUpgradeWithRelics"
+    },
+    "relic_definition_id": "relic.WatsonsMedicalBag",
+    "@type": "type.googleapis.com/RelicRewardDTO"
+  }
+]

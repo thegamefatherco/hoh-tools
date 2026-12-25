@@ -1,0 +1,218 @@
+{
+  "Base.RewardTypes.BuildingCustomizationReward_Desc": [
+    "Gives you a Customization"
+  ],
+  "Base.RewardTypes.BuildingCustomizationReward_Name": [
+    "New Customization"
+  ],
+  "Base.RewardTypes.EquipmentChestReward_Desc": [
+    "Grants the displayed equipment piece from a unique set."
+  ],
+  "Base.RewardTypes.EquipmentChestReward_Name": [
+    "Equipment"
+  ],
+  "Base.RewardTypes.EventSubscriptionReward_Desc": [
+    "Unlocks all subscription benefits for an Allied Culture"
+  ],
+  "Base.RewardTypes.EventSubscriptionReward_Name": [
+    "Event boost unlocked"
+  ],
+  "Base.RewardTypes.GoodReward_Desc": [
+    "Gives you {0} {1}."
+  ],
+  "Base.RewardTypes.GoodReward_Name": [
+    "Goods"
+  ],
+  "Base.RewardTypes.HeroFragmentReward_Name": [
+    "Hero Fragment"
+  ],
+  "Base.RewardTypes.HeroReward_Name": [
+    "Hero"
+  ],
+  "Base.RewardTypes.IncreaseBazaarLevelReward_Desc": [
+    "Increases the Bazaar Level. New offers will contain larger resource quantities."
+  ],
+  "Base.RewardTypes.IncreaseBazaarLevelReward_Name": [
+    "Bazaar Level Upgrade"
+  ],
+  "Base.RewardTypes.IncreaseBazaarOfferSlotsReward_Desc": [
+    "Unlocks {0} more Bazaar Offer Slot(s) and refreshes all current offers."
+  ],
+  "Base.RewardTypes.IncreaseBazaarOfferSlotsReward_Name": [
+    "Bazaar Offer Slot Extension"
+  ],
+  "Base.RewardTypes.IncreaseBothExpansionRightRewardWithSubType_Desc": [
+    "Allows unlocking {0} regular and {1} premium {2} expansions in {3}."
+  ],
+  "Base.RewardTypes.IncreaseBothExpansionRightRewardWithSubType_Name": [
+    "Increase regular and premium {0} expansion rights"
+  ],
+  "Base.RewardTypes.IncreaseBothExpansionRightReward_Desc": [
+    "Allows unlocking {0} regular and {1} premium expansions in {2}."
+  ],
+  "Base.RewardTypes.IncreaseBothExpansionRightReward_Name": [
+    "Increase regular and premium expansion rights"
+  ],
+  "Base.RewardTypes.IncreaseBuildingLimitRemoved_Description": [
+    "Removes the existing Building Limit"
+  ],
+  "Base.RewardTypes.IncreaseBuildingLimitRemoved_Name": [
+    "Remove Building Limit"
+  ],
+  "Base.RewardTypes.IncreaseBuildingLimit_Desc": [
+    "Allows constructing {0} more {1} building in your city.",
+    "Allows constructing {0} more {1} buildings in your city."
+  ],
+  "Base.RewardTypes.IncreaseBuildingLimit_Name": [
+    "Increase building limits"
+  ],
+  "Base.RewardTypes.IncreasePremiumExpansionRightRewardWithSubType_Desc": [
+    "Allows unlocking {0} more premium {1} expansion in {2}.",
+    "Allows unlocking {0} more premium {1} expansions in your city."
+  ],
+  "Base.RewardTypes.IncreasePremiumExpansionRightRewardWithSubType_Name": [
+    "Increase premium {0} expansion rights"
+  ],
+  "Base.RewardTypes.IncreasePremiumExpansionRightReward_Desc": [
+    "Allows unlocking {0} more premium expansion in {1}.",
+    "Allows unlocking {0} more premium expansions in your city."
+  ],
+  "Base.RewardTypes.IncreasePremiumExpansionRightReward_Name": [
+    "Increase premium expansion rights"
+  ],
+  "Base.RewardTypes.IncreaseRegularExpansionRightRewardWithSubType_Desc": [
+    "Allows unlocking {0} more regular {1} expansion in {2}.",
+    "Allows unlocking {0} more regular {1} expansions in your city."
+  ],
+  "Base.RewardTypes.IncreaseRegularExpansionRightRewardWithSubType_Name": [
+    "Increase regular {0} expansion rights"
+  ],
+  "Base.RewardTypes.IncreaseRegularExpansionRightReward_Desc": [
+    "Allows unlocking {0} more regular expansion in {1}.",
+    "Allows unlocking {0} more regular expansions in your city."
+  ],
+  "Base.RewardTypes.IncreaseRegularExpansionRightReward_Name": [
+    "Increase regular expansion rights"
+  ],
+  "Base.RewardTypes.InventoryItemReward_Desc": [
+    "{0}"
+  ],
+  "Base.RewardTypes.InventoryItemReward_Name": [
+    "New Item"
+  ],
+  "Base.RewardTypes.LabyrinthHeroStatBoostReward_Name": [
+    "Stat Boost"
+  ],
+  "Base.RewardTypes.LabyrinthTemporaryAllyReward_Name": [
+    "Temporary Ally"
+  ],
+  "Base.RewardTypes.LootContainerReward_Desc": [
+    "Contains many different rewards."
+  ],
+  "Base.RewardTypes.LootContainerReward_Name": [
+    "Chest"
+  ],
+  "Base.RewardTypes.MysteryChestReward_Desc": [
+    "Gives you one of many possible rewards."
+  ],
+  "Base.RewardTypes.MysteryChestReward_Name": [
+    "Mystery Chest"
+  ],
+  "Base.RewardTypes.OverflowResourceReward_Converted": [
+    "{0} (+{1} {2})"
+  ],
+  "Base.RewardTypes.OverflowResourceReward_Desc": [
+    "Surplus you cannot use is converted into {0} {1} per {2} {3}."
+  ],
+  "Base.RewardTypes.PresetSlotUnlock_Desc": [
+    "Unlocks Battle Preset Slots"
+  ],
+  "Base.RewardTypes.RegeneratingCapIncreaseMax_Desc": [
+    "Increases your {0} limit by {1}!"
+  ],
+  "Base.RewardTypes.RegeneratingCapIncreaseMax_Name": [
+    "Increase {0} limit"
+  ],
+  "Base.RewardTypes.RelicReward_Name": [
+    "Relic"
+  ],
+  "Base.RewardTypes.RelicStatsIncreaseReward_Desc": [
+    "Boosts the base stats of your Relics by {0}."
+  ],
+  "Base.RewardTypes.RelicStatsIncreaseReward_Name": [
+    "Boost Relics"
+  ],
+  "Base.RewardTypes.ResourceRewardBlueprint_Desc": [
+    "{0} {1} Blueprint. Unlocks and upgrades your Wonders.",
+    "{0} {1} Blueprints. Unlock and upgrade your Wonders."
+  ],
+  "Base.RewardTypes.ResourceRewardWonderMaterial_Desc": [
+    "{0} {1}. Upgrades your Wonders and can be contributed to Wonders of other players."
+  ],
+  "Base.RewardTypes.ResourceReward_Desc": [
+    "Gives you {0} {1}."
+  ],
+  "Base.RewardTypes.ResourceReward_Name": [
+    "Resources"
+  ],
+  "Base.RewardTypes.RewardContainerDefinition_Desc": [
+    "A production can be chosen and assigned to this building. It requires workers and a certain amount of time to be produced."
+  ],
+  "Base.RewardTypes.RewardContainerDefinition_Name": [
+    "Worker Production"
+  ],
+  "Base.RewardTypes.SeasonPassPremiumLaneReward_Desc": [
+    "Unlocks the premium lane with exclusive rewards for the currently running seasonal event."
+  ],
+  "Base.RewardTypes.SeasonPassPremiumLaneReward_Name": [
+    "Event Pass Legendary Ticket unlocked"
+  ],
+  "Base.RewardTypes.SetUnlockedPresetSlotReward_Desc": [
+    "Unlocks the {0}th Battle Preset Slot."
+  ],
+  "Base.RewardTypes.SetUnlockedPresetSlotReward_Name": [
+    "Preset Slot Unlock"
+  ],
+  "Base.RewardTypes.StorageCapReward_Desc": [
+    "Increases your {0} storage by {1}!"
+  ],
+  "Base.RewardTypes.StorageCapReward_Name": [
+    "Increase Storage"
+  ],
+  "Base.RewardTypes.UnlockBuildingUpgrade_Desc": [
+    "Unlocks a {0} upgrade."
+  ],
+  "Base.RewardTypes.UnlockBuildingUpgrade_Name": [
+    "Unlock upgrade"
+  ],
+  "Base.RewardTypes.UnlockBuilding_Desc": [
+    "Unlocks the {0}."
+  ],
+  "Base.RewardTypes.UnlockBuilding_Name": [
+    "Unlock building"
+  ],
+  "Base.RewardTypes.UnlockCity_Desc": [
+    "Unlocks Allied Culture {0}!"
+  ],
+  "Base.RewardTypes.UnlockCity_Name": [
+    "Unlock City"
+  ],
+  "Base.RewardTypes.UnlockFeatureReward_Desc": [
+    "{0} Unlocked"
+  ],
+  "Base.RewardTypes.UnlockFeatureReward_Name": [
+    "New Feature"
+  ],
+  "Base.RewardTypes.UnlockGood_Desc": [
+    "Unlocks {0} production."
+  ],
+  "Base.RewardTypes.UnlockGood_Name": [
+    "Unlock good"
+  ],
+  "Base.RewardTypes.WorkerReward_Desc": [
+    "Dock Workers"
+  ],
+  "Base.RewardTypes.WorkerReward_Name": [
+    "Increases dock worker amount"
+  ]
+}

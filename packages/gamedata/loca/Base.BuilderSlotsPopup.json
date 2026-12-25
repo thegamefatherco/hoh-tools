@@ -1,0 +1,15 @@
+{
+  "Base.BuilderSlotsPopup.Description": [
+    "All building slots are occupied, unlock more build slots or skip your current constructions!"
+  ],
+  "Base.BuilderSlotsPopup.DescriptionWithSubscription": [
+    "All building slots are occupied, unlock more build slots!"
+  ],
+  "Base.BuilderSlotsPopup.Headline": [
+    "Building Slots"
+  ],
+  "Base.BuilderSlotsPopup.SubscriptionDescription": [
+    "Get {0} additional build slot",
+    "Get {0} additional build slots"
+  ]
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "combined_ranking.player-total",
+    "ranking": "RankingType_TOTAL",
+    "combined_rankings": [
+      {
+        "ranking": "RankingType_TOTAL_HERO_POWER",
+        "factor": 1.0
+      }
+    ],
+    "@type": "type.googleapis.com/CombinedPlayerRankingDefinitionDTO"
+  }
+]

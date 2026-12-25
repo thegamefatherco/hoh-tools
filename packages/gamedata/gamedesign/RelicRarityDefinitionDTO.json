@@ -1,0 +1,46 @@
+[
+  {
+    "definition_id": "relic_rarity.5",
+    "components": [
+      {
+        "@type": "type.googleapis.com/SalvageComponentDTO",
+        "id": "salvage_relic_rarity_5",
+        "salvage": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {
+                "id": "salvage_relic_rarity_5_reward"
+              },
+              "resource": "resource.rift_relics_token_common_part",
+              "amount": "4"
+            }
+          ]
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/RelicRarityDefinitionDTO"
+  },
+  {
+    "definition_id": "relic_rarity.4",
+    "components": [
+      {
+        "@type": "type.googleapis.com/SalvageComponentDTO",
+        "id": "salvage_relic_rarity_4",
+        "salvage": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {
+                "id": "salvage_relic_rarity_4_reward"
+              },
+              "resource": "resource.rift_relics_token_common_part",
+              "amount": "2"
+            }
+          ]
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/RelicRarityDefinitionDTO"
+  }
+]

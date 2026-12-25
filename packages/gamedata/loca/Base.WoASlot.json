@@ -1,0 +1,38 @@
+{
+  "Base.WoASlot.Abandoned": [
+    "Abandoned"
+  ],
+  "Base.WoASlot.AbandonedHint": [
+    "All contested slots need to be repaired to garrison this slot."
+  ],
+  "Base.WoASlot.Breached": [
+    "Breached"
+  ],
+  "Base.WoASlot.Capture": [
+    "Capture"
+  ],
+  "Base.WoASlot.Empty": [
+    "Empty"
+  ],
+  "Base.WoASlot.Garrison": [
+    "Garrison"
+  ],
+  "Base.WoASlot.MaxBreachedAlliance": [
+    "Max. {0} attacking alliances allowed."
+  ],
+  "Base.WoASlot.Protected": [
+    "Protected"
+  ],
+  "Base.WoASlot.Repair": [
+    "Repair"
+  ],
+  "Base.WoASlot.SupportRepair": [
+    "Speed Up Repair"
+  ],
+  "Base.WoASlot.UnderRepair": [
+    "Under Repair"
+  ],
+  "Base.WoASlot.Withdraw": [
+    "Withdraw"
+  ]
+}

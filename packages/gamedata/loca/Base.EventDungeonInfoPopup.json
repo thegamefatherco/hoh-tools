@@ -1,0 +1,62 @@
+{
+  "Base.EventDungeonInfoPopup.BattleEvent_AncientEgyptEvent_AnubisDungeon.BossHeader": [
+    "Anubis"
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_AncientEgyptEvent_AnubisDungeon.BossInfo": [
+    "<style=basestat_dark>Anubis</style>, God of the Underworld, brings overwhelming power to battle. His <style=basestat_dark>single target strike</style> deals massive damage to one Hero, able to reach both front and back lines. His <style=basestat_dark>sickle sweep</style> hits all Heroes with <style=basestat_dark>Area Damage</style>.<br><br>At <style=basestat_dark>75%, 50%, and 25% health</style>, Anubis raises <style=basestat_dark>Fallen Heroes</style> from the underworld. These must be defeated before you can continue damaging Anubis.<br><br>Immune to Crowd Control and Debuff effects."
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_AncientEgyptEvent_AnubisDungeon.InfoPopupHeader": [
+    "Anubis' Awakening"
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_AncientEgyptEvent_AnubisDungeon.MiniBossHeader": [
+    "Mini-Bosses"
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_AncientEgyptEvent_AnubisDungeon.MiniBossInfo": [
+    "<style=basestat_dark>Mini-Bosses</style> summoned by Anubis possess <style=basestat_dark>far greater power</style> than normal enemies, with <style=basestat_dark>massively increased HP</style>.<br><br><style=basestat_dark>Mummies</style> may also rise alongside them, adding to the threat with their numbers.<br><br>Defeat all summoned enemies to continue your assault on Anubis."
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_AncientEgyptEvent_AnubisDungeon.StoryDesc": [
+    "The sacred lands of Egypt drown in unnatural darkness. From the depths of Duat, Anubis has emerged. A towering colossus of divine fury who waited eons for this moment. The God of Death walks among the living once more, his army of the reanimated dead rising from their tombs to sweep across the kingdom like a plague. He saw weakness in Egypt's young Pharaoh and seized his chance to shatter the barrier between worlds. Shadows creep through every street. The screams of the innocent echo beneath an eclipsed sun.<br><br>Young Tutankhamun stands defiant, though fear gnaws at his heart. Too young, they whispered. Too weak to lead. But as he watches his people flee in terror, something ignites within him. A fire that no god can extinguish. He will NOT be the Pharaoh who let Egypt fall. He will NOT be forgotten as the king who cowered while darkness consumed everything he swore to protect.<br><br>The call has gone out across time itself. Heroes from every age have answered. Warriors, scholars, legends who've faced impossible odds before. Together with Tut, you form the last line of defense against oblivion. Anubis believes this world is his for the taking, that no mortal can stand against a god's wrath.<br><br>Prove him wrong. Fight back the darkness. Send Anubis back to the abyss where he belongs."
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_AncientEgyptEvent_AnubisDungeon.StoryName": [
+    "Anubis' Awakening"
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_AncientEgyptEvent_AnubisDungeon.StrategyDesc": [
+    "Victory requires careful preparation and tactical thinking. Study the <style=basestat_dark>enemy hero composition</style> and their <style=basestat_dark>positioning</style> on the battlefield. Each Mini-Boss will use their <style=basestat_dark>unique abilities</style> against you. Employ effective <style=basestat_dark>counter-strategies</style> by selecting Heroes that can neutralize their threats.<br><br>The <style=basestat_dark>Color Advantage system</style> is crucial. E.g. bring Blue Heroes to counter Red enemies, and adjust your lineup accordingly.<br><br><style=basestat_dark>Tutankhamun</style> receives a <style=basestat_dark>special boost</style> in this battle mode, making him extremely effective against Anubis and his forces."
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_OdysseyEvent_ScyllaDungeon.BossHeader": [
+    "Scylla"
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_OdysseyEvent_ScyllaDungeon.BossInfo": [
+    "<style=basestat_dark>Scylla</style>, deathless terror of the deep, is no single foe. She fights through her <style=basestat_dark>Maws</style>, the snapping serpent heads that rise from the rocks, each an independent enemy with its own health and a single ability. Sever every Maw across all waves to break her hold on the strait.<br><br>Scylla and her Maws cannot be <style=basestat_dark>Charmed</style>, <style=basestat_dark>Mind-Controlled</style>, <style=basestat_dark>Silenced</style>, or removed from the battlefield. Crowd Control such as <style=basestat_dark>Stun</style> and <style=basestat_dark>Freeze</style>, stat reductions, and damage-over-time effects all still take hold, so do not abandon those tactics."
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_OdysseyEvent_ScyllaDungeon.InfoPopupHeader": [
+    "Scylla's Ambush"
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_OdysseyEvent_ScyllaDungeon.MiniBossHeader": [
+    "Scylla's Abilities"
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_OdysseyEvent_ScyllaDungeon.MiniBossInfo": [
+    "Each <style=basestat_dark>Maw</style> wields a single ability from Scylla's arsenal. Learn to read them at a glance:<br><br><style=basestat_dark>Single Strike</style> - lashes out at one Hero on the front or back line.<br><style=basestat_dark>Area Strike</style> - sweeps every Hero with Area Damage.<br><style=basestat_dark>Bleed</style> - sinks fangs into your sturdiest Hero, inflicting damage over time.<br><style=basestat_dark>Defense Reduction</style> - strips a Hero's Defense, leaving them exposed.<br><style=basestat_dark>Stun</style> - locks a Hero out of the fight.<br><style=basestat_dark>Attack Boost</style> - empowers a fellow Maw's Attack.<br><style=basestat_dark>Defense Boost</style> - hardens a fellow Maw against your blows.<br><style=basestat_dark>Critical Frenzy</style> - grants a fellow Maw a surge of Critical Chance.<br><style=basestat_dark>Healing Aura</style> - mends the most wounded Maw, undoing your chip damage.<br><style=basestat_dark>Summon Minions</style> - calls a swarm of Minions into the heart of your formation."
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_OdysseyEvent_ScyllaDungeon.StoryDesc": [
+    "The seas of the world darken as your fleet enters the cursed strait. On either side, knife-edged cliffs claw at the heavens, and from the hollowed stone comes a sound no sailor forgets.<br><br>A hiss.<br>A shriek.<br>A hunger no oar can outrun.<br><br>From her cavern rises Scylla, deathless terror of the deep. An ancient horror of the rocks. She has waited in shadow for the next hull to pass too near. Crews vanish in her grasp. Oars go silent in her wake.<br><br>Even Odysseus, breaker of sieges and master of cunning, once paid her toll in blood: six of his finest sailors torn from his decks in a single, helpless pass.<br><br>But this time, you do not come to survive.<br>You come to end her.<br><br>With storm-forged power in your hands and legendary champions at your side, you will do what fear forbade: strike Scylla head-on, sever every snapping maw, and wrench these waters from her terror forever.<br><br>Rally your heroes. Command the lightning.<br>Break the beast, survive the passage, then set your sails for home."
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_OdysseyEvent_ScyllaDungeon.StoryName": [
+    "Scylla's Ambush"
+  ],
+  "Base.EventDungeonInfoPopup.BattleEvent_OdysseyEvent_ScyllaDungeon.StrategyDesc": [
+    "Victory requires careful preparation and tactical thinking. The <style=basestat_dark>Color Advantage system</style> is crucial. E.g. bring Blue Heroes to counter Red enemies, and adjust your lineup accordingly.<br><br><style=basestat_dark>Lightning Weakness:</style> Scylla, all her Maws, and her Minions share an inherent weakness to <style=basestat_dark>Lightning Damage</style>, which applies a flat damage multiplier against every Maw type.<br><br><style=basestat_dark>Odysseus</style> receives a <style=basestat_dark>powerful mode buff</style> in this battle and wields Lightning Damage, making him devastatingly effective against Scylla and her forces.<br><br>Each stage enforces <style=basestat_dark>alternating Hero slot requirements</style>: certain slots only accept Heroes of specific <style=basestat_dark>Classes</style>, so plan your roster around the stage's restrictions before you commit.<br><br>Every stage also presents a <style=basestat_dark>unique ability setup</style>. Study which Maw abilities each stage fields and bring Heroes that <style=basestat_dark>synergize</style> against them, or that can <style=basestat_dark>negate</style> Scylla's strategies outright."
+  ],
+  "Base.EventDungeonInfoPopup.BattleTabName": [
+    "Info"
+  ],
+  "Base.EventDungeonInfoPopup.MiniBossHeader": [
+    "Mini-Bosses"
+  ],
+  "Base.EventDungeonInfoPopup.StoryTabName": [
+    "Story"
+  ],
+  "Base.EventDungeonInfoPopup.StrategyHeader": [
+    "Strategy"
+  ]
+}

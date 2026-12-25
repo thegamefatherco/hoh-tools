@@ -1,0 +1,59 @@
+{
+  "Base.CampaignPanel.AwaitingRewards": [
+    "Waiting for rewards"
+  ],
+  "Base.CampaignPanel.Battle": [
+    "Battle"
+  ],
+  "Base.CampaignPanel.Campaign": [
+    "Campaign"
+  ],
+  "Base.CampaignPanel.Conquer": [
+    "Conquer"
+  ],
+  "Base.CampaignPanel.ContentTeaserFloatingText": [
+    "New campaign content coming soon!"
+  ],
+  "Base.CampaignPanel.Difficulty": [
+    "Difficulty"
+  ],
+  "Base.CampaignPanel.DifficultyFormat": [
+    "<b>{0}</b> Difficulty"
+  ],
+  "Base.CampaignPanel.DifficultyRequirementText": [
+    "Win Encounter {0} in {1} to unlock it."
+  ],
+  "Base.CampaignPanel.FirstTimeBannerLockedMessage": [
+    "Solve the previous encounters first!"
+  ],
+  "Base.CampaignPanel.HelpBoudiccaMessage": [
+    "Solve the previous encounters first!"
+  ],
+  "Base.CampaignPanel.HelpGrokMessage": [
+    "Defeat all bandits in this village to reach Grok!"
+  ],
+  "Base.CampaignPanel.NextDifficultyAvailable": [
+    "*New Difficulty Mode is available."
+  ],
+  "Base.CampaignPanel.NextDifficultyUnlocked": [
+    "New Difficulty unlocked!"
+  ],
+  "Base.CampaignPanel.Region": [
+    "Region"
+  ],
+  "Base.CampaignPanel.RegionRewards": [
+    "Region Rewards"
+  ],
+  "Base.CampaignPanel.Rewards": [
+    "Rewards"
+  ],
+  "Base.CampaignPanel.difficulty.Extreme": [
+    "Extreme"
+  ],
+  "Base.CampaignPanel.difficulty.Hard": [
+    "Hard"
+  ],
+  "Base.CampaignPanel.difficulty.Normal": [
+    "Normal"
+  ]
+}

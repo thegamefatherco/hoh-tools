@@ -1,0 +1,23 @@
+{
+  "Base.RelicFilterPopover.All": [
+    "All"
+  ],
+  "Base.RelicFilterPopover.Default": [
+    "Default"
+  ],
+  "Base.RelicFilterPopover.DoNotStackIdentical": [
+    "Do not stack identical"
+  ],
+  "Base.RelicFilterPopover.HideAssigned": [
+    "Hide assigned"
+  ],
+  "Base.RelicFilterPopover.Level": [
+    "Level"
+  ],
+  "Base.RelicFilterPopover.NoClass": [
+    "No Class"
+  ],
+  "Base.RelicFilterPopover.Stars": [
+    "Stars"
+  ]
+}

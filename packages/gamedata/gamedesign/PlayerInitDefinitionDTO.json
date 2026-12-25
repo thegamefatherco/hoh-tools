@@ -1,0 +1,186 @@
+[
+  {
+    "id": "player_init.PlayerInit_IberianEra_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_AgeOfTheFranks_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_AgeOfTheFranks_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_KingdomOfSicily_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_AgeOfTheFranks_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_KingdomOfSicily_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_KingdomOfSicily_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_EarlyRome_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_EarlyRome_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_EarlyRome_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_FeudalAge_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_FeudalAge_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_FeudalAge_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_LateGothicEra_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_LateGothicEra_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_RomanEmpire_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_DawnAge",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_LateGothicEra_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_ClassicGreece_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_BronzeAge_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_ClassicGreece_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_BronzeAge_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_RomanEmpire_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_RomanEmpire_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_ClassicGreece_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_BronzeAge_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_Onboarding_Completed",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_HighMiddleAges_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_HighMiddleAges_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_ByzantineEra_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_HighMiddleAges_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_ByzantineEra_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_ByzantineEra_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_MinoanEra_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_MinoanEra_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_MinoanEra_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_EarlyGothicEra_0_BETA",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_HanseaticEra_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_HanseaticEra_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_StoneAge",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_HanseaticEra_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_EarlyGothicEra_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_EarlyGothicEra_2",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_IberianEra_1",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_EarlyGothicEra_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  },
+  {
+    "id": "player_init.PlayerInit_IberianEra_0",
+    "@type": "type.googleapis.com/PlayerInitDefinitionDTO"
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "Base.EventPass.ForgeOfVulcan2BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic relic <nobr><style=epic>Falconry Glove</style></nobr> immediately!"
+  ],
+  "Base.EventPass.ForgeOfVulcan2MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br>Start gathering prizes all over again, with even more epic <style=epic>Relics</style> and another legendary <nobr><style=legendary>Excalibur</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.ForgeOfVulcan3BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic Relic <nobr><style=epic>Drakkar Figurehead</style></nobr> immediately!"
+  ],
+  "Base.EventPass.ForgeOfVulcan3MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br><br>After completing the Grand Prize Track once, the required Progress Points to unlock Grand Prizes increases from <b>8</b> to <b>10</b>. For all subsequent completions, the required Progress Points further increase from <b>10</b> to <b>12</b>.<br><br>Start gathering prizes all over again, with even more epic <style=epic>Relics</style> and another legendary Relic <nobr><style=legendary>Muisca Raft</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.ForgeOfVulcan4BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic Relic <nobr><style=epic>Jolly Roger</style></nobr> immediately!"
+  ],
+  "Base.EventPass.ForgeOfVulcan4MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br><br>After completing the Grand Prize Track once, the required Progress Points to unlock Grand Prizes increases from <b>8</b> to <b>10</b>. For all subsequent completions, the required Progress Points further increase from <b>10</b> to <b>12</b>.<br><br>Start gathering prizes all over again, with even more epic <style=epic>Relics</style> and another legendary Relic <nobr><style=legendary>Ruyi Jingu Bang</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.ForgeOfVulcanBuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic relic <nobr><style=epic>Aquila Standard</style></nobr> immediately!"
+  ],
+  "Base.EventPass.ForgeOfVulcanMoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br>Start gathering prizes all over again, with even more epic <style=epic>Relics</style> and another legendary <nobr><style=legendary>Torch of Prometheus</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.JourneyOfTheTitanic2BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic Relic <nobr><style=epic>Didgeridoo</style></nobr> immediately!"
+  ],
+  "Base.EventPass.JourneyOfTheTitanic2MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br><br>After completing the Grand Prize Track once, the required Progress Points to unlock Grand Prizes increases from <b>8</b> to <b>10</b>. For all subsequent completions, the required Progress Points further increase from <b>10</b> to <b>12</b>.<br><br>Start gathering prizes all over again, with even more epic <style=epic>Relics</style> and another legendary Relic <nobr><style=legendary>Rod of Asclepius</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.JourneyOfTheTitanic3BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get a legendary <nobr><style=legendary>Chakram</style></nobr> of the <nobr><style=legendary>Dharma</style></nobr> equipment set immediately!"
+  ],
+  "Base.EventPass.JourneyOfTheTitanic3MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br><br>After completing the Grand Prize Track once, the required Progress Points to unlock Grand Prizes increases from <b>8</b> to <b>10</b>. For all subsequent completions, the required Progress Points further increase from <b>10</b> to <b>12</b>.<br><br>Start gathering prizes, with even more legendary <nobr><style=legendary>Rewards</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.JourneyOfTheTitanic4BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get a legendary <nobr><style=legendary>Countess' Gatling</style></nobr> of the <nobr><style=legendary>Countess</style></nobr> equipment set immediately!"
+  ],
+  "Base.EventPass.JourneyOfTheTitanic4MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey with even more rewards!<br><br>After completing the Grand Prize Track for the second time, the required Progress Points to unlock Grand Prizes increases from <b>8</b> to <b>10</b>. For all subsequent completions, the required Progress Points further increase from <b>10</b> to <b>12</b>.<br><br>Continue gathering prizes, with even more legendary <nobr><style=legendary>Rewards</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.JourneyOfTheTitanicBuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic Relic <nobr><style=epic>Guardian Lion</style></nobr> immediately!"
+  ],
+  "Base.EventPass.JourneyOfTheTitanicMoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br><br>After completing the Grand Prize Track once, the required Progress Points to unlock Grand Prizes increases from <b>8</b> to <b>10</b>. For all subsequent completions, the required Progress Points further increase from <b>10</b> to <b>12</b>.<br><br>Start gathering prizes all over again, with even more epic <style=epic>Relics</style> and another legendary Relic <nobr><style=legendary>The Antikythera Mechanism</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.JourneyThroughSahara2BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic Relic <nobr><style=epic>Ouroboros</style></nobr> immediately!"
+  ],
+  "Base.EventPass.JourneyThroughSahara2MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br>Start gathering prizes all over again, with even more epic <style=epic>Relics</style> and another legendary Relic <nobr><style=legendary>The Holy Grail</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.JourneyThroughSahara3BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic Relic <nobr><style=epic>Bagua Mirror</style></nobr> immediately!"
+  ],
+  "Base.EventPass.JourneyThroughSahara3MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br><br>After completing the Grand Prize Track for the second time, the required Progress Points to unlock Grand Prizes increases from <b>8</b> to <b>10</b>. For all subsequent completions, the required Progress Points further increase from <b>10</b> to <b>12</b>.<br><br>Start gathering prizes all over again, with even more epic <style=epic>Relics</style> and another legendary Relic <nobr><style=legendary>Book of the Dead</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.JourneyThroughSahara4BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic Relic <nobr><style=epic>Canopic Jar</style></nobr> immediately!"
+  ],
+  "Base.EventPass.JourneyThroughSahara4MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br><br>After completing the Grand Prize Track for the second time, the required Progress Points to unlock Grand Prizes increases from <b>8</b> to <b>10</b>. For all subsequent completions, the required Progress Points further increase from <b>10</b> to <b>12</b>.<br><br>Start gathering prizes all over again, with even more epic <style=epic>Relics</style> and another legendary Relic <nobr><style=legendary>Nefertiti Bust</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.JourneyThroughSahara5BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get a legendary <nobr><style=legendary>Signet Ring</style></nobr> of the <nobr><style=legendary>Royal Egyptian</style></nobr> equipment set immediately!"
+  ],
+  "Base.EventPass.JourneyThroughSahara5MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey with even more rewards!<br><br>After completing the Grand Prize Track for the second time, the required Progress Points to unlock Grand Prizes increases from <b>8</b> to <b>10</b>. For all subsequent completions, the required Progress Points further increase from <b>10</b> to <b>12</b>.<br><br>Continue gathering prizes, with even more legendary <nobr><style=legendary>Rewards</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.JourneyThroughSaharaBuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic Relic <nobr><style=epic>Scarab Beetle</style></nobr> immediately!"
+  ],
+  "Base.EventPass.JourneyThroughSaharaMoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br>Start gathering prizes all over again, with even more epic <style=epic>Relics</style> and another legendary <nobr><style=legendary>Mask of Tutankhamun</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.MoonLanding1BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic Relic <nobr><style=epic>Lunar Meteorite</style></nobr> immediately!"
+  ],
+  "Base.EventPass.MoonLanding1MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br><br>After completing the Grand Prize Track once, the required Progress Points to unlock Grand Prizes increases from <b>8</b> to <b>10</b>. For all subsequent completions, the required Progress Points further increase from <b>10</b> to <b>12</b>.<br><br>Start gathering prizes all over again, with even more epic <style=epic>Relics</style> and another legendary <nobr><style=legendary>Sky Disc of Nebra</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.MoonLanding2BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get the epic Relic <nobr><style=epic>Planisphere</style></nobr> immediately!"
+  ],
+  "Base.EventPass.MoonLanding2MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey as all rewards reset!<br><br>After completing the Grand Prize Track for the second time, the required Progress Points to unlock Grand Prizes increases from <b>8</b> to <b>10</b>. For all subsequent completions, the required Progress Points further increase from <b>10</b> to <b>12</b>.<br><br>Start gathering prizes all over again, with even more epic <style=epic>Relics</style> and another legendary <nobr><style=legendary>Mjolnir</style></nobr> up for grabs!"
+  ],
+  "Base.EventPass.Winter2BuyGoldPassText": [
+    "Take part to earn exclusive rewards and get a legendary <nobr><style=legendary>Ring</style></nobr> of the <nobr><style=legendary>King</style></nobr> equipment set immediately!"
+  ],
+  "Base.EventPass.Winter2MoreContentText": [
+    "When you reach the final checkpoint, get ready to continue your event journey with even more rewards!<br><br>After completing the Grand Prize Track for the second time, the required Progress Points to unlock Grand Prizes increases from <b>8</b> to <b>10</b>. For all subsequent completions, the required Progress Points further increase from <b>10</b> to <b>12</b>.<br><br>Continue gathering prizes, with even more legendary <nobr><style=legendary>Rewards</style></nobr> up for grabs!"
+  ]
+}

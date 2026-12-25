@@ -1,0 +1,83 @@
+{
+  "Base.ChestEvents.Event_Celts_2023_Name": [
+    "Celtic Event"
+  ],
+  "Base.ChestEvents.Event_ForgeOfVulcan_1_Name": [
+    "Forge of Vulcan"
+  ],
+  "Base.ChestEvents.Event_ForgeOfVulcan_2_Name": [
+    "Forge of Vulcan"
+  ],
+  "Base.ChestEvents.Event_ForgeOfVulcan_3_Name": [
+    "Forge of Vulcan"
+  ],
+  "Base.ChestEvents.Event_ForgeOfVulcan_4_Name": [
+    "Forge of Vulcan"
+  ],
+  "Base.ChestEvents.Event_ForgeOfVulcan_5_Name": [
+    "Forge of Vulcan"
+  ],
+  "Base.ChestEvents.Event_ForgeOfVulcan_6_Name": [
+    "Forge of Vulcan"
+  ],
+  "Base.ChestEvents.Event_GoldenSpike_1_Name": [
+    "Grant's Iron Road"
+  ],
+  "Base.ChestEvents.Event_Greek_2023_Name": [
+    "Ancient Greek Event"
+  ],
+  "Base.ChestEvents.Event_JourneyOfTheTitanic_1_Name": [
+    "Journey of the Titanic"
+  ],
+  "Base.ChestEvents.Event_JourneyOfTheTitanic_3_Name": [
+    "Ashoka’s Titanic Adventure"
+  ],
+  "Base.ChestEvents.Event_JourneyOfTheTitanic_4_Name": [
+    "Journey of the Titanic"
+  ],
+  "Base.ChestEvents.Event_JourneyThroughSahara_1_Name": [
+    "Journey through Sahara"
+  ],
+  "Base.ChestEvents.Event_JourneyThroughSahara_2_Name": [
+    "Journey through Sahara"
+  ],
+  "Base.ChestEvents.Event_JourneyThroughSahara_3_Name": [
+    "Journey through Sahara"
+  ],
+  "Base.ChestEvents.Event_JourneyThroughSahara_4_Name": [
+    "Path of the Desert Jackal"
+  ],
+  "Base.ChestEvents.Event_JourneyThroughSahara_5_Name": [
+    "Hatshepsut's Sands of Punt"
+  ],
+  "Base.ChestEvents.Event_Moonlanding_1_Name": [
+    "The Moon Landing"
+  ],
+  "Base.ChestEvents.Event_Moonlanding_2_Name": [
+    "The Moon Landing"
+  ],
+  "Base.ChestEvents.Event_Moonlanding_3_Name": [
+    "The Moon Landing"
+  ],
+  "Base.ChestEvents.Event_Moonlanding_4_Name": [
+    "The Moon Landing"
+  ],
+  "Base.ChestEvents.Event_VictorianSherlock_1_Name": [
+    "Mycroft's Secret Line"
+  ],
+  "Base.ChestEvents.Event_Winter_2_Name": [
+    "Tell's Winter Tale"
+  ],
+  "Base.ChestEvents.Event_Winter_3_Name": [
+    "Winter Wonderland"
+  ],
+  "Base.ChestEvents.Event_Winter_Name": [
+    "Winter event"
+  ],
+  "Base.ChestEvents.Event_WorldFair_Name": [
+    "World Fair Event"
+  ],
+  "Base.ChestEvents.SeasonPass_Name": [
+    "Season Pass"
+  ]
+}

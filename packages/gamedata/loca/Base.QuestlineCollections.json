@@ -1,0 +1,20 @@
+{
+  "Base.QuestlineCollections.QuestlineCollection_Alliance_Name": [
+    "Alliance Quests"
+  ],
+  "Base.QuestlineCollections.QuestlineCollection_CityProgress_Name": [
+    "City Quests"
+  ],
+  "Base.QuestlineCollections.QuestlineCollection_Equipment_Tasks_Name": [
+    "Historic Battles"
+  ],
+  "Base.QuestlineCollections.QuestlineCollection_MapProgress_Name": [
+    "Campaign Map Quests"
+  ],
+  "Base.QuestlineCollections.QuestlineCollection_TeslaStorm1_Name": [
+    "Tesla Storms"
+  ],
+  "Base.QuestlineCollections.QuestlineCollection_TeslaStorm2_Name": [
+    "Tesla Storms"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "Base.BazaarOffersPanel.BuySlot": [
+    "Unlock Slot"
+  ],
+  "Base.BazaarOffersPanel.Header": [
+    "Available Offers"
+  ],
+  "Base.BazaarOffersPanel.LockedSlot": [
+    "Research Required"
+  ],
+  "Base.BazaarOffersPanel.NavBarTitle": [
+    "Bazaar"
+  ],
+  "Base.BazaarOffersPanel.NoOffersFound": [
+    "No offers found"
+  ],
+  "Base.BazaarOffersPanel.RefreshInfo": [
+    "Offers refresh in: {0}"
+  ],
+  "Base.BazaarOffersPanel.RefreshNow": [
+    "Refresh Now"
+  ],
+  "Base.BazaarOffersPanel.UnlockSlotInfo": [
+    "Buying a new Bazaar offer slot will also instantly refresh all offers."
+  ]
+}

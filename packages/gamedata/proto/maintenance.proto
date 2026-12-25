@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+import "google/protobuf/duration.proto";
+import "google/protobuf/timestamp.proto";
+
+message MaintenanceSequenceStartedPush {
+  google.protobuf.Timestamp downtime_start = 1;
+  google.protobuf.Duration estimated_duration = 2;
+}
+
+message MaintenanceSequenceCancelledPush {
+}

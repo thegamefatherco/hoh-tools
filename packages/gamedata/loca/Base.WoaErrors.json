@@ -1,0 +1,68 @@
+{
+  "Base.WoaErrors.WoACannotHealOutsideAlliance": [
+    "You can only heal heroes within your own alliance."
+  ],
+  "Base.WoaErrors.WoAEventNotActive": [
+    "The Battle for Atlantis event is currently not active."
+  ],
+  "Base.WoaErrors.WoAHealingItemKnockedOutMismatch": [
+    "This healing item cannot be used on this hero right now."
+  ],
+  "Base.WoaErrors.WoAHeroAlreadyAtFullHealth": [
+    "A hero you tried to heal is already at full health."
+  ],
+  "Base.WoaErrors.WoAMaxAttackingAlliances": [
+    "You cannot attack this location because the max. number of attacking alliances has already been reached."
+  ],
+  "Base.WoaErrors.WoAMaxRepairingPlayersReached": [
+    "The maximum number of players repairing has been reached already."
+  ],
+  "Base.WoaErrors.WoANotInAlliance": [
+    "You need to be in an alliance to participate in Battle for Atlantis."
+  ],
+  "Base.WoaErrors.WoANotInConflictPhase": [
+    "This action is only available during the conflict phase."
+  ],
+  "Base.WoaErrors.WoANotInDivision": [
+    "You are not assigned to a division in this event."
+  ],
+  "Base.WoaErrors.WoAOutOfSync": [
+    "Your game data was out of sync and has been refreshed."
+  ],
+  "Base.WoaErrors.WoAPoiContested": [
+    "Cannot withdraw from contested Point of Interest."
+  ],
+  "Base.WoaErrors.WoAPoiNotControlled": [
+    "Attack failed! Your alliance no longer controls an adjacent territory connected to this target."
+  ],
+  "Base.WoaErrors.WoAPoiNotUnlocked": [
+    "This location has not been unlocked yet."
+  ],
+  "Base.WoaErrors.WoAPoiOwnedByAlliance": [
+    "This location is already owned by your alliance."
+  ],
+  "Base.WoaErrors.WoAPoiUnderShield": [
+    "This location is currently protected by a Battle Shield."
+  ],
+  "Base.WoaErrors.WoASlotNotAvailable": [
+    "This slot's state has changed. Please check the current situation and try again."
+  ],
+  "Base.WoaErrors.WoASlotStateChangedAttackBreached": [
+    "This slot has already been breached by someone else."
+  ],
+  "Base.WoaErrors.WoASlotStateChangedAttackShielded": [
+    "This slot is now protected by a Battle Shield and cannot be attacked."
+  ],
+  "Base.WoaErrors.WoASlotStateChangedGarrisonBreached": [
+    "This slot has been breached and can no longer be garrisoned."
+  ],
+  "Base.WoaErrors.WoASlotStateChangedGarrisonGarrisoned": [
+    "This slot has already been garrisoned by another player."
+  ],
+  "Base.WoaErrors.WoASlotStateChangedRepairEmpty": [
+    "This slot has already been fully repaired."
+  ],
+  "Base.WoaErrors.WoASlotStateChangedRepairShielded": [
+    "This slot has already been repaired."
+  ]
+}

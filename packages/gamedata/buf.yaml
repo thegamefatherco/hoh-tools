@@ -1,0 +1,6 @@
+version: v2
+modules:
+  - path: proto
+    # The api/ service protos are copied along with proto/**, but hoh-tools only decodes messages.
+    excludes:
+      - proto/api

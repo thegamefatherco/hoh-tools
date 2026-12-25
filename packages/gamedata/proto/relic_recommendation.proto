@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+message RelicRecommendationDefinitionDTO {
+  string definition_id = 1;
+  map<string, RelicRecommendationListDTO> relics_by_hero_definition_id = 2;
+  map<string, string> best_hero_definition_id_by_relic_definition_id = 3;
+}
+
+message RelicRecommendationListDTO {
+  repeated string relic_definition_ids = 1;
+}

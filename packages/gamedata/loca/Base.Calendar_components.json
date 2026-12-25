@@ -1,0 +1,1256 @@
+{
+  "Base.Calendar_components.AncientEgypt2026_Tutankhamun_Desc": [
+    "<p>Ready to join the forces in an attempt to stop Anubis' Awakening? Recruit Tutankhamun, a Legendary 5-star Defender, to your collection!</p><p>Log in to the game on 7 different days to earn this master Defender, and get his Awakening Token after 14 days of logging in. Tutankhamun is a powerful Defender who upon defeat rises to a stronger flying form, and has a lifesteal aura - damaging nearby enemies while healing himself in return. He's the perfect hero to fight Anubis!</p><p>Start the Tutankhamun login event before May 1st, to ensure you get him. Don't miss out on this chance!</p>"
+  ],
+  "Base.Calendar_components.AncientEgypt2026_Tutankhamun_Name": [
+    "Tutankhamun's Rise to Power"
+  ],
+  "Base.Calendar_components.AnubisAwakening_Desc": [
+    "<p>Anubis has awakened!</p><p>Log in on 7 different days to get the Legendary hero, Tutankhamun. Summon the fearless Nefertiti with her fierce panther, and help the Egyptian characters fight the dark powers of Anubis. Rally your heroes to clear the battlefield for exclusive equipment pieces, the Legendary Book of Dead Relic, and many more rewards!</p><p>Don't miss your chance to save Ancient Egypt!</p>"
+  ],
+  "Base.Calendar_components.AnubisAwakening_Name": [
+    "Anubis' Awakening"
+  ],
+  "Base.Calendar_components.EventCity_AncientEgyptEvent_HorusTemple_Desc": [
+    "<p>Build your magnificent Egyptian civilization from the ground up into a force to be reckoned with. Gather essential resources to upgrade the mighty Horus Temple, earning bountiful rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate prize - the coveted Anubis' Awakening Antimatter, which grants you the chance to win 3 exclusive Egypt heroes who will turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.EventCity_AncientEgyptEvent_HorusTemple_Name": [
+    "Allied Cultures: Ancient Egypt - Horus"
+  ],
+  "Base.Calendar_components.EventCity_Arabia_CityOfBrass_Desc": [
+    "<p>Establish your thriving Arabian kingdom from the ground up into a realm to be admired. Collect vital resources to restore the majestic City of Brass, earning abundant rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate treasure - the coveted Arabia Antimatter, which grants you the opportunity to unlock 3 exclusive Arabia heroes who will shift the balance of power in your favor with their strategic brilliance and legendary prowess!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Arabia_CityOfBrass_Name": [
+    "Allied Cultures: Arabia - City of Brass"
+  ],
+  "Base.Calendar_components.EventCity_Arabia_NoriasOfHama_Desc": [
+    "<p>Establish your thriving Arabian kingdom from the ground up into a realm to be admired. Collect vital resources to restore the majestic Norias of Hama, earning abundant rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate treasure - the coveted Arabia Antimatter, which grants you the opportunity to unlock 3 exclusive Arabia heroes who will shift the balance of power in your favor with their strategic brilliance and legendary prowess!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Arabia_NoriasOfHama_Name": [
+    "Allied Cultures: Arabia - Norias of Hama"
+  ],
+  "Base.Calendar_components.EventCity_Arabia_Petra_Desc": [
+    "<p>Establish your thriving Arabian kingdom from the ground up into a realm to be admired. Collect vital resources to restore the majestic Petra, earning abundant rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate treasure - the coveted Arabia Antimatter, which grants you the opportunity to unlock 3 exclusive Arabia heroes who will shift the balance of power in your favor with their strategic brilliance and legendary prowess!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Arabia_Petra_Name": [
+    "Allied Cultures: Arabia - Petra"
+  ],
+  "Base.Calendar_components.EventCity_China_ForbiddenCity_Desc": [
+    "<p>Build your magnificent Chinese empire from the ground up into a force to be reckoned with. Gather essential resources to reconstruct the majestic Forbidden City, earning bountiful rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate prize - the coveted Chinese Antimatter, which grants you the chance to win 3 exclusive Chinese heroes who will turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.EventCity_China_ForbiddenCity_Name": [
+    "Allied Cultures: China - Forbidden City"
+  ],
+  "Base.Calendar_components.EventCity_China_GreatWall_Desc": [
+    "<p>Build your magnificent Chinese empire from the ground up into a force to be reckoned with. Gather essential resources to reconstruct the majestic Great Wall, earning bountiful rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate prize - the coveted Chinese Antimatter, which grants you the chance to win 3 exclusive Chinese heroes who will turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.EventCity_China_GreatWall_Name": [
+    "Allied Cultures: China - Great Wall"
+  ],
+  "Base.Calendar_components.EventCity_China_TerracottaArmy_Desc": [
+    "<p>Build your magnificent Chinese empire from the ground up into a force to be reckoned with. Gather essential resources to reconstruct the majestic Terracotta Army, earning bountiful rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate prize - the coveted Chinese Antimatter, which grants you the chance to win 3 exclusive Chinese heroes who will turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.EventCity_China_TerracottaArmy_Name": [
+    "Allied Cultures: China - Terracotta Army"
+  ],
+  "Base.Calendar_components.EventCity_Egypt_AbuSimbel_Desc": [
+    "<p>Build your magnificent Egyptian civilization from the ground up into a force to be reckoned with. Gather essential resources to upgrade the mighty Abu Simbel, earning bountiful rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate prize - the coveted Egypt Antimatter, which grants you the chance to win 3 exclusive Egypt heroes who will turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Egypt_AbuSimbel_Name": [
+    "Allied Cultures: Egypt - Abu Simbel"
+  ],
+  "Base.Calendar_components.EventCity_Egypt_CheopsPyramid_Desc": [
+    "<p>Build your magnificent Egyptian civilization from the ground up into a force to be reckoned with. Gather essential resources to upgrade the mighty Cheops Pyramid, earning bountiful rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate prize - the coveted Egypt Antimatter, which grants you the chance to win 3 exclusive Egypt heroes who will turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Egypt_CheopsPyramid_Name": [
+    "Allied Cultures: Egypt - Cheops Pyramid"
+  ],
+  "Base.Calendar_components.EventCity_Egypt_GreatSphinx_Desc": [
+    "<p>Build your magnificent Egyptian civilization from the ground up into a force to be reckoned with. Gather essential resources to upgrade the mighty Great Sphinx, earning bountiful rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate prize - the coveted Egypt Antimatter, which grants you the chance to win 3 exclusive Egypt heroes who will turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Egypt_GreatSphinx_Name": [
+    "Allied Cultures: Egypt - Great Sphinx"
+  ],
+  "Base.Calendar_components.EventCity_Ithaka_PenelopesHearth_Desc": [
+    "<p>Build your magnificent Ithaka city from the ground up, and prepare for Odysseus' Homecoming. Gather essential resources to upgrade the Penelope's Hearth, earning bountiful rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate prize - the coveted Great Odyssey Antimatter, which grants you the chance to win 3 exclusive heroes who will turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Ithaka_PenelopesHearth_Name": [
+    "Penelope's Hearth"
+  ],
+  "Base.Calendar_components.EventCity_Mayas_ChichenItza_Desc": [
+    "<p>Build your powerful Maya empire from the ground up into a civilization to be reckoned with. Collect vital resources to restore the majestic Pyramid at Chichen Itza, earning rich rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate treasure - the coveted Maya Antimatter, which grants you the opportunity to unlock 3 exclusive Maya warriors who will shift the balance of power in your favor with their ancestral knowledge and divine blessings!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Mayas_ChichenItza_Name": [
+    "Allied Cultures: Maya - Chichen Itza"
+  ],
+  "Base.Calendar_components.EventCity_Mayas_SayilPalace_Desc": [
+    "<p>Build your powerful Maya empire from the ground up into a civilization to be reckoned with. Collect vital resources to restore the majestic Sayil Palace, earning rich rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate treasure - the coveted Maya Antimatter, which grants you the opportunity to unlock 3 exclusive Maya warriors who will shift the balance of power in your favor with their ancestral knowledge and divine blessings!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Mayas_SayilPalace_Name": [
+    "Allied Cultures: Maya - Sayil Palace"
+  ],
+  "Base.Calendar_components.EventCity_Mayas_Tikal_Desc": [
+    "<p>Build your powerful Maya empire from the ground up into a civilization to be reckoned with. Collect vital resources to restore the majestic Tikal, earning rich rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate treasure - the coveted Maya Antimatter, which grants you the opportunity to unlock 3 exclusive Maya warriors who will shift the balance of power in your favor with their ancestral knowledge and divine blessings!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Mayas_Tikal_Name": [
+    "Allied Cultures: Maya - Tikal"
+  ],
+  "Base.Calendar_components.EventCity_Vikings_DragonshipEllida_Desc": [
+    "<p>Build your magnificent Viking community from the ground up into a force to be reckoned with. Gather essential resources to upgrade the mighty Dragonship Ellida, earning bountiful rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate prize - the coveted Viking Antimatter, which grants you the chance to win 4 exclusive Viking heroes who will turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Vikings_DragonshipEllida_Name": [
+    "Allied Cultures: Vikings - Dragonship"
+  ],
+  "Base.Calendar_components.EventCity_Vikings_Valhalla_Desc": [
+    "<p>Build your magnificent Viking community from the ground up into a force to be reckoned with. Gather essential resources to upgrade the mighty Valhalla, earning bountiful rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate prize - the coveted Viking Antimatter, which grants you the chance to win 4 exclusive Viking heroes who will turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Vikings_Valhalla_Name": [
+    "Allied Cultures: Vikings - Valhalla"
+  ],
+  "Base.Calendar_components.EventCity_Vikings_Yggdrasil_Desc": [
+    "<p>Build your magnificent Viking community from the ground up into a force to be reckoned with. Gather essential resources to upgrade the mighty Yggdrasil, earning bountiful rewards along the way, including Food, Research Points, Stamina, Experience Points, and Legendary Antimatter Pieces.</p><p>Finally, claim the ultimate prize - the coveted Viking Antimatter, which grants you the chance to win 4 exclusive Viking heroes who will turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.EventCity_Vikings_Yggdrasil_Name": [
+    "Allied Cultures: Vikings - Yggdrasil"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_AnvilStrike_Desc": [
+    "<p>Participate in the competition by upgrading Equipment pieces in the game. By doing so you can earn Triskele Tokens, needed for collecting rewards in Musashi's Crucible of Steel Event!</p><p>Additionally, you can earn Stamina, Time Keys, and even more Equipment pieces of high rarity!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_AnvilStrike_Name": [
+    "Anvil Strike Milestone Event"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_BlueTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Triskele Tokens, needed for collecting rewards in Musashi's Crucible of Steel Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_BlueTeslaTakedown_Name": [
+    "(Blue) Tesla Takedown"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_Desc": [
+    "<p>Lead your heroes into the blazing heat of Musashi's Crucible of Steel, and discover a brand new way to Eternalize your loyal companion Miyamoto Musashi from a 3-star to a 5-star legendary hero! He will get increased base stats, increased max level to 200, increased max ability level to 40 and even an enhanced ability with higher combat values.</p><p>Participate in various sub-events in this timeframe to earn Triskele Tokens, and then spend these to collect many rewards, including Experience Points, Antimatter, Time Keys, Relic Dust and more. But focus on obtaining at least 100 Fragments of Miyamoto Musashi to achieve the ultimate reward and Eternalize him to a 5-star legendary hero!</p><p>Afterwards, keep progressing in the Event to obtain special and exclusive Equipment pieces of the Ronin Set!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_GladiatorsGlory_Desc": [
+    "<p>Participate in the competition by completing fights against other players in the Arena. By doing so you can earn Triskele Tokens, needed for collecting rewards in Musashi's Crucible of Steel!</p><p>Additionally, you can earn antimatter, as well as Legendary Antimatter pieces!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_GladiatorsGlory_Name": [
+    "Gladiator's Glory Competition"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_GreenTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Triskele Tokens, needed for collecting rewards in Musashi's Crucible of Steel Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_GreenTeslaTakedown_Name": [
+    "(Green) Tesla Takedown"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_HistoricSpoils_Desc": [
+    "<p>Participate in the competition by acquiring Equipment in the Historic Battles. By doing so you can earn Triskele Tokens, needed for collecting rewards in Musashi's Crucible of Steel!</p><p>Additionally, you can earn Embers, Coins, Goods, and Research Points!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_HistoricSpoils_Name": [
+    "Historic Spoils Competition"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_Name": [
+    "Musashi's Crucible of Steel"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_PurpleTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Triskele Tokens, needed for collecting rewards in Musashi's Crucible of Steel Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_PurpleTeslaTakedown_Name": [
+    "(Purple) Tesla Takedown"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_RallyOfHeroes_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can earn Triskele Tokens needed for collecting rewards in Musashi's Crucible of Steel!</p><p>Plus, you can earn Fragments of Miyamoto Musashi, needed to Eternalize him to a 5-star legendary hero. Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment.</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_RallyOfHeroes_Name": [
+    "Rally of Heroes Milestone Event"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_RedTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Triskele Tokens, needed for collecting rewards in Musashi's Crucible of Steel Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_RedTeslaTakedown_Name": [
+    "(Red) Tesla Takedown"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_StaminaRush_Desc": [
+    "<p>Participate in the competition by spending Stamina anywhere in the game. By doing so you can earn Fragments of Miyamoto Musashi, needed to Eternalize him to a 5-star legendary hero!</p><p>Additionally, you can earn Coins, Goods, Research Points, and Triskele Tokens, which can be used in Musashi's Crucible of Steel Event to obtain all sorts of rewards!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_StaminaRush_Name": [
+    "Stamina Rush Competition"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_SummonOfTheStars_Desc": [
+    "<p>Participate in the competition by acquiring heroes of different rarities. By doing so you can earn Triskele Tokens, needed for collecting rewards in Musashi's Crucible of Steel!</p><p>Plus, you can earn Fragments of Miyamoto Musashi, needed to Eternalize him to a 5-star legendary hero. Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment.</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_SummonOfTheStars_Name": [
+    "Summon of the Stars Competition"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_YellowTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Triskele Tokens, needed for collecting rewards in Musashi's Crucible of Steel Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_5_YellowTeslaTakedown_Name": [
+    "(Yellow) Tesla Takedown"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_AnvilStrike_Desc": [
+    "<p>Participate in the competition by upgrading Equipment pieces in the game. By doing so you can earn Triskele Tokens, needed for collecting rewards in the Forge of Vulcan Event!</p><p>Additionally, you can earn Stamina, Time Keys, and even more Equipment pieces of high rarity!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_AnvilStrike_Name": [
+    "Anvil Strike"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_BlueTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Triskele Tokens, needed for collecting rewards in the Forge of Vulcan Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_BlueTeslaTakedown_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_Desc": [
+    "<p>Lead your heroes into the blazing heat of the Forge of Vulcan, and discover the ultimate trophy of this event - the Legendary Lycurgus Cup, now to be found at the Grand Excavation Site!</p><p>Participate in various sub-events in this timeframe to earn Triskele Tokens, and then spend these to collect various rewards, including Experience Points, Antimatter, Time Keys, Gilded Explorer's Maps, and coveted Relic Dust.</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_GladiatorsGlory_Desc": [
+    "<p>Participate in the competition by completing fights against other players in the Arena. By doing so you can earn Triskele Tokens, needed for collecting rewards in the Forge of Vulcan Event!</p><p>Additionally, you can earn Antimatter, as well as Legendary Antimatter Pieces!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_GladiatorsGlory_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_GreenTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Triskele Tokens, needed for collecting rewards in the Forge of Vulcan Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_GreenTeslaTakedown_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_HistoricSpoils_Desc": [
+    "<p>Participate in the competition by acquiring Equipment in the Historic Battles. By doing so you can earn Triskele Tokens, needed for collecting rewards in the Forge of Vulcan Event!</p><p>Additionally, you can earn Embers, Coins, Goods, and Research Points!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_HistoricSpoils_Name": [
+    "Historic Spoils"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_Name": [
+    "Forge Of Vulcan"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_PurpleTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Triskele Tokens, needed for collecting rewards in the Forge of Vulcan Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_PurpleTeslaTakedown_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_RallyOfHeroes_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can earn Triskele Tokens, needed for collecting rewards in the Forge of Vulcan Event!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment and multiple Gilded Explorer's Maps which are needed to power the Grand Excavation Site in search of the Legendary Lycurgus Cup!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_RallyOfHeroes_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_RedTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Triskele Tokens, needed for collecting rewards in the Forge of Vulcan Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_RedTeslaTakedown_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_StaminaRush_Desc": [
+    "<p>Participate in the competition by spending Stamina anywhere in the game. By doing so you can earn Triskele Tokens, needed for collecting rewards in the Forge of Vulcan Event!</p><p>Additionally, you can earn Coins, Goods, Research Points, and Gilded Explorer's Maps which are needed to power the Grand Excavation Site in search of the Legendary Lycurgus Cup!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_StaminaRush_Name": [
+    "Stamina Rush"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_SummonOfTheStars_Desc": [
+    "<p>Participate in the competition by acquiring heroes of different rarities. By doing so you can earn Triskele Tokens, needed for collecting rewards in the Forge of Vulcan Event!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment and multiple Gilded Explorer's Maps which are needed to power the Grand Excavation Site in search of the Legendary Lycurgus Cup!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_SummonOfTheStars_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_YellowTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Triskele Tokens, needed for collecting rewards in the Forge of Vulcan Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.ForgeOfVulcan_6_YellowTeslaTakedown_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_AnvilStrike_Desc": [
+    "<p>Participate in the competition by upgrading Equipment pieces in the game. By doing so you can earn Coal Nuggets, needed for collecting rewards in the Grant's Iron Road event!</p><p>Additionally, you can earn Stamina, Time Keys, and even more Equipment pieces of high rarity!</p>"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_AnvilStrike_Name": [
+    "Anvil Strike"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_BlueTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Coal Nuggets, needed for collecting rewards in the Grant's Iron Road event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_BlueTeslaTakedown_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_Desc": [
+    "<p>Lead your heroes down Grant's Iron Road, and discover a brand new way to Eternalize your steadfast companion Ulysses S. Grant from a 3-star to a 5-star legendary hero! He will get increased base stats, increased max level to 200, increased max ability level to 40 and even an enhanced ability with higher combat values.</p><p>Participate in various sub-events in this timeframe to earn Coal Nuggets, and then spend these to collect many rewards, including Experience Points, Antimatter, Time Keys, Relic Dust and more. But focus on obtaining at least 100 Fragments of Ulysses S. Grant to achieve the ultimate reward and Eternalize him to a 5-star legendary hero!</p><p>Afterwards, keep progressing in the Event to obtain special and exclusive Equipment pieces of the Warden's Set!</p>"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_GladiatorsGlory_Desc": [
+    "<p>Participate in the competition by completing fights against other players in the Arena. By doing so you can earn Coal Nuggets, needed for collecting rewards in the Grant's Iron Road event!</p><p>Additionally, you can earn Antimatter, as well as Legendary Antimatter pieces!</p>"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_GladiatorsGlory_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_GreenTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Coal Nuggets, needed for collecting rewards in the Grant's Iron Road event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_GreenTeslaTakedown_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_HistoricSpoils_Desc": [
+    "<p>Participate in the competition by acquiring Equipment in the Historic Battles. By doing so you can earn Coal Nuggets, needed for collecting rewards in the Grant's Iron Road event!</p><p>Additionally, you can earn Embers, Coins, Goods, and Research Points!</p>"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_HistoricSpoils_Name": [
+    "Historic Spoils"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_Name": [
+    "Grant's Iron Road"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_PurpleTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Coal Nuggets, needed for collecting rewards in the Grant's Iron Road event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_PurpleTeslaTakedown_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_RallyOfHeroes_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can earn Coal Nuggets needed for collecting rewards in the Grant's Iron Road event!</p><p>Plus, you can earn Fragments of Ulysses S. Grant, needed to Eternalize him to a 5-star legendary hero. Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment.</p>"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_RallyOfHeroes_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_RedTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Coal Nuggets, needed for collecting rewards in the Grant's Iron Road event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_RedTeslaTakedown_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_StaminaRush_Desc": [
+    "<p>Participate in the competition by spending Stamina anywhere in the game. By doing so you can earn Fragments of Ulysses S. Grant, needed to Eternalize him to a 5-star legendary hero!</p><p>Additionally, you can earn Coins, Goods, Research Points, and Coal Nuggets, which can be used in the Grant's Iron Road event to obtain all sorts of rewards!</p>"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_StaminaRush_Name": [
+    "Stamina Rush"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_SummonOfTheStars_Desc": [
+    "<p>Participate in the competition by acquiring heroes of different rarities. By doing so you can earn Coal Nuggets, needed for collecting rewards in the Grant's Iron Road event!</p><p>Plus, you can earn Fragments of Ulysses S. Grant, needed to Eternalize him to a 5-star legendary hero. Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment.</p>"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_SummonOfTheStars_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_YellowTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Coal Nuggets, needed for collecting rewards in the Grant's Iron Road event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.GoldenSpike_1_YellowTeslaTakedown_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_AnvilStrike_Desc": [
+    "<p>Participate in the competition by upgrading Equipment pieces in the game. By doing so you can earn Nautical Tokens, needed for collecting rewards in the Ada's Coded Crossing event!</p><p>Additionally, you can earn Stamina, Time Keys, and even more Equipment pieces of high rarity!</p>"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_AnvilStrike_Name": [
+    "Anvil Strike"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_BlueTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Nautical Tokens, needed for collecting rewards in the Ada's Coded Crossing event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_BlueTeslaTakedown_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_Desc": [
+    "<p>Lead your heroes aboard Ada's Coded Crossing, and discover a brand new way to Eternalize your brilliant companion Ada Lovelace from a 3-star to a 5-star legendary hero! She will get increased base stats, increased max level to 200, increased max ability level to 40 and even an enhanced ability with higher combat values.</p><p>Participate in various sub-events in this timeframe to earn Nautical Tokens, and then spend these to collect many rewards, including Experience Points, Antimatter, Time Keys, Relic Dust and more. But focus on obtaining at least 100 Fragments of Ada Lovelace to achieve the ultimate reward and Eternalize her to a 5-star legendary hero!</p><p>Afterwards, keep progressing in the Event to obtain special and exclusive Equipment pieces of the Countess Set!</p>"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_GladiatorsGlory_Desc": [
+    "<p>Participate in the competition by completing fights against other players in the Arena. By doing so you can earn Nautical Tokens, needed for collecting rewards in the Ada's Coded Crossing event!</p><p>Additionally, you can earn Antimatter, as well as Legendary Antimatter pieces!</p>"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_GladiatorsGlory_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_GreenTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Nautical Tokens, needed for collecting rewards in the Ada's Coded Crossing event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_GreenTeslaTakedown_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_HistoricSpoils_Desc": [
+    "<p>Participate in the competition by acquiring Equipment in the Historic Battles. By doing so you can earn Nautical Tokens, needed for collecting rewards in the Ada's Coded Crossing event!</p><p>Additionally, you can earn Embers, Coins, Goods, and Research Points!</p>"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_HistoricSpoils_Name": [
+    "Historic Spoils"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_Name": [
+    "Ada's Coded Crossing"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_PurpleTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Nautical Tokens, needed for collecting rewards in the Ada's Coded Crossing event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_PurpleTeslaTakedown_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_RallyOfHeroes_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can earn Nautical Tokens needed for collecting rewards in the Ada's Coded Crossing event!</p><p>Plus, you can earn Fragments of Ada Lovelace, needed to Eternalize her to a 5-star legendary hero. Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment.</p>"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_RallyOfHeroes_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_RedTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Nautical Tokens, needed for collecting rewards in the Ada's Coded Crossing event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_RedTeslaTakedown_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_StaminaRush_Desc": [
+    "<p>Participate in the competition by spending Stamina anywhere in the game. By doing so you can earn Fragments of Ada Lovelace, needed to Eternalize her to a 5-star legendary hero!</p><p>Additionally, you can earn Coins, Goods, Research Points, and Nautical Tokens, which can be used in the Ada's Coded Crossing event to obtain all sorts of rewards!</p>"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_StaminaRush_Name": [
+    "Stamina Rush"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_SummonOfTheStars_Desc": [
+    "<p>Participate in the competition by acquiring heroes of different rarities. By doing so you can earn Nautical Tokens, needed for collecting rewards in the Ada's Coded Crossing event!</p><p>Plus, you can earn Fragments of Ada Lovelace, needed to Eternalize her to a 5-star legendary hero. Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment.</p>"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_SummonOfTheStars_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_YellowTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Nautical Tokens, needed for collecting rewards in the Ada's Coded Crossing event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.JourneyOfTheTitanic_4_YellowTeslaTakedown_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_AnvilStrike_Desc": [
+    "<p>Participate in the competition by upgrading Equipment pieces in the game. By doing so you can earn Gold Dinars, needed for collecting rewards in Hatshepsut's Sands of Punt Event!</p><p>Additionally, you can earn Stamina, Time Keys, and even more Equipment pieces of high rarity!</p>"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_AnvilStrike_Name": [
+    "Anvil Strike Milestone Event"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_BlueTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Gold Dinars, needed for collecting rewards in Hatshepsut's Sands of Punt Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_BlueTeslaTakedown_Name": [
+    "(Blue) Tesla Takedown"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_Desc": [
+    "<p>Lead your heroes on a fresh new desert adventure, and discover a brand new way to Eternalize your dear friend Hatshepsut from a 4-star to a 5-star legendary hero! She will get increased base stats, increased max level to 180, increased max ability level to 40 and even an enhanced ability with higher heal values.</p><p>Participate in various sub-events in this timeframe to earn Gold Dinars, and then spend these to collect many rewards, including Experience Points, Antimatter, Time Keys, Relic Dust and more. But focus on obtaining at least 100 Fragments of Hatshepsut to achieve the ultimate reward and Eternalize her to a 5-star legendary hero!</p><p>Afterwards, keep progressing in the Event to obtain special and exclusive Equipment pieces of the Royal Egyptian Set!</p>"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_GladiatorsGlory_Desc": [
+    "<p>Participate in the competition by completing fights against other players in the Arena. By doing so you can earn Gold Dinars, needed for collecting rewards in Hatshepsut's Sands of Punt!</p><p>Additionally, you can earn antimatter, as well as Legendary Antimatter pieces!</p>"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_GladiatorsGlory_Name": [
+    "Gladiator's Glory Competition"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_GreenTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Gold Dinars, needed for collecting rewards in Hatshepsut's Sands of Punt Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_GreenTeslaTakedown_Name": [
+    "(Green) Tesla Takedown"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_HistoricSpoils_Desc": [
+    "<p>Participate in the competition by acquiring Equipment in the Historic Battles. By doing so you can earn Gold Dinars, needed for collecting rewards in Hatshepsut's Sands of Punt!</p><p>Additionally, you can earn Embers, Coins, Goods, and Research Points!</p>"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_HistoricSpoils_Name": [
+    "Historic Spoils Competition"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_Name": [
+    "Hatshepsut's Sands of Punt"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_PurpleTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Gold Dinars, needed for collecting rewards in Hatshepsut's Sands of Punt Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_PurpleTeslaTakedown_Name": [
+    "(Purple) Tesla Takedown"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_RallyOfHeroes_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can earn Gold Dinars needed for collecting rewards in Hatshepsut's Sands of Punt!</p><p>Plus, you can earn Fragments of Hatshepsut, needed to Eternalize her to a 5-star legendary hero. Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment.</p>"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_RallyOfHeroes_Name": [
+    "Rally of Heroes Milestone Event"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_RedTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Gold Dinars, needed for collecting rewards in Hatshepsut's Sands of Punt Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_RedTeslaTakedown_Name": [
+    "(Red) Tesla Takedown"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_StaminaRush_Desc": [
+    "<p>Participate in the competition by spending Stamina anywhere in the game. By doing so you can earn Fragments of Hatshepsut, needed to Eternalize her to a 5-star legendary hero!</p><p>Additionally, you can earn Coins, Goods, Research Points, and Gold Dinars, which can be used in Hatshepsut's Sands of Punt Event to obtain all sorts of rewards!</p>"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_StaminaRush_Name": [
+    "Stamina Rush Competition"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_SummonOfTheStars_Desc": [
+    "<p>Participate in the competition by acquiring heroes of different rarities. By doing so you can earn Gold Dinars, needed for collecting rewards in Hatshepsut's Sands of Punt!</p><p>Plus, you can earn Fragments of Hatshepsut, needed to Eternalize her to a 5-star legendary hero. Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment.</p>"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_SummonOfTheStars_Name": [
+    "Summon of the Stars Competition"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_YellowTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Gold Dinars, needed for collecting rewards in Hatshepsut's Sands of Punt Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.JourneyThroughSahara_5_YellowTeslaTakedown_Name": [
+    "(Yellow) Tesla Takedown"
+  ],
+  "Base.Calendar_components.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_Desc": [
+    "<p>Participate in the competition by using Excavation Maps. By doing so you can earn the Legendary Lovelace's Bernoulli Bird Relic!</p><p>Additionally, you can find Relic Dust and even earn an Eternalization Hero Fragment Selection Kit!</p>"
+  ],
+  "Base.Calendar_components.LeaderboardEvent_Anniversary2_AdaLovelace_ExcavationRally_Name": [
+    "The Bernoulli Revelation"
+  ],
+  "Base.Calendar_components.LeaderboardEvent_GoldenSpike_1_ExcavationRally_Desc": [
+    "<p>Participate in the competition by using Excavation Maps, leveling up Relics and transcending them. By doing so you can earn the Legendary Uncle Sam's Cigar Relic!</p><p>Additionally, you can find Relic Dust and Excavation Maps!</p>"
+  ],
+  "Base.Calendar_components.LeaderboardEvent_GoldenSpike_1_ExcavationRally_Name": [
+    "Grant's Victory Smoke"
+  ],
+  "Base.Calendar_components.LeaderboardEvent_Halloween2026_ExcavationRally_Desc": [
+    "<p>Participate in the competition by making discoveries at the Excavation Sites or powering the Arcane Time Portal. Reach the top ranks to earn the Legendary Hero Marie Laveau and the Epic Hero Cécile Fatiman!</p><p>Additionally, you can find Relic Dust, Stamina, Triskele Tokens, and even earn a Folio of Enlightenment!</p>"
+  ],
+  "Base.Calendar_components.LeaderboardEvent_Halloween2026_ExcavationRally_Name": [
+    "Rite of the Voodoo Queens"
+  ],
+  "Base.Calendar_components.LegendaryRateUp_Desc": [
+    "<p>The stars are aligned in your favor!</p><p>Special limited-time promotion with a doubled chance to obtain a Legendary 5* Hero whenever you are using Antimatter in the Time Portal in this timeframe. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.LegendaryRateUp_Name": [
+    "Legendary Double Rate-Up Weekend"
+  ],
+  "Base.Calendar_components.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can discover the Legendary Narmer Palette Relic!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folios of Enlightenment and an Eternalization Hero Fragment Selection Kit!</p>"
+  ],
+  "Base.Calendar_components.MilestoneEvent_AnniversaryOpening2026_RallyOfHeroes_1_Name": [
+    "2 Years of Heroes"
+  ],
+  "Base.Calendar_components.MilestoneEvent_BlackFriday_2026_1_Desc": [
+    "<p>Earn Trophies for every Gem you spend during our time-limited Black Friday event and unlock a treasure trove of Gems!</p><p>Additionally, you can earn Legendary Antimatter, Folios of Enlightenment, and many more rewards!</p>"
+  ],
+  "Base.Calendar_components.MilestoneEvent_BlackFriday_2026_1_Name": [
+    "Black Friday Event"
+  ],
+  "Base.Calendar_components.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can discover the Legendary Mjolnir Relic!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folios of Enlightenment and an Eternalization Hero Fragment Selection Kit!</p>"
+  ],
+  "Base.Calendar_components.MilestoneEvent_CelebrationThroughTime2026_RallyOfHeroes_1_Name": [
+    "A Celebration Through Time"
+  ],
+  "Base.Calendar_components.MilestoneEvent_OdysseyOpening2026_RallyOfHeroes_1_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can discover the Ledendary Siren Vase Relic!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment and multiple Relic Sigils which are needed to upgrade The Siren Vase Relic!</p>"
+  ],
+  "Base.Calendar_components.MilestoneEvent_OdysseyOpening2026_RallyOfHeroes_1_Name": [
+    "Scylla's Arrival"
+  ],
+  "Base.Calendar_components.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can obtain the Legendary Watson's Medical Bag Relic and the Epic Deerstalker Cap Relic!</p><p>Additionally, you can earn Quantum Flux Antimatter Pieces, Antimatter, Legendary Antimatter Pieces, Relic Dust, Folios of Enlightenment and multiple copies of Watson's Medical Bag, which are needed to upgrade the Relic!</p>"
+  ],
+  "Base.Calendar_components.MilestoneEvent_SherlockHolmesOpening2027_RallyOfHeroes_1_Name": [
+    "The Game is Afoot"
+  ],
+  "Base.Calendar_components.Moonlanding_3_AnvilStrike_Desc": [
+    "<p>Participate in the competition by upgrading Equipment pieces in the game. By doing so you can earn Circuit Boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Stamina, Time Keys, and even more Equipment pieces of high rarity!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_3_AnvilStrike_Name": [
+    "Anvil Strike Milestone Event"
+  ],
+  "Base.Calendar_components.Moonlanding_3_BlueTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Circuit boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_3_BlueTeslaTakedown_Name": [
+    "(Blue) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Moonlanding_3_Desc": [
+    "<p>Lead your heroes on a history-saving adventure for the Moon Landing, and discover a legendary relic for Defender heroes, the Lewis Chessmen!</p><p>Participate in various sub-events in this timeframe to earn Circuit Boards, and then spend these to collect various rewards, including Experience Points, Antimatter, Time Keys, and coveted Relic Dust. Unlock Rare relics - the Planisphere and Hamsa Hand - plus the Legendary Lewis Chessmen!</p><p>Equip these mighty Relics to your heroes to turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_3_GladiatorsGlory_Desc": [
+    "<p>Participate in the competition by completing fights against other players in the Arena. By doing so you can earn Circuit Boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn antimatter, as well as Legendary Antimatter pieces!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_3_GladiatorsGlory_Name": [
+    "Gladiator's Glory Competition"
+  ],
+  "Base.Calendar_components.Moonlanding_3_GreenTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Circuit boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_3_GreenTeslaTakedown_Name": [
+    "(Green) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Moonlanding_3_HistoricSpoils_Desc": [
+    "<p>Participate in the competition by acquiring Equipment in the Historic Battles. By doing so you can earn Circuit Boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Embers, Coins, Goods, and Research Points!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_3_HistoricSpoils_Name": [
+    "Historic Spoils Competition"
+  ],
+  "Base.Calendar_components.Moonlanding_3_Name": [
+    "Moon Landing"
+  ],
+  "Base.Calendar_components.Moonlanding_3_PurpleTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Circuit boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_3_PurpleTeslaTakedown_Name": [
+    "(Purple) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Moonlanding_3_RallyOfHeroes_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can earn Circuit Boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment and multiple Relic Sigil which are needed to upgrade the Legendary Lewis Chessmen Relic!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_3_RallyOfHeroes_Name": [
+    "Rally of Heroes Milestone Event"
+  ],
+  "Base.Calendar_components.Moonlanding_3_RedTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Circuit boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_3_RedTeslaTakedown_Name": [
+    "(Red) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Moonlanding_3_StaminaRush_Desc": [
+    "<p>Participate in the competition by spending Stamina anywhere in the game. By doing so you can earn Circuit Boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Coins, Goods, Research Points, and a Relic Sigil which is needed to upgrade the Legendary Lewis Chessmen Relic!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_3_StaminaRush_Name": [
+    "Stamina Rush Competition"
+  ],
+  "Base.Calendar_components.Moonlanding_3_SummonOfTheStars_Desc": [
+    "<p>Participate in the competition by acquiring heroes of different rarities. By doing so you can earn Circuit Boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment and multiple Relic Sigil which are needed to upgrade the Legendary Lewis Chessmen Relic!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_3_SummonOfTheStars_Name": [
+    "Summon of the Stars Competition"
+  ],
+  "Base.Calendar_components.Moonlanding_3_YellowTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Circuit boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_3_YellowTeslaTakedown_Name": [
+    "(Yellow) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Moonlanding_4_AnvilStrike_Desc": [
+    "<p>Participate in the competition by upgrading Equipment pieces in the game. By doing so you can earn Circuit Boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Stamina, Time Keys, and even more Equipment pieces of high rarity!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_4_AnvilStrike_Name": [
+    "Anvil Strike Milestone Event"
+  ],
+  "Base.Calendar_components.Moonlanding_4_BlueTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Circuit boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_4_BlueTeslaTakedown_Name": [
+    "(Blue) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Moonlanding_4_Desc": [
+    "<p>Lead your heroes on a history-saving adventure for the Moon Landing, and discover a legendary relic for Defender heroes, The Golden Rhinoceros of Mapungubwe!</p><p>Participate in various sub-events in this timeframe to earn Circuit Boards, and then spend these to collect various rewards, including Experience Points, Antimatter, Time Keys, and coveted Relic Dust. Unlock Rare relics - the Tibetan Prayer Wheel, Space Helmet, and Lunar Meteorite - plus the Legendary Golden Rhinoceros of Mapungubwe!</p><p>Equip these mighty Relics to your heroes to turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_4_GladiatorsGlory_Desc": [
+    "<p>Participate in the competition by completing fights against other players in the Arena. By doing so you can earn Circuit Boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn antimatter, as well as Legendary Antimatter pieces!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_4_GladiatorsGlory_Name": [
+    "Gladiator's Glory Competition"
+  ],
+  "Base.Calendar_components.Moonlanding_4_GreenTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Circuit boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_4_GreenTeslaTakedown_Name": [
+    "(Green) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Moonlanding_4_HistoricSpoils_Desc": [
+    "<p>Participate in the competition by acquiring Equipment in the Historic Battles. By doing so you can earn Circuit Boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Embers, Coins, Goods, and Research Points!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_4_HistoricSpoils_Name": [
+    "Historic Spoils Competition"
+  ],
+  "Base.Calendar_components.Moonlanding_4_Name": [
+    "Moon Landing"
+  ],
+  "Base.Calendar_components.Moonlanding_4_PurpleTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Circuit boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_4_PurpleTeslaTakedown_Name": [
+    "(Purple) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Moonlanding_4_RallyOfHeroes_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can earn Circuit Boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment and multiple Gilded Explorer's Maps, which power the Grand Excavation Site where you can find the Legendary Golden Rhinoceros of Mapungubwe Relic!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_4_RallyOfHeroes_Name": [
+    "Rally of Heroes Milestone Event"
+  ],
+  "Base.Calendar_components.Moonlanding_4_RedTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Circuit boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_4_RedTeslaTakedown_Name": [
+    "(Red) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Moonlanding_4_StaminaRush_Desc": [
+    "<p>Participate in the competition by spending Stamina anywhere in the game. By doing so you can earn Circuit Boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Coins, Goods, Research Points, and multiple Gilded Explorer's Maps, which power the Grand Excavation Site where you can find the Legendary Golden Rhinoceros of Mapungubwe Relic!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_4_StaminaRush_Name": [
+    "Stamina Rush Competition"
+  ],
+  "Base.Calendar_components.Moonlanding_4_SummonOfTheStars_Desc": [
+    "<p>Participate in the competition by acquiring heroes of different rarities. By doing so you can earn Circuit Boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment and multiple Gilded Explorer's Maps, which power the Grand Excavation Site where you can find the Legendary Golden Rhinoceros of Mapungubwe Relic!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_4_SummonOfTheStars_Name": [
+    "Summon of the Stars Competition"
+  ],
+  "Base.Calendar_components.Moonlanding_4_YellowTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Circuit boards, needed for collecting rewards in the Moon Landing Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Moonlanding_4_YellowTeslaTakedown_Name": [
+    "(Yellow) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Odyssey_1_AnvilStrike_Desc": [
+    "<p>Participate in the competition by upgrading Equipment pieces in the game. By doing so you can earn Silver Obols, needed for collecting rewards in the Odyssey of the Wine-Dark Sea event!</p><p>Additionally, you can earn Stamina, Time Keys, and even more Equipment pieces of high rarity!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_1_AnvilStrike_Name": [
+    "Anvil Strike"
+  ],
+  "Base.Calendar_components.Odyssey_1_BlueTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Silver Obols, needed for collecting rewards in the Odyssey of the Wine-Dark Sea event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_1_BlueTeslaTakedown_Name": [
+    "(Blue) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Odyssey_1_Desc": [
+    "<p>Lead your heroes on a history-saving adventure for the Odyssey of the Wine-Dark Sea, and discover a legendary relic for your heroes, Odysseus' Bow!</p><p>Participate in various sub-events in this timeframe to earn Silver Obols, and then spend these to collect various rewards, including Experience Points, The Great Odyssey Antimatter, Siren Shells, and coveted Relic Dust. Unlock Rare relics - the Lyre and Drakkar Figurehead - plus the Legendary Odysseus' Bow!</p><p>Equip these mighty Relics to your heroes to turn the tides of battle in your favor!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_1_GladiatorsGlory_Desc": [
+    "<p>Participate in the competition by completing fights against other players in the Arena. By doing so you can earn Silver Obols, needed for collecting rewards in the Odyssey of the Wine-Dark Sea event!</p><p>Additionally, you can earn Antimatter, as well as Legendary Antimatter pieces!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_1_GladiatorsGlory_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.Calendar_components.Odyssey_1_GreenTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Silver Obols, needed for collecting rewards in the Odyssey of the Wine-Dark Sea event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_1_GreenTeslaTakedown_Name": [
+    "(Green) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Odyssey_1_HistoricSpoils_Desc": [
+    "<p>Participate in the competition by acquiring Equipment in the Historic Battles. By doing so you can earn Silver Obols, needed for collecting rewards in the Odyssey of the Wine-Dark Sea event!</p><p>Additionally, you can earn Embers, Coins, Goods, and Research Points!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_1_HistoricSpoils_Name": [
+    "Historic Spoils"
+  ],
+  "Base.Calendar_components.Odyssey_1_Name": [
+    "Odyssey of the Wine-Dark Sea"
+  ],
+  "Base.Calendar_components.Odyssey_1_PurpleTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Silver Obols, needed for collecting rewards in the Odyssey of the Wine-Dark Sea event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_1_PurpleTeslaTakedown_Name": [
+    "(Purple) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Odyssey_1_RallyOfHeroes_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can earn Silver Obols, needed for collecting rewards in the Odyssey of the Wine-Dark Sea event!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment and multiple Relic Sigil which are needed to upgrade the Legendary Odysseus' Bow Relic!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_1_RallyOfHeroes_Name": [
+    "Rally of Heroes Milestone Event"
+  ],
+  "Base.Calendar_components.Odyssey_1_RedTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Silver Obols, needed for collecting rewards in the Odyssey of the Wine-Dark Sea event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_1_RedTeslaTakedown_Name": [
+    "(Red) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Odyssey_1_StaminaRush_Desc": [
+    "<p>Participate in the competition by spending Stamina anywhere in the game. By doing so you can earn Silver Obols, needed for collecting rewards in the Odyssey of the Wine-Dark Sea event!</p><p>Additionally, you can earn Coins, Goods, Research Points, and a Relic Sigil which is needed to upgrade the Legendary Odysseus' Bow Relic!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_1_StaminaRush_Name": [
+    "Stamina Rush"
+  ],
+  "Base.Calendar_components.Odyssey_1_SummonOfTheStars_Desc": [
+    "<p>Participate in the competition by acquiring heroes of different rarities. By doing so you can earn Silver Obols, needed for collecting rewards in the Odyssey of the Wine-Dark Sea event!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment and multiple Relic Sigils which are needed to upgrade the Legendary Odysseus' Bow Relic!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_1_SummonOfTheStars_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.Calendar_components.Odyssey_1_YellowTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Silver Obols, needed for collecting rewards in the Odyssey of the Wine-Dark Sea event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_1_YellowTeslaTakedown_Name": [
+    "(Yellow) Tesla Takedown"
+  ],
+  "Base.Calendar_components.Odyssey_2_AnvilStrike_Desc": [
+    "<p>Participate in the competition by upgrading Equipment pieces in the game. By doing so you can earn Obols of Knossos, needed for collecting rewards in the Tides of Knossos event!</p><p>Additionally, you can earn Stamina, Time Keys, and even more Equipment pieces of high rarity!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_2_AnvilStrike_Name": [
+    "Anvil Strike"
+  ],
+  "Base.Calendar_components.Odyssey_2_BlueTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Obols of Knossos, needed for collecting rewards in the Tides of Knossos event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_2_BlueTeslaTakedown_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.Calendar_components.Odyssey_2_Desc": [
+    "<p>Lead your heroes into the Tides of Knossos, and discover a brand new way to Eternalize your powerful companion King Minos from a 4-star to a 5-star legendary hero! He will get increased base stats, increased max level to 180, increased max ability level to 40 and even an enhanced ability with higher combat values.</p><p>Participate in various sub-events in this timeframe to earn Obols of Knossos, and then spend these to collect many rewards, including Experience Points, the Great Odyssey Antimatter, Siren Shells, Relic Dust and more. But focus on obtaining at least 100 Fragments of King Minos to achieve the ultimate reward and Eternalize him to a 5-star legendary hero!</p><p>Afterwards, keep progressing in the Event to obtain special and exclusive Equipment pieces of the Horned King Set!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_2_GladiatorsGlory_Desc": [
+    "<p>Participate in the competition by completing fights against other players in the Arena. By doing so you can earn Obols of Knossos, needed for collecting rewards in the Tides of Knossos event!</p><p>Additionally, you can earn Antimatter, as well as Legendary Antimatter pieces!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_2_GladiatorsGlory_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.Calendar_components.Odyssey_2_GreenTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Obols of Knossos, needed for collecting rewards in the Tides of Knossos event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_2_GreenTeslaTakedown_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.Calendar_components.Odyssey_2_HistoricSpoils_Desc": [
+    "<p>Participate in the competition by acquiring Equipment in the Historic Battles. By doing so you can earn Obols of Knossos, needed for collecting rewards in the Tides of Knossos event!</p><p>Additionally, you can earn Embers, Coins, Goods, and Research Points!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_2_HistoricSpoils_Name": [
+    "Historic Spoils"
+  ],
+  "Base.Calendar_components.Odyssey_2_Name": [
+    "Tides Of Knossos"
+  ],
+  "Base.Calendar_components.Odyssey_2_PurpleTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Obols of Knossos, needed for collecting rewards in the Tides of Knossos event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_2_PurpleTeslaTakedown_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.Calendar_components.Odyssey_2_RallyOfHeroes_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can earn Obols of Knossos needed for collecting rewards in the Tides of Knossos event!</p><p>Plus, you can earn Fragments of King Minos, needed to Eternalize him to a 5-star legendary hero. Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment.</p>"
+  ],
+  "Base.Calendar_components.Odyssey_2_RallyOfHeroes_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.Calendar_components.Odyssey_2_RedTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Obols of Knossos, needed for collecting rewards in the Tides of Knossos event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_2_RedTeslaTakedown_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.Calendar_components.Odyssey_2_StaminaRush_Desc": [
+    "<p>Participate in the competition by spending Stamina anywhere in the game. By doing so you can earn Fragments of King Minos, needed to Eternalize him to a 5-star legendary hero!</p><p>Additionally, you can earn Coins, Goods, Research Points, and Obols of Knossos, which can be used in the Tides of Knossos event to obtain all sorts of rewards!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_2_StaminaRush_Name": [
+    "Stamina Rush"
+  ],
+  "Base.Calendar_components.Odyssey_2_SummonOfTheStars_Desc": [
+    "<p>Participate in the competition by acquiring heroes of different rarities. By doing so you can earn Obols of Knossos, needed for collecting rewards in the Tides of Knossos event!</p><p>Plus, you can earn Fragments of King Minos, needed to Eternalize him to a 5-star legendary hero. Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment.</p>"
+  ],
+  "Base.Calendar_components.Odyssey_2_SummonOfTheStars_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.Calendar_components.Odyssey_2_YellowTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Obols of Knossos, needed for collecting rewards in the Tides of Knossos event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_2_YellowTeslaTakedown_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.Calendar_components.Odyssey_Desc": [
+    "<p>The Great Odyssey begins!</p><p>Log in on 7 different days to unlock the Legendary hero, Odysseus. Summon the powerful enchantress Circe and stand beside the cunning king of Ithaca as he faces the terror of Scylla. Rally your heroes to conquer the battlefield for exclusive equipment pieces, the Legendary Siren Vase Relic, and many more rewards!</p><p>Fight beside Odysseus, conquer Scylla, and sail home in glory!</p>"
+  ],
+  "Base.Calendar_components.Odyssey_Name": [
+    "The Great Odyssey"
+  ],
+  "Base.Calendar_components.PromoOverrideRateUp_RamsesII_Desc": [
+    "<p>Meet up with Ramses II, the legendary Pharaoh of Egypt!</p><p>Special limited-time promotion with a x10 chance to summon Ramses II from the Time Portal. Don't miss out, and happy summoning!</p>"
+  ],
+  "Base.Calendar_components.PromoOverrideRateUp_RamsesII_Name": [
+    "x10 Ramses II Promo"
+  ],
+  "Base.Calendar_components.PvP_Desc": [
+    "<p>Step into the exhilarating Arena and prove your tactical mastery against fierce opponents, where every match earns you valuable Arena Medals, with even greater rewards awaiting based on your final season placement!</p><p>Demonstrate your combat expertise and strategic thinking as you climb the ranks, accumulating precious Arena Medals, which can be redeemed in the Arena Shop for rewards of your choice, including the enigmatic Prism of Fate, rare Legendary Antimatter Pieces, Antimatter, Experience Points, Food, Victory Tickets, and more!</p>"
+  ],
+  "Base.Calendar_components.PvP_Name": [
+    "Arena"
+  ],
+  "Base.Calendar_components.QuantumFlux_Anniversary2026_1_Desc": [
+    "<p>The Quantum Flux tears open the space-time continuum once more - this time to celebrate our Anniversary!</p><p>For a limited time, the first Anniversary portal stands open. Collect Quantum Flux Antimatter Pieces across the sub-events to summon from an exclusive lineup of 5-Star Heroes: Alexander the Great, Abraham Lincoln, Amelia Earhart, Florence Nightingale, Tutankhamun, and Circe.</p><p>Seize the Quantum Flux, gather the Antimatter, and command heroes torn from time itself!</p>"
+  ],
+  "Base.Calendar_components.QuantumFlux_Anniversary2026_1_Name": [
+    "Quantum Flux Anniversary"
+  ],
+  "Base.Calendar_components.QuantumFlux_Anniversary2026_2_Desc": [
+    "<p>The Quantum Flux tears open the space-time continuum once more - this time to celebrate our Anniversary!</p><p>For a limited time, the second Anniversary portal stands open. Collect Quantum Flux Antimatter Pieces across the sub-events to summon from an exclusive lineup of 5-Star Heroes: Marie Curie, Oda Nobunaga, Odysseus, Robin Hood, Telemachus, and Vasco da Gama.</p><p>Seize the Quantum Flux, gather the Antimatter, and command heroes torn from time itself!</p>"
+  ],
+  "Base.Calendar_components.QuantumFlux_Anniversary2026_2_Name": [
+    "Quantum Flux Anniversary"
+  ],
+  "Base.Calendar_components.QuantumFlux_HistoricSpoils_Desc": [
+    "<p>Take part in this Quantum Flux Event competition by acquiring Equipment in the Historic Battles. By doing so you can earn Quantum Flux Antimatter Pieces, needed to summon Heroes from the time portal in the Quantum Flux Event!</p>"
+  ],
+  "Base.Calendar_components.QuantumFlux_HistoricSpoils_Name": [
+    "Historic Spoils Competition"
+  ],
+  "Base.Calendar_components.QuantumFlux_Odyssey_Desc": [
+    "<p>The Quantum Flux tears open the space-time continuum!</p><p>For a limited time, a portal to a mythical age stands open. Collect Quantum Antimatter Pieces across the sub-events to summon from an exclusive lineup of 5-Star Heroes: Abraham Lincoln, Benjamin Franklin, George Washington, Helen of Troy, Achilles, and Telemachus.</p><p>Seize the Quantum Flux, gather the Antimatter, and command heroes torn from time itself!</p>"
+  ],
+  "Base.Calendar_components.QuantumFlux_Odyssey_Name": [
+    "Quantum Flux"
+  ],
+  "Base.Calendar_components.QuantumFlux_SherlockHolmes2027_1_Desc": [
+    "<p>The Quantum Flux tears open the space-time continuum once more!</p><p>For a limited time, a portal to Victorian London stands open. Collect Quantum Flux Antimatter Pieces across the sub-events to summon from an exclusive lineup of 5-Star Heroes: Prof. James Moriarty, Queen Victoria, Catherine de' Medici, Isabella I, Wolfgang Amadeus Mozart, and Medusa.</p><p>Seize the Quantum Flux, gather the Antimatter, and command heroes torn from time itself!</p>"
+  ],
+  "Base.Calendar_components.QuantumFlux_SherlockHolmes2027_1_Name": [
+    "Quantum Flux"
+  ],
+  "Base.Calendar_components.QuantumFlux_StaminaRush_Desc": [
+    "<p>Take part in this Quantum Flux Event competition by spending Stamina anywhere in the game. By doing so you can earn Quantum Flux Antimatter Pieces, needed to summon Heroes from the time portal in the Quantum Flux Event!</p>"
+  ],
+  "Base.Calendar_components.QuantumFlux_StaminaRush_Name": [
+    "Stamina Rush Competition"
+  ],
+  "Base.Calendar_components.QuantumFlux_TeslaTakedown_Desc": [
+    "<p>Take part in this Quantum Flux Event competition by successfully completing Tesla fights. By doing so you can earn Quantum Flux Antimatter Pieces, needed to summon Heroes from the time portal in the Quantum Flux Event!</p>"
+  ],
+  "Base.Calendar_components.QuantumFlux_TeslaTakedown_Name": [
+    "Tesla Takedown"
+  ],
+  "Base.Calendar_components.SeasonPass_21_Desc": [
+    "<p>Step into the Shadows of the Nile Season, where buried legends and royal secrets awaken in an all-new epic adventure! Complete daily, weekly, and seasonal tasks to obtain various amazing prizes, including the elusive Arcane Antimatter!</p><p>Use the Arcane Antimatter to obtain exclusive new heroes - 5-star Maiherpri, the enigmatic lion of ancient Thebes, and 4-star Nitocris, the fabled queen whose name echoes through Egypt's darkest tales.</p><p>These brand new heroes await your command, only here in this Season Pass!</p>"
+  ],
+  "Base.Calendar_components.SeasonPass_21_Name": [
+    "Shadows of the Nile"
+  ],
+  "Base.Calendar_components.SeasonPass_22_Desc": [
+    "<p>Welcome to the Dynastic Dreamers Season, where ambition and grandeur unite in a breathtaking new saga! Complete daily, weekly, and seasonal tasks to obtain various amazing prizes, including the elusive Arcane Antimatter!</p><p>Use the Arcane Antimatter to obtain exclusive new heroes - 5-star Catherine the Great, the visionary empress who transformed Russia into a powerhouse of culture and might, and 4-star Ludwig II of Bavaria, the enigmatic fairy-tale king whose fantastical dreams shaped castles and legends alike..</p><p>These brand new heroes await your command, only here in this Season Pass!</p>"
+  ],
+  "Base.Calendar_components.SeasonPass_22_Name": [
+    "Dynastic Dreamers"
+  ],
+  "Base.Calendar_components.SeasonPass_24_Desc": [
+    "<p>Step into the Oaths of Odyssey Season, an all-new epic adventure! Complete daily, weekly, and seasonal tasks to obtain various amazing prizes, including the elusive Arcane Antimatter!</p><p>Use the Arcane Antimatter to obtain exclusive new heroes - 5-star Penelope, and 4-star Menelaus.</p><p>These brand new heroes await your command, only here in this Season Pass!</p>"
+  ],
+  "Base.Calendar_components.SeasonPass_24_Name": [
+    "Oaths of Odyssey"
+  ],
+  "Base.Calendar_components.SeasonPass_25_Desc": [
+    "<p>Participate in the Sons of the Sea Season, an all-new epic adventure! Complete daily, weekly, and seasonal tasks to obtain various amazing prizes, including the elusive Arcane Antimatter!</p><p>Use the Arcane Antimatter to obtain exclusive new heroes - 5-star Telemachus, and 4-star Eurylochus.</p><p>These brand new heroes await your command, only here in this Season Pass!</p>"
+  ],
+  "Base.Calendar_components.SeasonPass_25_Name": [
+    "Sons of the Sea"
+  ],
+  "Base.Calendar_components.SeasonPass_26_Desc": [
+    "<p>Set sail for the Fleets of Fortune Season, an all-new epic adventure! Complete daily, weekly, and seasonal tasks to obtain various amazing prizes, including the elusive Arcane Antimatter!</p><p>Use the Arcane Antimatter to obtain exclusive new heroes - 5-star Zheng Yi Sao, and 4-star Bartholomew Roberts.</p><p>These brand new heroes await your command, only here in this Season Pass!</p>"
+  ],
+  "Base.Calendar_components.SeasonPass_26_Name": [
+    "Fleets of Fortune"
+  ],
+  "Base.Calendar_components.SeasonPass_27_Anniversary_2_Desc": [
+    "<p>Celebrate the 2nd anniversary of the game with exclusive returning heroes and new special hero promotions every few days!</p><p>Complete daily, weekly, and seasonal tasks to obtain various amazing prizes, including the elusive Arcane Antimatter!</p>"
+  ],
+  "Base.Calendar_components.SeasonPass_27_Anniversary_2_Name": [
+    "2nd Anniversary Celebration"
+  ],
+  "Base.Calendar_components.SeasonPass_28_Desc": [
+    "<p>Participate in the Mystic Matriarchs Season, an all-new epic adventure! Complete daily, weekly, and seasonal tasks to obtain various amazing prizes, including the elusive Arcane Antimatter!</p><p>Use the Arcane Antimatter to obtain exclusive new heroes - 5-star Marie Laveau, and 4-star Cecile Fatiman.</p><p>These brand new heroes await your command, only here in this Season Pass!</p>"
+  ],
+  "Base.Calendar_components.SeasonPass_28_Name": [
+    "Mystic Matriarchs"
+  ],
+  "Base.Calendar_components.SeasonPass_29_Desc": [
+    "<p>Participate in the Divine Dominion Season, an all-new epic adventure! Complete daily, weekly, and seasonal tasks to obtain various amazing prizes, including the elusive Arcane Antimatter!</p><p>Use the Arcane Antimatter to obtain exclusive new heroes - 5-star Gilgamesh, and 4-star Ishtar.</p><p>These brand new heroes await your command, only here in this Season Pass!</p>"
+  ],
+  "Base.Calendar_components.SeasonPass_29_Name": [
+    "Divine Dominion"
+  ],
+  "Base.Calendar_components.SeasonPass_30_Desc": [
+    "<p>Participate in the Winter Wonders Season, an all-new epic adventure! Complete daily, weekly, and seasonal tasks to obtain various amazing prizes, including the elusive Arcane Antimatter!</p><p>Use the Arcane Antimatter to obtain exclusive new heroes - 5-star Saint Nicholas, and 4-star Saint Lucy.</p><p>These brand new heroes await your command, only here in this Season Pass!</p>"
+  ],
+  "Base.Calendar_components.SeasonPass_30_Name": [
+    "Winter Wonders"
+  ],
+  "Base.Calendar_components.SeasonPass_31_Desc": [
+    "<p>Participate in the Secrets of Scotland Yard Season, an all-new epic adventure! Complete daily, weekly, and seasonal tasks to obtain various amazing prizes, including the elusive Arcane Antimatter!</p><p>Use the Arcane Antimatter to obtain exclusive new heroes - 5-star Irene Adler, and 4-star Inspector Lestrade.</p><p>These brand new heroes await your command, only here in this Season Pass!</p>"
+  ],
+  "Base.Calendar_components.SeasonPass_31_Name": [
+    "Secrets of Scotland Yard"
+  ],
+  "Base.Calendar_components.SeasonPass_32_Desc": [
+    "<p>Participate in the Clues of the Crown Season, an all-new epic adventure! Complete daily, weekly, and seasonal tasks to obtain various amazing prizes, including the elusive Arcane Antimatter!</p><p>Use the Arcane Antimatter to obtain exclusive new heroes - 5-star Queen Victoria, and 4-star Mrs. Hudson.</p><p>These brand new heroes await your command, only here in this Season Pass!</p>"
+  ],
+  "Base.Calendar_components.SeasonPass_32_Name": [
+    "Clues of the Crown"
+  ],
+  "Base.Calendar_components.SeasonPass_33_Desc": [
+    "<p>Participate in the Tusks of Triumph Season, an all-new epic adventure! Complete daily, weekly, and seasonal tasks to obtain various amazing prizes, including the elusive Arcane Antimatter!</p><p>Use the Arcane Antimatter to obtain an exclusive new hero - 5-star Hannibal Barca.</p><p>This brand new hero awaits your command, only here in this Season Pass!</p>"
+  ],
+  "Base.Calendar_components.SeasonPass_33_Name": [
+    "Tusks of Triumph"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_AbrahamLincoln_Desc": [
+    "<p>Hail to the illustrious Abraham Lincoln, the steadfast guardian of liberty!</p><p>Special limited-time promotion with a x10 chance to summon Abraham Lincoln from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_AbrahamLincoln_Name": [
+    "x10 Abraham Lincoln Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_Achilles_Desc": [
+    "<p>Meet Achilles, the legendary Greek warrior!</p><p>Special limited-time promotion with a x10 chance to summon Achilles from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_Achilles_Name": [
+    "x10 Achilles Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_AlbertEinstein_Desc": [
+    "<p>Meet up with Albert Einstein, the legendary mastermind!</p><p>Special limited-time promotion with a x10 chance to summon Albert Einstein from the Time Portal. Don't miss out, and happy summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_AlbertEinstein_Name": [
+    "x10 Albert Einstein Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_AlexanderTheGreat_Desc": [
+    "<p>Greet Alexander the Great, the undefeated conqueror of the ancient world!</p><p>Special limited-time promotion with a x10 chance to summon Alexander the Great from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_AlexanderTheGreat_Name": [
+    "x10 Alexander the Great Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_BenjaminFranklin_Desc": [
+    "<p>Greet Benjamin Franklin, the legendary American polymath and founding father!</p><p>Special limited-time promotion with a x10 chance to summon Benjamin Franklin from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_BenjaminFranklin_Name": [
+    "x10 Benjamin Franklin Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_Blackbeard_Desc": [
+    "<p>Greet Blackbeard, the legendary pirate of the seas!</p><p>Special limited-time promotion with a x10 chance to summon Blackbeard from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_Blackbeard_Name": [
+    "x10 Blackbeard Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_Dracula_Desc": [
+    "<p>Meet Dracula, the legendary lord of darkness!</p><p>Special limited-time promotion with a x10 chance to summon Dracula from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_Dracula_Name": [
+    "x10 Dracula Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_FlorenceNightingale_Desc": [
+    "<p>Greet Florence Nightingale, the legendary Lady with the Lamp!</p><p>Special limited-time promotion with a x10 chance to summon Florence Nightingale from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_FlorenceNightingale_Name": [
+    "x10 Florence Nightingale Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_GeorgeWashington_Desc": [
+    "<p>Discover George Washington, the legendary founding father and first President of the United States!</p><p>Special limited-time promotion with a x10 chance to summon George Washington from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_GeorgeWashington_Name": [
+    "x10 George Washington Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_Hercules_Desc": [
+    "<p>Meet Hercules, the legendary hero of myth and son of Zeus!</p><p>Special limited-time promotion with a x10 chance to summon Hercules from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_Hercules_Name": [
+    "x10 Hercules Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_IsabellaI_Desc": [
+    "<p>Meet Isabella I, the indomitable Queen of Castile!</p><p>Special limited-time promotion with a x10 chance to summon Isabella I from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_IsabellaI_Name": [
+    "x10 Isabella I Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_JoanOfArc_Desc": [
+    "<p>Greet Joan of Arc, the legendary warrior saint!</p><p>Special limited-time promotion with a x10 chance to summon Joan of Arc from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_JoanOfArc_Name": [
+    "x10 Joan of Arc Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_JuliusCaesar_Desc": [
+    "<p>Discover Julius Caesar, the legendary Roman general and statesman!</p><p>Special limited-time promotion with a x10 chance to summon Julius Caesar from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_JuliusCaesar_Name": [
+    "x10 Julius Caesar Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_LeonardoDaVinci_Desc": [
+    "<p>Meet Leonardo da Vinci, the legendary Renaissance genius!</p><p>There is now a special limited-time promotion with a x10 chance to summon Leonardo Da Vinci from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_LeonardoDaVinci_Name": [
+    "x10 Leonardo Da Vinci Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_MarieCurie_Desc": [
+    "<p>Encounter Marie Curie, the brilliant scientific pioneer!</p><p>Special limited-time promotion with a x10 chance to summon Marie Curie from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_MarieCurie_Name": [
+    "x10 Marie Curie Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_Medusa_Desc": [
+    "<p>Hide your gaze from Medusa, the legendary Gorgon of myth!</p><p>Special limited-time promotion with a x10 chance to summon Medusa from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_Medusa_Name": [
+    "x10 Medusa Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_Mozart_Desc": [
+    "<p>Discover Wolfgang Amadeus Mozart, the legendary musical prodigy and composer!</p><p>Special limited-time promotion with a x10 chance to summon Wolfgang Amadeus Mozart from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_Mozart_Name": [
+    "x10 Wolfgang Amadeus Mozart Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_NapoleonBonaparte_Desc": [
+    "<p>Meet Napoleon Bonaparte, the legendary French military leader and emperor!</p><p>Special limited-time promotion with a x10 chance to summon Napoleon Bonaparte from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_NapoleonBonaparte_Name": [
+    "x10 Napoleon Bonaparte Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_OdaNobunaga_Desc": [
+    "<p>Meet Oda Nobunaga, the legendary unifier of Japan!</p><p>Special limited-time promotion with a x10 chance to summon Oda Nobunaga from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_OdaNobunaga_Name": [
+    "x10 Oda Nobunaga Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_QueenElizabethI_Desc": [
+    "<p>Meet Queen Elizabeth I, the legendary monarch of England!</p><p>Special limited-time promotion with a x10 chance to summon Queen Elizabeth I from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_QueenElizabethI_Name": [
+    "x10 Queen Elizabeth I Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_RobinHood_Desc": [
+    "<p>Discover Robin Hood, the legendary outlaw and hero of the people!</p><p>Special limited-time promotion with a x10 chance to summon Robin Hood from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_RobinHood_Name": [
+    "x10 Robin Hood Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_SirLancelot_Desc": [
+    "<p>Well met by Sir Lancelot, the legendary Knight of the Round Table!</p><p>Special limited-time promotion with a x10 chance to summon Sir Lancelot from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_SirLancelot_Name": [
+    "x10 Sir Lancelot Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_ThomasJefferson_Desc": [
+    "<p>Discover Thomas Jefferson, the legendary founding father and author of the Declaration of Independence!</p><p>Special limited-time promotion with a x10 chance to summon Thomas Jefferson from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_ThomasJefferson_Name": [
+    "x10 Thomas Jefferson Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_VascoDaGama_Desc": [
+    "<p>Set sail with Vasco Da Gama, the legendary Portuguese explorer!</p><p>Special limited-time promotion with a x10 chance to summon Vasco Da Gama from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_VascoDaGama_Name": [
+    "x10 Vasco Da Gama Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_WilliamWallace_Desc": [
+    "<p>Encounter William Wallace, the legendary Scottish freedom fighter!</p><p>Special limited-time promotion with a x10 chance to summon William Wallace from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_WilliamWallace_Name": [
+    "x10 William Wallace Promo"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_YiSunSin_Desc": [
+    "<p>Encounter Yi Sun-sin, the legendary undefeated admiral!</p><p>Special limited-time promotion with a x10 chance to summon Yi Sun-sin from the Time Portal. Don't miss this opportunity, and good luck summoning!</p>"
+  ],
+  "Base.Calendar_components.SingleHeroRateUp_YiSunSin_Name": [
+    "x10 Yi Sun-sin Promo"
+  ],
+  "Base.Calendar_components.TreasureHunt_Desc": [
+    "<p>Embark on an epic Treasure Hunt and lead your heroes through a series of challenging battles, where their health carries over from one encounter to the next!</p><p>Prove your strategic skill and perseverance, and gather incredible rewards such as the Folio of Enlightenment, Lanterns of Vigilance, Mastery Points, and valuable Antimatter to boost your heroes' progression to the next level.</p><p>Lastly, obtain the coveted Fountain of Youth, a prestigious addition to your city that boosts your culture and produces Research Points and Antimatter pieces daily!</p>"
+  ],
+  "Base.Calendar_components.TreasureHunt_Name": [
+    "Alliance Treasure Hunt"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_AnvilStrike_Desc": [
+    "<p>Participate in the competition by upgrading Equipment pieces in the game. By doing so you can earn Diogenes Chits, needed for collecting rewards in the Mycroft's Secret Line event!</p><p>Additionally, you can earn Stamina, Time Keys, and even more Equipment pieces of high rarity!</p>"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_AnvilStrike_Name": [
+    "Anvil Strike"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_BlueTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Diogenes Chits, needed for collecting rewards in the Mycroft's Secret Line event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_BlueTeslaTakedown_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_Desc": [
+    "<p>Follow Mycroft's Secret Line through Victorian London, and discover a brand new way to Eternalize your powerful companion Mycroft Holmes from a 3-star to a 5-star legendary hero! He will get increased base stats, increased max level to 200, increased max ability level to 40 and even an enhanced ability with higher combat values.</p><p>Participate in various sub-events in this timeframe to earn Diogenes Chits, and then spend these to collect many rewards, including Antimatter, Legendary Antimatter Pieces, Research Points, Time Keys, Relic Dust and more. But focus on obtaining at least 100 Fragments of Mycroft Holmes to achieve the ultimate reward and Eternalize him to a 5-star legendary hero!</p><p>Afterwards, keep progressing in the Event to obtain special and exclusive Equipment pieces of the Statesman Set!</p>"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_GladiatorsGlory_Desc": [
+    "<p>Participate in the competition by completing fights against other players in the Arena. By doing so you can earn Diogenes Chits, needed for collecting rewards in the Mycroft's Secret Line event!</p><p>Additionally, you can earn Antimatter, as well as Legendary Antimatter pieces!</p>"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_GladiatorsGlory_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_GreenTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Diogenes Chits, needed for collecting rewards in the Mycroft's Secret Line event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_GreenTeslaTakedown_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_HistoricSpoils_Desc": [
+    "<p>Participate in the competition by acquiring Equipment in the Historic Battles. By doing so you can earn Diogenes Chits, needed for collecting rewards in the Mycroft's Secret Line event!</p><p>Additionally, you can earn Embers, Coins, Goods, and Research Points!</p>"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_HistoricSpoils_Name": [
+    "Historic Spoils"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_Name": [
+    "Mycroft's Secret Line"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_PurpleTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Diogenes Chits, needed for collecting rewards in the Mycroft's Secret Line event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_PurpleTeslaTakedown_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_RallyOfHeroes_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can earn Diogenes Chits, needed for collecting rewards in the Mycroft's Secret Line event!</p><p>Plus, you can earn Fragments of Mycroft Holmes, needed to Eternalize him to a 5-star legendary hero. Additionally, you can earn Ascension Materials, Experience Points, Food and Folios of Enlightenment.</p>"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_RallyOfHeroes_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_RedTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Diogenes Chits, needed for collecting rewards in the Mycroft's Secret Line event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_RedTeslaTakedown_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_StaminaRush_Desc": [
+    "<p>Participate in the competition by spending Stamina anywhere in the game. By doing so you can earn Fragments of Mycroft Holmes, needed to Eternalize him to a 5-star legendary hero!</p><p>Additionally, you can earn Coins, Goods, Research Points, and Diogenes Chits, which can be used in the Mycroft's Secret Line event to obtain all sorts of rewards!</p>"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_StaminaRush_Name": [
+    "Stamina Rush"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_SummonOfTheStars_Desc": [
+    "<p>Participate in the competition by acquiring heroes of different rarities. By doing so you can earn Diogenes Chits, needed for collecting rewards in the Mycroft's Secret Line event!</p><p>Plus, you can earn Fragments of Mycroft Holmes, needed to Eternalize him to a 5-star legendary hero. Additionally, you can earn Ascension Materials, Experience Points, Food and Folios of Enlightenment.</p>"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_SummonOfTheStars_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_YellowTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Diogenes Chits, needed for collecting rewards in the Mycroft's Secret Line event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.VictorianSherlock_1_YellowTeslaTakedown_Name": [
+    "Radiant Tesla Takedown"
+  ],
+  "Base.Calendar_components.Winter_3_AnvilStrike_Desc": [
+    "<p>Participate in the competition by upgrading Equipment pieces in the game. By doing so you can earn Snowflakes, needed for collecting rewards in the Winter Wonderland Event!</p><p>Additionally, you can earn Stamina, Time Keys, and even more Equipment pieces of high rarity!</p>"
+  ],
+  "Base.Calendar_components.Winter_3_AnvilStrike_Name": [
+    "Anvil Strike"
+  ],
+  "Base.Calendar_components.Winter_3_BlueTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Snowflakes, needed for collecting rewards in the Winter Wonderland Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Winter_3_BlueTeslaTakedown_Name": [
+    "Arctic Tesla Takedown"
+  ],
+  "Base.Calendar_components.Winter_3_Desc": [
+    "<p>Lead your heroes into the magic of the Winter Wonderland, and discover the ultimate trophy of this event - the Legendary Ark of the Covenant, now to be found at the Grand Excavation Site!</p><p>Participate in various sub-events in this timeframe to earn Snowflakes, and then spend these to collect various rewards, including Experience Points, Antimatter, Time Keys, Gilded Explorer's Maps, and Relic Dust.</p>"
+  ],
+  "Base.Calendar_components.Winter_3_GladiatorsGlory_Desc": [
+    "<p>Participate in the competition by completing fights against other players in the Arena. By doing so you can earn Snowflakes, needed for collecting rewards in the Winter Wonderland Event!</p><p>Additionally, you can earn Antimatter, as well as Legendary Antimatter Pieces!</p>"
+  ],
+  "Base.Calendar_components.Winter_3_GladiatorsGlory_Name": [
+    "Gladiator's Glory"
+  ],
+  "Base.Calendar_components.Winter_3_GreenTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Snowflakes, needed for collecting rewards in the Winter Wonderland Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Winter_3_GreenTeslaTakedown_Name": [
+    "Verdant Tesla Takedown"
+  ],
+  "Base.Calendar_components.Winter_3_HistoricSpoils_Desc": [
+    "<p>Participate in the competition by acquiring Equipment in the Historic Battles. By doing so you can earn Snowflakes, needed for collecting rewards in the Winter Wonderland Event!</p><p>Additionally, you can earn Embers, Coins, Goods, and Research Points!</p>"
+  ],
+  "Base.Calendar_components.Winter_3_HistoricSpoils_Name": [
+    "Historic Spoils"
+  ],
+  "Base.Calendar_components.Winter_3_Name": [
+    "Winter Wonderland"
+  ],
+  "Base.Calendar_components.Winter_3_PurpleTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Snowflakes, needed for collecting rewards in the Winter Wonderland Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Winter_3_PurpleTeslaTakedown_Name": [
+    "Umbral Tesla Takedown"
+  ],
+  "Base.Calendar_components.Winter_3_RallyOfHeroes_Desc": [
+    "<p>Participate in the competition by using Antimatter. By doing so you can earn Snowflakes, needed for collecting rewards in the Winter Wonderland Event!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment and multiple Gilded Explorer's Maps which are needed to power the Grand Excavation Site in search of the Legendary Ark of the Covenant!</p>"
+  ],
+  "Base.Calendar_components.Winter_3_RallyOfHeroes_Name": [
+    "Rally of Heroes"
+  ],
+  "Base.Calendar_components.Winter_3_RedTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Snowflakes, needed for collecting rewards in the Winter Wonderland Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Winter_3_RedTeslaTakedown_Name": [
+    "Blazing Tesla Takedown"
+  ],
+  "Base.Calendar_components.Winter_3_StaminaRush_Desc": [
+    "<p>Participate in the competition by spending Stamina anywhere in the game. By doing so you can earn Snowflakes, needed for collecting rewards in the Winter Wonderland Event!</p><p>Additionally, you can earn Coins, Goods, Research Points, and Gilded Explorer's Maps which are needed to power the Grand Excavation Site in search of the Legendary Ark of the Covenant!</p>"
+  ],
+  "Base.Calendar_components.Winter_3_StaminaRush_Name": [
+    "Stamina Rush"
+  ],
+  "Base.Calendar_components.Winter_3_SummonOfTheStars_Desc": [
+    "<p>Participate in the competition by acquiring heroes of different rarities. By doing so you can earn Snowflakes, needed for collecting rewards in the Winter Wonderland Event!</p><p>Additionally, you can earn Ascension Materials, Experience Points, Food, Folio of Enlightenment and multiple Gilded Explorer's Maps which are needed to power the Grand Excavation Site in search of the Legendary Ark of the Covenant!</p>"
+  ],
+  "Base.Calendar_components.Winter_3_SummonOfTheStars_Name": [
+    "Summon of the Stars"
+  ],
+  "Base.Calendar_components.Winter_3_YellowTeslaTakedown_Desc": [
+    "<p>Participate in the competition by successfully completing Tesla fights. By doing so you can earn Snowflakes, needed for collecting rewards in the Winter Wonderland Event!</p><p>Additionally, you can earn Food, even more Tesla Crests, and a Tesla Core!</p>"
+  ],
+  "Base.Calendar_components.Winter_3_YellowTeslaTakedown_Name": [
+    "Radiant Tesla Takedown"
+  ]
+}

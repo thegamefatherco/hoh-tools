@@ -1,0 +1,5 @@
+syntax = "proto3";
+
+message FeatureFlagsResponse {
+  map<string, bool> features = 1;
+}

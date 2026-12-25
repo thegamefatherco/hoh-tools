@@ -1,0 +1,245 @@
+[
+  {
+    "id": "14925500",
+    "created_at": "2026-12-18T05:07:31.510Z",
+    "expires_at": "2026-12-19T05:07:31.510836Z",
+    "target_id": "0000a5cd-7518-4f31-e0dc-234655c69333",
+    "content_id": "15112",
+    "content_priority": 8,
+    "content_display_points": [
+      "login",
+      "instant"
+    ],
+    "triggers": [
+      {
+        "chance_percentage": 100.0,
+        "event": "login"
+      }
+    ],
+    "rate_limits": [
+      {
+        "amount": 1,
+        "interval": "5s",
+        "previous_resurfacing": [
+          "2026-12-18T05:39:26.635563900Z"
+        ]
+      },
+      {
+        "amount": 2,
+        "interval": "21600s",
+        "previous_resurfacing": [
+          "2026-12-18T05:07:31.510836056Z",
+          "2026-12-18T05:39:26.635563900Z"
+        ]
+      },
+      {
+        "amount": 2,
+        "interval": "86400s",
+        "previous_resurfacing": [
+          "2026-12-18T05:07:31.510836056Z",
+          "2026-12-18T05:39:26.635563900Z"
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/CrmOfferResurfacingDTO"
+  },
+  {
+    "id": "14861190",
+    "created_at": "2026-12-16T13:00:41.992Z",
+    "expires_at": "2026-12-17T13:00:41.992634Z",
+    "target_id": "0000a5d5-f712-4ea8-e08e-82330fef4e57",
+    "content_id": "15340",
+    "content_priority": 8,
+    "content_display_points": [
+      "login",
+      "instant"
+    ],
+    "triggers": [
+      {
+        "chance_percentage": 100.0,
+        "event": "login"
+      }
+    ],
+    "rate_limits": [
+      {
+        "amount": 1,
+        "interval": "5s",
+        "previous_resurfacing": [
+          "2026-12-16T14:45:05.664697500Z"
+        ]
+      },
+      {
+        "amount": 2,
+        "interval": "21600s",
+        "previous_resurfacing": [
+          "2026-12-16T13:00:41.992634295Z",
+          "2026-12-16T14:45:05.664697500Z"
+        ]
+      },
+      {
+        "amount": 2,
+        "interval": "86400s",
+        "previous_resurfacing": [
+          "2026-12-16T13:00:41.992634295Z",
+          "2026-12-16T14:45:05.664697500Z"
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/CrmOfferResurfacingDTO"
+  },
+  {
+    "id": "14861191",
+    "created_at": "2026-12-16T13:00:42.092Z",
+    "expires_at": "2026-12-17T13:00:42.092650Z",
+    "target_id": "0000a6cc-7cfb-425f-e098-0327a6242d8d",
+    "content_id": "15186",
+    "content_priority": 8,
+    "content_display_points": [
+      "login",
+      "instant"
+    ],
+    "triggers": [
+      {
+        "chance_percentage": 100.0,
+        "event": "login"
+      }
+    ],
+    "rate_limits": [
+      {
+        "amount": 1,
+        "interval": "64800s",
+        "previous_resurfacing": [
+          "2026-12-17T12:07:00.652611800Z"
+        ]
+      },
+      {
+        "amount": 2,
+        "interval": "86400s",
+        "previous_resurfacing": [
+          "2026-12-16T13:00:42.092649507Z",
+          "2026-12-17T12:07:00.652611800Z"
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/CrmOfferResurfacingDTO"
+  },
+  {
+    "id": "14926302",
+    "created_at": "2026-12-18T05:07:31.711Z",
+    "expires_at": "2026-12-19T05:07:31.711567Z",
+    "target_id": "0000a6cf-3826-488a-e01c-fab5c3c7b1b5",
+    "content_id": "15188",
+    "content_priority": 8,
+    "content_display_points": [
+      "login",
+      "instant"
+    ],
+    "triggers": [
+      {
+        "chance_percentage": 100.0,
+        "event": "login"
+      }
+    ],
+    "rate_limits": [
+      {
+        "amount": 1,
+        "interval": "64800s",
+        "previous_resurfacing": [
+          "2026-12-18T05:07:31.711566888Z"
+        ]
+      },
+      {
+        "amount": 2,
+        "interval": "86400s",
+        "previous_resurfacing": [
+          "2026-12-18T05:07:31.711566888Z"
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/CrmOfferResurfacingDTO"
+  },
+  {
+    "id": "14926301",
+    "created_at": "2026-12-18T05:07:31.612Z",
+    "expires_at": "2026-12-19T05:07:31.611237Z",
+    "target_id": "0000af53-4c94-43a8-e0d3-cbb73fbd5358",
+    "content_id": "15130",
+    "content_priority": 8,
+    "content_display_points": [
+      "login",
+      "instant"
+    ],
+    "triggers": [
+      {
+        "chance_percentage": 100.0,
+        "event": "login"
+      }
+    ],
+    "rate_limits": [
+      {
+        "amount": 1,
+        "interval": "21600s",
+        "previous_resurfacing": [
+          "2026-12-18T05:07:31.611237305Z"
+        ]
+      },
+      {
+        "amount": 2,
+        "interval": "43200s",
+        "previous_resurfacing": [
+          "2026-12-18T05:07:31.611237305Z"
+        ]
+      },
+      {
+        "amount": 2,
+        "interval": "86400s",
+        "previous_resurfacing": [
+          "2026-12-18T05:07:31.611237305Z"
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/CrmOfferResurfacingDTO"
+  },
+  {
+    "id": "14861192",
+    "created_at": "2026-12-16T13:00:42.194Z",
+    "expires_at": "2026-12-17T13:00:42.194763Z",
+    "target_id": "0000af59-cf13-4d2f-e054-d1cc70393843",
+    "content_id": "15143",
+    "content_priority": 8,
+    "content_display_points": [
+      "login",
+      "instant"
+    ],
+    "triggers": [
+      {
+        "chance_percentage": 100.0,
+        "event": "login"
+      }
+    ],
+    "rate_limits": [
+      {
+        "amount": 1,
+        "interval": "21600s",
+        "previous_resurfacing": [
+          "2026-12-16T13:00:42.194762972Z"
+        ]
+      },
+      {
+        "amount": 2,
+        "interval": "43200s",
+        "previous_resurfacing": [
+          "2026-12-16T13:00:42.194762972Z"
+        ]
+      },
+      {
+        "amount": 2,
+        "interval": "86400s",
+        "previous_resurfacing": [
+          "2026-12-16T13:00:42.194762972Z"
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/CrmOfferResurfacingDTO"
+  }
+]

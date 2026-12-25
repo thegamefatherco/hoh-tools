@@ -1,0 +1,17 @@
+{
+  "Base.TreasureHuntRequirementsPopup.RequirementHuntHasConcluded": [
+    "The current Treasure Hunt has concluded. You can join the next one in:"
+  ],
+  "Base.TreasureHuntRequirementsPopup.RequirementUnlockDescription": [
+    "In a Treasure Hunt you can win special rewards. To take part in a Treasure Hunt you have to fulfill the following requirements:"
+  ],
+  "Base.TreasureHuntRequirementsPopup.RequirementUnlockJoinAlliance": [
+    "Join an Alliance"
+  ],
+  "Base.TreasureHuntRequirementsPopup.RequirementUnlockResearchTechnology": [
+    "Unlock the Treasure Hunt in the Research Tree"
+  ],
+  "Base.TreasureHuntRequirementsPopup.Title": [
+    "Treasure Hunt Requirements"
+  ]
+}

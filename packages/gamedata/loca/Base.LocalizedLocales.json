@@ -1,0 +1,44 @@
+{
+  "Base.LocalizedLocales.cs_CZ": [
+    "Czech"
+  ],
+  "Base.LocalizedLocales.de_DE": [
+    "German"
+  ],
+  "Base.LocalizedLocales.en_DK": [
+    "English"
+  ],
+  "Base.LocalizedLocales.es_ES": [
+    "Spanish"
+  ],
+  "Base.LocalizedLocales.fr_FR": [
+    "French"
+  ],
+  "Base.LocalizedLocales.hu_HU": [
+    "Hungarian"
+  ],
+  "Base.LocalizedLocales.it_IT": [
+    "Italian"
+  ],
+  "Base.LocalizedLocales.ja_JP": [
+    "Japanese"
+  ],
+  "Base.LocalizedLocales.ko_KR": [
+    "Korean"
+  ],
+  "Base.LocalizedLocales.nl_NL": [
+    "Dutch"
+  ],
+  "Base.LocalizedLocales.pl_PL": [
+    "Polish"
+  ],
+  "Base.LocalizedLocales.pt_BR": [
+    "Portuguese"
+  ],
+  "Base.LocalizedLocales.ru_RU": [
+    "Russian"
+  ],
+  "Base.LocalizedLocales.zh_TW": [
+    "Chinese"
+  ]
+}

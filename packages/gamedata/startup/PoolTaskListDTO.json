@@ -1,0 +1,494 @@
+[
+  {
+    "pool_tasks": [
+      {
+        "player_id": 26820,
+        "progress": {
+          "weekly_task_05_119_pool_Task1": "4"
+        },
+        "selector": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.weekly_task_05_119_pool",
+        "pool_task_id": "28529458",
+        "selector_id": "456398"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "weekly_task_05_124_pool_Task1": "1"
+        },
+        "selector": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.weekly_task_05_124_pool",
+        "pool_task_id": "28529457",
+        "selector_id": "456398"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "weekly_task_05_127_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.weekly_task_05_127_pool",
+        "pool_task_id": "28529456",
+        "selector_id": "456398"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "seasonal_task_17_145_pool_Task1": "8753"
+        },
+        "selector": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_17",
+        "task_pool_entry_id": "task_pool_entry.seasonal_task_17_145_pool",
+        "pool_task_id": "28529463",
+        "selector_id": "456399"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "seasonal_task_17_144_pool_Task1": "154"
+        },
+        "selector": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_17",
+        "task_pool_entry_id": "task_pool_entry.seasonal_task_17_144_pool",
+        "pool_task_id": "28529462",
+        "selector_id": "456399"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "weekly_task_05_120_pool_Task1": "23"
+        },
+        "selector": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.weekly_task_05_120_pool",
+        "pool_task_id": "28529461",
+        "selector_id": "456398"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "weekly_task_05_125_pool_Task1": "15"
+        },
+        "selector": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.weekly_task_05_125_pool",
+        "pool_task_id": "28529460",
+        "selector_id": "456398"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "seasonal_task_17_140_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_17",
+        "task_pool_entry_id": "task_pool_entry.seasonal_task_17_140_pool",
+        "pool_task_id": "28529467",
+        "selector_id": "456399"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "seasonal_task_17_139_pool_Task1": "7"
+        },
+        "selector": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_17",
+        "task_pool_entry_id": "task_pool_entry.seasonal_task_17_139_pool",
+        "pool_task_id": "28529466",
+        "selector_id": "456399"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "seasonal_task_17_141_pool_Task1": "54"
+        },
+        "selector": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_17",
+        "task_pool_entry_id": "task_pool_entry.seasonal_task_17_141_pool",
+        "pool_task_id": "28529465",
+        "selector_id": "456399"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "seasonal_task_17_146_pool_Task1": "15"
+        },
+        "selector": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_17",
+        "task_pool_entry_id": "task_pool_entry.seasonal_task_17_146_pool",
+        "pool_task_id": "28529464",
+        "selector_id": "456399"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "seasonal_task_17_138_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_17",
+        "task_pool_entry_id": "task_pool_entry.seasonal_task_17_138_pool",
+        "pool_task_id": "28529471",
+        "selector_id": "456399"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "seasonal_task_17_143_pool_Task1": "17"
+        },
+        "selector": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_17",
+        "task_pool_entry_id": "task_pool_entry.seasonal_task_17_143_pool",
+        "pool_task_id": "28529470",
+        "selector_id": "456399"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "seasonal_task_17_147_pool_Task1": "3"
+        },
+        "selector": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_17",
+        "task_pool_entry_id": "task_pool_entry.seasonal_task_17_147_pool",
+        "pool_task_id": "28529469",
+        "selector_id": "456399"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "seasonal_task_17_148_pool_Task1": "4"
+        },
+        "selector": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_17",
+        "task_pool_entry_id": "task_pool_entry.seasonal_task_17_148_pool",
+        "pool_task_id": "28529468",
+        "selector_id": "456399"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_task_05_104_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.daily_task_05_104_pool",
+        "pool_task_id": "28529443",
+        "selector_id": "456397"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_task_05_113_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.daily_task_05_113_pool",
+        "pool_task_id": "28529442",
+        "selector_id": "456397"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_task_05_110_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.daily_task_05_110_pool",
+        "pool_task_id": "28529441",
+        "selector_id": "456397"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_task_05_102_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.daily_task_05_102_pool",
+        "pool_task_id": "28529440",
+        "selector_id": "456397"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_task_05_114_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.daily_task_05_114_pool",
+        "pool_task_id": "28529447",
+        "selector_id": "456397"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_task_05_105_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.daily_task_05_105_pool",
+        "pool_task_id": "28529446",
+        "selector_id": "456397"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_task_05_106_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.daily_task_05_106_pool",
+        "pool_task_id": "28529445",
+        "selector_id": "456397"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_task_05_101_pool_Task1": "1"
+        },
+        "selector": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.daily_task_05_101_pool",
+        "pool_task_id": "28529444",
+        "selector_id": "456397"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "weekly_task_05_121_pool_Task1": "9"
+        },
+        "selector": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.weekly_task_05_121_pool",
+        "pool_task_id": "28529451",
+        "selector_id": "456398"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "weekly_task_05_131_pool_Task1": "2800"
+        },
+        "selector": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.weekly_task_05_131_pool",
+        "pool_task_id": "28529450",
+        "selector_id": "456398"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "weekly_task_05_130_pool_Task1": "17"
+        },
+        "selector": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.weekly_task_05_130_pool",
+        "pool_task_id": "28529449",
+        "selector_id": "456398"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_task_05_107_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.daily_task_05_107_pool",
+        "pool_task_id": "28529448",
+        "selector_id": "456397"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "weekly_task_05_126_pool_Task1": "17"
+        },
+        "selector": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.weekly_task_05_126_pool",
+        "pool_task_id": "28529455",
+        "selector_id": "456398"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "weekly_task_05_122_pool_Task1": "364"
+        },
+        "selector": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.weekly_task_05_122_pool",
+        "pool_task_id": "28529454",
+        "selector_id": "456398"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "weekly_task_05_123_pool_Task1": "7"
+        },
+        "selector": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.weekly_task_05_123_pool",
+        "pool_task_id": "28529453",
+        "selector_id": "456398"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "weekly_task_05_117_pool_Task1": "1176437"
+        },
+        "selector": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.weekly_task_05_117_pool",
+        "pool_task_id": "28529452",
+        "selector_id": "456398"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_task_05_103_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.daily_task_05_103_pool",
+        "pool_task_id": "28529439",
+        "selector_id": "456397"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_task_05_108_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.daily_task_05_108_pool",
+        "pool_task_id": "28529438",
+        "selector_id": "456397"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_task_05_109_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+        "task_pool_entry_id": "task_pool_entry.daily_task_05_109_pool",
+        "pool_task_id": "28529437",
+        "selector_id": "456397"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "arabia_bazaar_task_8_pool_Task2": "0",
+          "arabia_bazaar_task_8_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.Bazaar_SelectorPool_CoffeeBeans",
+        "task_pool_entry_id": "task_pool_entry.arabia_bazaar_task_8_pool",
+        "pool_task_id": "28742647",
+        "selector_id": "472600"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "arabia_bazaar_task_93_pool_Task2": "50",
+          "arabia_bazaar_task_93_pool_Task1": "1080"
+        },
+        "selector": "task_pool_selector.Bazaar_SelectorPool_All",
+        "task_pool_entry_id": "task_pool_entry.arabia_bazaar_task_93_pool",
+        "pool_task_id": "28742654",
+        "selector_id": "472603"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "arabia_bazaar_task_92_pool_Task1": "0",
+          "arabia_bazaar_task_92_pool_Task2": "0"
+        },
+        "selector": "task_pool_selector.Bazaar_SelectorPool_All",
+        "task_pool_entry_id": "task_pool_entry.arabia_bazaar_task_92_pool",
+        "pool_task_id": "28779489",
+        "selector_id": "472603"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "arabia_bazaar_task_95_pool_Task2": "0",
+          "arabia_bazaar_task_95_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.Bazaar_SelectorPool_All",
+        "task_pool_entry_id": "task_pool_entry.arabia_bazaar_task_95_pool",
+        "pool_task_id": "28779488",
+        "selector_id": "472603"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "arabia_bazaar_task_93_pool_Task2": "50",
+          "arabia_bazaar_task_93_pool_Task1": "1080"
+        },
+        "selector": "task_pool_selector.Bazaar_SelectorPool_Brass",
+        "task_pool_entry_id": "task_pool_entry.arabia_bazaar_task_93_pool",
+        "pool_task_id": "28750800",
+        "selector_id": "472602"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "arabia_bazaar_task_94_pool_Task2": "0",
+          "arabia_bazaar_task_94_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.Bazaar_SelectorPool_Brass",
+        "task_pool_entry_id": "task_pool_entry.arabia_bazaar_task_94_pool",
+        "pool_task_id": "28779486",
+        "selector_id": "472602"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "arabia_bazaar_task_11_pool_Task1": "0",
+          "arabia_bazaar_task_11_pool_Task2": "0"
+        },
+        "selector": "task_pool_selector.Bazaar_SelectorPool_CoffeeBeans",
+        "task_pool_entry_id": "task_pool_entry.arabia_bazaar_task_11_pool",
+        "pool_task_id": "28779483",
+        "selector_id": "472600"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_victorylane_task_06_102_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_DailyVictoryLane_SelectorPool_06",
+        "task_pool_entry_id": "task_pool_entry.daily_victorylane_task_06_102_pool",
+        "pool_task_id": "28529475",
+        "selector_id": "456400"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_victorylane_task_06_101_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_DailyVictoryLane_SelectorPool_06",
+        "task_pool_entry_id": "task_pool_entry.daily_victorylane_task_06_101_pool",
+        "pool_task_id": "28529474",
+        "selector_id": "456400"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_victorylane_task_06_104_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_DailyVictoryLane_SelectorPool_06",
+        "task_pool_entry_id": "task_pool_entry.daily_victorylane_task_06_104_pool",
+        "pool_task_id": "28529473",
+        "selector_id": "456400"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "seasonal_task_17_137_pool_Task1": "9"
+        },
+        "selector": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_17",
+        "task_pool_entry_id": "task_pool_entry.seasonal_task_17_137_pool",
+        "pool_task_id": "28529472",
+        "selector_id": "456399"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_victorylane_task_06_105_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_DailyVictoryLane_SelectorPool_06",
+        "task_pool_entry_id": "task_pool_entry.daily_victorylane_task_06_105_pool",
+        "pool_task_id": "28529478",
+        "selector_id": "456400"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_victorylane_task_06_103_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_DailyVictoryLane_SelectorPool_06",
+        "task_pool_entry_id": "task_pool_entry.daily_victorylane_task_06_103_pool",
+        "pool_task_id": "28529477",
+        "selector_id": "456400"
+      },
+      {
+        "player_id": 26820,
+        "progress": {
+          "daily_victorylane_task_06_106_pool_Task1": "0"
+        },
+        "selector": "task_pool_selector.SeasonPass_DailyVictoryLane_SelectorPool_06",
+        "task_pool_entry_id": "task_pool_entry.daily_victorylane_task_06_106_pool",
+        "pool_task_id": "28529476",
+        "selector_id": "456400"
+      }
+    ],
+    "@type": "type.googleapis.com/PoolTaskListDTO"
+  }
+]

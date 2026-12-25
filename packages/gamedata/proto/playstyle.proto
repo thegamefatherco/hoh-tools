@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+enum PlaystyleType {
+  PlaystyleType_UNSPECIFIED = 0;
+  PlaystyleType_BEGINNER = 1;
+  PlaystyleType_CASUAL = 2;
+  PlaystyleType_COMPETITIVE = 3;
+}

@@ -1,0 +1,101 @@
+{
+  "Base.RankingPanel.AllianceRanking": [
+    "Alliance Leaderboard"
+  ],
+  "Base.RankingPanel.AllianceRankingTop100": [
+    "Alliance Leaderboard - Top 100"
+  ],
+  "Base.RankingPanel.AllianceRankingTypesHeaders.MemberTotal.MainHeader": [
+    "Member Total"
+  ],
+  "Base.RankingPanel.AllianceRankingTypesHeaders.Total.MainHeader": [
+    "Total"
+  ],
+  "Base.RankingPanel.AllianceRankingTypesHeaders.TreasureHunt1St.MainHeader": [
+    "First Place"
+  ],
+  "Base.RankingPanel.AllianceRankingTypesHeaders.TreasureHunt2Nd.MainHeader": [
+    "Second Place"
+  ],
+  "Base.RankingPanel.AllianceRankingTypesHeaders.TreasureHunt3Rd.MainHeader": [
+    "Third Place"
+  ],
+  "Base.RankingPanel.AllianceRankingTypesHeaders.TreasureHuntTotal.CategoryHeader1": [
+    "1st Place"
+  ],
+  "Base.RankingPanel.AllianceRankingTypesHeaders.TreasureHuntTotal.CategoryHeader2": [
+    "2nd Place"
+  ],
+  "Base.RankingPanel.AllianceRankingTypesHeaders.TreasureHuntTotal.CategoryHeader3": [
+    "3rd Place"
+  ],
+  "Base.RankingPanel.AllianceRankingTypesHeaders.TreasureHuntTotal.MainHeader": [
+    "Treasure Hunt Group Rankings"
+  ],
+  "Base.RankingPanel.Filters.AllianceOpen": [
+    "Show only Open Alliances"
+  ],
+  "Base.RankingPanel.Filters.AllianceRequireMembers": [
+    "Hide Full Alliances"
+  ],
+  "Base.RankingPanel.JoinAnAlliance": [
+    "Join an alliance!"
+  ],
+  "Base.RankingPanel.JoinAnAllianceSub": [
+    "Be a part of the community."
+  ],
+  "Base.RankingPanel.PlayerRanking": [
+    "Player Leaderboard"
+  ],
+  "Base.RankingPanel.PlayerRankingTop100": [
+    "Player Leaderboard - Top 100"
+  ],
+  "Base.RankingPanel.Rank": [
+    "Rank"
+  ],
+  "Base.RankingPanel.Ranking": [
+    "Leaderboard"
+  ],
+  "Base.RankingPanel.RankingTypeHeaders.Battles.MainHeader": [
+    "Battles won"
+  ],
+  "Base.RankingPanel.RankingTypeHeaders.EventGrandPrizeProgress.MainHeader": [
+    "Event Progress"
+  ],
+  "Base.RankingPanel.RankingTypeHeaders.Negotiations.MainHeader": [
+    "Negotiations won"
+  ],
+  "Base.RankingPanel.RankingTypeHeaders.ResearchPoints.MainHeader": [
+    "RP spent"
+  ],
+  "Base.RankingPanel.RankingTypeHeaders.SeasonPassProgress.MainHeader": [
+    "Activity Points gained"
+  ],
+  "Base.RankingPanel.RankingTypeHeaders.Total.MainHeader": [
+    "Total"
+  ],
+  "Base.RankingPanel.RankingTypeHeaders.TotalHeroPower.MainHeader": [
+    "<sprite=\"InlineIcons\" name=icon_power> Total Power"
+  ],
+  "Base.RankingPanel.RankingTypeHeaders.WonderOrbsOpened.MainHeader": [
+    "Wonder Orbs Opened"
+  ],
+  "Base.RankingPanel.RankingTypeInfo.MemberTotal": [
+    "The total power represents the combined total power of all alliance members."
+  ],
+  "Base.RankingPanel.RankingTypeInfo.TotalHeroPower": [
+    "The total power represents the combined power of all your heroes."
+  ],
+  "Base.RankingPanel.ResearchPointsSpent": [
+    "Research Points spent"
+  ],
+  "Base.RankingPanel.Top100": [
+    "Top 100"
+  ],
+  "Base.RankingPanel.UnlockAlliances": [
+    "You must research Alliances first."
+  ],
+  "Base.RankingPanel.YourPosition": [
+    "Your Position"
+  ]
+}

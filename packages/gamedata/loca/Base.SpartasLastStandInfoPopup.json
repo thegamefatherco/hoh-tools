@@ -1,0 +1,41 @@
+{
+  "Base.SpartasLastStandInfoPopup.BothLanesHeader": [
+    "These enemies appear on both lanes"
+  ],
+  "Base.SpartasLastStandInfoPopup.EnemySpawnInfo": [
+    "Enemies keep on spawning. Use Heroes that can keep your Allies alive. Your Heroes' attack is massively decreased here."
+  ],
+  "Base.SpartasLastStandInfoPopup.ImmortalArchersInfo": [
+    "<uppercase>Immortal Archers</uppercase> shoot a powerful shot at the furthest Spartan, piercing through to the furthest Hero."
+  ],
+  "Base.SpartasLastStandInfoPopup.ImmortalSwordsmenInfo": [
+    "<uppercase>Immortal Swordsmen</uppercase> deal powerful consecutive strikes to their closest target."
+  ],
+  "Base.SpartasLastStandInfoPopup.LanedBattleInfo": [
+    "The Battlefield is separated into two independent lanes. Each requires its own strategy."
+  ],
+  "Base.SpartasLastStandInfoPopup.LowerLabeInfo": [
+    "<uppercase>Protect Leonidas</uppercase>, using a self sustaining <sprite name=status_effect_shield> <style=basestat_dark>Defender</style> and <sprite name=status_effect_single_heal> <style=basestat_dark>Single Target Heal</style>."
+  ],
+  "Base.SpartasLastStandInfoPopup.LowerLaneHeader": [
+    "Lower Lane"
+  ],
+  "Base.SpartasLastStandInfoPopup.PersianSoldiersInfo": [
+    "<uppercase>Persian Soldiers</uppercase> and <uppercase>Cavalry</uppercase> don't have special abilities, but spawn in bigger Squads."
+  ],
+  "Base.SpartasLastStandInfoPopup.ProtectYourAlliesHeader": [
+    "Protect your allies"
+  ],
+  "Base.SpartasLastStandInfoPopup.ProtectYourAlliesInfo": [
+    "If either Leonidas or all 300 fall, the battle is lost. Defeating all enemies while the Spartans have 10% or more health will lead to a 3-Star-Victory."
+  ],
+  "Base.SpartasLastStandInfoPopup.UpperLaneHeader": [
+    "Upper Lane"
+  ],
+  "Base.SpartasLastStandInfoPopup.UpperLaneInfo": [
+    "<uppercase>Protect the 300</uppercase>, using <style=basestat_dark>Mass Defense</style> (like <sprite name=status_effect_shield> Shield Points and Buffs), <style=basestat_dark>Damage Deflection</style> (like <sprite name=status_effect_spirit_link> Spirit Link or Invincibility) and <sprite name=status_effect_multi_heal> <style=basestat_dark>Mass Heal</style>."
+  ],
+  "Base.SpartasLastStandInfoPopup.WarElepantInfo": [
+    "<uppercase>War Elephants</uppercase> stomp the ground, dealing damage to each and everyone in range."
+  ]
+}

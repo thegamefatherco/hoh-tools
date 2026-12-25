@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+message TagDefinitionDTO {
+  string definition_id = 1;
+}
+
+message ClientTagsComponentDTO {
+  repeated string tag_ids = 1;
+}

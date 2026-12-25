@@ -1,0 +1,302 @@
+{
+  "Base.ShopOffers.City_AncientEgyptEvent_StarterPack_1_Desc": [
+    "Kickstart your Ancient Egypt Allied Culture with this selection of highly demanded resources!"
+  ],
+  "Base.ShopOffers.City_AncientEgyptEvent_StarterPack_1_Name": [
+    "Ancient Egypt Starter Pack"
+  ],
+  "Base.ShopOffers.City_Ithaka_StarterPack_1_Desc": [
+    "Kickstart your Ithaca Allied Culture with this selection of highly demanded resources!"
+  ],
+  "Base.ShopOffers.City_Ithaka_StarterPack_1_Name": [
+    "Ithaca Starter Pack"
+  ],
+  "Base.ShopOffers.Gacha_RateUpSale_FollowUp_1_Desc": [
+    "Maximize your gains! Make the most of the doubled legendary chances this weekend through this exclusive final offer!"
+  ],
+  "Base.ShopOffers.Gacha_RateUpSale_FollowUp_1_Name": [
+    "Elite Double Up Sale"
+  ],
+  "Base.ShopOffers.PiggyBank_researchPointsEvent_Unlock_1_Name": [
+    "Gem Vault"
+  ],
+  "Base.ShopOffers.PiggyBank_researchPointsEvent_Unlock_2_Name": [
+    "Gem Vault"
+  ],
+  "Base.ShopOffers.PiggyBank_researchPointsEvent_Unlock_3_Name": [
+    "Gem Vault"
+  ],
+  "Base.ShopOffers.PiggyBank_researchPointsEvent_Unlock_4_Name": [
+    "Gem Vault"
+  ],
+  "Base.ShopOffers.ShopOffer_AncientEgyptEvent_Subscription_Benefit_1_Name": [
+    "Nefertiti's Favour"
+  ],
+  "Base.ShopOffers.ShopOffer_Arabia_Subscription_Benefit_1_Name": [
+    "Saladin's Favour"
+  ],
+  "Base.ShopOffers.ShopOffer_China_Subscription_Benefit_1_Name": [
+    "Mulan's Favour"
+  ],
+  "Base.ShopOffers.ShopOffer_Egypt_Subscription_Benefit_1_Name": [
+    "Cleopatra's Favour"
+  ],
+  "Base.ShopOffers.ShopOffer_GroupId_SeasonPass_GoldTicket_1_Name": [
+    "Legendary Ticket"
+  ],
+  "Base.ShopOffers.ShopOffer_Ithaka_Subscription_Benefit_1_Name": [
+    "Penelope's Favour"
+  ],
+  "Base.ShopOffers.ShopOffer_LegendaryPullFollowup_Option1_Name": [
+    "Materials to ascend to level 15 immediately!"
+  ],
+  "Base.ShopOffers.ShopOffer_LegendaryPullFollowup_Option2_Name": [
+    "Materials to ascend to level 25 immediately!"
+  ],
+  "Base.ShopOffers.ShopOffer_LegendaryPullFollowup_Option3_Name": [
+    "Materials to ascend to level 35 immediately!"
+  ],
+  "Base.ShopOffers.ShopOffer_Mayas_Subscription_Benefit_1_Name": [
+    "Lady Six Sky's Favour"
+  ],
+  "Base.ShopOffers.ShopOffer_Vikings_Subscription_Benefit_1_Name": [
+    "Ragnar Lodbrok's favor"
+  ],
+  "Base.ShopOffers.WelcomeBack_WelcomeBonus_1_Name": [
+    "Welcome Bonus"
+  ],
+  "Base.ShopOffers.shop_offer.BattleLost_Offer_1_Desc": [
+    "Turn defeat into triumph: Upgrade your heroes now and dominate the battlefield!"
+  ],
+  "Base.ShopOffers.shop_offer.BattleLost_Offer_1_Name": [
+    "Battle ready boost"
+  ],
+  "Base.ShopOffers.shop_offer.Capital_Subscription_Offer_1_Desc": [
+    "Streamline your Empire! Enjoy Monthly Perks & Enhancements to supercharge your City's Growth."
+  ],
+  "Base.ShopOffers.shop_offer.Capital_Subscription_Offer_1_Name": [
+    "1 Month"
+  ],
+  "Base.ShopOffers.shop_offer.Capital_Subscription_Offer_Browser_1_Desc": [
+    "Streamline your Empire! Enjoy 30 days perks & enhancements to supercharge your city's growth."
+  ],
+  "Base.ShopOffers.shop_offer.Capital_Subscription_Offer_Browser_1_Name": [
+    "30 days"
+  ],
+  "Base.ShopOffers.shop_offer.Capital_Subscription_Trial_1_Desc": [
+    "Try all Perks & Enhancements of the Grand Architect's Favour for 1 hour."
+  ],
+  "Base.ShopOffers.shop_offer.Capital_Subscription_Trial_1_Name": [
+    "1 Hour Trial"
+  ],
+  "Base.ShopOffers.shop_offer.CityBundle_1_Name": [
+    "Starter bundle"
+  ],
+  "Base.ShopOffers.shop_offer.CityBundle_2_Name": [
+    "Basic bundle"
+  ],
+  "Base.ShopOffers.shop_offer.CityBundle_3_Name": [
+    "Advanced bundle"
+  ],
+  "Base.ShopOffers.shop_offer.CityBundle_4_Name": [
+    "Supreme bundle"
+  ],
+  "Base.ShopOffers.shop_offer.CityBundle_5_Name": [
+    "Legendary bundle"
+  ],
+  "Base.ShopOffers.shop_offer.CityStarterPack_1_BuyAllMessage": [
+    "Buy all at a {0}% bonus!"
+  ],
+  "Base.ShopOffers.shop_offer.CityStarterPack_1_Desc": [
+    "Boost your city progress with an exclusive starter pack! Choose the pack that suits you - or go all in for a special bonus!"
+  ],
+  "Base.ShopOffers.shop_offer.CityStarterPack_1_Name": [
+    "City Starter Packs"
+  ],
+  "Base.ShopOffers.shop_offer.City_Arabia_StarterPack_1_Desc": [
+    "Kickstart your Arabian Allied Culture with this selection of highly demanded resources!"
+  ],
+  "Base.ShopOffers.shop_offer.City_Arabia_StarterPack_1_Name": [
+    "Arabia Starter Pack"
+  ],
+  "Base.ShopOffers.shop_offer.City_China_StarterPack_1_Desc": [
+    "Kickstart your China Allied Culture with this selection of highly demanded resources!"
+  ],
+  "Base.ShopOffers.shop_offer.City_China_StarterPack_1_Name": [
+    "China starter pack"
+  ],
+  "Base.ShopOffers.shop_offer.City_Conversion_BuyAll_Desc": [
+    "Get all packages at a discount!"
+  ],
+  "Base.ShopOffers.shop_offer.City_Conversion_Offer_1_Desc": [
+    "Leave the stone age behind you with this valuable one-time offer."
+  ],
+  "Base.ShopOffers.shop_offer.City_Conversion_Offer_1_Name": [
+    "Age boost bundle"
+  ],
+  "Base.ShopOffers.shop_offer.City_Egypt_StarterPack_1_Desc": [
+    "Kickstart your Egypt Allied Culture with this selection of highly demanded resources!"
+  ],
+  "Base.ShopOffers.shop_offer.City_Egypt_StarterPack_1_Name": [
+    "Egypt starter pack"
+  ],
+  "Base.ShopOffers.shop_offer.City_Mayas_StarterPack_1_Desc": [
+    "Kickstart your Maya Empire with this selection of highly demanded resources!"
+  ],
+  "Base.ShopOffers.shop_offer.City_Mayas_StarterPack_1_Name": [
+    "Maya Starter Pack"
+  ],
+  "Base.ShopOffers.shop_offer.City_StarterPack_Offer_1_Name": [
+    "Small package"
+  ],
+  "Base.ShopOffers.shop_offer.City_StarterPack_Offer_2_Name": [
+    "Large package"
+  ],
+  "Base.ShopOffers.shop_offer.City_Vikings_StarterPack_1_Desc": [
+    "Kickstart your Vikings Allied Culture with this selection of highly demanded resources!"
+  ],
+  "Base.ShopOffers.shop_offer.City_Vikings_StarterPack_1_Name": [
+    "Vikings starter pack"
+  ],
+  "Base.ShopOffers.shop_offer.Diy_Ascension_Offer_1_Name": [
+    "Your Ascension-Boost"
+  ],
+  "Base.ShopOffers.shop_offer.Diy_Ascension_Offer_2_Name": [
+    "Your Ascension-Boost"
+  ],
+  "Base.ShopOffers.shop_offer.Diy_Research_Offer_1_Name": [
+    "Your Research-Boost"
+  ],
+  "Base.ShopOffers.shop_offer.Diy_Roster_Offer_1_Name": [
+    "Your Hero-Boost"
+  ],
+  "Base.ShopOffers.shop_offer.Diy_Roster_Offer_2_Name": [
+    "Your Hero-Boost"
+  ],
+  "Base.ShopOffers.shop_offer.Hero_Ascension_Starter_Offer_1_Desc": [
+    "Fast lane your progress and get these rare ascension materials ahead of time!"
+  ],
+  "Base.ShopOffers.shop_offer.Hero_Ascension_Starter_Offer_1_Name": [
+    "Ascension pack"
+  ],
+  "Base.ShopOffers.shop_offer.Hero_Conversion_Offer_1_Desc": [
+    "Supercharge your hero progress with this limited deal."
+  ],
+  "Base.ShopOffers.shop_offer.Hero_Conversion_Offer_1_Name": [
+    "Hero booster"
+  ],
+  "Base.ShopOffers.shop_offer.Hero_HeroBundle_BoudiccaOffer_Desc": [
+    "Get the powerful heroine Queen Boudicca AND amazing gifts for 3 days!"
+  ],
+  "Base.ShopOffers.shop_offer.Hero_HeroBundle_BoudiccaOffer_Name": [
+    "Queen Boudicca"
+  ],
+  "Base.ShopOffers.shop_offer.Hero_StarterPack_NayaStarUp_Desc": [
+    "With this limited offer you unlock Naya's true power and gain BlizzardClaw as her permanent wild companion that deals <nobr><sprite name=unit_stat_frostdmg> <style=ability_link><link=\"Tooltip:FrostDMG\">Frost</link></style> <sprite name=unit_stat_areadmg> <style=ability_link><link=\"Tooltip:AreaDMG\">Area DMG</link></style></nobr>."
+  ],
+  "Base.ShopOffers.shop_offer.Hero_StarterPack_NayaStarUp_Name": [
+    "Naya Wildwalker"
+  ],
+  "Base.ShopOffers.shop_offer.Hero_StarterPack_Offer_1_Desc": [
+    "Embrace the valor of the samurai with this unparalleled <sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star> champion offering an area-of-effect stomp that is even stronger than Leonidas'. You will also receive all materials to ascend her to level 20 immediately."
+  ],
+  "Base.ShopOffers.shop_offer.Hero_StarterPack_Offer_1_Name": [
+    "Conquer with Tomoe Gozen"
+  ],
+  "Base.ShopOffers.shop_offer.Hero_StarterPack_Offer_3_Desc": [
+    "With <sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star> Vincent Van Gogh, turn every battle into a masterpiece. You will also receive all materials to ascend him to level 20 immediately."
+  ],
+  "Base.ShopOffers.shop_offer.Hero_StarterPack_Offer_3_Name": [
+    "Paint your victory"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryHeroDraw_FollowUp_Offer_4_Name": [
+    "Materials to ascend to level 25 immediately!"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryHeroDraw_FollowUp_Offer_5_Name": [
+    "Materials to ascend to level 35 immediately!"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryHeroDraw_FollowUp_Offer_6_Name": [
+    "Materials to ascend to level 45 immediately!"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryHeroDraw_FollowUp_Offer_7_Name": [
+    "Materials to ascend to level 30 immediately!"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryHeroDraw_FollowUp_Offer_8_Name": [
+    "Materials to ascend to level 40 immediately!"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryHeroDraw_FollowUp_Offer_9_Name": [
+    "Materials to ascend to level 50 immediately!"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryPull_FollowUp_Offer_1_Desc": [
+    "Basic package"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryPull_FollowUp_Offer_1_Name": [
+    "Basic package"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryPull_FollowUp_Offer_2_Desc": [
+    "Advanced package"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryPull_FollowUp_Offer_2_Name": [
+    "Advanced package"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryPull_FollowUp_Offer_3_Desc": [
+    "Legendary package"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryPull_FollowUp_Offer_3_Name": [
+    "Legendary package"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryPull_Offer_1_Desc": [
+    "Dive into Einstein's Time Portal for a guaranteed <sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star> or <sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star> hero and receive upgrading materials to unlock their potential!"
+  ],
+  "Base.ShopOffers.shop_offer.LegendaryPull_Offer_1_Name": [
+    "Relativity Theory"
+  ],
+  "Base.ShopOffers.shop_offer.MonthlyGemCard_1_Desc": [
+    "Keep your gem balance topped up. Claim each day in the Shop. Nothing is lost if you skip a day."
+  ],
+  "Base.ShopOffers.shop_offer.MonthlyGemCard_1_Name": [
+    "30-Day Gem Pack"
+  ],
+  "Base.ShopOffers.shop_offer.New_Era_Bundle_Offer_1_Desc": [
+    "Celebrate this new era of humankind with this once-in-a-lifetime deal!"
+  ],
+  "Base.ShopOffers.shop_offer.New_Era_Bundle_Offer_1_Name": [
+    "New era bundle"
+  ],
+  "Base.ShopOffers.shop_offer.OneTimeBuyerOffer_1_Desc": [
+    "Reinforce your hero roster affordably: Antimatter and hero upgrading materials, all at an unbeatable price."
+  ],
+  "Base.ShopOffers.shop_offer.OneTimeBuyerOffer_1_Name": [
+    "Budget battle bundle"
+  ],
+  "Base.ShopOffers.shop_offer.Rate_Up_Offer_1_Desc": [
+    "Make hay while the sun shines - make the most of the doubled legendary chances this weekend with this exclusive offer."
+  ],
+  "Base.ShopOffers.shop_offer.Rate_Up_Offer_1_Name": [
+    "Double up sale"
+  ],
+  "Base.ShopOffers.shop_offer.StaminaBundle_1_Desc": [
+    "Fast-track your campaign battles with victory tickets and recharged stamina!"
+  ],
+  "Base.ShopOffers.shop_offer.StaminaBundle_1_Name": [
+    "Rapid victories"
+  ],
+  "Base.ShopOffers.shop_offer.TimelineGrowthFund_1_Desc": [
+    "Unlock 5 exclusive rewards as you advance through history!"
+  ],
+  "Base.ShopOffers.shop_offer.TimelineGrowthFund_1_Name": [
+    "Timeline Growth Fund"
+  ],
+  "Base.ShopOffers.shop_offer.WeeklyPullCard_1_Desc": [
+    "Keep pulling for new heroes. Claim each day in the Shop. Nothing is lost if you skip a day."
+  ],
+  "Base.ShopOffers.shop_offer.WeeklyPullCard_1_Name": [
+    "7-Day Antimatter Pack"
+  ],
+  "Base.ShopOffers.shop_offer.WeeklyStaminaCard_1_Desc": [
+    "Keep your squad fighting. Claim each day in the Shop. Nothing is lost if you skip a day."
+  ],
+  "Base.ShopOffers.shop_offer.WeeklyStaminaCard_1_Name": [
+    "7-Day Battle Pack"
+  ]
+}

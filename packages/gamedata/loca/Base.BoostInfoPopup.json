@@ -1,0 +1,20 @@
+{
+  "Base.BoostInfoPopup.BoostResourceHeader": [
+    "Boost Info"
+  ],
+  "Base.BoostInfoPopup.GeneralBoost": [
+    "general"
+  ],
+  "Base.BoostInfoPopup.ProductionTimeBonus": [
+    "Production Time Bonus"
+  ],
+  "Base.BoostInfoPopup.ProductionTimeBonusDesc": [
+    "This bonus decreases your {0} production time by {1}."
+  ],
+  "Base.BoostInfoPopup.UnitBoost": [
+    "Unit Boost Info"
+  ],
+  "Base.BoostInfoPopup.UnitBoostDesc": [
+    "This bonus increases the {0} of your {1} units by {2}"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "Base.EventCity.BackToCapital": [
+    "Back To Capital"
+  ],
+  "Base.EventCity.EventCityBoostCallout": [
+    "Event Boost"
+  ],
+  "Base.EventCity.EventCityEndedPopupMessage": [
+    "The recent Allied Culture Event has concluded. Get ready, because a brand-new Allied Culture Event is set to begin in just a few days!"
+  ],
+  "Base.EventCity.EventCityEndedPopupTitle": [
+    "Allied Culture Event ended"
+  ],
+  "Base.EventCity.EventHub": [
+    "Event Hub"
+  ],
+  "Base.EventCity.ExclusiveHeroes": [
+    "Exclusive Heroes during this event:"
+  ],
+  "Base.EventCity.MaxLevelWonder": [
+    "Max level"
+  ],
+  "Base.EventCity.NoWonderAvailable": [
+    "There is no suitable Wonder available right now."
+  ],
+  "Base.EventCity.OpenRewardLane": [
+    "Open"
+  ],
+  "Base.EventCity.PossibleRewardsLabel": [
+    "Rewards to win:"
+  ]
+}

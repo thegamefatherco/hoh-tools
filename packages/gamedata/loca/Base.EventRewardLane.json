@@ -1,0 +1,8 @@
+{
+  "Base.EventRewardLane.Earned": [
+    "{0}/{1} earned"
+  ],
+  "Base.EventRewardLane.EventEndsIn": [
+    "Event ends in:"
+  ]
+}

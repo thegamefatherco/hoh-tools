@@ -1,0 +1,8 @@
+{
+  "Base.UpdateAccountPopup.AccountRegistrationSuccessMessage": [
+    "Registration successful. You can now play with browser."
+  ],
+  "Base.UpdateAccountPopup.Header": [
+    "Account Settings"
+  ]
+}

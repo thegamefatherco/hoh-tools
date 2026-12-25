@@ -1,0 +1,83 @@
+{
+  "Base.BuildingCustomizations.BuildingCustomization_EventWinter_CultureSite_Compact_Name": [
+    "Sleigh"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_EventWinter_CultureSite_Little_Name": [
+    "Snowman"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_EventWinter_CultureSite_Moderate_Name": [
+    "Winter Pyramid"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_EventWinter_Farm_Domestic_Name": [
+    "Winter Market"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_EventWinter_Farm_Rural_Name": [
+    "Frozen Pond"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_EventWinter_Home_Average_Name": [
+    "Candy Store"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_EventWinter_Home_Small_Name": [
+    "Winter Home"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_EventWorldFair2024_CultureSite_Moderate_Name": [
+    "Ticket booth"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_EventWorldFair2024_Farm_Domestic_Name": [
+    "Singularity monument"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_EventWorldFair2024_Farm_Rural_Name": [
+    "Heritage exhibition"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_EventWorldFair2024_Home_Average_Name": [
+    "Void reactor"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_EventWorldFair2024_Home_Small_Name": [
+    "Tesla coil"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_BelltowerCottage_Name": [
+    "Belltower Cottage"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_CoconutTree_Name": [
+    "Coconut Tree"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_CrowsInn_Name": [
+    "Crow's Inn"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_HammockTrees_Name": [
+    "Hammock Trees"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_JollyRoger_Name": [
+    "Jolly Roger"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_LongNine_Name": [
+    "Long Nine"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_PirateDen_Name": [
+    "Pirate Den"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_RobberCrab_Name": [
+    "Robber Crab"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_ScallywagsShanty_Name": [
+    "The Scallywag's Shanty"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_SkullHome_Name": [
+    "Skull Home"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_SparklingFortune_Name": [
+    "Sparkling Fortune"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_SugarcaneDistillery_Name": [
+    "Sugarcane Distillery"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_TreasureTrove_Name": [
+    "Treasure Trove"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_TropicalFruitFarm_Name": [
+    "Tropical Fruit Farm"
+  ],
+  "Base.BuildingCustomizations.BuildingCustomization_TreasureHunt_VoodooHead_Name": [
+    "Voodoo Head"
+  ]
+}

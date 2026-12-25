@@ -1,0 +1,20 @@
+{
+  "Base.GetBlueprintsPopup.AgeRequired": [
+    "Age required: {0}"
+  ],
+  "Base.GetBlueprintsPopup.BuyBlueprints": [
+    "Buy missing Blueprints"
+  ],
+  "Base.GetBlueprintsPopup.DonateAndGetBlueprints": [
+    "Donate Research Points to other players' <b>{0}</b> to gain Blueprints."
+  ],
+  "Base.GetBlueprintsPopup.GetBlueprints": [
+    "Get Blueprints"
+  ],
+  "Base.GetBlueprintsPopup.LimitReached": [
+    "You have reached the building limit for Wonders. Tear down a wonder to build this one."
+  ],
+  "Base.GetBlueprintsPopup.PickAWonder": [
+    "Pick a Wonder"
+  ]
+}

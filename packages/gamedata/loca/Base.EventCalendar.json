@@ -1,0 +1,26 @@
+{
+  "Base.EventCalendar.EliteArena_Description": [
+    "Face the strongest competitors in the Elite Arena to prove your skill and claim premium rewards."
+  ],
+  "Base.EventCalendar.PvP_Description": [
+    "Challenge other players in the Arena to climb the ranks and earn rewards."
+  ],
+  "Base.EventCalendar.WoA_Conflict_Description": [
+    "Take part in a 4-way Alliance battle! Capture nodes to earn Victory Points, and lead your Alliance to glory and many rewards!"
+  ],
+  "Base.EventCalendar.WoA_Conflict_Title": [
+    "Conflict Phase"
+  ],
+  "Base.EventCalendar.WoA_Preparation_Description": [
+    "Select your best 25 heroes to prepare for battle in the coming days!"
+  ],
+  "Base.EventCalendar.WoA_Preparation_Title": [
+    "Preparation Phase"
+  ],
+  "Base.EventCalendar.WoA_Resolution_Description": [
+    "Rest, recharge, and level up your heroes to prepare them for the next conflict"
+  ],
+  "Base.EventCalendar.WoA_Resolution_Title": [
+    "Resolution Phase"
+  ]
+}

@@ -1,0 +1,2306 @@
+[
+  {
+    "id": "battle_vfx_type.SiouxShamanBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_LunarMeteorite",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ConfuciusBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_SkyDiscOfNebra",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.CatherineTheGreatCharm",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.DraculaBloodLink",
+    "hit_time": {
+      "raw_value": "19661"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MaoriChiefShield",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MedusaStun",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.FlorenceNightingaleRevivalMark",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.QueenSeondeokProjectile",
+    "hit_time": {
+      "raw_value": "72090"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JohnLockeStun",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_FalconryGlove",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.CirceTransformationPuff",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.OdysseusLightningBolt",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HermannHeal",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_OdysseusBow",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AmeliaWingedGuardianPickUp",
+    "hit_time": {
+      "raw_value": "150733"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.TigerLilyCleanse",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_HamsaHand",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ThomasJeffersonProjectile",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MindControl",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LudwigVanBeethovenStun",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BenjaminFranklinAbilityBlock",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SpartacusCritChanceBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.QueenBoudiccaStun",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RagnarLodbrokShield",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HerculesStomp",
+    "hit_time": {
+      "raw_value": "13107"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.WilliamTell5TwinShot",
+    "hit_time": {
+      "raw_value": "19661"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.OracleOfDephiDefenseDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BossMoriartyMindControlHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.UlyssesGrantHeal",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_RuyiJinguBang",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MechSweepHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.VikingJarlBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AlexanderMindControlStart",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_RhinocerosOfMapungubwe",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LeifEriksonBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JesterRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.IreneAdlerHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.CyrusTheGreatSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.OttomanGeneralDefenseBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.Bleed",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ThomasAlvaEdisonTeleportStart",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.CyrusTheGreatSingleStrikeImpact",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MarieCuriePotionProjectile4",
+    "hit_time": {
+      "raw_value": "24904"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MarieCuriePotionProjectile3",
+    "hit_time": {
+      "raw_value": "22938"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.QueenVictoriaClueMechanic",
+    "hit_time": {
+      "raw_value": "190054"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MarieCuriePotionProjectile2",
+    "hit_time": {
+      "raw_value": "29491"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MarieCuriePotionProjectile1",
+    "hit_time": {
+      "raw_value": "26214"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MoranSpawnUnit",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HatshepsutFocusBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AztecTlacateccatlDefense",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JohnLockeRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MiyamotoMusashiSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AlexanderMindControlLink",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.KiviuqDamageLink",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RamsesMoveSpeedBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.WatsonClueMechanic",
+    "hit_time": {
+      "raw_value": "114688"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AlexanderMindControl",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SpiritLink",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MinosMinotaurGuardian",
+    "hit_time": {
+      "raw_value": "7209"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BlackBeardTargetExplosionAOE",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.WatsonCleanse",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ZhengYiSaoShield",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MenesBurn",
+    "hit_time": {
+      "raw_value": "49152"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ArtemisiaofCariaRangedSingleStrikeHit",
+    "hit_time": {
+      "raw_value": "72090"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JaguarWarriorStomp",
+    "hit_time": {
+      "raw_value": "13107"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.Taunt",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.QinShiHuangStormHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MycroftHolmesProjectile",
+    "hit_time": {
+      "raw_value": "78643"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_MaskOfTutankhamun",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RagnarLodbrokSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.OdysseusLightningBoltStrike",
+    "hit_time": {
+      "raw_value": "8520"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AdaLovelaceRangedSingleStrikeImpact",
+    "hit_time": {
+      "raw_value": "137626"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.WuZetianStroke1",
+    "hit_time": {
+      "raw_value": "11796"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.CharlemagneSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AttackSpeed",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.WuZetianStroke2",
+    "hit_time": {
+      "raw_value": "11796"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.WuZetianStroke3",
+    "hit_time": {
+      "raw_value": "11796"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_TibetanPrayerWheel",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_RodOfAsclepius",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.PythogorasStormHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RamsesAttackBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AlbertEinsteinStun",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.InspectorLestradeLink",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HealOnce",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.IvarTheBonelessFinalTarget",
+    "hit_time": {
+      "raw_value": "13107"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NinjaRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SherlockJoystickIntroImpact",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.DArtagnanBleed",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LudwigVanBeethovenRangedSingleStrikeHit",
+    "hit_time": {
+      "raw_value": "78643"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.IsabellaITaunt",
+    "hit_time": {
+      "raw_value": "64881"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MayanAstronomerRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.PakalTheGreatShield",
+    "hit_time": {
+      "raw_value": "19661"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LadyKasugaMoonlightFavorCast",
+    "hit_time": {
+      "raw_value": "26214"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_WatsonsMedicalBag",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.FlorenceNightingaleRevivalImpact",
+    "hit_time": {
+      "raw_value": "98304"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.WilliamWallaceShieldBuff",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ScyllaBossProjectileImpact",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MansaMusaBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.CleopatraMindControlLink",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BossMoriartyMindControlLink",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LeonardoDaVinciSingleStrikeHit",
+    "hit_time": {
+      "raw_value": "45875"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RomanCenturionSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JuliusCaesarInvincibility",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_DrakkarFigurehead",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NefertitiTarget",
+    "hit_time": {
+      "raw_value": "52429"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MaoriChiefBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.IsabellaIShield",
+    "hit_time": {
+      "raw_value": "26214"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.IshtarChakram",
+    "hit_time": {
+      "raw_value": "9830"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AdaLovelaceRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RomanCenturionShieldBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NitocrisPiercingHit",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_Lyre",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BossMoriartyTankShotHit",
+    "hit_time": {
+      "raw_value": "24248"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JuliusCaesarTaunt",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.Shield",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JoanOfArcHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MozartSymphonyB",
+    "hit_time": {
+      "raw_value": "78643"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MozartSymphonyA",
+    "hit_time": {
+      "raw_value": "78643"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MozartSymphonyC",
+    "hit_time": {
+      "raw_value": "78643"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_GoldenRaftOfElDorado",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.CleopatraMindControl",
+    "hit_time": {
+      "raw_value": "655"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_Mjolnir",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JapaneseShogunAccuracyDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JaneAustenMindControl",
+    "hit_time": {
+      "raw_value": "13107"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.DArtagnanVendettaHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MenelausMark",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.VikingRaiderRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ThomasJeffersonImpact",
+    "hit_time": {
+      "raw_value": "19661"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_SantasBoot",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ScheherazadeCharm",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_TheHolyGrail",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.InspectorLestradeClueMechanic",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.UlyssesGrantSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SpartacusSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.VanHelsingHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.FallOfTroyBarricade_Offense",
+    "hit_time": {
+      "raw_value": "29491"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HoundStumpAOE",
+    "hit_time": {
+      "raw_value": "58982"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BessieColemanAffectedUnitSmoke",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LightningstormHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ShakaZuluAbilityProjectile",
+    "hit_time": {
+      "raw_value": "19661"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MoranTargetShot",
+    "hit_time": {
+      "raw_value": "52429"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_MjolnirProjectile",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_TheSirenVase",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MarieLaveauSnakeBite",
+    "hit_time": {
+      "raw_value": "52429"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NubianMercenarySingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.GeorgeWashingtonAccuracyDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RobinHoodRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.GeishaRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LeonardoDaVinciTeleportBack",
+    "hit_time": {
+      "raw_value": "52429"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.QueenElizabethIAttackSpeedBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HerculesHeal",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BossMoriartyGashellHit",
+    "hit_time": {
+      "raw_value": "9830"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_Planisphere",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AmeliaWingedGuardianDropOff",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.GreekMathematicianStomp",
+    "hit_time": {
+      "raw_value": "124518"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.TribalHealerHeal",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.VascoDaGamaLightningStrike",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.CharlemagneAttackSpeedDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NayaWildwalkerBlizzardclawSpawn",
+    "hit_time": {
+      "raw_value": "16384"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.CyrusTheGreatEvasionBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JoanOfArcImpact",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JamesMoriartyBaneOfLondonCluemeachnic",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HuaMulanRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BartholomewRobertsPoisonArea",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MedusaGaze",
+    "hit_time": {
+      "raw_value": "114688"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MonteztmaIEnemyRespawn",
+    "hit_time": {
+      "raw_value": "140247"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LincolnInvincibility",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SaladinProtectionBuff",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HermannStomp",
+    "hit_time": {
+      "raw_value": "27525"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_BaguaMirror",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MycroftHolmesAlly",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_StudyInScarlet",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NitocrisPiercingProjectile",
+    "hit_time": {
+      "raw_value": "13107"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_BattleOfTroyShieldPoints",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MedusaGazeImpact",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SherlockImpact",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.IshtarHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AttilaHunHeal",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AshokaTheGreatHeal",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BessieColemanBombProjectile",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MycroftHolmesClueMechanic",
+    "hit_time": {
+      "raw_value": "98304"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.WilliamTellRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AhmadIbnMajidStun",
+    "hit_time": {
+      "raw_value": "19661"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.Freeze",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ScheherazadeShootingStar",
+    "hit_time": {
+      "raw_value": "22938"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.Hit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_Abacus",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JamesMoriartyBaneOfLondonMindControlCast",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.PlatoAccuracyDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MinosTaunt",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RamsesAccuracyBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_MagnifyingGlass",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ThunderStrikeImpact",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MarieCuriePoison",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ThomasAlvaEdisonSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AlbertEinsteinNebulaHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.QueenElizabethIBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.PasteurDebuffImpact",
+    "hit_time": {
+      "raw_value": "98304"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MarcoPoloSingleStrikeHit",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.TansenHealingRainAOE",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.TomoeGozenStomp",
+    "hit_time": {
+      "raw_value": "108134"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SaintLucyHeal",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BenjaminFranklinBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_TorchOfPrometheus",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.VascoDaGamaStormyAura",
+    "hit_time": {
+      "raw_value": "131072"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MargaretIOfDenmarkBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.QueenElizabethICritDamageBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SaintNicholasPickUp",
+    "hit_time": {
+      "raw_value": "190054"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.GeorgeWashingtonStomp",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AnneBonnyBombProjectile",
+    "hit_time": {
+      "raw_value": "26214"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ScyllaBossProjectile",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_ScarabBeetle",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AdaLovelaceLegendaryBirdBombImpact",
+    "hit_time": {
+      "raw_value": "36045"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.KarlMarxBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MarieCurieBurn",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LadySixSkyTotemImpact",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AnneBonnyAOEExplosion",
+    "hit_time": {
+      "raw_value": "104858"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HerculesStun",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HoplitSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_DeerstalkerCap",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.Clue",
+    "hit_time": {
+      "raw_value": "68813"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.YiSunSinBulletProjectile1",
+    "hit_time": {
+      "raw_value": "19661"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SacagaweaImpact",
+    "hit_time": {
+      "raw_value": "72090"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_GuardianLion",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BlackBeardBarrelCrashAOE",
+    "hit_time": {
+      "raw_value": "85197"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AdaLovelaceLegendaryBirdBombProjectile",
+    "hit_time": {
+      "raw_value": "37356"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.PhilipIIShieldOfDefiance",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.Poison",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AchillesInvincibility",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_CanopicJar",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JoanDarcHeal",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.QueenElizabethIAttackBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.YiSunSinBulletProjectile2",
+    "hit_time": {
+      "raw_value": "19661"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.YiSunSinBulletProjectile3",
+    "hit_time": {
+      "raw_value": "19661"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.Stun",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_JapaneseNetsuke",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SirLancelotBleed",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RagnarLodbrokTeleportStart",
+    "hit_time": {
+      "raw_value": "131072"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HelenHoplitSummon",
+    "hit_time": {
+      "raw_value": "72090"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.OttoVonBismarck_Shield",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NostradamusMark",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.QueenSeondeokCleanse",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_TheLycurgusCup",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.OttomanGeneralHeal",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_TheLewisChessmen",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NitocrisHealingPoint",
+    "hit_time": {
+      "raw_value": "117965"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MargaretIOfDenmarkAttackBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_CalabashPipe",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HuaMulanAoeStrike",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NapoleonBonaparteDefenseDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RamsesBuff",
+    "hit_time": {
+      "raw_value": "81265"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.OdysseusLightningBoltImpact",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.WatsonClue",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JuliusCaesarBurningAuraHit",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.FlorenceNightingaleProjectileLine",
+    "hit_time": {
+      "raw_value": "39322"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.OracleOfDephiBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HuaMulanBurn",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AttilaHunRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ThomasAlvaEdisonFreeze",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AhmadIbnMajidProjectile",
+    "hit_time": {
+      "raw_value": "19661"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.PlatoBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BlackBeardProjectileBarrel",
+    "hit_time": {
+      "raw_value": "19661"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.Defense",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LagerthaDefenseBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NapoleonBonaparteRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AdaBlackjackShieldCast",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.QueenSeondeokImpact",
+    "hit_time": {
+      "raw_value": "157286"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BartholomewRobertsGhostProjectile",
+    "hit_time": {
+      "raw_value": "131072"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BessieColemanBombExplosion",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NapoleonBonaparteAccuracyDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.InannaSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AztecTlacateccatlTaunt",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.CatherineTheGreatShooting",
+    "hit_time": {
+      "raw_value": "22938"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.CritChance",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.TauntOnce",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_NarmerPalette",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LeonidasStomp",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.PlatoAttackDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.DraculaHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JamesMoriartyBaneOfLondonMindControlBuff",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_Didgeridoo",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MarieLaveauVoodooAura",
+    "hit_time": {
+      "raw_value": "127795"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.PenelopeLoomProtection",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MaiherpriLionAttack",
+    "hit_time": {
+      "raw_value": "183501"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LouisXIVBuffShieldBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ImhotepBuff",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_UncleSamsCigar",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AoeStrike",
+    "hit_time": {
+      "raw_value": "58982"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SaintLucyHealingLink",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MenesRangedSingleStrikeDeBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_SpaceHelmet",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MarieCurieRangedSingleStrikeHit",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SaladinProtectionProjectile",
+    "hit_time": {
+      "raw_value": "39322"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.PasteurHealDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_Ouroboros",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.QueenBoudiccaRangedSingleStrikeHit",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.WilliamWallaceStomp",
+    "hit_time": {
+      "raw_value": "98304"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AchillesSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.StatDeBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JohnLockeRangedSingleStrikeImpact",
+    "hit_time": {
+      "raw_value": "72090"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BenjaminFranklinAttackDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NostradamusProjectile",
+    "hit_time": {
+      "raw_value": "39322"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ArtemisiaofCariaRangedSingleStrikeShield",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SherlockJoystickIntroClueMechanic",
+    "hit_time": {
+      "raw_value": "68813"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.OdysseusLightningBoltStrikeImpact",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AnubisBossSingleStrikeStrong",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RamsesCritDamageBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.KarlMarxAccuracyDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.TigerLilyHeal",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BossMoriartyGashellAoe",
+    "hit_time": {
+      "raw_value": "52429"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.QueenElizabethICritChanceBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SirLancelotSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.PasteurPotionProjectile",
+    "hit_time": {
+      "raw_value": "91750"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LadyKasugaMoonlightFavorReceive",
+    "hit_time": {
+      "raw_value": "13107"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RomanPraetorBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MenesRangedSingleStrikeHit",
+    "hit_time": {
+      "raw_value": "55706"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AlexanderImperialConquest",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MrsHudsonClueMechanic",
+    "hit_time": {
+      "raw_value": "52429"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.OttoVonBismarckTaunt",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.FocusBoost",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LagerthaStomp",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ShaolinSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MayanAstronomerRangedSingleStrikeImpact",
+    "hit_time": {
+      "raw_value": "131072"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HuaMulanDefenseDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MonteztmaIEnemyImpact",
+    "hit_time": {
+      "raw_value": "154010"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_HeirloomSealOfTheRealm",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HatshepsutHeal",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SunTzuRangedSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.PasteurGreenPotionProjectile",
+    "hit_time": {
+      "raw_value": "90440"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MansaMusaAttackBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BlackBeardDoused",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_Excalibur",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RobinHoodBurn",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.KarlMarxAttackDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.ThunderStrikeHit",
+    "hit_time": {
+      "raw_value": "15073"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AdaLovelaceLegendaryGatlingShot",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.GeorgeWashingtonSpiritLink",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.VincentVanGoghStormHit",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_ArkOfTheCovenant",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HarryHoudiniTankSpawn",
+    "hit_time": {
+      "raw_value": "16384"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_JollyRoger",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.AchillesAttackSpeedBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BossMoriartyTankShotProjectile",
+    "hit_time": {
+      "raw_value": "16384"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JamesMoriartyBaneOfLondonMindControlLink",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.GiacomoCasanovaStrike05",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SaintNicholasDropOff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SpartasLastStandPersiansWarElephant_Stomp",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LouisXIVBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.GiacomoCasanovaStrike04",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JapaneseShogunSingleStrikeHit",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.Burn",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JamesMoriartyBaneOfLondonHit",
+    "hit_time": {
+      "raw_value": "45875"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.GeishaPoison",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.IvarTheBonelessTargetSeek",
+    "hit_time": {
+      "raw_value": "127795"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_NefertitiBust",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MarcoPoloTeleportStart",
+    "hit_time": {
+      "raw_value": "13107"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.Heal",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.YiSunSinFinalImpact",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BenjaminFranklinAttackSpeedDebuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NostradamusChainMarks",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_TheAntikytheraMechanism",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LeonardoDaVinciTeleportStart",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_BernoulliBird",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NefertitiLightBeams",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_SherlocksViolin",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_BookOfTheDead",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.LincolnProtectionTarget",
+    "hit_time": {
+      "raw_value": "72090"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.HectorStomp",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.YiSunSinImpact",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.GiacomoCasanovaStrike03",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.GiacomoCasanovaStrike02",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MansaMusaCritChanceBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.GiacomoCasanovaStrike01",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.IreneAdlerClueMechanic",
+    "hit_time": {
+      "raw_value": "68157"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.EgyptianVizierBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.StatBuff",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.PasteurPotionImpact",
+    "hit_time": {
+      "raw_value": "98304"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.EnkiduHit",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.MrsHudsonShield",
+    "hit_time": {
+      "raw_value": "131072"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.JamesMoriartyBaneOfLondonProjectile",
+    "hit_time": {
+      "raw_value": "32768"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_Cornucopia",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.FlorenceNightingaleRevivalActivation",
+    "hit_time": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.BlackBeardTargetShoot",
+    "hit_time": {
+      "raw_value": "65536"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.RelicActivation_AquilaStandard",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.OdaNobunagaHeavenlyExecutionCharge",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.YiSunSinTelegraphImpact",
+    "hit_time": {
+      "raw_value": "91750"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.NostradamusAffectedUnit",
+    "hit_time": {
+      "raw_value": "98304"
+    },
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  },
+  {
+    "id": "battle_vfx_type.SunTzuStun",
+    "hit_time": {},
+    "@type": "type.googleapis.com/BattleVfxTypeDTO"
+  }
+]

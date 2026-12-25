@@ -1,0 +1,496 @@
+[
+  {
+    "id": "task_pool_selector.Bazaar_SelectorPool_Brass",
+    "pool_definition_id": "task_pool.arabia_bazaar_task",
+    "trait": "brass",
+    "weights": {
+      "tier2": 15,
+      "tier6": 5,
+      "tier3": 30,
+      "tier5": 15,
+      "tier1": 5,
+      "tier4": 30
+    },
+    "type": "bazaar",
+    "feature_main_type": "bazaar",
+    "cooldown": "1200s",
+    "requirements": [
+      {
+        "@type": "type.googleapis.com/ResearchRequirementDTO",
+        "id": "technology.Technology_Arabia_Bazaar"
+      }
+    ],
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_DailyVictoryLane_SelectorPool",
+    "pool_definition_id": "task_pool.daily_victorylane_task",
+    "amount": 5,
+    "type": "daily_lane",
+    "feature_main_type": "season_pass",
+    "cooldown": "86400s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_06",
+    "pool_definition_id": "task_pool.seasonal_task_06",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_05",
+    "pool_definition_id": "task_pool.seasonal_task_05",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_08",
+    "pool_definition_id": "task_pool.seasonal_task_08",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_07",
+    "pool_definition_id": "task_pool.seasonal_task_07",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.WelcomeBack_Daily",
+    "pool_definition_id": "task_pool.WelcomeBack_Daily",
+    "amount": 5,
+    "type": "daily",
+    "feature_main_type": "event_welcomeback",
+    "cooldown": "86400s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_09",
+    "pool_definition_id": "task_pool.seasonal_task_09",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Daily_SelectorPool",
+    "pool_definition_id": "task_pool.daily_task",
+    "amount": 10,
+    "type": "daily",
+    "feature_main_type": "season_pass",
+    "cooldown": "86400s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_02",
+    "pool_definition_id": "task_pool.seasonal_task_02",
+    "amount": 10,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Weekly_SelectorPool",
+    "pool_definition_id": "task_pool.weekly_task",
+    "amount": 10,
+    "type": "weekly",
+    "feature_main_type": "season_pass",
+    "cooldown": "604800s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.Bazaar_SelectorPool_Cotton",
+    "pool_definition_id": "task_pool.arabia_bazaar_task",
+    "trait": "cotton",
+    "weights": {
+      "tier2": 15,
+      "tier6": 5,
+      "tier3": 30,
+      "tier5": 15,
+      "tier1": 5,
+      "tier4": 30
+    },
+    "type": "bazaar",
+    "feature_main_type": "bazaar",
+    "cooldown": "1200s",
+    "requirements": [
+      {
+        "@type": "type.googleapis.com/ResearchRequirementDTO",
+        "id": "technology.Technology_Arabia_Carpets"
+      }
+    ],
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_04",
+    "pool_definition_id": "task_pool.seasonal_task_04",
+    "amount": 10,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_03",
+    "pool_definition_id": "task_pool.seasonal_task_03",
+    "amount": 10,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Weekly_SelectorPool_04",
+    "pool_definition_id": "task_pool.weekly_task_04",
+    "amount": 13,
+    "type": "weekly",
+    "feature_main_type": "season_pass",
+    "cooldown": "604800s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Weekly_SelectorPool_05",
+    "pool_definition_id": "task_pool.weekly_task_05",
+    "amount": 13,
+    "type": "weekly",
+    "feature_main_type": "season_pass",
+    "cooldown": "604800s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Weekly_SelectorPool_02",
+    "pool_definition_id": "task_pool.weekly_task_02",
+    "amount": 10,
+    "type": "weekly",
+    "feature_main_type": "season_pass",
+    "cooldown": "604800s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Weekly_SelectorPool_03",
+    "pool_definition_id": "task_pool.weekly_task_03",
+    "amount": 13,
+    "type": "weekly",
+    "feature_main_type": "season_pass",
+    "cooldown": "604800s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_DailyVictoryLane_SelectorPool_06",
+    "pool_definition_id": "task_pool.daily_victorylane_task_06",
+    "amount": 6,
+    "type": "daily_lane",
+    "feature_main_type": "season_pass",
+    "cooldown": "86400s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.Bazaar_SelectorPool_Oil",
+    "pool_definition_id": "task_pool.arabia_bazaar_task",
+    "trait": "oil",
+    "weights": {
+      "tier2": 15,
+      "tier6": 5,
+      "tier3": 30,
+      "tier5": 15,
+      "tier1": 5,
+      "tier4": 30
+    },
+    "type": "bazaar",
+    "feature_main_type": "bazaar",
+    "cooldown": "1200s",
+    "requirements": [
+      {
+        "@type": "type.googleapis.com/ResearchRequirementDTO",
+        "id": "technology.Technology_Arabia_MarketEconomics"
+      }
+    ],
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_17",
+    "pool_definition_id": "task_pool.seasonal_task_17",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_DailyVictoryLane_SelectorPool_02",
+    "pool_definition_id": "task_pool.daily_victorylane_task_02",
+    "amount": 5,
+    "type": "daily_lane",
+    "feature_main_type": "season_pass",
+    "cooldown": "86400s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_16",
+    "pool_definition_id": "task_pool.seasonal_task_16",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_DailyVictoryLane_SelectorPool_03",
+    "pool_definition_id": "task_pool.daily_victorylane_task_03",
+    "amount": 5,
+    "type": "daily_lane",
+    "feature_main_type": "season_pass",
+    "cooldown": "86400s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_DailyVictoryLane_SelectorPool_04",
+    "pool_definition_id": "task_pool.daily_victorylane_task_04",
+    "amount": 5,
+    "type": "daily_lane",
+    "feature_main_type": "season_pass",
+    "cooldown": "86400s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_18",
+    "pool_definition_id": "task_pool.seasonal_task_18",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_DailyVictoryLane_SelectorPool_05",
+    "pool_definition_id": "task_pool.daily_victorylane_task_05",
+    "amount": 5,
+    "type": "daily_lane",
+    "feature_main_type": "season_pass",
+    "cooldown": "86400s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.Bazaar_SelectorPool_Myrrh",
+    "pool_definition_id": "task_pool.arabia_bazaar_task",
+    "trait": "myrrh",
+    "weights": {
+      "tier2": 15,
+      "tier6": 5,
+      "tier3": 30,
+      "tier5": 15,
+      "tier1": 5,
+      "tier4": 30
+    },
+    "type": "bazaar",
+    "feature_main_type": "bazaar",
+    "cooldown": "1200s",
+    "requirements": [
+      {
+        "@type": "type.googleapis.com/ResearchRequirementDTO",
+        "id": "technology.Technology_Arabia_Bazaar"
+      }
+    ],
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Daily_SelectorPool_03",
+    "pool_definition_id": "task_pool.daily_task_03",
+    "amount": 10,
+    "type": "daily",
+    "feature_main_type": "season_pass",
+    "cooldown": "86400s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Daily_SelectorPool_02",
+    "pool_definition_id": "task_pool.daily_task_02",
+    "amount": 10,
+    "type": "daily",
+    "feature_main_type": "season_pass",
+    "cooldown": "86400s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Daily_SelectorPool_05",
+    "pool_definition_id": "task_pool.daily_task_05",
+    "amount": 12,
+    "type": "daily",
+    "feature_main_type": "season_pass",
+    "cooldown": "86400s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Daily_SelectorPool_04",
+    "pool_definition_id": "task_pool.daily_task_04",
+    "amount": 12,
+    "type": "daily",
+    "feature_main_type": "season_pass",
+    "cooldown": "86400s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_11",
+    "pool_definition_id": "task_pool.seasonal_task_11",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_10",
+    "pool_definition_id": "task_pool.seasonal_task_10",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.WelcomeBack_Phase2",
+    "pool_definition_id": "task_pool.WelcomeBack_Phase2",
+    "amount": 5,
+    "type": "welcome_back_phase2",
+    "feature_main_type": "event_welcomeback",
+    "cooldown": "1209600s",
+    "requirements": [
+      {
+        "@type": "type.googleapis.com/EventDayActiveRequirementDTO",
+        "id": "event.WelcomeBack_BonusPass",
+        "day": 4
+      }
+    ],
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.Bazaar_SelectorPool_All",
+    "pool_definition_id": "task_pool.arabia_bazaar_task",
+    "weights": {
+      "tier2": 15,
+      "tier6": 5,
+      "tier3": 30,
+      "tier5": 15,
+      "tier1": 5,
+      "tier4": 30
+    },
+    "type": "bazaar",
+    "feature_main_type": "bazaar",
+    "cooldown": "1200s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_13",
+    "pool_definition_id": "task_pool.seasonal_task_13",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.WelcomeBack_Phase3",
+    "pool_definition_id": "task_pool.WelcomeBack_Phase3",
+    "amount": 4,
+    "type": "welcome_back_phase3",
+    "feature_main_type": "event_welcomeback",
+    "cooldown": "1209600s",
+    "requirements": [
+      {
+        "@type": "type.googleapis.com/EventDayActiveRequirementDTO",
+        "id": "event.WelcomeBack_BonusPass",
+        "day": 8
+      }
+    ],
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.Bazaar_SelectorPool_CoffeeBeans",
+    "pool_definition_id": "task_pool.arabia_bazaar_task",
+    "trait": "coffee_beans",
+    "weights": {
+      "tier2": 15,
+      "tier6": 5,
+      "tier3": 30,
+      "tier5": 15,
+      "tier1": 5,
+      "tier4": 30
+    },
+    "type": "bazaar",
+    "feature_main_type": "bazaar",
+    "cooldown": "1200s",
+    "requirements": [
+      {
+        "@type": "type.googleapis.com/ResearchRequirementDTO",
+        "id": "technology.Technology_Arabia_Bazaar"
+      }
+    ],
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_12",
+    "pool_definition_id": "task_pool.seasonal_task_12",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_15",
+    "pool_definition_id": "task_pool.seasonal_task_15",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool",
+    "pool_definition_id": "task_pool.seasonal_task",
+    "amount": 10,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.WelcomeBack_Phase1",
+    "pool_definition_id": "task_pool.WelcomeBack_Phase1",
+    "amount": 5,
+    "type": "welcome_back_phase1",
+    "feature_main_type": "event_welcomeback",
+    "cooldown": "1209600s",
+    "requirements": [
+      {
+        "@type": "type.googleapis.com/EventDayActiveRequirementDTO",
+        "id": "event.WelcomeBack_BonusPass",
+        "day": 1
+      }
+    ],
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  },
+  {
+    "id": "task_pool_selector.SeasonPass_Seasonal_SelectorPool_14",
+    "pool_definition_id": "task_pool.seasonal_task_14",
+    "amount": 11,
+    "type": "seasonal",
+    "feature_main_type": "season_pass",
+    "cooldown": "8553600s",
+    "@type": "type.googleapis.com/TaskPoolSelectorDefinitionDTO"
+  }
+]

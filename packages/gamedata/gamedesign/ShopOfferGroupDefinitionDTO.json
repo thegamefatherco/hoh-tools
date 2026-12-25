@@ -1,0 +1,140 @@
+[
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_IberianEra_StarterPack",
+    "quest_giver": "Questgiver_ClassicGreece_Hercules",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_MinoanEra_StarterPack",
+    "quest_giver": "Questgiver_ClassicGreece_Hercules",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_EarlyRome_StarterPack",
+    "quest_giver": "Questgiver_ClassicGreece_Hercules",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_ClassicGreece_StarterPack",
+    "quest_giver": "Questgiver_ClassicGreece_Hercules",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_FeudalAge_StarterPack",
+    "quest_giver": "Questgiver_ClassicGreece_Hercules",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_China_StarterPack",
+    "quest_giver": "Questgiver_China_EmperorQin",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_BronzeAge_StarterPack",
+    "quest_giver": "Questgiver_ClassicGreece_Hercules",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_RomanEmpire_StarterPack",
+    "quest_giver": "Questgiver_ClassicGreece_Hercules",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_GearsBundle",
+    "quest_giver": "Questgiver_BronzeAge_DaVinci",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_ByzantineEra_StarterPack",
+    "quest_giver": "Questgiver_ClassicGreece_Hercules",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_CommanderPackages",
+    "quest_giver": "Questgiver_StoneAge_PirateCaptain",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_Amphitheatre_Pack",
+    "quest_giver": "Questgiver_StoneAge_Caesar",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_Egypt_StarterPack",
+    "quest_giver": "Questgiver_Egypt_Cleopatra",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_AgeOfTheFranks_StarterPack",
+    "quest_giver": "Questgiver_ClassicGreece_Hercules",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_BlackFridayOffer_1",
+    "quest_giver": "Questgiver_Egypt_Cleopatra",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_Custom_L_1",
+    "quest_giver": "Questgiver_Egypt_Cleopatra",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_Arabia_StarterPack",
+    "quest_giver": "Questgiver_KingdomOfSicily_Saladin",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_Vikings_StarterPack",
+    "quest_giver": "Questgiver_FeudalAge_RagnarLodbrok",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_Custom_FPFU_1",
+    "quest_giver": "Questgiver_Egypt_Cleopatra",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_Custom_S_1",
+    "quest_giver": "Questgiver_Egypt_Cleopatra",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_Wonder_Pack",
+    "quest_giver": "Questgiver_BronzeAge_DaVinci",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_Mayas_StarterPack",
+    "quest_giver": "Questgiver_ByzantineEra_KingPakal",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  },
+  {
+    "id": "shop_offer_group.ShopOffer_GroupId_KingdomOfSicily_StarterPack",
+    "quest_giver": "Questgiver_ClassicGreece_Hercules",
+    "background": "common_shop_bundle_teaser_bg",
+    "@type": "type.googleapis.com/ShopOfferGroupDefinitionDTO"
+  }
+]

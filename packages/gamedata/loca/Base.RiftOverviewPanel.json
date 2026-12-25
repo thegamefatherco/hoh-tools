@@ -1,0 +1,98 @@
+{
+  "Base.RiftOverviewPanel.ChancesAddition": [
+    "x{0} Chance"
+  ],
+  "Base.RiftOverviewPanel.ChancesPercentage": [
+    "{0} % Chance"
+  ],
+  "Base.RiftOverviewPanel.ExclusiveLabel": [
+    "Exclusive!"
+  ],
+  "Base.RiftOverviewPanel.ExclusiveTimeLimitedExcavation": [
+    "Exclusive time-limited site"
+  ],
+  "Base.RiftOverviewPanel.ExclusiveTimeLimitedExcavationCommon": [
+    "Featured time-limited relic"
+  ],
+  "Base.RiftOverviewPanel.ExclusiveTimeLimitedExcavationCommonInfo": [
+    "For a limited time, this excavation site has an increased chance to unearth a featured relic! The excavation site stays open - only the featured rate-up ends when the promotion is over."
+  ],
+  "Base.RiftOverviewPanel.ExclusiveTimeLimitedExcavationInfo": [
+    "This is a special time-limited excavation site with an exclusive new relic! When the excavation site closes, any remaining <b>Gilded Explorer's Map</b> will be converted to <b>Explorer's Map</b> and be added to your inventory. This process may take up to a day."
+  ],
+  "Base.RiftOverviewPanel.ExclusiveTimeLimitedPortal": [
+    "Exclusive time-limited portal"
+  ],
+  "Base.RiftOverviewPanel.ExclusiveTimeLimitedPortalInfo": [
+    "This is a special time-limited portal with an exclusive new hero! When the portal closes, any remaining Antimatter will be used automatically and the received heroes will be added to your inventory. This process may take up to a day."
+  ],
+  "Base.RiftOverviewPanel.FreeUnlock": [
+    "Free Summon"
+  ],
+  "Base.RiftOverviewPanel.HeroPromotionEnd": [
+    "Hero promotion ends in:"
+  ],
+  "Base.RiftOverviewPanel.NextFreeIn": [
+    "Free in {0}"
+  ],
+  "Base.RiftOverviewPanel.NextGuaranteedHero": [
+    "Next guaranteed {0} <sprite name=icon_hero_star> {1}"
+  ],
+  "Base.RiftOverviewPanel.NonPreferredResourceWarningMessage": [
+    "You are about to spend {0} {1} for the {2}. Another {3} accepts them too, so spending them here means giving that up.\nDo you want to continue?\n"
+  ],
+  "Base.RiftOverviewPanel.NonPreferredResourceWarningTitle": [
+    "Do you want to spend this resource here?"
+  ],
+  "Base.RiftOverviewPanel.QuantumFluxPoolDescription": [
+    "Unused Antimatter will be used automatically at portal closing."
+  ],
+  "Base.RiftOverviewPanel.QuantumFluxPoolFullDescription": [
+    "Unused Antimatter will be used automatically at portal closing. Remaining Antimatter Fragments will be available in future Quantum Flux Events.\nThis portal does not count for summoning tasks in events.\n"
+  ],
+  "Base.RiftOverviewPanel.QuantumFluxPoolTitle": [
+    "Quantum Flux Hero Pool"
+  ],
+  "Base.RiftOverviewPanel.RarityPromotionHero.Common": [
+    "Common Hero"
+  ],
+  "Base.RiftOverviewPanel.RarityPromotionHero.Epic": [
+    "Epic Hero"
+  ],
+  "Base.RiftOverviewPanel.RarityPromotionHero.Legendary": [
+    "Legendary Hero"
+  ],
+  "Base.RiftOverviewPanel.RarityPromotionHero.Rare": [
+    "Rare Hero"
+  ],
+  "Base.RiftOverviewPanel.RarityPromotionHero.Uncommon": [
+    "Uncommon Hero"
+  ],
+  "Base.RiftOverviewPanel.RarityPromotionRelic.Common": [
+    "Common Relic"
+  ],
+  "Base.RiftOverviewPanel.RarityPromotionRelic.Epic": [
+    "Epic Relic"
+  ],
+  "Base.RiftOverviewPanel.RarityPromotionRelic.Legendary": [
+    "Legendary Relic"
+  ],
+  "Base.RiftOverviewPanel.RarityPromotionRelic.Rare": [
+    "Rare Relic"
+  ],
+  "Base.RiftOverviewPanel.RarityPromotionRelic.Uncommon": [
+    "Uncommon Relic"
+  ],
+  "Base.RiftOverviewPanel.RiftOverview": [
+    "Portals"
+  ],
+  "Base.RiftOverviewPanel.SpecialHeroPool": [
+    "Special Hero Pool"
+  ],
+  "Base.RiftOverviewPanel.Summon": [
+    "Summon ×{0}"
+  ],
+  "Base.RiftOverviewPanel.TimedPromotion": [
+    "Timed Promotion"
+  ]
+}

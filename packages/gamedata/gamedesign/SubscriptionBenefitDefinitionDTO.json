@@ -1,0 +1,72 @@
+[
+  {
+    "id": "subscription_benefit.EVENT_CITY_PRODUCTION_SLOTS_ITHAKA",
+    "order": 4,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.PRODUCTION_DURATION",
+    "order": 2,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.EVENT_CITY_PRODUCTION_SLOTS",
+    "order": 4,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.EVENT_CITY_STORAGE_CAPACITY",
+    "order": 3,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.STORAGE_CAPACITY",
+    "order": 4,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.EVENT_CITY_PRODUCTION_DURATION_ITHAKA",
+    "order": 2,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.EVENT_CITY_PRODUCTION_SLOTS_ANCIENT_EGYPT",
+    "order": 4,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.EVENT_CITY_CONSTRUCTION_SLOTS",
+    "order": 1,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.PRODUCTION_SLOTS",
+    "order": 5,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.EVENT_CITY_PRODUCTION_DURATION",
+    "order": 2,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.BATTLE_SPEED_UP",
+    "order": 3,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.CONSTRUCTION_SLOTS",
+    "order": 1,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.EVENT_CITY_BAZAAR_SLOTS",
+    "order": 5,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  },
+  {
+    "id": "subscription_benefit.EVENT_CITY_PRODUCTION_DURATION_ANCIENT_EGYPT",
+    "order": 2,
+    "@type": "type.googleapis.com/SubscriptionBenefitDefinitionDTO"
+  }
+]

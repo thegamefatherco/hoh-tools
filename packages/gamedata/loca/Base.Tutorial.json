@@ -1,0 +1,23 @@
+{
+  "Base.Tutorial.BuildingBlocked": [
+    "You cannot select that building now."
+  ],
+  "Base.Tutorial.ExpansionBlocked": [
+    "You cannot interact with expansions now."
+  ],
+  "Base.Tutorial.IncidentBlocked": [
+    "You cannot interact with incidents now."
+  ],
+  "Base.Tutorial.RiftBlocked": [
+    "You cannot select that portal now."
+  ],
+  "Base.Tutorial.SkipStoryButton": [
+    "Skip story"
+  ],
+  "Base.Tutorial.UnlockLegendaryHeroTutorialTeaser": [
+    "Unlocked after the tutorial"
+  ],
+  "Base.Tutorial.WonderBlocked": [
+    "You cannot select that wonder now."
+  ]
+}

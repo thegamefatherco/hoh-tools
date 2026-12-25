@@ -1,0 +1,117 @@
+[
+  {
+    "definition_id": "stat_attribute.MoveSpeedBonus",
+    "order": 1,
+    "calculation": "MULTIPLY",
+    "unit_stat_definition_id": "unit_stat.MoveSpeed",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.AttackSpeedBonus",
+    "order": 1,
+    "calculation": "MULTIPLY",
+    "unit_stat_definition_id": "unit_stat.AttackSpeed",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.HealTakenAmp",
+    "order": 100,
+    "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.CritDamage",
+    "order": 100,
+    "unit_stat_definition_id": "unit_stat.CritDamage",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.AttackBonus",
+    "order": 1,
+    "calculation": "MULTIPLY",
+    "unit_stat_definition_id": "unit_stat.Attack",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.Evasion",
+    "order": 100,
+    "unit_stat_definition_id": "unit_stat.Evasion",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.CritChance",
+    "order": 100,
+    "unit_stat_definition_id": "unit_stat.CritChance",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.DotDamageTakenAmp",
+    "order": 100,
+    "unit_stat_definition_id": "unit_stat.DotDamageTakenAmp",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.FocusRegenBonus",
+    "order": 1,
+    "calculation": "MULTIPLY",
+    "unit_stat_definition_id": "unit_stat.FocusRegen",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.BaseDamageBonus",
+    "order": 1,
+    "calculation": "MULTIPLY",
+    "unit_stat_definition_id": "unit_stat.BaseDamage",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.DefenseBonus",
+    "order": 1,
+    "calculation": "MULTIPLY",
+    "unit_stat_definition_id": "unit_stat.Defense",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.MaxHitPoints",
+    "order": 100,
+    "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.MaxHitPointsBonus",
+    "order": 1,
+    "calculation": "MULTIPLY",
+    "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.InitialFocusInSecondsBonus",
+    "order": 100,
+    "unit_stat_definition_id": "unit_stat.InitialFocusInSecondsBonus",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.Attack",
+    "order": 100,
+    "unit_stat_definition_id": "unit_stat.Attack",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.ShieldTakenAmp",
+    "order": 100,
+    "unit_stat_definition_id": "unit_stat.ShieldTakenAmp",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.AttackSpeed",
+    "order": 100,
+    "unit_stat_definition_id": "unit_stat.AttackSpeed",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  },
+  {
+    "definition_id": "stat_attribute.Defense",
+    "order": 100,
+    "unit_stat_definition_id": "unit_stat.Defense",
+    "@type": "type.googleapis.com/UnitStatAttributeDefinitionDTO"
+  }
+]

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+import "technology.proto";
+
+message EventCityComponentDTO {
+  string id = 1;
+  string city_definition_id = 2;
+  repeated TechnologyDefinitionDTO technologies = 3;
+  string wonder_definition_id = 4;
+}
+
+message EventCityStateDTO {
+  int64 city_id = 1;
+}

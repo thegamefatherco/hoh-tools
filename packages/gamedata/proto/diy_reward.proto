@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+import "google/protobuf/any.proto";
+import "reward.proto";
+
+message DiyRewardSelectedRequest {
+  string shop_offer_definition_id = 1;
+  repeated int32 selected_reward_option_ids = 2;
+}
+
+message DiyRewardDTO {
+  BaseRewardDTO base_data = 1;
+  DiyPoolDefinitionDTO diy_pool_definition = 2;
+  int32 selection_amount = 3;
+}
+
+message DiyPoolDefinitionDTO {
+  string id = 1;
+  repeated DiyRewardOptionDTO reward_options = 2;
+}
+
+message DiyRewardOptionDTO {
+  int32 option_id = 1;
+  google.protobuf.Any reward = 2;
+}
+
+message SelectedDiyRewardTargetDTO {
+  repeated int32 selected_option_ids = 1;
+}

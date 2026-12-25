@@ -1,0 +1,17 @@
+{
+  "Base.TreasureHuntCompleted.CompletedDescription": [
+    "You completed the Treasure Hunt."
+  ],
+  "Base.TreasureHuntCompleted.CompletedStageDescription": [
+    "You completed stage {0} of the difficulty level {1}."
+  ],
+  "Base.TreasureHuntCompleted.HeadlineGeneral": [
+    "Congratulations!"
+  ],
+  "Base.TreasureHuntCompleted.HeadlineNewDifficulty": [
+    "New difficulty unlocked!"
+  ],
+  "Base.TreasureHuntCompleted.NextDifficultyDescription": [
+    "Your difficulty for the next Treasure Hunt:"
+  ]
+}

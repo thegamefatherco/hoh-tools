@@ -1,0 +1,41 @@
+{
+  "Base.WoAPoiDetailPopup.GarrisonGracePeriod": [
+    "Battle Shield"
+  ],
+  "Base.WoAPoiDetailPopup.GarrisonHidden": [
+    "Garrison Unknown.\nCapture an adjacent Node to reveal.\n"
+  ],
+  "Base.WoAPoiDetailPopup.HealYrslf": [
+    "Heal yourself"
+  ],
+  "Base.WoAPoiDetailPopup.HealingRequested": [
+    "Healing Requested"
+  ],
+  "Base.WoAPoiDetailPopup.Owner": [
+    "Owner"
+  ],
+  "Base.WoAPoiDetailPopup.PoiSlotStatus": [
+    "Slot Status"
+  ],
+  "Base.WoAPoiDetailPopup.SharePOILabel": [
+    "Post in Atlantis Chat"
+  ],
+  "Base.WoAPoiDetailPopup.SlotStatusTooltip": [
+    "When all slots are breached, the alliance holding the majority of slots will capture the node."
+  ],
+  "Base.WoAPoiDetailPopup.SlotStatusTooltipHeader": [
+    "Capture"
+  ],
+  "Base.WoAPoiDetailPopup.SpeedUpRepair": [
+    "Speed up Repair"
+  ],
+  "Base.WoAPoiDetailPopup.StartingPoiInfo": [
+    "Impregnable"
+  ],
+  "Base.WoAPoiDetailPopup.UnlockInfo": [
+    "Unlocks in:"
+  ],
+  "Base.WoAPoiDetailPopup.WithdrawWarning": [
+    "The slot is lost once you withdraw and can only be garrisoned again when all contested slots in this node are repaired."
+  ]
+}

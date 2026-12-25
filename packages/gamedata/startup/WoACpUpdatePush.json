@@ -1,0 +1,9 @@
+[
+  {
+    "event_id": "98417",
+    "division_id": "4023",
+    "alliance_id": "12606",
+    "alliance_cp": "5594",
+    "@type": "type.googleapis.com/WoACpUpdatePush"
+  }
+]

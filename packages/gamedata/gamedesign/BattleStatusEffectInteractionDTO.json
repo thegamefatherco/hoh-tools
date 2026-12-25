@@ -1,0 +1,96 @@
+[
+  {
+    "id": "battle_status_effect_interaction.DousedBurnExplosion",
+    "condition": {
+      "@type": "type.googleapis.com/AndConditionDTO",
+      "conditions": [
+        {
+          "@type": "type.googleapis.com/OrConditionDTO",
+          "conditions": [
+            {
+              "@type": "type.googleapis.com/HasStatusEffectConditionDTO",
+              "status_effect_definition_ids": [
+                "battle_status_effect.TorchBurn"
+              ]
+            },
+            {
+              "@type": "type.googleapis.com/HasStatusEffectConditionDTO",
+              "status_effect_definition_ids": [
+                "battle_status_effect.Burn"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "type.googleapis.com/HasStatusEffectConditionDTO",
+          "status_effect_definition_ids": [
+            "battle_status_effect.Doused"
+          ]
+        }
+      ]
+    },
+    "effects": [
+      {
+        "target": {
+          "@type": "type.googleapis.com/SelfTargetDTO",
+          "select": {
+            "filter": {
+              "@type": "type.googleapis.com/FriendlyUnitsFilterDTO"
+            },
+            "sort": {
+              "@type": "type.googleapis.com/ByDistanceToCenterSortDTO"
+            },
+            "skip_units": 1,
+            "radius": {
+              "raw_value": "49152"
+            }
+          }
+        },
+        "effect": {
+          "@type": "type.googleapis.com/PropagateStatusEffectDTO",
+          "status_effect_definition_id": "battle_status_effect.Burn"
+        }
+      },
+      {
+        "target": {
+          "@type": "type.googleapis.com/SelfTargetDTO",
+          "select": {
+            "filter": {
+              "@type": "type.googleapis.com/FriendlyUnitsFilterDTO"
+            },
+            "sort": {
+              "@type": "type.googleapis.com/ByDistanceToCenterSortDTO"
+            },
+            "skip_units": 1,
+            "radius": {
+              "raw_value": "49152"
+            }
+          }
+        },
+        "effect": {
+          "@type": "type.googleapis.com/PropagateStatusEffectDTO",
+          "status_effect_definition_id": "battle_status_effect.TorchBurn"
+        }
+      },
+      {
+        "target": {
+          "@type": "type.googleapis.com/SelfTargetDTO"
+        },
+        "effect": {
+          "@type": "type.googleapis.com/CleanseEffectDTO",
+          "vfx_types": [
+            "battle_vfx_type.VanHelsingHit"
+          ],
+          "status_effects": [
+            "battle_status_effect.Doused"
+          ],
+          "effect_types": [
+            "BattleEffectType_STATUS"
+          ],
+          "orientation": "BattleEffectOrientation_NEGATIVE"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/BattleStatusEffectInteractionDTO"
+  }
+]

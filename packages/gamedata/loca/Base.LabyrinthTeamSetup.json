@@ -1,0 +1,27 @@
+{
+  "Base.LabyrinthTeamSetup.AutoFill": [
+    "Auto Fill"
+  ],
+  "Base.LabyrinthTeamSetup.FewerHeroesWarningMessage": [
+    "You can still add {0} more Hero. Start anyway?",
+    "You can still add {0} more Heroes. Start anyway?"
+  ],
+  "Base.LabyrinthTeamSetup.FewerHeroesWarningTitle": [
+    "Free Hero Slots"
+  ],
+  "Base.LabyrinthTeamSetup.HeroClassFull": [
+    "You can bring at most {0} Heroes of this class."
+  ],
+  "Base.LabyrinthTeamSetup.Hint": [
+    "Select up to {0} Heroes for your team."
+  ],
+  "Base.LabyrinthTeamSetup.MandatoryHero": [
+    "This Hero is mandatory and can't be removed from your team."
+  ],
+  "Base.LabyrinthTeamSetup.MandatoryHeroMissing": [
+    "Unlock {0} to start."
+  ],
+  "Base.LabyrinthTeamSetup.PickAtLeastOneHero": [
+    "Pick at least one Hero."
+  ]
+}

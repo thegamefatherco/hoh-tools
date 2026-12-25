@@ -1,0 +1,11 @@
+{
+  "Base.Offerwall.OfferwallNotAvailable": [
+    "Offerwall is unavailable at the moment! Please try again later!"
+  ],
+  "Base.Offerwall.ShopOfferOfferwallButton": [
+    "To the offers"
+  ],
+  "Base.Offerwall.ShopOfferOfferwallDescription": [
+    "Get FREE gems for completing offers"
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "enum_settings": [
+      {
+        "type": "HERO_FILTER_SELECTION",
+        "active_enum_values": [
+          1
+        ]
+      }
+    ],
+    "string_settings": [
+      {
+        "type": "LAST_PLAYER_AVATAR_OPEN_DATE",
+        "value": "639326015928139676"
+      },
+      {
+        "type": "WOA_INTRO_CAROUSEL_SEEN",
+        "value": "1"
+      },
+      {
+        "type": "PANTHEON_INTRO_CAROUSEL_SEEN",
+        "value": "1"
+      },
+      {
+        "type": "CHAT_SETTINGS_REVIEW_SEEN",
+        "value": "1"
+      },
+      {
+        "type": "BROWSER_NOTIFICATION_PROMPT_SEEN",
+        "value": "1"
+      }
+    ],
+    "@type": "type.googleapis.com/PlayerSettingsPush"
+  }
+]

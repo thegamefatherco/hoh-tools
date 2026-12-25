@@ -1,0 +1,34 @@
+[
+  {
+    "id": "harbor_shop.ChronoShop",
+    "type": "Chrono",
+    "shop_page_ids": [
+      "chrono"
+    ],
+    "@type": "type.googleapis.com/HarborShopDefinitionDTO"
+  },
+  {
+    "id": "harbor_shop.ArenaShop",
+    "type": "Arena",
+    "shop_page_ids": [
+      "arena_shop"
+    ],
+    "@type": "type.googleapis.com/HarborShopDefinitionDTO"
+  },
+  {
+    "id": "harbor_shop.TreasureHuntShop",
+    "type": "TreasureHunt",
+    "shop_page_ids": [
+      "treasurehunt_shop"
+    ],
+    "@type": "type.googleapis.com/HarborShopDefinitionDTO"
+  },
+  {
+    "id": "harbor_shop.AtlantisShop",
+    "type": "Atlantis",
+    "shop_page_ids": [
+      "atlantis_shop"
+    ],
+    "@type": "type.googleapis.com/HarborShopDefinitionDTO"
+  }
+]

@@ -1,0 +1,323 @@
+{
+  "effectiveHappiness": {
+    "M": 4900,
+    "cases": [
+      {
+        "H": 0,
+        "tier": 0,
+        "tiered": 0,
+        "linear": 0
+      },
+      {
+        "H": 1632,
+        "tier": 0,
+        "tiered": 0,
+        "linear": 1632
+      },
+      {
+        "H": 1633,
+        "tier": 1,
+        "tiered": 1633,
+        "linear": 1633
+      },
+      {
+        "H": 3266,
+        "tier": 1,
+        "tiered": 1633,
+        "linear": 3266
+      },
+      {
+        "H": 3267,
+        "tier": 2,
+        "tiered": 3267,
+        "linear": 3267
+      },
+      {
+        "H": 4899,
+        "tier": 2,
+        "tiered": 3267,
+        "linear": 4899
+      },
+      {
+        "H": 4900,
+        "tier": 3,
+        "tiered": 4900,
+        "linear": 4900
+      },
+      {
+        "H": 9999,
+        "tier": 3,
+        "tiered": 4900,
+        "linear": 4900
+      }
+    ]
+  },
+  "cultureReach": {
+    "grid": {
+      "W": 12,
+      "H": 12
+    },
+    "site": {
+      "x": 5,
+      "y": 5,
+      "w": 2,
+      "h": 2,
+      "range": 2,
+      "points": 1000
+    },
+    "homeSize": {
+      "w": 3,
+      "h": 3
+    },
+    "cases": [
+      {
+        "home": {
+          "x": 0,
+          "y": 0
+        },
+        "happiness": 0
+      },
+      {
+        "home": {
+          "x": 2,
+          "y": 2
+        },
+        "happiness": 1000
+      },
+      {
+        "home": {
+          "x": 8,
+          "y": 8
+        },
+        "happiness": 1000
+      },
+      {
+        "home": {
+          "x": 9,
+          "y": 9
+        },
+        "happiness": 0
+      },
+      {
+        "home": {
+          "x": 0,
+          "y": 5
+        },
+        "happiness": 0
+      },
+      {
+        "home": {
+          "x": 1,
+          "y": 5
+        },
+        "happiness": 1000
+      },
+      {
+        "home": {
+          "x": 8,
+          "y": 1
+        },
+        "happiness": 1000
+      },
+      {
+        "home": {
+          "x": 9,
+          "y": 1
+        },
+        "happiness": 0
+      }
+    ]
+  },
+  "derivedTerms": [
+    {
+      "id": "building.Building_LateGothicEra_Home_Average_3",
+      "name": "Home Average · Late Gothic Era · Lv 42",
+      "size": [
+        3,
+        3
+      ],
+      "maxHappiness": 4900,
+      "culture": null,
+      "terms": [
+        {
+          "category": "coins",
+          "ratePerPointPerHour": 0.5,
+          "basePerHour": 2416.6667,
+          "percentType": false
+        }
+      ],
+      "limit": null
+    },
+    {
+      "id": "building.Building_LateGothicEra_Farm_Domestic_3",
+      "name": "Farm Domestic · Late Gothic Era · Lv 42",
+      "size": [
+        4,
+        4
+      ],
+      "maxHappiness": 7100,
+      "culture": null,
+      "terms": [
+        {
+          "category": "food",
+          "ratePerPointPerHour": 1.3,
+          "basePerHour": 9250,
+          "percentType": false
+        }
+      ],
+      "limit": null
+    },
+    {
+      "id": "building.Building_LateGothicEra_Workshop_Glassblower_1",
+      "name": "Workshop Glassblower · Late Gothic Era · Lv 2",
+      "size": [
+        4,
+        3
+      ],
+      "maxHappiness": 4500,
+      "culture": null,
+      "terms": [
+        {
+          "category": "goods",
+          "ratePerPointPerHour": 0.002007,
+          "basePerHour": 30,
+          "percentType": false
+        }
+      ],
+      "limit": null
+    },
+    {
+      "id": "building.Building_LateGothicEra_Barracks_Siege_3",
+      "name": "Barracks Siege · Late Gothic Era · Lv 40",
+      "size": [
+        6,
+        5
+      ],
+      "maxHappiness": 5970,
+      "culture": null,
+      "terms": [
+        {
+          "category": "barracks",
+          "ratePerPointPerHour": 0.00028,
+          "basePerHour": 0,
+          "percentType": true
+        }
+      ],
+      "limit": {
+        "key": "siegeBarracks",
+        "max": 1,
+        "label": "Siege Barracks"
+      }
+    },
+    {
+      "id": "building.Building_LateGothicEra_CultureSite_Premium_1",
+      "name": "Culture Site Premium · Late Gothic Era · Lv 14",
+      "size": [
+        3,
+        2
+      ],
+      "maxHappiness": 0,
+      "culture": {
+        "range": 2,
+        "points": 5050
+      },
+      "terms": [],
+      "limit": null
+    },
+    {
+      "id": "building.Building_LateGothicEra_City_CityHall_1",
+      "name": "City Hall · Late Gothic Era · Lv 15",
+      "size": [
+        5,
+        5
+      ],
+      "maxHappiness": 0,
+      "culture": null,
+      "terms": [],
+      "limit": {
+        "key": "cityHall",
+        "max": 1,
+        "label": "City Hall"
+      }
+    }
+  ],
+  "scoring": {
+    "state": {
+      "city": "Capital",
+      "unlocked": [
+        "Capital_1",
+        "Capital_2",
+        "Capital_3",
+        "Capital_4",
+        "Capital_5",
+        "Capital_6",
+        "Capital_7",
+        "Capital_8",
+        "Capital_9"
+      ],
+      "inv": [
+        {
+          "id": "LateGothicEra_Home_Average_3",
+          "qty": 2
+        },
+        {
+          "id": "LateGothicEra_Farm_Domestic_3",
+          "qty": 1
+        },
+        {
+          "id": "LateGothicEra_CultureSite_Premium_1",
+          "qty": 1
+        }
+      ],
+      "weights": {
+        "coins": 1,
+        "food": 2
+      },
+      "opts": {
+        "model": "tiered"
+      }
+    },
+    "gridOrigin": {
+      "x0": 11,
+      "y0": 19,
+      "W": 40,
+      "H": 32
+    },
+    "totalW": 3,
+    "norm": {
+      "coins": 4900,
+      "food": 9230
+    },
+    "items": [
+      {
+        "id": "building.Building_LateGothicEra_Home_Average_3",
+        "gameX": 39,
+        "gameY": 39,
+        "happiness": 5050,
+        "K": 0.000102040816
+      },
+      {
+        "id": "building.Building_LateGothicEra_Home_Average_3",
+        "gameX": 42,
+        "gameY": 39,
+        "happiness": 5050,
+        "K": 0.000102040816
+      },
+      {
+        "id": "building.Building_LateGothicEra_Farm_Domestic_3",
+        "gameX": 45,
+        "gameY": 39,
+        "happiness": 5050,
+        "K": 0.000281690141
+      },
+      {
+        "id": "building.Building_LateGothicEra_CultureSite_Premium_1",
+        "gameX": 42,
+        "gameY": 42,
+        "happiness": 0,
+        "K": 0
+      }
+    ],
+    "score": 2.33323944
+  }
+}

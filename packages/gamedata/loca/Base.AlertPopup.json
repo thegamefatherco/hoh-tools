@@ -1,0 +1,11 @@
+{
+  "Base.AlertPopup.CannotSkip": [
+    "Can't Skip"
+  ],
+  "Base.AlertPopup.CannotSkipText": [
+    "You need {0} {1} to skip."
+  ],
+  "Base.AlertPopup.SkipExpired": [
+    "The action has been completed and cannot be skipped anymore."
+  ]
+}

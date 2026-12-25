@@ -1,0 +1,32 @@
+{
+  "Base.MenuPanel.Alliance": [
+    "Alliance"
+  ],
+  "Base.MenuPanel.Army": [
+    "Army"
+  ],
+  "Base.MenuPanel.Chat": [
+    "Chat"
+  ],
+  "Base.MenuPanel.Community": [
+    "Community"
+  ],
+  "Base.MenuPanel.Inventory": [
+    "Inventory"
+  ],
+  "Base.MenuPanel.Menu": [
+    "Menu"
+  ],
+  "Base.MenuPanel.Messages": [
+    "Messages"
+  ],
+  "Base.MenuPanel.Trade": [
+    "Trade"
+  ],
+  "Base.MenuPanel.TreasureHunt": [
+    "Treasure Hunt"
+  ],
+  "Base.MenuPanel.WorldWonders": [
+    "World Wonders"
+  ]
+}

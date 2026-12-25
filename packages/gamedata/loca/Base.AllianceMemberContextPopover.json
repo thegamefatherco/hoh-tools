@@ -1,0 +1,35 @@
+{
+  "Base.AllianceMemberContextPopover.AllianceFull": [
+    "The alliance is already full."
+  ],
+  "Base.AllianceMemberContextPopover.AllianceFullCanNotSendInvites": [
+    "Your alliance is full."
+  ],
+  "Base.AllianceMemberContextPopover.AllianceInviteLimitReached": [
+    "Your alliance has too many pending invites."
+  ],
+  "Base.AllianceMemberContextPopover.AlliancePlayerAlliancesNotUnlocked": [
+    "The player has not unlocked alliances yet"
+  ],
+  "Base.AllianceMemberContextPopover.AlliancePlayerDoesntAcceptInvites": [
+    "Player currently does not accept invites"
+  ],
+  "Base.AllianceMemberContextPopover.AlliancePlayerInviteDuplicate": [
+    "The player has a pending invite."
+  ],
+  "Base.AllianceMemberContextPopover.ApplicantIsAllianceLeader": [
+    "This player leads an Alliance and must transfer leadership first."
+  ],
+  "Base.AllianceMemberContextPopover.InviteAlliance": [
+    "Invite to Alliance"
+  ],
+  "Base.AllianceMemberContextPopover.Trade": [
+    "Trade"
+  ],
+  "Base.AllianceMemberContextPopover.Visit": [
+    "Visit"
+  ],
+  "Base.AllianceMemberContextPopover.Wonders": [
+    "Wonders"
+  ]
+}

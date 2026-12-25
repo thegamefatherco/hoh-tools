@@ -1,0 +1,422 @@
+[
+  {
+    "id": "resource_conversion.Building_ClassicGreece_Special_Furnace_1",
+    "resource": "resource.embers",
+    "groups": [
+      {
+        "group": "coins",
+        "limit": "120000",
+        "factor": 0.00083333335,
+        "filter": {
+          "resource_definition_id": "resource.coins"
+        },
+        "asset_id": "icon_coins"
+      },
+      {
+        "group": "research_points",
+        "limit": "10",
+        "factor": 20.0,
+        "filter": {
+          "resource_definition_id": "resource.research_points"
+        },
+        "asset_id": "icon_research_points"
+      },
+      {
+        "group": "good",
+        "limit": "800",
+        "factor": 0.125,
+        "filter": {
+          "resource_type": "good",
+          "city_definition_id": "city.City_Capital"
+        },
+        "asset_id": "icon_storage"
+      }
+    ],
+    "@type": "type.googleapis.com/ResourceConversionComponentDTO"
+  },
+  {
+    "id": "resource_conversion.Building_LateGothicEra_Special_Furnace_1",
+    "resource": "resource.embers",
+    "groups": [
+      {
+        "group": "coins",
+        "limit": "9000000",
+        "factor": 0.0021097045,
+        "filter": {
+          "resource_definition_id": "resource.coins"
+        },
+        "asset_id": "icon_coins"
+      },
+      {
+        "group": "research_points",
+        "limit": "44",
+        "factor": 240.0,
+        "filter": {
+          "resource_definition_id": "resource.research_points"
+        },
+        "asset_id": "icon_research_points"
+      },
+      {
+        "group": "good",
+        "limit": "7300",
+        "factor": 1.4117495,
+        "filter": {
+          "resource_type": "good",
+          "city_definition_id": "city.City_Capital"
+        },
+        "asset_id": "icon_storage"
+      }
+    ],
+    "@type": "type.googleapis.com/ResourceConversionComponentDTO"
+  },
+  {
+    "id": "resource_conversion.Building_IberianEra_Special_Furnace_1",
+    "resource": "resource.embers",
+    "groups": [
+      {
+        "group": "coins",
+        "limit": "4000000",
+        "factor": 0.0018750001,
+        "filter": {
+          "resource_definition_id": "resource.coins"
+        },
+        "asset_id": "icon_coins"
+      },
+      {
+        "group": "research_points",
+        "limit": "29",
+        "factor": 200.0,
+        "filter": {
+          "resource_definition_id": "resource.research_points"
+        },
+        "asset_id": "icon_research_points"
+      },
+      {
+        "group": "good",
+        "limit": "4500",
+        "factor": 1.1111112,
+        "filter": {
+          "resource_type": "good",
+          "city_definition_id": "city.City_Capital"
+        },
+        "asset_id": "icon_storage"
+      }
+    ],
+    "@type": "type.googleapis.com/ResourceConversionComponentDTO"
+  },
+  {
+    "id": "resource_conversion.Building_EarlyGothicEra_Special_Furnace_1",
+    "resource": "resource.embers",
+    "groups": [
+      {
+        "group": "coins",
+        "limit": "8400000",
+        "factor": 0.0020238096,
+        "filter": {
+          "resource_definition_id": "resource.coins"
+        },
+        "asset_id": "icon_coins"
+      },
+      {
+        "group": "research_points",
+        "limit": "42",
+        "factor": 230.0,
+        "filter": {
+          "resource_definition_id": "resource.research_points"
+        },
+        "asset_id": "icon_research_points"
+      },
+      {
+        "group": "good",
+        "limit": "7000",
+        "factor": 1.3571283,
+        "filter": {
+          "resource_type": "good",
+          "city_definition_id": "city.City_Capital"
+        },
+        "asset_id": "icon_storage"
+      }
+    ],
+    "@type": "type.googleapis.com/ResourceConversionComponentDTO"
+  },
+  {
+    "id": "resource_conversion.Building_EarlyRome_Special_Furnace_1",
+    "resource": "resource.embers",
+    "groups": [
+      {
+        "group": "coins",
+        "limit": "200000",
+        "factor": 0.001,
+        "filter": {
+          "resource_definition_id": "resource.coins"
+        },
+        "asset_id": "icon_coins"
+      },
+      {
+        "group": "research_points",
+        "limit": "10",
+        "factor": 30.0,
+        "filter": {
+          "resource_definition_id": "resource.research_points"
+        },
+        "asset_id": "icon_research_points"
+      },
+      {
+        "group": "good",
+        "limit": "1200",
+        "factor": 0.16666667,
+        "filter": {
+          "resource_type": "good",
+          "city_definition_id": "city.City_Capital"
+        },
+        "asset_id": "icon_storage"
+      }
+    ],
+    "@type": "type.googleapis.com/ResourceConversionComponentDTO"
+  },
+  {
+    "id": "resource_conversion.Building_AgeOfTheFranks_Special_Furnace_1",
+    "resource": "resource.embers",
+    "groups": [
+      {
+        "group": "coins",
+        "limit": "1500000",
+        "factor": 0.0016666667,
+        "filter": {
+          "resource_definition_id": "resource.coins"
+        },
+        "asset_id": "icon_coins"
+      },
+      {
+        "group": "research_points",
+        "limit": "16",
+        "factor": 150.0,
+        "filter": {
+          "resource_definition_id": "resource.research_points"
+        },
+        "asset_id": "icon_research_points"
+      },
+      {
+        "group": "good",
+        "limit": "3300",
+        "factor": 0.90909094,
+        "filter": {
+          "resource_type": "good",
+          "city_definition_id": "city.City_Capital"
+        },
+        "asset_id": "icon_storage"
+      }
+    ],
+    "@type": "type.googleapis.com/ResourceConversionComponentDTO"
+  },
+  {
+    "id": "resource_conversion.Building_KingdomOfSicily_Special_Furnace_1",
+    "resource": "resource.embers",
+    "groups": [
+      {
+        "group": "coins",
+        "limit": "5200000",
+        "factor": 0.0019230769,
+        "filter": {
+          "resource_definition_id": "resource.coins"
+        },
+        "asset_id": "icon_coins"
+      },
+      {
+        "group": "research_points",
+        "limit": "38",
+        "factor": 210.0,
+        "filter": {
+          "resource_definition_id": "resource.research_points"
+        },
+        "asset_id": "icon_research_points"
+      },
+      {
+        "group": "good",
+        "limit": "5600",
+        "factor": 1.25,
+        "filter": {
+          "resource_type": "good",
+          "city_definition_id": "city.City_Capital"
+        },
+        "asset_id": "icon_storage"
+      }
+    ],
+    "@type": "type.googleapis.com/ResourceConversionComponentDTO"
+  },
+  {
+    "id": "resource_conversion.Building_FeudalAge_Special_Furnace_1",
+    "resource": "resource.embers",
+    "groups": [
+      {
+        "group": "coins",
+        "limit": "2800000",
+        "factor": 0.0017857143,
+        "filter": {
+          "resource_definition_id": "resource.coins"
+        },
+        "asset_id": "icon_coins"
+      },
+      {
+        "group": "research_points",
+        "limit": "24",
+        "factor": 180.0,
+        "filter": {
+          "resource_definition_id": "resource.research_points"
+        },
+        "asset_id": "icon_research_points"
+      },
+      {
+        "group": "good",
+        "limit": "4000",
+        "factor": 1.0,
+        "filter": {
+          "resource_type": "good",
+          "city_definition_id": "city.City_Capital"
+        },
+        "asset_id": "icon_storage"
+      }
+    ],
+    "@type": "type.googleapis.com/ResourceConversionComponentDTO"
+  },
+  {
+    "id": "resource_conversion.Building_ByzantineEra_Special_Furnace_1",
+    "resource": "resource.embers",
+    "groups": [
+      {
+        "group": "coins",
+        "limit": "500000",
+        "factor": 0.0014000013,
+        "filter": {
+          "resource_definition_id": "resource.coins"
+        },
+        "asset_id": "icon_coins"
+      },
+      {
+        "group": "research_points",
+        "limit": "12",
+        "factor": 70.0,
+        "filter": {
+          "resource_definition_id": "resource.research_points"
+        },
+        "asset_id": "icon_research_points"
+      },
+      {
+        "group": "good",
+        "limit": "2400",
+        "factor": 0.5,
+        "filter": {
+          "resource_type": "good",
+          "city_definition_id": "city.City_Capital"
+        },
+        "asset_id": "icon_storage"
+      }
+    ],
+    "@type": "type.googleapis.com/ResourceConversionComponentDTO"
+  },
+  {
+    "id": "resource_conversion.Building_RomanEmpire_Special_Furnace_1",
+    "resource": "resource.embers",
+    "groups": [
+      {
+        "group": "coins",
+        "limit": "250000",
+        "factor": 0.0012,
+        "filter": {
+          "resource_definition_id": "resource.coins"
+        },
+        "asset_id": "icon_coins"
+      },
+      {
+        "group": "research_points",
+        "limit": "11",
+        "factor": 40.0,
+        "filter": {
+          "resource_definition_id": "resource.research_points"
+        },
+        "asset_id": "icon_research_points"
+      },
+      {
+        "group": "good",
+        "limit": "1600",
+        "factor": 0.25,
+        "filter": {
+          "resource_type": "good",
+          "city_definition_id": "city.City_Capital"
+        },
+        "asset_id": "icon_storage"
+      }
+    ],
+    "@type": "type.googleapis.com/ResourceConversionComponentDTO"
+  },
+  {
+    "id": "resource_conversion.Building_HanseaticEra_Special_Furnace_1",
+    "resource": "resource.embers",
+    "groups": [
+      {
+        "group": "coins",
+        "limit": "9600000",
+        "factor": 0.0021978023,
+        "filter": {
+          "resource_definition_id": "resource.coins"
+        },
+        "asset_id": "icon_coins"
+      },
+      {
+        "group": "research_points",
+        "limit": "46",
+        "factor": 250.0,
+        "filter": {
+          "resource_definition_id": "resource.research_points"
+        },
+        "asset_id": "icon_research_points"
+      },
+      {
+        "group": "good",
+        "limit": "7650",
+        "factor": 1.4540287,
+        "filter": {
+          "resource_type": "good",
+          "city_definition_id": "city.City_Capital"
+        },
+        "asset_id": "icon_storage"
+      }
+    ],
+    "@type": "type.googleapis.com/ResourceConversionComponentDTO"
+  },
+  {
+    "id": "resource_conversion.Building_HighMiddleAges_Special_Furnace_1",
+    "resource": "resource.embers",
+    "groups": [
+      {
+        "group": "coins",
+        "limit": "7500000",
+        "factor": 0.002,
+        "filter": {
+          "resource_definition_id": "resource.coins"
+        },
+        "asset_id": "icon_coins"
+      },
+      {
+        "group": "research_points",
+        "limit": "40",
+        "factor": 220.0,
+        "filter": {
+          "resource_definition_id": "resource.research_points"
+        },
+        "asset_id": "icon_research_points"
+      },
+      {
+        "group": "good",
+        "limit": "6600",
+        "factor": 1.3333334,
+        "filter": {
+          "resource_type": "good",
+          "city_definition_id": "city.City_Capital"
+        },
+        "asset_id": "icon_storage"
+      }
+    ],
+    "@type": "type.googleapis.com/ResourceConversionComponentDTO"
+  }
+]

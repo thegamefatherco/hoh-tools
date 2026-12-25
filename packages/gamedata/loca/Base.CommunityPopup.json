@@ -1,0 +1,26 @@
+{
+  "Base.CommunityPopup.Discord": [
+    "Discord"
+  ],
+  "Base.CommunityPopup.FacebookGroup": [
+    "Be part of our Facebook Group"
+  ],
+  "Base.CommunityPopup.FacebookPage": [
+    "Facebook"
+  ],
+  "Base.CommunityPopup.Headline": [
+    "Community"
+  ],
+  "Base.CommunityPopup.Instagram": [
+    "Instagram"
+  ],
+  "Base.CommunityPopup.Reddit": [
+    "Reddit"
+  ],
+  "Base.CommunityPopup.TikTok": [
+    "TikTok"
+  ],
+  "Base.CommunityPopup.Youtube": [
+    "Youtube"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "Base.BattleEnergyPopup.BuyMore": [
+    "Buy Stamina!"
+  ],
+  "Base.BattleEnergyPopup.BuyMore2": [
+    "Buy Stamina & Victory Tickets!"
+  ],
+  "Base.BattleEnergyPopup.Headline": [
+    "Get more Stamina!"
+  ],
+  "Base.BattleEnergyPopup.Headline2": [
+    "Get more Stamina & Victory Tickets!"
+  ],
+  "Base.BattleEnergyPopup.WatchAmountLeft": [
+    "{0} left"
+  ],
+  "Base.BattleEnergyPopup.WatchEnergyAmount": [
+    "Watch a Video to get {0} Stamina"
+  ]
+}

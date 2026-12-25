@@ -1,0 +1,56 @@
+{
+  "Base.AllianceApplicationMessages.AllianceApplicationCharacterCounter": [
+    "Remaining: {0}"
+  ],
+  "Base.AllianceApplicationMessages.AllianceApplicationHeader": [
+    "Apply for Alliance:"
+  ],
+  "Base.AllianceApplicationMessages.AllianceApplicationHint": [
+    "Add a message (optional):"
+  ],
+  "Base.AllianceApplicationMessages.AllianceApplicationInvitationTooltipHeader": [
+    "Invitation Message from:"
+  ],
+  "Base.AllianceApplicationMessages.AllianceApplicationMessageFrom": [
+    "Message from"
+  ],
+  "Base.AllianceApplicationMessages.AllianceApplicationSend": [
+    "Send Application"
+  ],
+  "Base.AllianceApplicationMessages.AllianceApplicationTooltipHeader": [
+    "Application Message from:"
+  ],
+  "Base.AllianceApplicationMessages.AllianceDeclineInvitation": [
+    "Decline Invite"
+  ],
+  "Base.AllianceApplicationMessages.AllianceDeclineInvitationOf": [
+    "Decline the Invite of:"
+  ],
+  "Base.AllianceApplicationMessages.AllianceDeclinedApplicationDeleted": [
+    "Invite deleted"
+  ],
+  "Base.AllianceApplicationMessages.AllianceInvitationCancelled": [
+    "Invite cancelled"
+  ],
+  "Base.AllianceApplicationMessages.AllianceInvitationDeclined": [
+    "Invite declined"
+  ],
+  "Base.AllianceApplicationMessages.AllianceInvitationSend": [
+    "Send Invite"
+  ],
+  "Base.AllianceApplicationMessages.AllianceInvitationToAlliance": [
+    "Invite to Alliance:"
+  ],
+  "Base.AllianceApplicationMessages.AllianceReapplicationCooldown": [
+    "You recently applied for this alliance and there is a lock-out period in place. Please wait {0} before attempting to reapply."
+  ],
+  "Base.AllianceApplicationMessages.AllianceRejectedApplicationDeleted": [
+    "Application deleted"
+  ],
+  "Base.AllianceApplicationMessages.AllianceRejectionHeader": [
+    "Decline the Application of:"
+  ],
+  "Base.AllianceApplicationMessages.AllianceRejectionSend": [
+    "Send Rejection"
+  ]
+}

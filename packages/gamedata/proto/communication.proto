@@ -1,0 +1,57 @@
+syntax = "proto3";
+
+import "gamedesign_enums.proto";
+import "google/protobuf/any.proto";
+import "google/protobuf/timestamp.proto";
+import "uuid.proto";
+
+message WrappedResponse {
+  string error_message = 3;
+  string stack_trace = 4;
+  SoftErrorType error_type = 5;
+  string client_message = 6;
+  google.protobuf.Any response = 7;
+  PushContextDTO root_context = 8;
+  bytes compressed = 9;
+}
+
+message WrappedPush {
+  PushContextDTO root_context = 1;
+}
+
+message PushContextDTO {
+  google.protobuf.Any context_info = 1;
+  repeated google.protobuf.Any messages = 2;
+  repeated PushContextDTO child_context = 3;
+}
+
+message RootContextDTO {
+}
+
+message VoidResponse {
+}
+
+message BatchRequest {
+  message BatchedRequest {
+    enum RequestMethod {
+      POST = 0;
+      GET = 1;
+    }
+    UUID uuid = 1;
+    string url = 2;
+    RequestMethod method = 3;
+    google.protobuf.Any request = 4;
+    string x_request_id = 5;
+    google.protobuf.Timestamp action_at = 6;
+  }
+  repeated BatchRequest.BatchedRequest requests = 1;
+}
+
+message BatchResponse {
+  message BatchedResponse {
+    UUID uuid = 1;
+    int32 status_code = 2;
+    WrappedResponse response = 3;
+  }
+  repeated BatchResponse.BatchedResponse responses = 1;
+}

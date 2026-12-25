@@ -1,0 +1,29 @@
+/** Tags the page messages the injected script posts, so the content script ignores others. */
+export enum ProxyEventSource {
+  HOH_TOOLS = "hoh-tools",
+}
+
+/** What a watched response is. */
+export enum ProxyEvent {
+  /** Any other game call (`/game/*`): equipment actions, battles, batches… */
+  GAME = "game",
+  STARTUP = "startup",
+  /** `/game/wakeup`: the game resuming, which can resend cities, heroes and events. */
+  WAKEUP = "wakeup",
+}
+
+/** Keys in the extension's `browser.storage.local`. */
+export enum StorageKey {
+  /** Cities read from the game: `Record<cityId, StoredGameCity>`. */
+  CITY_SNAPSHOTS = "city-snapshots",
+  /** Recorded game calls, for working out what the game sends: `CaptureLogEntry[]`. */
+  CAPTURE_LOG = "capture-log",
+  /** Whether game calls are being recorded: `boolean`. */
+  CAPTURE_LOG_ENABLED = "capture-log-enabled",
+  /** Equipment and heroes read from the game: `Record<server, EquipmentSnapshot>`. */
+  EQUIPMENT_SNAPSHOTS = "equipment-snapshots",
+  /** Treasure Hunt progress read from the game: `Record<server, StoredHunt[]>`. */
+  HUNT_PROGRESS = "hunt-progress",
+  /** The latest negotiation game read from the game: `StoredNegotiation`. */
+  NEGOTIATION_GAME = "negotiation-game",
+}

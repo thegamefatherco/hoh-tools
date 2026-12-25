@@ -1,0 +1,47 @@
+{
+  "Base.MovePanel.BeingUpgraded": [
+    "This building is being upgraded"
+  ],
+  "Base.MovePanel.CannotBeSold": [
+    "This building cannot be sold"
+  ],
+  "Base.MovePanel.CantBeRotated": [
+    "This building can't be rotated."
+  ],
+  "Base.MovePanel.GrantsMoreWorkersThanAvailable": [
+    "Not enough Workers free to sell this building."
+  ],
+  "Base.MovePanel.HasActiveWorkerProductions": [
+    "Workers are busy here, so this building can't be sold at the moment"
+  ],
+  "Base.MovePanel.InvalidPositions": [
+    "Some buildings are in invalid position"
+  ],
+  "Base.MovePanel.PlacementHint_Water": [
+    "<sprite name=shoreline> Place on the Coast"
+  ],
+  "Base.MovePanel.SendToInventory": [
+    "Do you want to send this building to your inventory? You can rebuild it later."
+  ],
+  "Base.MovePanel.SendToInventoryHeader": [
+    "Send to inventory?"
+  ],
+  "Base.MovePanel.StillStashed": [
+    "Your stash has to be empty to leave move mode"
+  ],
+  "Base.MovePanel.StillStashedExit": [
+    "Yes, exit"
+  ],
+  "Base.MovePanel.StillStashedHeadline": [
+    "Buildings in stash!"
+  ],
+  "Base.MovePanel.StillStashedMessage": [
+    "There are buildings in your stash. Changes will not be saved if you exit the Move Mode now. Are you sure you want to exit?"
+  ],
+  "Base.MovePanel.StillStashedReturn": [
+    "Return to move mode"
+  ],
+  "Base.MovePanel.UnderConstruction": [
+    "This building is under construction"
+  ]
+}

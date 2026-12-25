@@ -1,0 +1,17 @@
+{
+  "Base.EquipmentSlotNames.Garment": [
+    "Garment"
+  ],
+  "Base.EquipmentSlotNames.Hand": [
+    "Hand"
+  ],
+  "Base.EquipmentSlotNames.Hat": [
+    "Hat"
+  ],
+  "Base.EquipmentSlotNames.Neck": [
+    "Neck"
+  ],
+  "Base.EquipmentSlotNames.Ring": [
+    "Ring"
+  ]
+}

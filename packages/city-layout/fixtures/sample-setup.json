@@ -1,0 +1,131 @@
+{
+ "city": "Capital",
+ "cities": {
+  "Capital": {
+   "unlocked": [
+    "Capital_10",
+    "Capital_11",
+    "Capital_12",
+    "Capital_13",
+    "Capital_14",
+    "Capital_15",
+    "Capital_16",
+    "Capital_17",
+    "Capital_18",
+    "Capital_19",
+    "Capital_20",
+    "Capital_21",
+    "Capital_22",
+    "Capital_23",
+    "Capital_24",
+    "Capital_25",
+    "Capital_26",
+    "Capital_27",
+    "Capital_28",
+    "Capital_29",
+    "Capital_30",
+    "Capital_31",
+    "Capital_32",
+    "Capital_33",
+    "Capital_34",
+    "Capital_35",
+    "Capital_36",
+    "Capital_37",
+    "Capital_38",
+    "Capital_39",
+    "Capital_40",
+    "Capital_41",
+    "Capital_42",
+    "Capital_43",
+    "Capital_44",
+    "Capital_45",
+    "Capital_46",
+    "Capital_47",
+    "Capital_48"
+   ],
+   "inv": [
+    {
+     "id": "LateGothicEra_City_CityHall_1",
+     "qty": 1
+    },
+    {
+     "id": "LateGothicEra_Home_Average_3",
+     "qty": 18
+    },
+    {
+     "id": "LateGothicEra_Home_Premium_1",
+     "qty": 6
+    },
+    {
+     "id": "LateGothicEra_Home_Small_3",
+     "qty": 4
+    },
+    {
+     "id": "LateGothicEra_Farm_Domestic_3",
+     "qty": 8
+    },
+    {
+     "id": "LateGothicEra_Farm_Premium_1",
+     "qty": 3
+    },
+    {
+     "id": "LateGothicEra_Workshop_Glassblower_1",
+     "qty": 2
+    },
+    {
+     "id": "LateGothicEra_Workshop_Jeweler_1",
+     "qty": 2
+    },
+    {
+     "id": "LateGothicEra_Barracks_Siege_3",
+     "qty": 1
+    },
+    {
+     "id": "LateGothicEra_Barracks_Infantry_3",
+     "qty": 1
+    },
+    {
+     "id": "LateGothicEra_Special_HeroAcademy_1",
+     "qty": 1
+    },
+    {
+     "id": "LateGothicEra_CultureSite_Premium_1",
+     "qty": 1
+    },
+    {
+     "id": "LateGothicEra_CultureSite_Large_1",
+     "qty": 2
+    },
+    {
+     "id": "LateGothicEra_CultureSite_Moderate_1",
+     "qty": 3
+    },
+    {
+     "id": "LateGothicEra_CultureSite_Compact_1",
+     "qty": 3
+    },
+    {
+     "id": "LateGothicEra_CultureSite_Little_1",
+     "qty": 4
+    }
+   ],
+   "weights": {
+    "coins": 1,
+    "food": 1,
+    "goods": 1,
+    "barracks": 0
+   },
+   "result": null
+  }
+ },
+ "opts": {
+  "model": "tiered",
+  "areaRule": "overlap",
+  "seconds": 20,
+  "rotate": 0
+ },
+ "view": {
+  "iso": false,
+  "ranges": false
+ }
+}

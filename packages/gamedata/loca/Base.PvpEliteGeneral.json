@@ -1,0 +1,35 @@
+{
+  "Base.PvpEliteGeneral.Advantages": [
+    "Advantages"
+  ],
+  "Base.PvpEliteGeneral.BattleResolveTransitionLabel": [
+    "Calculating Battle Results..."
+  ],
+  "Base.PvpEliteGeneral.LabelCanceled": [
+    "Canceled"
+  ],
+  "Base.PvpEliteGeneral.NextButton": [
+    "Next"
+  ],
+  "Base.PvpEliteGeneral.Round1Label": [
+    "Round 1"
+  ],
+  "Base.PvpEliteGeneral.Round2Label": [
+    "Round 2"
+  ],
+  "Base.PvpEliteGeneral.Round3Label": [
+    "Round 3"
+  ],
+  "Base.PvpEliteGeneral.SeasonEffectLabel": [
+    "Season Effect"
+  ],
+  "Base.PvpEliteGeneral.Team1Label": [
+    "Team 1"
+  ],
+  "Base.PvpEliteGeneral.Team2Label": [
+    "Team 2"
+  ],
+  "Base.PvpEliteGeneral.Team3Label": [
+    "Team 3"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "Base.VideoRewards.VideoReward_HealCasualtiesReward_Name": [
+    "Video Reward"
+  ],
+  "Base.VideoRewards.VideoReward_LoseBattle_Name": [
+    "Gold - Level 2"
+  ],
+  "Base.VideoRewards.VideoReward_VideoIncident_Desc": [
+    "Hello, friend! I offer you the latest news and wares from all over the world. Sit back and listen - and you'll be rewarded!"
+  ],
+  "Base.VideoRewards.VideoReward_WinBattle_Name": [
+    "Gold - Level 1"
+  ]
+}

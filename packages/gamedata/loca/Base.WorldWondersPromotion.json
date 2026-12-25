@@ -1,0 +1,11 @@
+{
+  "Base.WorldWondersPromotion.NewWonderTag": [
+    "New"
+  ],
+  "Base.WorldWondersPromotion.PromotionChances": [
+    "Increased Chance: {0}"
+  ],
+  "Base.WorldWondersPromotion.PromotionEndsIn": [
+    "Promotion ends in:"
+  ]
+}

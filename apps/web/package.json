@@ -10,6 +10,8 @@
     "env:generate": "varlock codegen"
   },
   "dependencies": {
+    "@hoh-tools/city-layout": "workspace:*",
+    "@hoh-tools/city-layout-ui": "workspace:*",
     "@hoh-tools/negotiation": "workspace:*",
     "@hoh-tools/negotiation-ui": "workspace:*",
     "@hoh-tools/ui": "workspace:*",

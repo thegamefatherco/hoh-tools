@@ -3,17 +3,20 @@ import type { Difficulty, Encounter } from "@hoh-tools/negotiation/data";
 import { formatPercent } from "@hoh-tools/negotiation/format";
 import { clearChance } from "@hoh-tools/negotiation/openings";
 import {
-  Select,
-  SelectContent,
-  SelectGroup,
-  SelectItem,
-  SelectLabel,
-  SelectTrigger,
-  SelectValue,
-} from "@hoh-tools/ui/components/select";
+  Combobox,
+  ComboboxCollection,
+  ComboboxContent,
+  ComboboxEmpty,
+  ComboboxGroup,
+  ComboboxInput,
+  ComboboxItem,
+  ComboboxLabel,
+  ComboboxList,
+} from "@hoh-tools/ui/components/combobox";
 import { cn } from "@hoh-tools/ui/lib/utils";
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 
+import { matchesWords, TYPED_REASONS } from "./search-combobox";
 import { CHARACTERS } from "./session";
 
 const EASY_FROM = 0.8;
@@ -24,6 +27,7 @@ export interface EncounterOdds {
   chance: number | null;
   encounter: Encounter;
   items: number;
+  turns: number;
 }
 
 export interface StageOdds {
@@ -50,33 +54,39 @@ export const chanceClass = (chance: number | null): string => {
 };
 
 /** Clear chances of every negotiation in a difficulty, for the player's age. */
+export const difficultyOdds = (
+  difficulty: Difficulty,
+  age: number
+): DifficultyOdds => {
+  const stages = difficulty.stages.map((stage): StageOdds => ({
+    encounters: stage.encounters.map((encounter): EncounterOdds => {
+      const game = resolveGame(encounter.gameId, age);
+      return {
+        chance: clearChance(CHARACTERS, game.pool.length, game.turns),
+        encounter,
+        items: game.pool.length,
+        turns: game.turns,
+      };
+    }),
+    stage: stage.stage,
+  }));
+  const all = stages.flatMap((stage) => stage.encounters);
+  let expectedClears = 0;
+  for (const odds of all) {
+    expectedClears += odds.chance ?? 0;
+  }
+  return { expectedClears, stages, total: all.length };
+};
+
 export const useDifficultyOdds = (
   difficulty: Difficulty,
   age: number
 ): DifficultyOdds =>
-  useMemo(() => {
-    const stages = difficulty.stages.map((stage): StageOdds => ({
-      encounters: stage.encounters.map((encounter): EncounterOdds => {
-        const game = resolveGame(encounter.gameId, age);
-        return {
-          chance: clearChance(CHARACTERS, game.pool.length, game.turns),
-          encounter,
-          items: game.pool.length,
-        };
-      }),
-      stage: stage.stage,
-    }));
-    const all = stages.flatMap((stage) => stage.encounters);
-    let expectedClears = 0;
-    for (const odds of all) {
-      expectedClears += odds.chance ?? 0;
-    }
-    return { expectedClears, stages, total: all.length };
-  }, [age, difficulty]);
+  useMemo(() => difficultyOdds(difficulty, age), [age, difficulty]);
 
 const OddsText = ({ odds }: { odds: EncounterOdds }) => (
-  <span className="text-muted-foreground">
-    {odds.items} items ·{" "}
+  <span className="text-muted-foreground shrink-0">
+    {odds.items} items · {odds.turns} turns ·{" "}
     <span className={cn("font-mono tabular-nums", chanceClass(odds.chance))}>
       {odds.chance === null ? "?" : formatPercent(odds.chance)}
     </span>
@@ -86,7 +96,26 @@ const OddsText = ({ odds }: { odds: EncounterOdds }) => (
 const encounterName = (encounter: Encounter): string =>
   `Stage ${encounter.stage + 1} · Encounter ${encounter.encounterId + 1}`;
 
-/** One selector for every negotiation of the difficulty, grouped by stage. */
+/** Base UI reads grouped items from `items`. */
+interface EncounterGroup {
+  items: EncounterOdds[];
+  value: string;
+}
+
+/** "stage 3 encounter 2 enc 2 3-2", so any of those finds it. */
+const searchText = (encounter: Encounter): string => {
+  const stage = encounter.stage + 1;
+  const number = encounter.encounterId + 1;
+  return `stage ${stage} encounter ${number} enc ${number} ${stage}-${number}`;
+};
+
+const encounterLabel = (odds: EncounterOdds): string =>
+  encounterName(odds.encounter);
+
+const isSameEncounter = (item: EncounterOdds, value: EncounterOdds): boolean =>
+  item.encounter.key === value.encounter.key;
+
+/** One searchable list of every negotiation of the difficulty, grouped by stage. */
 export const EncounterSelect = ({
   encounterKey,
   id,
@@ -98,52 +127,79 @@ export const EncounterSelect = ({
   odds: DifficultyOdds;
   onSelect: (key: string) => void;
 }) => {
-  const byKey = new Map(
-    odds.stages.flatMap((stage) =>
-      stage.encounters.map((entry) => [entry.encounter.key, entry] as const)
-    )
+  const [search, setSearch] = useState("");
+  const selected =
+    odds.stages
+      .flatMap((stage) => stage.encounters)
+      .find((entry) => entry.encounter.key === encounterKey) ?? null;
+  const groups = useMemo(
+    () =>
+      odds.stages
+        .map((stage): EncounterGroup => ({
+          items: stage.encounters.filter((entry) =>
+            matchesWords(searchText(entry.encounter), search)
+          ),
+          value: `Stage ${stage.stage + 1}`,
+        }))
+        .filter((group) => group.items.length > 0),
+    [odds, search]
   );
 
   return (
-    <Select
-      onValueChange={(key) => {
-        if (key !== null && key !== encounterKey) {
-          onSelect(key);
+    <Combobox<EncounterOdds>
+      autoHighlight
+      filter={null}
+      inputValue={search}
+      isItemEqualToValue={isSameEncounter}
+      itemToStringLabel={encounterLabel}
+      items={groups}
+      onInputValueChange={(text, details) => {
+        if (TYPED_REASONS.has(details.reason)) {
+          setSearch(text);
         }
       }}
-      value={encounterKey}
+      onValueChange={(next) => {
+        setSearch("");
+        if (next !== null && next.encounter.key !== encounterKey) {
+          onSelect(next.encounter.key);
+        }
+      }}
+      value={selected}
     >
-      <SelectTrigger className="min-w-64" id={id}>
-        <SelectValue>
-          {(key: string) => {
-            const selected = byKey.get(key);
-            if (selected === undefined) {
-              return "Pick a negotiation";
-            }
-            return (
-              <>
-                <span className="font-medium">
-                  {encounterName(selected.encounter)}
-                </span>
-                <OddsText odds={selected} />
-              </>
-            );
-          }}
-        </SelectValue>
-      </SelectTrigger>
-      <SelectContent>
-        {odds.stages.map((stage) => (
-          <SelectGroup key={stage.stage}>
-            <SelectLabel>Stage {stage.stage + 1}</SelectLabel>
-            {stage.encounters.map((entry) => (
-              <SelectItem key={entry.encounter.key} value={entry.encounter.key}>
-                <span>Encounter {entry.encounter.encounterId + 1}</span>
-                <OddsText odds={entry} />
-              </SelectItem>
-            ))}
-          </SelectGroup>
-        ))}
-      </SelectContent>
-    </Select>
+      <ComboboxInput
+        className="min-w-64"
+        id={id}
+        placeholder={
+          selected === null ? "Pick a negotiation" : encounterLabel(selected)
+        }
+        showClear={search !== ""}
+      />
+      <ComboboxContent className="min-w-80">
+        <ComboboxEmpty>No negotiation matches.</ComboboxEmpty>
+        <ComboboxList>
+          {(group: EncounterGroup) => (
+            <ComboboxGroup items={group.items} key={group.value}>
+              <ComboboxLabel className="bg-popover sticky top-0 z-10 font-medium">
+                {group.value}
+              </ComboboxLabel>
+              <ComboboxCollection>
+                {(entry: EncounterOdds) => (
+                  <ComboboxItem
+                    className="justify-between gap-3"
+                    key={entry.encounter.key}
+                    value={entry}
+                  >
+                    <span className="font-medium">
+                      Encounter {entry.encounter.encounterId + 1}
+                    </span>
+                    <OddsText odds={entry} />
+                  </ComboboxItem>
+                )}
+              </ComboboxCollection>
+            </ComboboxGroup>
+          )}
+        </ComboboxList>
+      </ComboboxContent>
+    </Combobox>
   );
 };

@@ -1,0 +1,38 @@
+{
+  "Base.WorldWondersInventionInformationPopup.Header": [
+    "Invention Information"
+  ],
+  "Base.WorldWondersInventionInformationPopup.InventionChancesDescription": [
+    "An invention orb contains a random item with the following chances:"
+  ],
+  "Base.WorldWondersInventionInformationPopup.InventionChancesHeader": [
+    "Invention Orb Chances"
+  ],
+  "Base.WorldWondersInventionInformationPopup.LegendaryInventionProgressLabel": [
+    "Next guaranteed legendary blueprint in:"
+  ],
+  "Base.WorldWondersInventionInformationPopup.PromotionGuaranteedInfo": [
+    "If you draw a <b>Wonder</b> that has not been promoted, the <b>next Wonder</b> you draw from the same rarity is <b>guaranteed</b> to be one of the <b>promoted Wonders</b>."
+  ],
+  "Base.WorldWondersInventionInformationPopup.PromotionLabel": [
+    "Special Promotion"
+  ],
+  "Base.WorldWondersInventionInformationPopup.PromotionLegendaryInfo": [
+    "Whenever you draw a <b>legendary Blueprint</b>, you have a <b>{0} chance</b> to get <b>{1}</b>."
+  ],
+  "Base.WorldWondersInventionInformationPopup.PromotionRareInfo": [
+    "Whenever you draw a regular <b>Blueprint</b>, you have a <b>{0} chance</b> to get either <b>{1}</b> or <b>{2}</b>."
+  ],
+  "Base.WorldWondersInventionInformationPopup.RareInventionProgressLabel": [
+    "Next guaranteed blueprint in:"
+  ],
+  "Base.WorldWondersInventionInformationPopup.WonderCollectionDescription": [
+    "This set includes the following World Wonders:"
+  ],
+  "Base.WorldWondersInventionInformationPopup.WonderResourceRewardLabel": [
+    "Wonder Resources"
+  ],
+  "Base.WorldWondersInventionInformationPopup.WonderRewardLabel": [
+    "Wonder"
+  ]
+}

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+message RedeemVoucherRequest {
+  string voucher_id = 1;
+  string platform = 3;
+  string device_type = 4;
+  string locale = 5;
+}

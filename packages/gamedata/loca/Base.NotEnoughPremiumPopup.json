@@ -1,0 +1,11 @@
+{
+  "Base.NotEnoughPremiumPopup.Headline": [
+    "Not Enough Gems"
+  ],
+  "Base.NotEnoughPremiumPopup.Message": [
+    "You are missing {0} Gems. Would you like to go to the Shop?"
+  ],
+  "Base.NotEnoughPremiumPopup.ShopButton": [
+    "Go to Shop"
+  ]
+}

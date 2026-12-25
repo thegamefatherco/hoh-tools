@@ -1,0 +1,20 @@
+{
+  "Base.BattleAbilityPanel.CalculatingResult": [
+    "Calculating result…"
+  ],
+  "Base.BattleAbilityPanel.NoTargetSelected": [
+    "At least one unit has to be affected by the ability."
+  ],
+  "Base.BattleAbilityPanel.NoTargetsInRange": [
+    "No targets in range"
+  ],
+  "Base.BattleAbilityPanel.NoValidSpawnPosition": [
+    "Unit is too near to another unit."
+  ],
+  "Base.BattleAbilityPanel.SkipAllButtonLabel": [
+    "Resolve All"
+  ],
+  "Base.BattleAbilityPanel.SkipButtonLabel": [
+    "Resolve"
+  ]
+}

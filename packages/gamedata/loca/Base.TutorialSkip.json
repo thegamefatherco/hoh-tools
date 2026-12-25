@@ -1,0 +1,20 @@
+{
+  "Base.TutorialSkip.AlreadyRegisteredHint": [
+    "Already registered?"
+  ],
+  "Base.TutorialSkip.Description": [
+    "Log in to the account you already play on, or skip the tutorial. Both restart the game."
+  ],
+  "Base.TutorialSkip.LoginBrowser": [
+    "Logout"
+  ],
+  "Base.TutorialSkip.LoginFailed": [
+    "Login failed. Please try again."
+  ],
+  "Base.TutorialSkip.SkipButton": [
+    "Skip tutorial"
+  ],
+  "Base.TutorialSkip.Title": [
+    "Already playing?"
+  ]
+}

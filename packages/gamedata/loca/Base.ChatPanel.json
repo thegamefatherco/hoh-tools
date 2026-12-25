@@ -1,0 +1,122 @@
+{
+  "Base.ChatPanel.BlockPlayerConfirmationHeadline": [
+    "Block this player?"
+  ],
+  "Base.ChatPanel.BlockPlayerConfirmationMessage": [
+    "Do you really want to block this player from messaging you directly?"
+  ],
+  "Base.ChatPanel.ChatLockedLabel": [
+    "Research Alliances to unlock Messages"
+  ],
+  "Base.ChatPanel.ChatOverviewTitle": [
+    "Private Chats"
+  ],
+  "Base.ChatPanel.CopyMessage": [
+    "Copy"
+  ],
+  "Base.ChatPanel.DeleteMessage": [
+    "Delete"
+  ],
+  "Base.ChatPanel.DeleteMessageConfirmHeading": [
+    "Delete Message?"
+  ],
+  "Base.ChatPanel.DeleteMessageConfirmText": [
+    "Are you sure you want to delete the message?"
+  ],
+  "Base.ChatPanel.DeletedUserHint": [
+    "This Player is no longer available."
+  ],
+  "Base.ChatPanel.DeletedUserLabel": [
+    "Unknown User"
+  ],
+  "Base.ChatPanel.EditMessage": [
+    "Edit"
+  ],
+  "Base.ChatPanel.EditedTag": [
+    "<color=#DEC78E>(edited)</color>"
+  ],
+  "Base.ChatPanel.EditedTime": [
+    "{0} · edited {1}"
+  ],
+  "Base.ChatPanel.EditedTimeJustNow": [
+    "{0} · edited just now"
+  ],
+  "Base.ChatPanel.EmptyPrivateConversation": [
+    "Empty conversation"
+  ],
+  "Base.ChatPanel.LeaveConversationConfirmHeadline": [
+    "Leave Conversation?"
+  ],
+  "Base.ChatPanel.LeaveConversationConfirmMessage": [
+    "Do you really want to leave this conversation?"
+  ],
+  "Base.ChatPanel.MessageButtonText": [
+    "Message"
+  ],
+  "Base.ChatPanel.MessageNotSent": [
+    "Your message could not be sent."
+  ],
+  "Base.ChatPanel.NewConversationNotPossible": [
+    "You cannot start new conversations right now. Please try again later."
+  ],
+  "Base.ChatPanel.NewMessagesDividerText": [
+    "New Messages"
+  ],
+  "Base.ChatPanel.NewSeasonDividerText": [
+    "New season"
+  ],
+  "Base.ChatPanel.NoPrivateChatText": [
+    "Start a conversation by tapping a player's name or avatar and choose MESSAGE."
+  ],
+  "Base.ChatPanel.NoPrivateChatTitle": [
+    "No private messages yet."
+  ],
+  "Base.ChatPanel.OtherPlayerNonAllianceChatNotAllowed": [
+    "This player only accepts direct messages from their alliance members!"
+  ],
+  "Base.ChatPanel.OtherPlayerOneOnOneChatNotAllowed": [
+    "This player doesn't accept direct messages!"
+  ],
+  "Base.ChatPanel.OwnPlayerOneOnOneChatNotAllowed": [
+    "You have direct messages disabled!"
+  ],
+  "Base.ChatPanel.PinMessage": [
+    "Pin Message"
+  ],
+  "Base.ChatPanel.PinnedMessageFrom": [
+    "Pinned Message from {0}"
+  ],
+  "Base.ChatPanel.PinnedMessageUnavailable": [
+    "This message is no longer available"
+  ],
+  "Base.ChatPanel.PlayerBlockedFromDirectChat": [
+    "You blocked this player!"
+  ],
+  "Base.ChatPanel.RemovePin": [
+    "Remove Pin"
+  ],
+  "Base.ChatPanel.ReplacePin": [
+    "Replace Pin"
+  ],
+  "Base.ChatPanel.SeasonPassHeader": [
+    "got the season pass!"
+  ],
+  "Base.ChatPanel.SeasonPassPayerMessage": [
+    "Your Alliance Members received a little gift!"
+  ],
+  "Base.ChatPanel.SeasonPassPayerNameDisplay": [
+    "Please display my name"
+  ],
+  "Base.ChatPanel.SeasonPassPayerRewardMessage": [
+    "Your Alliance Members will receive a little gift to celebrate with you!"
+  ],
+  "Base.ChatPanel.SeasonPassText": [
+    "Free gift from your Alliance Member:"
+  ],
+  "Base.ChatPanel.TargetPlayerMessagesLocked": [
+    "This player hasn't unlocked Messages yet."
+  ],
+  "Base.ChatPanel.WoAChatHeader": [
+    "Battle for Atlantis Chat"
+  ]
+}

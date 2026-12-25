@@ -1,0 +1,308 @@
+{
+  "Base.OptionsPopup.AccountDeviceDetails": [
+    "Account & Device Details"
+  ],
+  "Base.OptionsPopup.AccountDisplayName": [
+    "DisplayName:"
+  ],
+  "Base.OptionsPopup.AccountHeader": [
+    "Account Info"
+  ],
+  "Base.OptionsPopup.AccountId": [
+    "Identifier:"
+  ],
+  "Base.OptionsPopup.AccountRecoveryButton": [
+    "Recover Account"
+  ],
+  "Base.OptionsPopup.AccountSettings": [
+    "Account Settings"
+  ],
+  "Base.OptionsPopup.AccountSettingsPopup": [
+    "Account Settings"
+  ],
+  "Base.OptionsPopup.AccountTab": [
+    "Account"
+  ],
+  "Base.OptionsPopup.AccountTabHeadline": [
+    "Account"
+  ],
+  "Base.OptionsPopup.AccountUserName": [
+    "Username:"
+  ],
+  "Base.OptionsPopup.AlreadyLoggedIntoWorld": [
+    "You are already logged into this world."
+  ],
+  "Base.OptionsPopup.AudioNotSupported": [
+    "Audio is not supported on this platform yet."
+  ],
+  "Base.OptionsPopup.BattleCameraEffects": [
+    "Battle camera effects"
+  ],
+  "Base.OptionsPopup.BindEmail": [
+    "Bind your e-mail"
+  ],
+  "Base.OptionsPopup.BindEmailCopy": [
+    "Bind your Email to play the game on your PC Browser and other platforms!"
+  ],
+  "Base.OptionsPopup.BindGenericError": [
+    "Your E-mail address could not be bound. Please make sure you are not already registered with this Email address."
+  ],
+  "Base.OptionsPopup.BrowserLoginPage": [
+    "Browser Login Page:"
+  ],
+  "Base.OptionsPopup.BrowserSsoEmailAllowed": [
+    "InnoGames can send me news and updates related to its games. You can unsubscribe at any time in the settings or from within each email"
+  ],
+  "Base.OptionsPopup.ChangeConsent": [
+    "Change consent"
+  ],
+  "Base.OptionsPopup.ChangeDisplayNameButton": [
+    "Change Display Name"
+  ],
+  "Base.OptionsPopup.ChangePortraitButton": [
+    "Change Portrait"
+  ],
+  "Base.OptionsPopup.ClientVersionLabel": [
+    "Client Version:"
+  ],
+  "Base.OptionsPopup.CodeHint": [
+    "Enter your Promo Code to receive your Reward."
+  ],
+  "Base.OptionsPopup.CodeInput": [
+    "Enter your Promo Code here..."
+  ],
+  "Base.OptionsPopup.CodeTitle": [
+    "Promo Code"
+  ],
+  "Base.OptionsPopup.CommunityButton": [
+    "Community"
+  ],
+  "Base.OptionsPopup.Connected": [
+    "Connected"
+  ],
+  "Base.OptionsPopup.Credits": [
+    "Credits"
+  ],
+  "Base.OptionsPopup.CustomCursor": [
+    "Custom Cursor"
+  ],
+  "Base.OptionsPopup.DataUsageButton": [
+    "Data Usage"
+  ],
+  "Base.OptionsPopup.DayNightCycleLabel": [
+    "Daytime"
+  ],
+  "Base.OptionsPopup.DayNightCycleLabel_Day": [
+    "Day"
+  ],
+  "Base.OptionsPopup.DayNightCycleLabel_Evening": [
+    "Evening"
+  ],
+  "Base.OptionsPopup.DayNightCycleLabel_Morning": [
+    "Morning"
+  ],
+  "Base.OptionsPopup.DayNightCycleLabel_Night": [
+    "Night"
+  ],
+  "Base.OptionsPopup.DayNightCycleLabel_Realtime": [
+    "Real Time"
+  ],
+  "Base.OptionsPopup.DeleteAccountButton": [
+    "Delete Account"
+  ],
+  "Base.OptionsPopup.DeviceLabel": [
+    "Device Model:"
+  ],
+  "Base.OptionsPopup.EmptyBattleSlotsWarningLabel": [
+    "Empty Battle slots warning"
+  ],
+  "Base.OptionsPopup.EventVfxLabel": [
+    "Event VFX"
+  ],
+  "Base.OptionsPopup.ExistingAccountLogin": [
+    "Login with an existing account"
+  ],
+  "Base.OptionsPopup.Framerate": [
+    "Framerate"
+  ],
+  "Base.OptionsPopup.GeneralTab": [
+    "General"
+  ],
+  "Base.OptionsPopup.GeneralTabHeadline": [
+    "General"
+  ],
+  "Base.OptionsPopup.GraphicsTab": [
+    "Graphic"
+  ],
+  "Base.OptionsPopup.Headline": [
+    "Settings"
+  ],
+  "Base.OptionsPopup.HelpButton": [
+    "Help"
+  ],
+  "Base.OptionsPopup.HeroShowCaseInfoDescription": [
+    "The 5 heroes with the highest power are displayed."
+  ],
+  "Base.OptionsPopup.HeroShowcase": [
+    "Hero Showcase"
+  ],
+  "Base.OptionsPopup.High": [
+    "High"
+  ],
+  "Base.OptionsPopup.Invite": [
+    "Invite"
+  ],
+  "Base.OptionsPopup.InviteBaseReward": [
+    "Reward for each new friend:"
+  ],
+  "Base.OptionsPopup.InviteHint": [
+    "You and your friend will each get a reward when your friend uses your link to install the game and reaches Minoan Era."
+  ],
+  "Base.OptionsPopup.InviteStepFriend": [
+    "Invite a friend."
+  ],
+  "Base.OptionsPopup.InviteStepJoins": [
+    "Your friend joins the game."
+  ],
+  "Base.OptionsPopup.InviteStepProgress": [
+    "Fill the bar and claim more rewards!"
+  ],
+  "Base.OptionsPopup.InviteTab": [
+    "Invite"
+  ],
+  "Base.OptionsPopup.InviteText": [
+    "Come and play Heroes of History with me! Follow this link to install the game and get a PRIZE!"
+  ],
+  "Base.OptionsPopup.KeyboardShortcutsTab": [
+    "Hotkeys"
+  ],
+  "Base.OptionsPopup.LanguageLabel": [
+    "Language"
+  ],
+  "Base.OptionsPopup.Logout": [
+    "Logout"
+  ],
+  "Base.OptionsPopup.Low": [
+    "Low"
+  ],
+  "Base.OptionsPopup.Medium": [
+    "Medium"
+  ],
+  "Base.OptionsPopup.MusicLabel": [
+    "Music"
+  ],
+  "Base.OptionsPopup.OSLabel": [
+    "Operating System:"
+  ],
+  "Base.OptionsPopup.PasswordLogin": [
+    "Log in with Password"
+  ],
+  "Base.OptionsPopup.PlayerAllianceAvailability": [
+    "Looking for an Alliance"
+  ],
+  "Base.OptionsPopup.PlayerNoAlliance": [
+    "Not in an Alliance"
+  ],
+  "Base.OptionsPopup.PlayerProfile": [
+    "Player Profile"
+  ],
+  "Base.OptionsPopup.PremiumConfirmationLabel": [
+    "Gems spending confirmation"
+  ],
+  "Base.OptionsPopup.PrivacyButton": [
+    "Privacy Policy"
+  ],
+  "Base.OptionsPopup.PurchasesUpdated": [
+    "Purchases updated."
+  ],
+  "Base.OptionsPopup.PvpEliteTier": [
+    "Elite Arena Tier"
+  ],
+  "Base.OptionsPopup.PvpTier": [
+    "Arena Tier"
+  ],
+  "Base.OptionsPopup.Quality": [
+    "Quality"
+  ],
+  "Base.OptionsPopup.RedeemCode": [
+    "Redeem Promo Code"
+  ],
+  "Base.OptionsPopup.RelicSalvageWarning": [
+    "Relic Salvage warnings:"
+  ],
+  "Base.OptionsPopup.RelicSalvageWarningGeneral": [
+    "General"
+  ],
+  "Base.OptionsPopup.RelicSalvageWarningLastCopy": [
+    "Last Copy"
+  ],
+  "Base.OptionsPopup.Resolution": [
+    "Resolution"
+  ],
+  "Base.OptionsPopup.RestorePurchases": [
+    "Restore purchases"
+  ],
+  "Base.OptionsPopup.ServerVersionLabel": [
+    "Server Version:"
+  ],
+  "Base.OptionsPopup.SfxLabel": [
+    "Sound effects"
+  ],
+  "Base.OptionsPopup.SsoContinue": [
+    "Continue with {0}"
+  ],
+  "Base.OptionsPopup.SsoLogin": [
+    "Connect with {0}"
+  ],
+  "Base.OptionsPopup.SsoLogout": [
+    "Disconnect"
+  ],
+  "Base.OptionsPopup.StartNewCity": [
+    "Start a new City"
+  ],
+  "Base.OptionsPopup.StorageFullWarning": [
+    "Storage Full warning"
+  ],
+  "Base.OptionsPopup.SupportButton": [
+    "Support"
+  ],
+  "Base.OptionsPopup.SupportText": [
+    "Do not hesitate to contact our support. We appreciate your feedback."
+  ],
+  "Base.OptionsPopup.SwitchWorld": [
+    "Switch world"
+  ],
+  "Base.OptionsPopup.TermsButton": [
+    "Terms & Conditions"
+  ],
+  "Base.OptionsPopup.TotalPower": [
+    "Total Power"
+  ],
+  "Base.OptionsPopup.TreasureHuntDifficulty": [
+    "Treasure Hunt Difficulty"
+  ],
+  "Base.OptionsPopup.UiScaling": [
+    "UI scaling"
+  ],
+  "Base.OptionsPopup.UpdateAccount": [
+    "Register Account"
+  ],
+  "Base.OptionsPopup.WarningIIP": [
+    "This deactivates login via SSO."
+  ],
+  "Base.OptionsPopup.WindowMode": [
+    "Window Mode"
+  ],
+  "Base.OptionsPopup.WindowModeBorderless": [
+    "Borderless"
+  ],
+  "Base.OptionsPopup.WindowModeFullscreen": [
+    "Fullscreen"
+  ],
+  "Base.OptionsPopup.WindowModeWindowed": [
+    "Windowed"
+  ],
+  "Base.OptionsPopup.WorldUnavailable": [
+    "This world is currently unavailable."
+  ]
+}

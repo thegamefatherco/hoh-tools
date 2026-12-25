@@ -1,0 +1,736 @@
+[
+  {
+    "id": "formula.unit_power_hero",
+    "term": {
+      "@type": "type.googleapis.com/FormulaRoundDTO",
+      "term": {
+        "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+        "terms": [
+          {
+            "@type": "type.googleapis.com/FormulaDivisionDTO",
+            "dividend": {
+              "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+              "terms": [
+                {
+                  "@type": "type.googleapis.com/FormulaPowerDTO",
+                  "base": {
+                    "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                    "terms": [
+                      {
+                        "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                        "unit_stat_definition_id": "unit_stat.Attack",
+                        "factor": {
+                          "raw_value": "65536"
+                        }
+                      },
+                      {
+                        "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                        "unit_stat_definition_id": "unit_stat.Defense",
+                        "factor": {
+                          "raw_value": "65536"
+                        }
+                      },
+                      {
+                        "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+                        "factor": {
+                          "raw_value": "65536"
+                        }
+                      },
+                      {
+                        "@type": "type.googleapis.com/FormulaDivisionDTO",
+                        "dividend": {
+                          "@type": "type.googleapis.com/FormulaConstantDTO",
+                          "value": {
+                            "raw_value": "65536"
+                          }
+                        },
+                        "divisor": {
+                          "@type": "type.googleapis.com/FormulaAdditionDTO",
+                          "terms": [
+                            {
+                              "@type": "type.googleapis.com/FormulaConstantDTO",
+                              "value": {
+                                "raw_value": "65536"
+                              }
+                            },
+                            {
+                              "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                              "unit_stat_definition_id": "unit_stat.Evasion",
+                              "factor": {
+                                "raw_value": "-65536"
+                              }
+                            }
+                          ]
+                        },
+                        "fallback_value": {}
+                      },
+                      {
+                        "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                        "unit_stat_definition_id": "unit_stat.BaseDamage",
+                        "factor": {
+                          "raw_value": "65536"
+                        }
+                      },
+                      {
+                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                        "terms": [
+                          {
+                            "@type": "type.googleapis.com/FormulaConstantDTO",
+                            "value": {
+                              "raw_value": "65536"
+                            }
+                          },
+                          {
+                            "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                            "terms": [
+                              {
+                                "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                                "unit_stat_definition_id": "unit_stat.CritChance",
+                                "factor": {
+                                  "raw_value": "65536"
+                                }
+                              },
+                              {
+                                "@type": "type.googleapis.com/FormulaAdditionDTO",
+                                "terms": [
+                                  {
+                                    "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                                    "unit_stat_definition_id": "unit_stat.CritDamage",
+                                    "factor": {
+                                      "raw_value": "65536"
+                                    }
+                                  },
+                                  {
+                                    "@type": "type.googleapis.com/FormulaConstantDTO",
+                                    "value": {
+                                      "raw_value": "-65536"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                        "terms": [
+                          {
+                            "@type": "type.googleapis.com/FormulaConstantDTO",
+                            "value": {
+                              "raw_value": "32768"
+                            }
+                          },
+                          {
+                            "@type": "type.googleapis.com/FormulaDivisionDTO",
+                            "dividend": {
+                              "@type": "type.googleapis.com/FormulaConstantDTO",
+                              "value": {
+                                "raw_value": "32768"
+                              }
+                            },
+                            "divisor": {
+                              "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                              "unit_stat_definition_id": "unit_stat.ExpectedSquadSize",
+                              "factor": {
+                                "raw_value": "65536"
+                              }
+                            },
+                            "fallback_value": {}
+                          }
+                        ]
+                      },
+                      {
+                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                        "terms": [
+                          {
+                            "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                            "terms": [
+                              {
+                                "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                                "unit_stat_definition_id": "unit_stat.AttackSpeed",
+                                "factor": {
+                                  "raw_value": "65536"
+                                }
+                              },
+                              {
+                                "@type": "type.googleapis.com/FormulaAdditionDTO",
+                                "terms": [
+                                  {
+                                    "@type": "type.googleapis.com/FormulaConstantDTO",
+                                    "value": {
+                                      "raw_value": "65536"
+                                    }
+                                  },
+                                  {
+                                    "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                                    "terms": [
+                                      {
+                                        "@type": "type.googleapis.com/FormulaConstantDTO",
+                                        "value": {
+                                          "raw_value": "1101"
+                                        }
+                                      },
+                                      {
+                                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                                        "terms": [
+                                          {
+                                            "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                                            "unit_stat_definition_id": "unit_stat.AttackRange",
+                                            "factor": {
+                                              "raw_value": "65536"
+                                            }
+                                          },
+                                          {
+                                            "@type": "type.googleapis.com/FormulaConstantDTO",
+                                            "value": {
+                                              "raw_value": "-81920"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                            "terms": [
+                              {
+                                "@type": "type.googleapis.com/FormulaAdditionDTO",
+                                "terms": [
+                                  {
+                                    "@type": "type.googleapis.com/HeroUnitRarityFormulaTermDTO",
+                                    "factors_by_unit_rarity": {
+                                      "unit_rarity.5": {
+                                        "raw_value": "133038"
+                                      },
+                                      "unit_rarity.4": {
+                                        "raw_value": "114688"
+                                      },
+                                      "unit_rarity.3": {
+                                        "raw_value": "88474"
+                                      },
+                                      "unit_rarity.2": {
+                                        "raw_value": "58982"
+                                      }
+                                    },
+                                    "fallback": {}
+                                  },
+                                  {
+                                    "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                                    "terms": [
+                                      {
+                                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                                        "terms": [
+                                          {
+                                            "@type": "type.googleapis.com/HeroAbilityLevelFormulaTermDTO",
+                                            "factor": {
+                                              "raw_value": "65536"
+                                            },
+                                            "fallback": {
+                                              "raw_value": "65536"
+                                            }
+                                          },
+                                          {
+                                            "@type": "type.googleapis.com/FormulaConstantDTO",
+                                            "value": {
+                                              "raw_value": "-65536"
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "@type": "type.googleapis.com/FormulaConstantDTO",
+                                        "value": {
+                                          "raw_value": "1638"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "@type": "type.googleapis.com/FormulaDivisionDTO",
+                                "dividend": {
+                                  "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                                  "unit_stat_definition_id": "unit_stat.FocusRegen",
+                                  "factor": {
+                                    "raw_value": "65536"
+                                  }
+                                },
+                                "divisor": {
+                                  "@type": "type.googleapis.com/HeroUnitStatUnboostedFormulaTermDTO",
+                                  "unit_stat_definition_id": "unit_stat.FocusRegen",
+                                  "factor": {
+                                    "raw_value": "65536"
+                                  }
+                                },
+                                "fallback_value": {}
+                              },
+                              {
+                                "@type": "type.googleapis.com/HeroUnitStatUnboostedFormulaTermDTO",
+                                "unit_stat_definition_id": "unit_stat.AttackSpeed",
+                                "factor": {
+                                  "raw_value": "65536"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                        "terms": [
+                          {
+                            "@type": "type.googleapis.com/FormulaConstantDTO",
+                            "value": {
+                              "raw_value": "65536"
+                            }
+                          },
+                          {
+                            "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                            "terms": [
+                              {
+                                "@type": "type.googleapis.com/RelicRarityFormulaTermDTO",
+                                "factors_by_relic_rarity": {
+                                  "relic_rarity.5": {
+                                    "raw_value": "655"
+                                  },
+                                  "relic_rarity.4": {
+                                    "raw_value": "328"
+                                  }
+                                },
+                                "fallback": {}
+                              },
+                              {
+                                "@type": "type.googleapis.com/RelicLevelFormulaTermDTO",
+                                "fallback": {}
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                        "terms": [
+                          {
+                            "@type": "type.googleapis.com/FormulaConstantDTO",
+                            "value": {
+                              "raw_value": "65536"
+                            }
+                          },
+                          {
+                            "@type": "type.googleapis.com/PantheonCombatPowerFormulaTermDTO",
+                            "fallback": {}
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "exponent": {
+                    "@type": "type.googleapis.com/FormulaConstantDTO",
+                    "value": {
+                      "raw_value": "32768"
+                    }
+                  }
+                },
+                {
+                  "@type": "type.googleapis.com/FormulaConstantDTO",
+                  "value": {
+                    "raw_value": "79823"
+                  }
+                }
+              ]
+            },
+            "divisor": {
+              "@type": "type.googleapis.com/FormulaConstantDTO",
+              "value": {
+                "raw_value": "65536000"
+              }
+            },
+            "fallback_value": {}
+          },
+          {
+            "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+            "unit_stat_definition_id": "unit_stat.SquadSize",
+            "factor": {
+              "raw_value": "65536"
+            }
+          }
+        ]
+      }
+    },
+    "@type": "type.googleapis.com/FormulaDefinitionDTO"
+  },
+  {
+    "id": "formula.expected_unit_power",
+    "term": {
+      "@type": "type.googleapis.com/FormulaRoundDTO",
+      "term": {
+        "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+        "terms": [
+          {
+            "@type": "type.googleapis.com/FormulaDivisionDTO",
+            "dividend": {
+              "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+              "terms": [
+                {
+                  "@type": "type.googleapis.com/FormulaPowerDTO",
+                  "base": {
+                    "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                    "terms": [
+                      {
+                        "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                        "unit_stat_definition_id": "unit_stat.Attack",
+                        "factor": {
+                          "raw_value": "65536"
+                        }
+                      },
+                      {
+                        "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                        "unit_stat_definition_id": "unit_stat.Defense",
+                        "factor": {
+                          "raw_value": "65536"
+                        }
+                      },
+                      {
+                        "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+                        "factor": {
+                          "raw_value": "65536"
+                        }
+                      },
+                      {
+                        "@type": "type.googleapis.com/FormulaDivisionDTO",
+                        "dividend": {
+                          "@type": "type.googleapis.com/FormulaConstantDTO",
+                          "value": {
+                            "raw_value": "65536"
+                          }
+                        },
+                        "divisor": {
+                          "@type": "type.googleapis.com/FormulaAdditionDTO",
+                          "terms": [
+                            {
+                              "@type": "type.googleapis.com/FormulaConstantDTO",
+                              "value": {
+                                "raw_value": "65536"
+                              }
+                            },
+                            {
+                              "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                              "unit_stat_definition_id": "unit_stat.Evasion",
+                              "factor": {
+                                "raw_value": "-65536"
+                              }
+                            }
+                          ]
+                        },
+                        "fallback_value": {}
+                      },
+                      {
+                        "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                        "unit_stat_definition_id": "unit_stat.BaseDamage",
+                        "factor": {
+                          "raw_value": "65536"
+                        }
+                      },
+                      {
+                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                        "terms": [
+                          {
+                            "@type": "type.googleapis.com/FormulaConstantDTO",
+                            "value": {
+                              "raw_value": "65536"
+                            }
+                          },
+                          {
+                            "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                            "terms": [
+                              {
+                                "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                                "unit_stat_definition_id": "unit_stat.CritChance",
+                                "factor": {
+                                  "raw_value": "65536"
+                                }
+                              },
+                              {
+                                "@type": "type.googleapis.com/FormulaAdditionDTO",
+                                "terms": [
+                                  {
+                                    "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                                    "unit_stat_definition_id": "unit_stat.CritDamage",
+                                    "factor": {
+                                      "raw_value": "65536"
+                                    }
+                                  },
+                                  {
+                                    "@type": "type.googleapis.com/FormulaConstantDTO",
+                                    "value": {
+                                      "raw_value": "-65536"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                        "terms": [
+                          {
+                            "@type": "type.googleapis.com/FormulaConstantDTO",
+                            "value": {
+                              "raw_value": "32768"
+                            }
+                          },
+                          {
+                            "@type": "type.googleapis.com/FormulaDivisionDTO",
+                            "dividend": {
+                              "@type": "type.googleapis.com/FormulaConstantDTO",
+                              "value": {
+                                "raw_value": "32768"
+                              }
+                            },
+                            "divisor": {
+                              "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                              "unit_stat_definition_id": "unit_stat.ExpectedSquadSize",
+                              "factor": {
+                                "raw_value": "65536"
+                              }
+                            },
+                            "fallback_value": {}
+                          }
+                        ]
+                      },
+                      {
+                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                        "terms": [
+                          {
+                            "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                            "terms": [
+                              {
+                                "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                                "unit_stat_definition_id": "unit_stat.AttackSpeed",
+                                "factor": {
+                                  "raw_value": "65536"
+                                }
+                              },
+                              {
+                                "@type": "type.googleapis.com/FormulaAdditionDTO",
+                                "terms": [
+                                  {
+                                    "@type": "type.googleapis.com/FormulaConstantDTO",
+                                    "value": {
+                                      "raw_value": "65536"
+                                    }
+                                  },
+                                  {
+                                    "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                                    "terms": [
+                                      {
+                                        "@type": "type.googleapis.com/FormulaConstantDTO",
+                                        "value": {
+                                          "raw_value": "1101"
+                                        }
+                                      },
+                                      {
+                                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                                        "terms": [
+                                          {
+                                            "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                                            "unit_stat_definition_id": "unit_stat.AttackRange",
+                                            "factor": {
+                                              "raw_value": "65536"
+                                            }
+                                          },
+                                          {
+                                            "@type": "type.googleapis.com/FormulaConstantDTO",
+                                            "value": {
+                                              "raw_value": "-81920"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                            "terms": [
+                              {
+                                "@type": "type.googleapis.com/FormulaAdditionDTO",
+                                "terms": [
+                                  {
+                                    "@type": "type.googleapis.com/HeroUnitRarityFormulaTermDTO",
+                                    "factors_by_unit_rarity": {
+                                      "unit_rarity.5": {
+                                        "raw_value": "133038"
+                                      },
+                                      "unit_rarity.4": {
+                                        "raw_value": "114688"
+                                      },
+                                      "unit_rarity.3": {
+                                        "raw_value": "88474"
+                                      },
+                                      "unit_rarity.2": {
+                                        "raw_value": "58982"
+                                      }
+                                    },
+                                    "fallback": {}
+                                  },
+                                  {
+                                    "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                                    "terms": [
+                                      {
+                                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                                        "terms": [
+                                          {
+                                            "@type": "type.googleapis.com/HeroAbilityLevelFormulaTermDTO",
+                                            "factor": {
+                                              "raw_value": "65536"
+                                            },
+                                            "fallback": {
+                                              "raw_value": "65536"
+                                            }
+                                          },
+                                          {
+                                            "@type": "type.googleapis.com/FormulaConstantDTO",
+                                            "value": {
+                                              "raw_value": "-65536"
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "@type": "type.googleapis.com/FormulaConstantDTO",
+                                        "value": {
+                                          "raw_value": "1638"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "@type": "type.googleapis.com/FormulaDivisionDTO",
+                                "dividend": {
+                                  "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+                                  "unit_stat_definition_id": "unit_stat.FocusRegen",
+                                  "factor": {
+                                    "raw_value": "65536"
+                                  }
+                                },
+                                "divisor": {
+                                  "@type": "type.googleapis.com/HeroUnitStatUnboostedFormulaTermDTO",
+                                  "unit_stat_definition_id": "unit_stat.FocusRegen",
+                                  "factor": {
+                                    "raw_value": "65536"
+                                  }
+                                },
+                                "fallback_value": {}
+                              },
+                              {
+                                "@type": "type.googleapis.com/HeroUnitStatUnboostedFormulaTermDTO",
+                                "unit_stat_definition_id": "unit_stat.AttackSpeed",
+                                "factor": {
+                                  "raw_value": "65536"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                        "terms": [
+                          {
+                            "@type": "type.googleapis.com/FormulaConstantDTO",
+                            "value": {
+                              "raw_value": "65536"
+                            }
+                          },
+                          {
+                            "@type": "type.googleapis.com/FormulaMultiplicationDTO",
+                            "terms": [
+                              {
+                                "@type": "type.googleapis.com/RelicRarityFormulaTermDTO",
+                                "factors_by_relic_rarity": {
+                                  "relic_rarity.5": {
+                                    "raw_value": "655"
+                                  },
+                                  "relic_rarity.4": {
+                                    "raw_value": "328"
+                                  }
+                                },
+                                "fallback": {}
+                              },
+                              {
+                                "@type": "type.googleapis.com/RelicLevelFormulaTermDTO",
+                                "fallback": {}
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "@type": "type.googleapis.com/FormulaAdditionDTO",
+                        "terms": [
+                          {
+                            "@type": "type.googleapis.com/FormulaConstantDTO",
+                            "value": {
+                              "raw_value": "65536"
+                            }
+                          },
+                          {
+                            "@type": "type.googleapis.com/PantheonCombatPowerFormulaTermDTO",
+                            "fallback": {}
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "exponent": {
+                    "@type": "type.googleapis.com/FormulaConstantDTO",
+                    "value": {
+                      "raw_value": "32768"
+                    }
+                  }
+                },
+                {
+                  "@type": "type.googleapis.com/FormulaConstantDTO",
+                  "value": {
+                    "raw_value": "79823"
+                  }
+                }
+              ]
+            },
+            "divisor": {
+              "@type": "type.googleapis.com/FormulaConstantDTO",
+              "value": {
+                "raw_value": "65536000"
+              }
+            },
+            "fallback_value": {}
+          },
+          {
+            "@type": "type.googleapis.com/HeroUnitStatFormulaTermDTO",
+            "unit_stat_definition_id": "unit_stat.ExpectedSquadSize",
+            "factor": {
+              "raw_value": "65536"
+            }
+          }
+        ]
+      }
+    },
+    "@type": "type.googleapis.com/FormulaDefinitionDTO"
+  }
+]

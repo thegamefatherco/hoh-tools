@@ -1,0 +1,163 @@
+[
+  {
+    "id": "growth_fund.timeline_growth_fund",
+    "checkpoints": [
+      {
+        "id": "growth_fund_checkpoint.timeline_growth_fund_BronzeAge",
+        "collect": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/AgeRequirementDTO",
+              "min_age_definition": "age.BronzeAge"
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.premium",
+              "amount": "400"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_common",
+              "amount": "3"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_legendary_part",
+              "amount": "2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "growth_fund_checkpoint.timeline_growth_fund_MinoanEra",
+        "collect": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/AgeRequirementDTO",
+              "min_age_definition": "age.MinoanEra"
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.premium",
+              "amount": "500"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_common",
+              "amount": "3"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_legendary_part",
+              "amount": "4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "growth_fund_checkpoint.timeline_growth_fund_ClassicGreece",
+        "collect": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/AgeRequirementDTO",
+              "min_age_definition": "age.ClassicGreece"
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.premium",
+              "amount": "600"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_common",
+              "amount": "3"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_legendary_part",
+              "amount": "4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "growth_fund_checkpoint.timeline_growth_fund_EarlyRome",
+        "collect": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/AgeRequirementDTO",
+              "min_age_definition": "age.EarlyRome"
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.premium",
+              "amount": "700"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_common",
+              "amount": "3"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_legendary_part",
+              "amount": "5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "growth_fund_checkpoint.timeline_growth_fund_RomanEmpire",
+        "collect": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/AgeRequirementDTO",
+              "min_age_definition": "age.RomanEmpire"
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.premium",
+              "amount": "900"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_common",
+              "amount": "3"
+            },
+            {
+              "@type": "type.googleapis.com/ResourceRewardDTO",
+              "base_data": {},
+              "resource": "resource.rift_token_legendary_part",
+              "amount": "5"
+            }
+          ]
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/GrowthFundDefinitionDTO"
+  }
+]

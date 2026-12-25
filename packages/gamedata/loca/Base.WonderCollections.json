@@ -1,0 +1,20 @@
+{
+  "Base.WonderCollections.AncientWorld_FormattedName": [
+    "<size=34px>Wonders of the</size><br>Ancient World"
+  ],
+  "Base.WonderCollections.AncientWorld_Name": [
+    "Wonders of the Ancient World"
+  ],
+  "Base.WonderCollections.GreatEmpires_FormattedName": [
+    "<size=34px>Wonders of the</size><br>Great Empires"
+  ],
+  "Base.WonderCollections.GreatEmpires_Name": [
+    "Wonders of the Great Empires"
+  ],
+  "Base.WonderCollections.StoriesAndMyths_FormattedName": [
+    "<size=34px>Wonders from</size><br>Stories and Myths"
+  ],
+  "Base.WonderCollections.StoriesAndMyths_Name": [
+    "Wonders of Stories and Myths"
+  ]
+}

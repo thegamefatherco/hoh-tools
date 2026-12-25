@@ -1,0 +1,17 @@
+[
+  {
+    "definition_id": "social_grand_reward.default",
+    "required_count": 5,
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SocialGrandReward_Default"
+        },
+        "resource": "resource.rift_token_common",
+        "amount": "1"
+      }
+    ],
+    "@type": "type.googleapis.com/SocialGrandRewardDefinitionDTO"
+  }
+]

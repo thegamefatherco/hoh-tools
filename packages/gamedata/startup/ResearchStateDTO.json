@@ -1,0 +1,831 @@
+[
+  {
+    "technologies": [
+      {
+        "definition_id": "technology.Technology_Arabia_BasicIrrigationNetwork",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_Bazaar",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_CamelHusbandry",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_Coffee",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_EarlyMedicine",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_ImprovedIrrigation",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_ImprovedMarketStands",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_Incense",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_MaskanHouse",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_MetabolismTheory",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_PaperPackaging",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_RiseOfArabia",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_RomanticPoetry",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_Arabia_WeightDrivenClocks",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_AbilityTraining",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_Alliances",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_AncestralValor",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_Archery",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_Artisan",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_Barn",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_BronzeArtilleryGears",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_BronzeEffigy",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_BronzePlating",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_BronzeTippedSpears",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_BuildingTools",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_CavalrySpearmen",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_Chariot",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_EventCities",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_FarmUtensils",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_FeedTrough",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_HeavyInfantry",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_MantletShields",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_Plough",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_Prosperity",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_PvP",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_ReinforcedFootwear",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_SacredGroves",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_SacredStones",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_Siege",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_SilentDraw",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_SmallHolding",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_SocialChange",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_Stakes",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_StoneMason",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_StrongerFrames",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_Tailor",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_ThunderingGallop",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_TribalMarksmanship",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_Village",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_BronzeAge_WarPaint",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_Architekton",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_Bucellarii",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_Byzantium",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_Carpenter",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_Catapult",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_CrossgroinedVault",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_Forquier",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_ImprovedLorica",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_Jovians",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_PendentiveDome",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_Polyculture",
+        "state": "TechnologyState_UNLOCKING",
+        "resources": [
+          {
+            "definition_id": "resource.research_points",
+            "amount": "45"
+          }
+        ]
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_PrecisionArmguards",
+        "state": "TechnologyState_UNLOCKING",
+        "resources": [
+          {
+            "definition_id": "resource.research_points",
+            "amount": "40"
+          }
+        ]
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_SaracenArchers",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_Scribe",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_SpiceMerchant",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_TheodosianWalls",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ByzantineEra_Trapezites",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_AdvancedProjectiles",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Agora",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_AmbushTechniques",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_BulwarkFormation",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Carpentry",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Cataphract",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Column",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Concrete",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_CropRotation",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_DomesticPigs",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Education",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Equipment",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_FlankAssault",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_HerbalAromas",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Hoplites",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_ImprovedFletching",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_ImprovedSaddles",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_IntimidatingPresence",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Math",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_PhilosophicalDebates",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Philosophy",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Psiloi",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_ReinforcedShields",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Siege",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_SilverRing",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_SwiftReload",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Temples",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Toga",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_Toxotai",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_ClassicGreece_WindPrediction",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_AuxillaRiders",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_Compost",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_Domus",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_FormationDrill",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_GoldLaurel",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_Hastati",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_Insulae",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_LanceMastery",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_Marketplaces",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_MarksOfHistory",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_Municipium",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_PilumPrecision",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_RationsEfficiency",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_RearLivestock",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_RomanProvidence",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_Sewerage",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_Siege",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_SiegeEngineering",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_SoilConservation",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_SpearThrowMastery",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_StoneTablet",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_SwordMastery",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_TacticalCharge",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_TerrainMapping",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_Triarii",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_TributumCapitis",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_Tunic",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_Velites",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_WarMachines",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_EarlyRome_Watchtowers",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_Administration",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_AnimalHusbandry",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_Arenas",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_BasketWeaving",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_BronzeAutomata",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_CeramicArmorcraft",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_Columns",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_CompositeBow",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_CretanQuivers",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_DivinatoryStrategy",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_EquestrianArtistry",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_GlyphicWarding",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_HawkeyeVision",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_HeavyInfantry",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_HeroAcademy",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_IronPendant",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_LinenShirt",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_LionheartedInfantry",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_MarbleBust",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_Masonry",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_Millstone",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_MysticBattleChants",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_OatProduction",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_OraclesGuidance",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_Screws",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_Shepherding",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_Siege",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_Stables",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_Township",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_MinoanEra_Winch",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_AlloyedArrowheads",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_Ballistas",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_Cape",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_CenturionCommand",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_CenturionsAim",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_CircusMaximus",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_EnhancedTorsion",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_FieldMedicines",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_Forums",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_Fountains",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_Goblet",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_HorseshoeAlloys",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_ImprovedGladius",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_ImprovedStirrups",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_Legionary",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_Mosaic",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_PastureImprovement",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_Princeps",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_PublicGardens",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_QuickReloadSystem",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_Sagittarii",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_ShieldwallFortification",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_Swinery",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_TenantFarming",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_Turmae",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_UnderfloorHeating",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_UrbsAeterna",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_VillaRustica",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_RomanEmpire_VillaUrbana",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_Agriculture",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_BabyBoom",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_BearCult",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_Cavalry",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_CavePaintings",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_Cultivation",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_DomesticatedGoats",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_Firemaker",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_GoatPens",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_Herding",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_Rifts",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_RuralCommunity",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_SacredSites",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_Slingshots",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_SpearFighting",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_TheWheel",
+        "state": "TechnologyState_UNLOCKED"
+      },
+      {
+        "definition_id": "technology.Technology_StoneAge_TribalSettlement",
+        "state": "TechnologyState_UNLOCKED"
+      }
+    ],
+    "@type": "type.googleapis.com/ResearchStateDTO"
+  }
+]

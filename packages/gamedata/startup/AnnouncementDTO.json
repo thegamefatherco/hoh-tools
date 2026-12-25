@@ -1,0 +1,30 @@
+[
+  {
+    "id": 16970401,
+    "asset_id": "deco_message_banner24",
+    "announced_at": "2026-12-09T00:00:00Z",
+    "type": "AnnouncementType_INFO",
+    "platforms": [
+      "android",
+      "ios",
+      "browser",
+      "mac",
+      "windows"
+    ],
+    "valid_from": "2026-12-09T00:00:00Z",
+    "valid_until": "2026-12-22T00:00:00Z",
+    "priority": true,
+    "show_badge_notification": true,
+    "locales": {
+      "en_DK": {
+        "header": "🚀 Patch Notes - Version",
+        "body": "Version 1.60 brings over 278 improvements to the game.\n\n⏰ Already available!\n\nHighlights\n<sprite name=happiness_2> A new Atlantis chat.\n<sprite name=happiness_2> Improved Battle for Atlantis ELO.\n<sprite name=happiness_2> New Equipment sorting options.\n<sprite name=happiness_2> More general bug fixes.\n\nCheck out the full patch notes on Discord or Reddit below.",
+        "button_text": "Read Full Notes",
+        "button_link": "https://innogam.es/Heroes-Patch-1.60",
+        "locale": "en_DK"
+      }
+    },
+    "fallback_locale": "en_DK",
+    "@type": "type.googleapis.com/AnnouncementDTO"
+  }
+]

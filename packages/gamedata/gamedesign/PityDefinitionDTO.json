@@ -1,0 +1,188 @@
+[
+  {
+    "id": "pities.Rift_Odyssey_Event_Pity_Star_5",
+    "poolsize": 200,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Event_JourneyOfTheTitanic_1",
+    "poolsize": 100,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Event_JourneyThroughSahara_2",
+    "poolsize": 100,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Event_WorldFair",
+    "poolsize": 100,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Event_Moonlanding_1",
+    "poolsize": 100,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Rift_Quantum_Star_5",
+    "poolsize": 20,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Rift_Common_Star_5",
+    "poolsize": 200,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Event_JourneyThroughSahara",
+    "poolsize": 100,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Rift_Relics_Common_Star_5",
+    "poolsize": 20,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_WonderCollection_GreatEmpires_Rare",
+    "poolsize": 10,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_WonderCollection_StoriesAndMyths_Rare",
+    "poolsize": 10,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Rift_AncientEgypt_Event_Pity_Star_5",
+    "poolsize": 200,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_WonderCollection_AncientWorld_Rare",
+    "poolsize": 10,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Rift_Mayas_Common_Pity_Star_5",
+    "poolsize": 200,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_WonderCollection_GreatEmpires_Legendary",
+    "poolsize": 80,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_DailySpecial_MockEvent1",
+    "poolsize": 10,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Event_Winter",
+    "poolsize": 100,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Event_ForgeOfVulcan_2",
+    "poolsize": 100,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Rift_Legendary_Star_5",
+    "poolsize": 20,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Event_ForgeOfVulcan_3",
+    "poolsize": 100,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Rift_Arabia_Common_Pity_Star_5",
+    "poolsize": 200,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_CommonSpecialPool_Pity_Star_5",
+    "poolsize": 50,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Rift_Relics_Legendary_Star_5",
+    "poolsize": 10,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Rift_SeasonPass_Star_5",
+    "poolsize": 100,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Rift_Egypt_Common_Pity_Star_5",
+    "poolsize": 200,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_WonderCollection_AncientWorld_Legendary",
+    "poolsize": 80,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Rift_China_Common_Pity_Star_5",
+    "poolsize": 200,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_WonderCollection_StoriesAndMyths_Legendary",
+    "poolsize": 80,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Pity_Event_ForgeOfVulcan",
+    "poolsize": 100,
+    "minimum_rarity": "Rarity_RARE",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Rift_SherlockHolmes_Event_Pity_Star_5",
+    "poolsize": 200,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  },
+  {
+    "id": "pities.Rift_Vikings_Common_Pity_Star_5",
+    "poolsize": 200,
+    "minimum_rarity": "Rarity_LEGENDARY",
+    "@type": "type.googleapis.com/PityDefinitionDTO"
+  }
+]

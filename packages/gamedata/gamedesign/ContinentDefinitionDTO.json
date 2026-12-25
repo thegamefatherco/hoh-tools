@@ -1,0 +1,156 @@
+[
+  {
+    "id": "continent.VolcanicJungle",
+    "region_definition_id": [
+      "region.VolcanicJungle_1",
+      "region.VolcanicJungle_2",
+      "region.VolcanicJungle_3",
+      "region.VolcanicJungle_4",
+      "region.VolcanicJungle_5",
+      "region.VolcanicJungle_6",
+      "region.VolcanicJungle_7",
+      "region.VolcanicJungle_8"
+    ],
+    "world_definition_id": "world.Starter",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.SpartasLastStand",
+    "region_definition_id": [
+      "region.SpartasLastStand"
+    ],
+    "world_definition_id": "world.SpartasLastStand",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.EasternValley",
+    "region_definition_id": [
+      "region.EasternValley_1",
+      "region.EasternValley_2",
+      "region.EasternValley_3",
+      "region.EasternValley_4",
+      "region.EasternValley_5",
+      "region.EasternValley_6",
+      "region.EasternValley_7",
+      "region.EasternValley_8"
+    ],
+    "world_definition_id": "world.Starter",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.TeslaStormYellow",
+    "region_definition_id": [
+      "region.TeslaStormYellow"
+    ],
+    "world_definition_id": "world.TeslaStormYellow",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.FrozenFjord",
+    "region_definition_id": [
+      "region.FrozenFjord_1",
+      "region.FrozenFjord_2",
+      "region.FrozenFjord_3",
+      "region.FrozenFjord_4",
+      "region.FrozenFjord_5",
+      "region.FrozenFjord_6",
+      "region.FrozenFjord_7",
+      "region.FrozenFjord_8"
+    ],
+    "world_definition_id": "world.Starter",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.Panganea",
+    "region_definition_id": [
+      "region.Panganea_1",
+      "region.Panganea_2",
+      "region.Panganea_3",
+      "region.Panganea_4",
+      "region.Panganea_5",
+      "region.Panganea_6",
+      "region.Panganea_7",
+      "region.Panganea_8"
+    ],
+    "world_definition_id": "world.Starter",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.TeslaStormBlue",
+    "region_definition_id": [
+      "region.TeslaStormBlue"
+    ],
+    "world_definition_id": "world.TeslaStormBlue",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.TeslaStormRed",
+    "region_definition_id": [
+      "region.TeslaStormRed"
+    ],
+    "world_definition_id": "world.TeslaStormRed",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.SiegeOfOrleans",
+    "region_definition_id": [
+      "region.SiegeOfOrleans"
+    ],
+    "world_definition_id": "world.SiegeOfOrleans",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.TeslaStormPurple",
+    "region_definition_id": [
+      "region.TeslaStormPurple"
+    ],
+    "world_definition_id": "world.TeslaStormPurple",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.FallOfTroy",
+    "region_definition_id": [
+      "region.FallOfTroy"
+    ],
+    "world_definition_id": "world.FallOfTroy",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.DesertDelta",
+    "region_definition_id": [
+      "region.DesertDelta_1",
+      "region.DesertDelta_2",
+      "region.DesertDelta_3",
+      "region.DesertDelta_4",
+      "region.DesertDelta_5",
+      "region.DesertDelta_6",
+      "region.DesertDelta_7",
+      "region.DesertDelta_8"
+    ],
+    "world_definition_id": "world.Starter",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.EmeraldHighlands",
+    "region_definition_id": [
+      "region.EmeraldHighlands_1",
+      "region.EmeraldHighlands_2",
+      "region.EmeraldHighlands_3",
+      "region.EmeraldHighlands_4",
+      "region.EmeraldHighlands_5",
+      "region.EmeraldHighlands_6",
+      "region.EmeraldHighlands_7",
+      "region.EmeraldHighlands_8"
+    ],
+    "world_definition_id": "world.Starter",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  },
+  {
+    "id": "continent.TeslaStormGreen",
+    "region_definition_id": [
+      "region.TeslaStormGreen"
+    ],
+    "world_definition_id": "world.TeslaStormGreen",
+    "@type": "type.googleapis.com/ContinentDefinitionDTO"
+  }
+]

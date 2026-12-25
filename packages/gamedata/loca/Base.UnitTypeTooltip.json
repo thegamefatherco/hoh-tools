@@ -1,0 +1,11 @@
+{
+  "Base.UnitTypeTooltip.BarracksNotBuilt": [
+    "{0} not built yet"
+  ],
+  "Base.UnitTypeTooltip.BarracksPower": [
+    "Power from {0}:<br>{1}"
+  ],
+  "Base.UnitTypeTooltip.BarracksUnderConstruction": [
+    "{0} is under construction"
+  ]
+}

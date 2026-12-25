@@ -1,0 +1,3030 @@
+{
+  "Base.Resources.BuildingPiece_Building_BronzeAge_Collectable_Amphitheatre_1_Name": [
+    "Amphitheatre Piece"
+  ],
+  "Base.Resources.BuildingPiece_Building_BronzeAge_Collectable_School_1_Name": [
+    "School Piece"
+  ],
+  "Base.Resources.BuildingPiece_Building_ClassicGreece_Collectable_ArchitectsStudio_1_Name": [
+    "Scholars Lyceum piece"
+  ],
+  "Base.Resources.BuildingPiece_Building_MinoanEra_Collectable_MinoanWatchtower_1_Name": [
+    "Minoan Watchtower Piece"
+  ],
+  "Base.Resources.EvolutionToken_Building_SeasonPass_Evolving_GreatGarden_1_Name": [
+    "Great Garden Evolution Token"
+  ],
+  "Base.Resources.EvolutionToken_Building_TreasureHunt_Evolving_FountainOfYouth_1_Desc": [
+    "The Fountain of Youth provides a culture bonus and produces research points and antimatter pieces."
+  ],
+  "Base.Resources.EvolutionToken_Building_TreasureHunt_Evolving_FountainOfYouth_1_Name": [
+    "'Fountain of Youth' Evolution Token"
+  ],
+  "Base.Resources.UpgradeToken_BernoulliBird_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Lovelace's Bernoulli Bird</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_BernoulliBird_Name": [
+    "Lovelace's Bernoulli Bird Sigil"
+  ],
+  "Base.Resources.UpgradeToken_BookOfTheDead_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Book of the Dead</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_BookOfTheDead_Name": [
+    "Book of the Dead Sigil"
+  ],
+  "Base.Resources.UpgradeToken_Excalibur_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Excalibur</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_Excalibur_Name": [
+    "Excalibur sigil"
+  ],
+  "Base.Resources.UpgradeToken_GoldenRaftOfElDorado_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Muisca Raft</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_GoldenRaftOfElDorado_Name": [
+    "Muisca Raft"
+  ],
+  "Base.Resources.UpgradeToken_HeirloomSealOfTheRealm_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Heirloom Seal of the Realm</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_HeirloomSealOfTheRealm_Name": [
+    "Heirloom Seal of the Realm Sigil"
+  ],
+  "Base.Resources.UpgradeToken_MaskOfTutankhamun_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Mask of Tutankhamun</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_MaskOfTutankhamun_Name": [
+    "Mask of Tutankhamun sigil"
+  ],
+  "Base.Resources.UpgradeToken_Mjolnir_Desc": [
+    "This rare resource allows you to upgrade <nobr><style=legendary>Mjolnir</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_Mjolnir_Name": [
+    "Mjolnir Sigil"
+  ],
+  "Base.Resources.UpgradeToken_NarmerPalette_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Narmer Palette</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_NarmerPalette_Name": [
+    "Narmer Palette Sigil"
+  ],
+  "Base.Resources.UpgradeToken_NefertitiBust_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Nefertiti Bust</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_NefertitiBust_Name": [
+    "Nefertiti Bust Sigil"
+  ],
+  "Base.Resources.UpgradeToken_OdysseusBow_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Odysseus' Bow</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_OdysseusBow_Name": [
+    "Odysseus' Bow Sigil"
+  ],
+  "Base.Resources.UpgradeToken_RhinocerosOfMapungubwe_Desc": [
+    "This rare resource allows you to upgrade <nobr><style=legendary>The Golden Rhinoceros of Mapungubwe</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_RhinocerosOfMapungubwe_Name": [
+    "The Golden Rhinoceros of Mapungubwe Sigil"
+  ],
+  "Base.Resources.UpgradeToken_RodOfAsclepius_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Rod of Asclepius</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_RodOfAsclepius_Name": [
+    "Rod of Asclepius Sigil"
+  ],
+  "Base.Resources.UpgradeToken_RuyiJinguBang_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Ruyi Jingu Bang</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_RuyiJinguBang_Name": [
+    "Ruyi Jingu Bang"
+  ],
+  "Base.Resources.UpgradeToken_SkyDiscOfNebra_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>The Sky Disc of Nebra</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_SkyDiscOfNebra_Name": [
+    "Sky Disc of Nebra Sigil"
+  ],
+  "Base.Resources.UpgradeToken_TheAntikytheraMechanism_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>The Antikythera Mechanism</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_TheAntikytheraMechanism_Name": [
+    "The Antikythera Mechanism Sigil"
+  ],
+  "Base.Resources.UpgradeToken_TheHolyGrail_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Holy Grail</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_TheHolyGrail_Name": [
+    "The Holy Grail Sigil"
+  ],
+  "Base.Resources.UpgradeToken_TheLewisChessmen_Desc": [
+    "This rare resource allows you to upgrade <nobr><style=legendary>The Lewis Chessmen</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_TheLewisChessmen_Name": [
+    "The Lewis Chessmen Sigil"
+  ],
+  "Base.Resources.UpgradeToken_TheLycurgusCup_Desc": [
+    "This rare resource allows you to upgrade <nobr><style=legendary>The Lycurgus Cup</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_TheLycurgusCup_Name": [
+    "The Lycurgus Cup Sigil"
+  ],
+  "Base.Resources.UpgradeToken_TheSirenVase_Desc": [
+    "This rare resource allows you to upgrade <nobr><style=legendary>The Siren Vase</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_TheSirenVase_Name": [
+    "The Siren Vase Sigil"
+  ],
+  "Base.Resources.UpgradeToken_TorchOfPrometheus_Desc": [
+    "This rare resource allows you to upgrade the <nobr><style=legendary>Torch of Prometheus</style></nobr> Relic.<br>It can be obtained alongside relic dust as rewards in certain events."
+  ],
+  "Base.Resources.UpgradeToken_TorchOfPrometheus_Name": [
+    "Torch of Prometheus sigil"
+  ],
+  "Base.Resources.ada_lovelace_legendary_fragment_Desc": [
+    "Used to eternalize Ada Lovelace, upgrading her to a Legendary 5-Star Hero."
+  ],
+  "Base.Resources.ada_lovelace_legendary_fragment_Name": [
+    "Fragment of Ada Lovelace"
+  ],
+  "Base.Resources.agate_Desc": [
+    "A valuable gem that is required to research certain Feudal Age technologies."
+  ],
+  "Base.Resources.agate_Name": [
+    "Agate"
+  ],
+  "Base.Resources.alabaster_idol_Desc": [
+    "Alabaster Idols are goods that can be produced in Stone Masons - Level 1 upwards."
+  ],
+  "Base.Resources.alabaster_idol_Name": [
+    "Alabaster Idol"
+  ],
+  "Base.Resources.alabaster_idol_TechnologyName": [
+    "Alabaster Idol"
+  ],
+  "Base.Resources.amber_Desc": [
+    "A valuable gem that is required to research certain Stone Age technologies."
+  ],
+  "Base.Resources.amber_Name": [
+    "Amber"
+  ],
+  "Base.Resources.ambrosia_Desc": [
+    "Ambrosia is required to cure exhausted heroes in the Alliance Treasure Hunt."
+  ],
+  "Base.Resources.ambrosia_Name": [
+    "Ambrosia"
+  ],
+  "Base.Resources.amethyst_Desc": [
+    "A valuable gem that is required to research certain Roman Empire technologies."
+  ],
+  "Base.Resources.amethyst_Name": [
+    "Amethyst"
+  ],
+  "Base.Resources.ancestor_mask_Desc": [
+    "Ancestor Masks are a refined resource. They can be produced in Mask Sculptors and Luxurious Workshops."
+  ],
+  "Base.Resources.ancestor_mask_Name": [
+    "Ancestor Mask"
+  ],
+  "Base.Resources.ancient_egypt_ankh_Desc": [
+    "Ankhs are a refined resource. It can be produced in Goldsmiths - Level 1 upwards."
+  ],
+  "Base.Resources.ancient_egypt_ankh_Name": [
+    "Ankh"
+  ],
+  "Base.Resources.ancient_egypt_ceremonial_dress_Desc": [
+    "Ceremonial Dresses are a refined resource. It can be produced in Papyrus Workshops - Level 4 upwards."
+  ],
+  "Base.Resources.ancient_egypt_ceremonial_dress_Name": [
+    "Ceremonial Dress"
+  ],
+  "Base.Resources.ancient_egypt_deben_Desc": [
+    "Deben are an essential resource for city development in Egypt. They are generated automatically in Homes."
+  ],
+  "Base.Resources.ancient_egypt_deben_Name": [
+    "Deben"
+  ],
+  "Base.Resources.ancient_egypt_event_anubis_dungeon_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.ancient_egypt_event_anubis_dungeon_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.ancient_egypt_event_ranking_points_Name": [
+    "Allied Culture Crate",
+    "Allied Culture Crates"
+  ],
+  "Base.Resources.ancient_egypt_gold_ore_Desc": [
+    "Gold Ore is an essential resource which is needed to craft refined resources. It can be produced in Gold Mines."
+  ],
+  "Base.Resources.ancient_egypt_gold_ore_Name": [
+    "Gold Ore"
+  ],
+  "Base.Resources.ancient_egypt_golden_mask_Desc": [
+    "Golden Masks are a refined resource. It can be produced in Goldsmiths - Level 4 upwards."
+  ],
+  "Base.Resources.ancient_egypt_golden_mask_Name": [
+    "Golden Mask"
+  ],
+  "Base.Resources.ancient_egypt_papyrus_Desc": [
+    "Papyrus is an essential resource which is needed to craft refined resources. It can be produced in Papyrus Farms."
+  ],
+  "Base.Resources.ancient_egypt_papyrus_Name": [
+    "Papyrus"
+  ],
+  "Base.Resources.ancient_egypt_papyrus_scroll_Desc": [
+    "Papyrus Scrolls are a refined resource. It can be produced in Papyrus Workshops - Level 1 upwards."
+  ],
+  "Base.Resources.ancient_egypt_papyrus_scroll_Name": [
+    "Papyrus Scroll"
+  ],
+  "Base.Resources.ancientegyptopening2026_milestone_rally_of_heroes_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.ancientegyptopening2026_milestone_rally_of_heroes_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.ancientegypttutankhamun2026_milestone_login_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.ancientegypttutankhamun2026_milestone_login_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.ankh_Desc": [
+    "Ankhs are a refined resource. It can be produced in Goldsmiths - Level 1 upwards."
+  ],
+  "Base.Resources.ankh_Name": [
+    "Ankh"
+  ],
+  "Base.Resources.anniversary2_ada_lovelace_excavation_rally_trophies_Desc": [
+    "Solve the given tasks to earn Trophy Points in this event."
+  ],
+  "Base.Resources.anniversary2_ada_lovelace_excavation_rally_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.anniversaryopening2026_milestone_rally_of_heroes_trophies_Desc": [
+    "Solve the given tasks to earn Trophy Points in this event."
+  ],
+  "Base.Resources.anniversaryopening2026_milestone_rally_of_heroes_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.aquamarine_Desc": [
+    "A valuable gem that is required to research certain Iberian Era technologies."
+  ],
+  "Base.Resources.aquamarine_Name": [
+    "Aquamarine"
+  ],
+  "Base.Resources.arabesque_wood_carving_Desc": [
+    "A carefully crafted piece of wood art that is required to research certain Kingdom of Sicily technologies."
+  ],
+  "Base.Resources.arabesque_wood_carving_Name": [
+    "Arabesque Wood Carving"
+  ],
+  "Base.Resources.arena_medals_Desc": [
+    "Arena Medals can be used to purchase items in the Arena Shop. They can be obtained from finishing Arena battles and from Arena tier rewards."
+  ],
+  "Base.Resources.arena_medals_Name": [
+    "Arena Medals"
+  ],
+  "Base.Resources.ashoka_the_great_legendary_fragment_Desc": [
+    "Used to eternalize Ashoka the Great, upgrading him to a Legendary 5-Star Hero."
+  ],
+  "Base.Resources.ashoka_the_great_legendary_fragment_Name": [
+    "Fragment of Ashoka the Great"
+  ],
+  "Base.Resources.astrolabe_majesticum_Desc": [
+    "A <style=legendary>legendary</style> Ascension Material used to ascend heroes."
+  ],
+  "Base.Resources.astrolabe_majesticum_Name": [
+    "Astrolabe Majesticum"
+  ],
+  "Base.Resources.aventurine_Desc": [
+    "A valuable mineral that is required to research certain Early Gothic Era technologies."
+  ],
+  "Base.Resources.aventurine_Name": [
+    "Aventurine"
+  ],
+  "Base.Resources.baltic_flint_Desc": [
+    "A valuable mineral that is required to research certain Late Gothic Era technologies."
+  ],
+  "Base.Resources.baltic_flint_Name": [
+    "Baltic Flint"
+  ],
+  "Base.Resources.barrel_Desc": [
+    "Barrels are goods that can be produced in Carpenters - Level 3 upwards."
+  ],
+  "Base.Resources.barrel_Name": [
+    "Barrel"
+  ],
+  "Base.Resources.barrel_TechnologyName": [
+    "Barrel"
+  ],
+  "Base.Resources.black_friday_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.black_friday_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.blue_crest_common_Desc": [
+    "Blue crests are needed to ascend blue heroes."
+  ],
+  "Base.Resources.blue_crest_common_Name": [
+    "Common Blue Crest"
+  ],
+  "Base.Resources.blue_crest_enhanced_Desc": [
+    "Blue crests are needed to ascend blue heroes."
+  ],
+  "Base.Resources.blue_crest_enhanced_Name": [
+    "Enhanced Blue Crest"
+  ],
+  "Base.Resources.blue_crest_epic_Desc": [
+    "Blue crests are needed to ascend blue heroes."
+  ],
+  "Base.Resources.blue_crest_epic_Name": [
+    "Midnight Blue Crest"
+  ],
+  "Base.Resources.blue_crest_superior_Desc": [
+    "Blue crests are needed to ascend blue heroes."
+  ],
+  "Base.Resources.blue_crest_superior_Name": [
+    "Superior Blue Crest"
+  ],
+  "Base.Resources.brass_Desc": [
+    "Brass is an essential resource which is needed to craft refined resources. It can be traded at the Bazaar."
+  ],
+  "Base.Resources.brass_Name": [
+    "Brass"
+  ],
+  "Base.Resources.bronze_bracelet_Desc": [
+    "Bronze Bracelets are goods that can be produced in Artisans - Level 1 upwards."
+  ],
+  "Base.Resources.bronze_bracelet_Name": [
+    "Bronze Bracelet"
+  ],
+  "Base.Resources.bronze_bracelet_TechnologyName": [
+    "Bronze Work"
+  ],
+  "Base.Resources.byzantine_ewer_Desc": [
+    "An artfully crafted vase-shaped pitcher that is required to research certain Byzantine Era technologies."
+  ],
+  "Base.Resources.byzantine_ewer_Name": [
+    "Byzantine Ewer"
+  ],
+  "Base.Resources.calendar_stone_Desc": [
+    "Calendar Stones are a refined resource. They can be produced in Chroniclers and Luxurious Workshops."
+  ],
+  "Base.Resources.calendar_stone_Name": [
+    "Calendar Stone"
+  ],
+  "Base.Resources.camel_Desc": [
+    "Camels can be raised at Camel Farms and are needed to accept Offers at the Bazaar. Extend the Storage Capacity by building more Camel Farms or upgrading them."
+  ],
+  "Base.Resources.camel_Name": [
+    "Camel"
+  ],
+  "Base.Resources.campaign_battle_ticket_Desc": [
+    "This ticket can be used to instantly receive the reward for a campaign encounter that has been completed with 3 stars."
+  ],
+  "Base.Resources.campaign_battle_ticket_Name": [
+    "Victory Ticket"
+  ],
+  "Base.Resources.campaign_energy_Desc": [
+    "Stamina is required to fight campaign map encounters. It regenerates over time."
+  ],
+  "Base.Resources.campaign_energy_Name": [
+    "Stamina"
+  ],
+  "Base.Resources.cape_Desc": [
+    "Capes are goods that can be produced in Tailors - Level 5."
+  ],
+  "Base.Resources.cape_Name": [
+    "Cape"
+  ],
+  "Base.Resources.cape_TechnologyName": [
+    "Cape"
+  ],
+  "Base.Resources.carpet_Desc": [
+    "Carpets are a refined resource. They can be produced at Carpet Makers and Luxurious Workshops - Level 4 upwards."
+  ],
+  "Base.Resources.carpet_Name": [
+    "Carpet"
+  ],
+  "Base.Resources.cartwheel_Desc": [
+    "Cartwheels are goods that can be produced in Carpenters - Level 2 upwards."
+  ],
+  "Base.Resources.cartwheel_Name": [
+    "Cartwheel"
+  ],
+  "Base.Resources.cartwheel_TechnologyName": [
+    "Cartwheel"
+  ],
+  "Base.Resources.celebrationthroughtime2026_milestone_rally_of_heroes_trophies_Desc": [
+    "Solve the given tasks to earn Trophy Points in this event."
+  ],
+  "Base.Resources.celebrationthroughtime2026_milestone_rally_of_heroes_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.ceramic_crucible_Desc": [
+    "Ceramic Crucibles are goods that can be produced in Alchemists - Level 2."
+  ],
+  "Base.Resources.ceramic_crucible_Name": [
+    "Ceramic Crucible"
+  ],
+  "Base.Resources.ceramic_treasure_Desc": [
+    "Ceramic Treasures are a refined resource. They can be produced in Expedition Piers and Luxurious Sailor Ports - Level 1 upwards."
+  ],
+  "Base.Resources.ceramic_treasure_Name": [
+    "Ceramic treasure"
+  ],
+  "Base.Resources.ceremonial_dress_Desc": [
+    "Ceremonial Dresses are a refined resource. It can be produced in Papyrus Workshops - Level 4 upwards."
+  ],
+  "Base.Resources.ceremonial_dress_Name": [
+    "Ceremonial Dress"
+  ],
+  "Base.Resources.charta_terrestre_Desc": [
+    "A <style=rare>rare</style> ascension material used to ascend heroes."
+  ],
+  "Base.Resources.charta_terrestre_Name": [
+    "Charta Terrestre"
+  ],
+  "Base.Resources.chili_Desc": [
+    "Chili is a good that can be produced in Spice Merchants - Level 5."
+  ],
+  "Base.Resources.chili_Name": [
+    "Chili"
+  ],
+  "Base.Resources.chili_TechnologyName": [
+    "Chili"
+  ],
+  "Base.Resources.chrono_crystals_Desc": [
+    "Chrono Crystals can be used to purchase items in the Chrono Shop. They can be obtained from summoning fully awakened Heroes."
+  ],
+  "Base.Resources.chrono_crystals_Name": [
+    "Chrono crystals"
+  ],
+  "Base.Resources.cincodemayo2026_milestone_rally_of_heroes_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.cincodemayo2026_milestone_rally_of_heroes_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.cinnamon_Desc": [
+    "Cinnamon is a good that can be produced in Spice Merchants - Level 6 upwards."
+  ],
+  "Base.Resources.cinnamon_Name": [
+    "Cinnamon"
+  ],
+  "Base.Resources.cinnamon_TechnologyName": [
+    "Cinnamon"
+  ],
+  "Base.Resources.clay_Desc": [
+    "Clay is an intermediate resource which is refined from kaolin within a clay processor. It is used to craft porcelain."
+  ],
+  "Base.Resources.clay_Name": [
+    "Clay"
+  ],
+  "Base.Resources.cloak_brooch_Desc": [
+    "Cloak Brooches are goods that can be produced in Jewelers - Level 3."
+  ],
+  "Base.Resources.cloak_brooch_Name": [
+    "Cloak Brooch"
+  ],
+  "Base.Resources.cloisonne_enamel_Desc": [
+    "A colorful decorative metalwork adorned with glass inlays that is required to research certain High Middle Ages technologies."
+  ],
+  "Base.Resources.cloisonne_enamel_Name": [
+    "Cloisonné Enamel"
+  ],
+  "Base.Resources.cocoa_Desc": [
+    "Cocoa is an essential resource for city development in the Maya Empire. They are generated automatically in Homes."
+  ],
+  "Base.Resources.cocoa_Name": [
+    "Cocoa"
+  ],
+  "Base.Resources.coffee_Desc": [
+    "Coffee is a refined resource. It can be produced at Coffee Makers and Luxurious Workshops - Level 1 upwards."
+  ],
+  "Base.Resources.coffee_Name": [
+    "Coffee"
+  ],
+  "Base.Resources.coffee_beans_Desc": [
+    "Coffee Beans are an essential resource which is needed to craft refined resources. It can be traded at the Bazaar."
+  ],
+  "Base.Resources.coffee_beans_Name": [
+    "Coffee Beans"
+  ],
+  "Base.Resources.coins_Desc": [
+    "Coins are an essential resource for city development. They are generated automatically in Homes."
+  ],
+  "Base.Resources.coins_Name": [
+    "Coins"
+  ],
+  "Base.Resources.column_Desc": [
+    "Columns are a goods that can be produced in Stone Masons - Level 3 upwards."
+  ],
+  "Base.Resources.column_Name": [
+    "Column"
+  ],
+  "Base.Resources.column_TechnologyName": [
+    "Column"
+  ],
+  "Base.Resources.cotton_Desc": [
+    "Cotton is an essential resource which is needed to craft refined resources. It can be traded at the Bazaar."
+  ],
+  "Base.Resources.cotton_Name": [
+    "Cotton"
+  ],
+  "Base.Resources.crested_guidon_Desc": [
+    "A <style=rare>rare</style> ascension material used to ascend heroes."
+  ],
+  "Base.Resources.crested_guidon_Name": [
+    "Crested Guidon"
+  ],
+  "Base.Resources.deben_Desc": [
+    "Deben are an essential resource for city development in Egypt. They are generated automatically in homes."
+  ],
+  "Base.Resources.deben_Name": [
+    "Deben"
+  ],
+  "Base.Resources.dirham_Desc": [
+    "Dirham are an essential resource for city development in Arabia. They are generated automatically in Homes."
+  ],
+  "Base.Resources.dirham_Name": [
+    "Dirham"
+  ],
+  "Base.Resources.door_Desc": [
+    "Doors are goods that can be produced in Carpenters - Level 4 upwards."
+  ],
+  "Base.Resources.door_Name": [
+    "Door"
+  ],
+  "Base.Resources.door_TechnologyName": [
+    "Door"
+  ],
+  "Base.Resources.doubloons_Desc": [
+    "Doubloons can be used to purchase items in the Treasure Hunt Shop. They can be found inside chests in the Treasure Hunt."
+  ],
+  "Base.Resources.doubloons_Name": [
+    "Doubloons"
+  ],
+  "Base.Resources.drachma_Desc": [
+    "Drachma is an essential resource for city development in Ithaca. It is generated automatically in Homes."
+  ],
+  "Base.Resources.drachma_Name": [
+    "Drachma"
+  ],
+  "Base.Resources.dried_octopus_Desc": [
+    "Dried Octopus is a refined good cured from fresh Octopus. It can be produced at Drying Racks."
+  ],
+  "Base.Resources.dried_octopus_Name": [
+    "Dried Octopus"
+  ],
+  "Base.Resources.duat_key_Desc": [
+    "Duat Keys grant you access to the Duat. They are required to fight Anubis' Awakening dungeon encounters. They regenerate over time."
+  ],
+  "Base.Resources.duat_key_Name": [
+    "Duat Key",
+    "Duat Keys"
+  ],
+  "Base.Resources.elite_arena_energy_Desc": [
+    "Elite Arena Tokens are required to start a battle in the Elite Arena. Each battle costs 1 Token. They regenerate over time."
+  ],
+  "Base.Resources.elite_arena_energy_Name": [
+    "Elite Arena Tokens"
+  ],
+  "Base.Resources.elite_arena_medals_Desc": [
+    "Elite Arena Medals can be used to purchase items in the Arena Shop. They can be obtained by finishing Elite Arena battles and from Elite Arena tier rewards."
+  ],
+  "Base.Resources.elite_arena_medals_Name": [
+    "Elite Arena Medals"
+  ],
+  "Base.Resources.embers_Desc": [
+    "Used to level up Equipment. It can be obtained in the Furnace building or by selling unwanted Equipment."
+  ],
+  "Base.Resources.embers_Name": [
+    "Embers"
+  ],
+  "Base.Resources.emerald_Desc": [
+    "A valuable gem that is required to research certain Early Rome technologies."
+  ],
+  "Base.Resources.emerald_Name": [
+    "Emerald"
+  ],
+  "Base.Resources.etruscan_bronze_mirror_Desc": [
+    "An artfully crafted mirror that is required to research certain Early Rome technologies."
+  ],
+  "Base.Resources.etruscan_bronze_mirror_Name": [
+    "Etruscan Bronze Mirror"
+  ],
+  "Base.Resources.event_blue_tesla_takedown_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_blue_tesla_takedown_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_celtic_tokens_Desc": [
+    "Triskele Tokens can be used to unlock prizes in the Forge of Vulcan Event. Participate in the Triskele Token competition events to earn more Triskele Tokens."
+  ],
+  "Base.Resources.event_celtic_tokens_Name": [
+    "Triskele token",
+    "Triskele tokens"
+  ],
+  "Base.Resources.event_coal_nuggets_Desc": [
+    "Use Coal Nuggets to unlock prizes in Grant's Iron Road. Earn more by participating in multiple events running alongside Grant's Iron Road."
+  ],
+  "Base.Resources.event_coal_nuggets_Name": [
+    "Coal Nugget",
+    "Coal Nuggets"
+  ],
+  "Base.Resources.event_diogenes_chits_Desc": [
+    "Use Diogenes Chits to unlock prizes during your journey aboard Mycroft's Secret Line. Earn more by participating in concurrent events running alongside the Mycroft's Secret Line main event."
+  ],
+  "Base.Resources.event_diogenes_chits_Name": [
+    "Diogenes Chit",
+    "Diogenes Chits"
+  ],
+  "Base.Resources.event_forgeofvulcan_grand_prize_progress_Desc": [
+    "Craft yourself rewards in the Forge of Vulcan event to make progress on the grand prize reward track."
+  ],
+  "Base.Resources.event_forgeofvulcan_grand_prize_progress_Name": [
+    "Grand prize progress"
+  ],
+  "Base.Resources.event_golden_spike_grand_prize_progress_Desc": [
+    "Craft yourself rewards in Grant's Iron Road to make progress on the Grand Prize reward track."
+  ],
+  "Base.Resources.event_golden_spike_grand_prize_progress_Name": [
+    "Grand Prize Progress"
+  ],
+  "Base.Resources.event_green_tesla_takedown_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_green_tesla_takedown_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_historic_spoils_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_historic_spoils_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_journeyOfTheTitanic_grand_prize_progress_Desc": [
+    "Craft yourself rewards in the Journey of the Titanic Event to make progress on the Grand Prize reward track."
+  ],
+  "Base.Resources.event_journeyOfTheTitanic_grand_prize_progress_Name": [
+    "Grand Prize Progress"
+  ],
+  "Base.Resources.event_leaderboard_forge_of_vulcan_trophies_Desc": [
+    "Solve the given task to earn trophy points in this competition."
+  ],
+  "Base.Resources.event_leaderboard_forge_of_vulcan_trophies_Name": [
+    "Trophy point",
+    "Trophy points"
+  ],
+  "Base.Resources.event_leaderboard_journey_of_the_titanic_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_leaderboard_journey_of_the_titanic_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_leaderboard_journey_through_sahara_trophies_Desc": [
+    "Solve the given task to earn Trophy points in this competition."
+  ],
+  "Base.Resources.event_leaderboard_journey_through_sahara_trophies_Name": [
+    "Trophy point",
+    "Trophy points"
+  ],
+  "Base.Resources.event_leaderboard_rally_of_heroes_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_leaderboard_rally_of_heroes_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_leaderboard_space_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_leaderboard_space_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_leaderboard_summon_of_the_stars_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_leaderboard_summon_of_the_stars_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_leaderboard_winter_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_leaderboard_winter_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_maliempire_2022_grand_prize_progress_Desc": [
+    "Craft yourself rewards in the Journey through Sahara event to make progress on the grand prize reward track."
+  ],
+  "Base.Resources.event_maliempire_2022_grand_prize_progress_Name": [
+    "Grand prize progress"
+  ],
+  "Base.Resources.event_maliempire_tokens_Desc": [
+    "Gold Dinars can be used to unlock prizes in the Journey through Sahara Event. Participate in the Gold Dinar competition events to earn more Gold Dinars."
+  ],
+  "Base.Resources.event_maliempire_tokens_Name": [
+    "Gold dinar",
+    "Gold dinars"
+  ],
+  "Base.Resources.event_milestone_rally_of_heroes_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_milestone_rally_of_heroes_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_nautical_tokens_Desc": [
+    "Nautical Tokens can be used to unlock prizes in the Journey of the Titanic Event. Participate in the Nautical Token competition events to earn more Nautical Tokens."
+  ],
+  "Base.Resources.event_nautical_tokens_Name": [
+    "Nautical Token",
+    "Nautical Tokens"
+  ],
+  "Base.Resources.event_odyssey_grand_prize_progress_Desc": [
+    "Set sail for rewards in the Odyssey of the Wine-Dark Sea Event to make progress on the Grand Prize reward track."
+  ],
+  "Base.Resources.event_odyssey_grand_prize_progress_Name": [
+    "Grand Prize Progress"
+  ],
+  "Base.Resources.event_purple_tesla_takedown_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_purple_tesla_takedown_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_pvp_victory_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_pvp_victory_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_ranking_points_Name": [
+    "Allied Culture Crate",
+    "Allied Culture Crates"
+  ],
+  "Base.Resources.event_red_tesla_takedown_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_red_tesla_takedown_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_silver_obols_Desc": [
+    "Silver Obols can be used to unlock prizes in the Odyssey Event. Earn Silver Obols throughout multiple concurrent mini events running over the course of the Odyssey. "
+  ],
+  "Base.Resources.event_silver_obols_Name": [
+    "Silver Obol",
+    "Silver Obols"
+  ],
+  "Base.Resources.event_space_grand_prize_progress_Desc": [
+    "Craft yourself rewards in the Moon Landing Event to make progress on the Grand Prize reward track."
+  ],
+  "Base.Resources.event_space_grand_prize_progress_Name": [
+    "Grand Prize Progress"
+  ],
+  "Base.Resources.event_space_tokens_Desc": [
+    "Circuit Boards can be used to unlock prizes in the Moon Landing Event. Participate in the Circuit Board competition events to earn more Circuit Boards."
+  ],
+  "Base.Resources.event_space_tokens_Name": [
+    "Circuit Board",
+    "Circuit Boards"
+  ],
+  "Base.Resources.event_stamina_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_stamina_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_summon_of_the_stars_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_summon_of_the_stars_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.event_tides_of_knossos_Desc": [
+    "Obols of Knossos can be used to unlock prizes in the Tides of Knossos Event. Earn Obols of Knossos throughout multiple concurrent events running over the course of The Great Odyssey. "
+  ],
+  "Base.Resources.event_tides_of_knossos_Name": [
+    "Obol of Knossos",
+    "Obols of Knossos"
+  ],
+  "Base.Resources.event_tides_of_knossos_grand_prize_progress_Desc": [
+    "Set sail for rewards in the Tides of Knossos Event to make progress on the Grand Prize reward track."
+  ],
+  "Base.Resources.event_tides_of_knossos_grand_prize_progress_Name": [
+    "Grand Prize Progress"
+  ],
+  "Base.Resources.event_victorian_sherlock_grand_prize_progress_Desc": [
+    "Craft yourself rewards in Mycroft's Secret Line to collect Diogenes Club Seals and make progress on the Grand Prize reward track."
+  ],
+  "Base.Resources.event_victorian_sherlock_grand_prize_progress_Name": [
+    "Diogenes Club Seal"
+  ],
+  "Base.Resources.event_winter_grand_prize_progress_Desc": [
+    "Open presents in the Tell's Winter Tale Event to make progress on the Grand Prize reward track."
+  ],
+  "Base.Resources.event_winter_grand_prize_progress_Name": [
+    "Grand prize progress"
+  ],
+  "Base.Resources.event_winter_tokens_Desc": [
+    "Snowflakes can be used to unlock prizes in the Winter Wonderland Event. Earn Snowflakes throughout multiple concurrent events running over the course of the Winter festivities."
+  ],
+  "Base.Resources.event_winter_tokens_Name": [
+    "Snowflake",
+    "Snowflakes"
+  ],
+  "Base.Resources.event_worldfair_2024_grand_prize_progress_Desc": [
+    "Solve orders in the World Fair Event to make progress on the grand prize reward track."
+  ],
+  "Base.Resources.event_worldfair_2024_grand_prize_progress_Name": [
+    "Grand prize progress"
+  ],
+  "Base.Resources.event_worldfair_tokens_Desc": [
+    "Discovery books can be used to unlock prizes in the World Fair Event. Complete Benjamin Franklin's quests to earn more discovery books."
+  ],
+  "Base.Resources.event_worldfair_tokens_Name": [
+    "Discovery books"
+  ],
+  "Base.Resources.event_yellow_tesla_takedown_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.event_yellow_tesla_takedown_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.feathers_Desc": [
+    "Feather is an essential resource which is needed to craft refined resources. It can be produced in Aviaries."
+  ],
+  "Base.Resources.feathers_Name": [
+    "Feather"
+  ],
+  "Base.Resources.fish_Desc": [
+    "Fish is an essential resource which is needed to craft refined resources. It can be produced in Fishing Piers."
+  ],
+  "Base.Resources.fish_Name": [
+    "Fish"
+  ],
+  "Base.Resources.flamboyant_finial_Desc": [
+    "A carved Gothic stone ornament that is required to research certain Hanseatic Era technologies."
+  ],
+  "Base.Resources.flamboyant_finial_Name": [
+    "Flamboyant Finial"
+  ],
+  "Base.Resources.folio_of_enlightenment_Desc": [
+    "A <style=legendary>legendary</style> Ascension Material that can be found in the Treasure Hunt and the Chrono Shop."
+  ],
+  "Base.Resources.folio_of_enlightenment_Name": [
+    "Folio of Enlightenment"
+  ],
+  "Base.Resources.food_Desc": [
+    "Food is an essential resource that is used to increase Hero Power. It can be produced in Farms."
+  ],
+  "Base.Resources.food_Name": [
+    "Food"
+  ],
+  "Base.Resources.fragrant_potpourri_Desc": [
+    "An <style=uncommon>uncommon</style> ascension material used to ascend heroes."
+  ],
+  "Base.Resources.fragrant_potpourri_Name": [
+    "Fragrant Potpourri"
+  ],
+  "Base.Resources.frankish_fibula_Desc": [
+    "A piece of medieval jewelry that is required to research certain Age of the Franks technologies."
+  ],
+  "Base.Resources.frankish_fibula_Name": [
+    "Frankish Fibula"
+  ],
+  "Base.Resources.garnet_Desc": [
+    "A valuable gem that is required to research certain High Middle Ages technologies."
+  ],
+  "Base.Resources.garnet_Name": [
+    "Garnet"
+  ],
+  "Base.Resources.gears_Name": [
+    "Gears"
+  ],
+  "Base.Resources.gem_treasure_Desc": [
+    "Gem Treasures are a refined resource. They can be produced in Sailor Ports and Luxurious Sailor Ports."
+  ],
+  "Base.Resources.gem_treasure_Name": [
+    "Jewel treasure"
+  ],
+  "Base.Resources.gilded_pennant_Desc": [
+    "An <style=epic>epic</style> ascension material used to ascend heroes."
+  ],
+  "Base.Resources.gilded_pennant_Name": [
+    "Gilded Pennant"
+  ],
+  "Base.Resources.goblet_Desc": [
+    "Goblets are goods that can be produced in Artisans - Level 5."
+  ],
+  "Base.Resources.goblet_Name": [
+    "Goblet"
+  ],
+  "Base.Resources.goblet_TechnologyName": [
+    "Goblet"
+  ],
+  "Base.Resources.gold_fal_Desc": [
+    "Gold Fals are an essential resource for trading at the Bazaar in Arabia. They are generated automatically at Merchants."
+  ],
+  "Base.Resources.gold_fal_Name": [
+    "Gold Fal"
+  ],
+  "Base.Resources.gold_laurel_Desc": [
+    "Gold Laurels are goods that can be produced in Artisans - Level 4 upwards."
+  ],
+  "Base.Resources.gold_laurel_Name": [
+    "Gold Laurel"
+  ],
+  "Base.Resources.gold_laurel_TechnologyName": [
+    "Gold Laurel"
+  ],
+  "Base.Resources.gold_ore_Desc": [
+    "Gold Ore is an essential resource which is needed to craft refined resources. It can be produced in Gold Mines."
+  ],
+  "Base.Resources.gold_ore_Name": [
+    "Gold Ore"
+  ],
+  "Base.Resources.gold_treasure_Desc": [
+    "Gold Treasures are a refined resource. They can be produced in Expedition Piers and Luxurious Sailor Ports - Level 1 upwards."
+  ],
+  "Base.Resources.gold_treasure_Name": [
+    "Gold treasure"
+  ],
+  "Base.Resources.golden_mask_Desc": [
+    "Golden Masks are a refined resource. It can be produced in Goldsmiths - Level 4 upwards."
+  ],
+  "Base.Resources.golden_mask_Name": [
+    "Golden Mask"
+  ],
+  "Base.Resources.goldenspike_1_excavation_rally_trophies_Desc": [
+    "Solve the given tasks to earn Trophy Points in this event."
+  ],
+  "Base.Resources.goldenspike_1_excavation_rally_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.grapes_Desc": [
+    "Grapes are an essential resource which is needed to craft refined resources. They can be produced in Vineyards."
+  ],
+  "Base.Resources.grapes_Name": [
+    "Grapes"
+  ],
+  "Base.Resources.greek_lyre_Desc": [
+    "A stringed musical instrument that is required to research certain Classic Greece technologies."
+  ],
+  "Base.Resources.greek_lyre_Name": [
+    "Greek Lyre"
+  ],
+  "Base.Resources.green_crest_common_Desc": [
+    "Green crests are needed to ascend green heroes."
+  ],
+  "Base.Resources.green_crest_common_Name": [
+    "Common Green Crest"
+  ],
+  "Base.Resources.green_crest_enhanced_Desc": [
+    "Green crests are needed to ascend green heroes."
+  ],
+  "Base.Resources.green_crest_enhanced_Name": [
+    "Enhanced Green Crest"
+  ],
+  "Base.Resources.green_crest_epic_Desc": [
+    "Green crests are needed to ascend green heroes."
+  ],
+  "Base.Resources.green_crest_epic_Name": [
+    "Midnight Green Crest"
+  ],
+  "Base.Resources.green_crest_superior_Desc": [
+    "Green crests are needed to ascend green heroes."
+  ],
+  "Base.Resources.green_crest_superior_Name": [
+    "Superior Green Crest"
+  ],
+  "Base.Resources.grimoire_Desc": [
+    "Grimoires are goods that can be produced in Scribes - Level 6 upwards."
+  ],
+  "Base.Resources.grimoire_Name": [
+    "Grimoire"
+  ],
+  "Base.Resources.grimoire_TechnologyName": [
+    "Grimoire"
+  ],
+  "Base.Resources.halloween2025_milestone_rally_of_heroes_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.halloween2025_milestone_rally_of_heroes_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.halloween2026_excavation_rally_trophies_Desc": [
+    "Solve the given tasks to earn Trophy Points in this event."
+  ],
+  "Base.Resources.halloween2026_excavation_rally_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.hatshepsut_legendary_fragment_Desc": [
+    "Used to eternalize Hatshepsut, upgrading her to a Legendary 5-Star Hero."
+  ],
+  "Base.Resources.hatshepsut_legendary_fragment_Name": [
+    "Fragment of Hatshepsut"
+  ],
+  "Base.Resources.headdress_Desc": [
+    "Headdresses are a refined resource. They can be produced in Ceremony Outfitters and Luxurious Workshops."
+  ],
+  "Base.Resources.headdress_Name": [
+    "Headdress"
+  ],
+  "Base.Resources.hematite_Desc": [
+    "A valuable gem that is required to research certain Classic Greece technologies."
+  ],
+  "Base.Resources.hematite_Name": [
+    "Hematite"
+  ],
+  "Base.Resources.herbal_poultice_Desc": [
+    "A <style=rare>rare</style> ascension material used to ascend heroes."
+  ],
+  "Base.Resources.herbal_poultice_Name": [
+    "Herbal Poultice"
+  ],
+  "Base.Resources.herbs_Desc": [
+    "Herbs are goods that can be produced in Spice Merchants - Level 3 upwards."
+  ],
+  "Base.Resources.herbs_Name": [
+    "Herbs"
+  ],
+  "Base.Resources.herbs_TechnologyName": [
+    "Herbs"
+  ],
+  "Base.Resources.hero.AbrahamLincoln_Desc": [
+    "Used to increase the Awakening Level of Abraham Lincoln and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.AbrahamLincoln_Name": [
+    "Essence of Abraham Lincoln"
+  ],
+  "Base.Resources.hero.Achilles_Desc": [
+    "Used to increase the Awakening Level of Achilles and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Achilles_Name": [
+    "Essence of Achilles"
+  ],
+  "Base.Resources.hero.AdaBlackjack_Desc": [
+    "Used to increase the Awakening Level of Ada Blackjack and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.AdaBlackjack_Name": [
+    "Essence of Ada Blackjack"
+  ],
+  "Base.Resources.hero.AdaLovelace_Desc": [
+    "Used to increase the Awakening Level of Ada Lovelace and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.AdaLovelace_Name": [
+    "Essence of Ada Lovelace"
+  ],
+  "Base.Resources.hero.AhmadIbnMajid_Desc": [
+    "Used to increase the Awakening Level of Ahmad ibn Majid and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.AhmadIbnMajid_Name": [
+    "Essence of Ahmad ibn Majid"
+  ],
+  "Base.Resources.hero.AlbertEinstein_Desc": [
+    "Used to increase the Awakening Level of Albert Einstein and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.AlbertEinstein_Name": [
+    "Essence of Albert Einstein"
+  ],
+  "Base.Resources.hero.AlexanderTheGreat_Desc": [
+    "Used to increase the awakening level of Alexander the Great and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.AlexanderTheGreat_Name": [
+    "Essence of Alexander the Great"
+  ],
+  "Base.Resources.hero.AmeliaEarhart_Desc": [
+    "Used to increase the awakening level of Amelia Earhart and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.AmeliaEarhart_Name": [
+    "Essence of Amelia Earhart"
+  ],
+  "Base.Resources.hero.AminaQueenOfZazzau_Desc": [
+    "Used to increase the Awakening Level of Amina of Zazzau and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.AminaQueenOfZazzau_Name": [
+    "Essence of Amina of Zazzau"
+  ],
+  "Base.Resources.hero.AnneBonny_Desc": [
+    "Used to increase the awakening level of Anne Bonny and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.AnneBonny_Name": [
+    "Essence of Anne Bonny"
+  ],
+  "Base.Resources.hero.ArtemisiaIOfCaria_Desc": [
+    "Used to increase the Awakening Level of Artemisia I of Caria and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.ArtemisiaIOfCaria_Name": [
+    "Essence of Artemisia I of Caria"
+  ],
+  "Base.Resources.hero.AshokaTheGreat_Desc": [
+    "Used to increase the Awakening Level of Ashoka the Great and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.AshokaTheGreat_Name": [
+    "Essence of Ashoka the Great"
+  ],
+  "Base.Resources.hero.AttilaTheHun_Desc": [
+    "Used to increase the Awakening Level of Attila the Hun and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.AttilaTheHun_Name": [
+    "Essence of Attila the Hun"
+  ],
+  "Base.Resources.hero.AztecTlacateccatl_Desc": [
+    "Used to increase the awakening level of Cuauhtémoc  and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.AztecTlacateccatl_Name": [
+    "Essence of Cuauhtémoc "
+  ],
+  "Base.Resources.hero.BartholomewRoberts_Desc": [
+    "Used to increase the Awakening Level of Bartholomew Roberts and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.BartholomewRoberts_Name": [
+    "Essence of Bartholomew Roberts"
+  ],
+  "Base.Resources.hero.BenjaminFranklin_Desc": [
+    "Used to increase the Awakening Level of Benjamin Franklin and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.BenjaminFranklin_Name": [
+    "Essence of Benjamin Franklin"
+  ],
+  "Base.Resources.hero.BessieColeman_Desc": [
+    "Used to increase the awakening level of Bessie Coleman and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.BessieColeman_Name": [
+    "Essence of Bessie Coleman"
+  ],
+  "Base.Resources.hero.Blackbeard_Desc": [
+    "Used to increase the awakening level of Blackbeard and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Blackbeard_Name": [
+    "Essence of Blackbeard"
+  ],
+  "Base.Resources.hero.CatherineDeMedici_Desc": [
+    "Used to increase the Awakening Level of Catherine de' Medici and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.CatherineDeMedici_Name": [
+    "Essence of Catherine de' Medici"
+  ],
+  "Base.Resources.hero.CatherineTheGreat_Desc": [
+    "Used to increase the Awakening Level of Catherine the Great and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.CatherineTheGreat_Name": [
+    "Essence of Catherine the Great"
+  ],
+  "Base.Resources.hero.CecileFatiman_Desc": [
+    "Used to increase the Awakening Level of Cécile Fatiman and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.CecileFatiman_Name": [
+    "Essence of Cécile Fatiman"
+  ],
+  "Base.Resources.hero.Charlemagne_Desc": [
+    "Used to increase the Awakening Level of Charlemagne and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Charlemagne_Name": [
+    "Essence of Charlemagne"
+  ],
+  "Base.Resources.hero.Circe_Desc": [
+    "Used to increase the Awakening Level of Circe and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Circe_Name": [
+    "Essence of Circe"
+  ],
+  "Base.Resources.hero.Cleopatra_Desc": [
+    "Used to increase the Awakening Level of Cleopatra and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Cleopatra_Name": [
+    "Essence of Cleopatra"
+  ],
+  "Base.Resources.hero.Confucius_Desc": [
+    "Used to increase the Awakening Level of Confucius and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Confucius_Name": [
+    "Essence of Confucius"
+  ],
+  "Base.Resources.hero.CyrusTheGreat_Desc": [
+    "Used to increase the Awakening Level of Cyrus the Great and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.CyrusTheGreat_Name": [
+    "Essence of Cyrus the Great"
+  ],
+  "Base.Resources.hero.DArtagnan_Desc": [
+    "Used to increase the Awakening Level of D'Artagnan and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.DArtagnan_Name": [
+    "Essence of D'Artagnan"
+  ],
+  "Base.Resources.hero.DrJohnWatson_Desc": [
+    "Used to increase the Awakening Level of Dr. John Watson and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.DrJohnWatson_Name": [
+    "Essence of Dr. John Watson"
+  ],
+  "Base.Resources.hero.Dracula_Desc": [
+    "Used to increase the awakening level of Vlad Dracula and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Dracula_Name": [
+    "Essence of Vlad Dracula"
+  ],
+  "Base.Resources.hero.EgyptianVizier_Desc": [
+    "Used to increase the Awakening Level of Mereruka and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.EgyptianVizier_Name": [
+    "Essence of Mereruka"
+  ],
+  "Base.Resources.hero.ElCid_Desc": [
+    "Used to increase the Awakening Level of El Cid and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.ElCid_Name": [
+    "Essence of El Cid"
+  ],
+  "Base.Resources.hero.Eurylochus_Desc": [
+    "Used to increase the Awakening Level of Eurylochus and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Eurylochus_Name": [
+    "Essence of Eurylochus"
+  ],
+  "Base.Resources.hero.FlorenceNightingale_Desc": [
+    "Used to increase the awakening level of Florence Nightingale and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.FlorenceNightingale_Name": [
+    "Essence of Florence Nightingale"
+  ],
+  "Base.Resources.hero.Geisha_Desc": [
+    "Used to increase the awakening level of Yoshino Dayu and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Geisha_Name": [
+    "Essence of Yoshino Dayu"
+  ],
+  "Base.Resources.hero.GeorgeWashington_Desc": [
+    "Used to increase the Awakening Level of George Washington and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.GeorgeWashington_Name": [
+    "Essence of George Washington"
+  ],
+  "Base.Resources.hero.GiacomoCasanova_Desc": [
+    "Used to increase the Awakening Level of Giacomo Casanova and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.GiacomoCasanova_Name": [
+    "Essence of Giacomo Casanova"
+  ],
+  "Base.Resources.hero.Gilgamesh_Desc": [
+    "Used to increase the Awakening Level of Gilgamesh and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Gilgamesh_Name": [
+    "Essence of Gilgamesh"
+  ],
+  "Base.Resources.hero.GreekMathematician_Desc": [
+    "Used to increase the awakening level of Euclid and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.GreekMathematician_Name": [
+    "Essence of Euclid"
+  ],
+  "Base.Resources.hero.HannibalBarca_Desc": [
+    "Used to increase the Awakening Level of Hannibal Barca and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.HannibalBarca_Name": [
+    "Essence of Hannibal Barca"
+  ],
+  "Base.Resources.hero.HarryHoudini_Desc": [
+    "Used to increase the Awakening Level of Harry Houdini and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.HarryHoudini_Name": [
+    "Essence of Harry Houdini"
+  ],
+  "Base.Resources.hero.HarunAlRashid_Desc": [
+    "Used to increase the Awakening Level of Harun al-Rashid and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.HarunAlRashid_Name": [
+    "Essence of Harun al-Rashid"
+  ],
+  "Base.Resources.hero.Hatshepsut_Desc": [
+    "Used to increase the Awakening Level of Hatshepsut and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Hatshepsut_Name": [
+    "Essence of Hatshepsut"
+  ],
+  "Base.Resources.hero.Hector_Desc": [
+    "Used to increase the Awakening Level of Hector of Troy and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Hector_Name": [
+    "Essence of Hector of Troy"
+  ],
+  "Base.Resources.hero.HelenOfTroy_Desc": [
+    "Used to increase the Awakening Level of Helen Of Troy and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.HelenOfTroy_Name": [
+    "Essence of Helen of Troy"
+  ],
+  "Base.Resources.hero.Hercules_Desc": [
+    "Used to increase the Awakening Level of Hercules and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Hercules_Name": [
+    "Essence of Hercules"
+  ],
+  "Base.Resources.hero.HermannTheCheruscan_Desc": [
+    "Used to increase the Awakening Level of Hermann the Cheruscan and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.HermannTheCheruscan_Name": [
+    "Essence of Hermann the Cheruscan"
+  ],
+  "Base.Resources.hero.Hoplit_Desc": [
+    "Used to increase the awakening level of Miltiades and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Hoplit_Name": [
+    "Essence of Miltiades"
+  ],
+  "Base.Resources.hero.HowardCarter_Desc": [
+    "Used to increase the Awakening Level of Howard Carter and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.HowardCarter_Name": [
+    "Essence of Howard Carter"
+  ],
+  "Base.Resources.hero.HuaMulan_Desc": [
+    "Used to increase the Awakening Level of Hua Mulan and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.HuaMulan_Name": [
+    "Essence of hua mulan"
+  ],
+  "Base.Resources.hero.Imhotep_Desc": [
+    "Used to increase the Awakening Level of Imhotep and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Imhotep_Name": [
+    "Essence of Imhotep"
+  ],
+  "Base.Resources.hero.Inanna_Desc": [
+    "Used to increase the Awakening Level of Semiramis and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Inanna_Name": [
+    "Essence of Semiramis"
+  ],
+  "Base.Resources.hero.InspectorLestrade_Desc": [
+    "Used to increase the Awakening Level of Inspector Lestrade and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.InspectorLestrade_Name": [
+    "Essence of Inspector Lestrade"
+  ],
+  "Base.Resources.hero.IreneAdler_Desc": [
+    "Used to increase the Awakening Level of Irene Adler and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.IreneAdler_Name": [
+    "Essence of Irene Adler"
+  ],
+  "Base.Resources.hero.IsabellaI_Desc": [
+    "Used to increase the Awakening Level of Isabella I and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.IsabellaI_Name": [
+    "Essence of Isabella I"
+  ],
+  "Base.Resources.hero.Ishtar_Desc": [
+    "Used to increase the Awakening Level of Ishtar and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Ishtar_Name": [
+    "Essence of Ishtar"
+  ],
+  "Base.Resources.hero.IvarTheBoneless_Desc": [
+    "Used to increase the Awakening Level of Ivar the Boneless and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.IvarTheBoneless_Name": [
+    "Essence of Ivar the Boneless"
+  ],
+  "Base.Resources.hero.JaguarWarrior_Desc": [
+    "Used to increase the awakening level of Ocelotl and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.JaguarWarrior_Name": [
+    "Essence of Ocelotl"
+  ],
+  "Base.Resources.hero.JaneAusten_Desc": [
+    "Used to increase the Awakening Level of Jane Austen and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.JaneAusten_Name": [
+    "Essence of Jane Austen"
+  ],
+  "Base.Resources.hero.JapaneseShogun_Desc": [
+    "Used to increase the awakening level of Kondo Isami and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.JapaneseShogun_Name": [
+    "Essence of Kondo Isami"
+  ],
+  "Base.Resources.hero.Jester_Desc": [
+    "Used to increase the awakening level of Triboulet and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Jester_Name": [
+    "Essence of Triboulet"
+  ],
+  "Base.Resources.hero.JoanOfArc_Desc": [
+    "Used to increase the Awakening Level of Joan of Arc and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.JoanOfArc_Name": [
+    "Essence of Joan of Arc"
+  ],
+  "Base.Resources.hero.JohnLocke_Desc": [
+    "Used to increase the Awakening Level of John Locke and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.JohnLocke_Name": [
+    "Essence of John Locke"
+  ],
+  "Base.Resources.hero.JuliusCaesar_Desc": [
+    "Used to increase the Awakening Level of Julius Caesar and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.JuliusCaesar_Name": [
+    "Essence of Julius Caesar"
+  ],
+  "Base.Resources.hero.KarlMarx_Desc": [
+    "Used to increase the Awakening Level of Karl Marx and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.KarlMarx_Name": [
+    "Essence of Karl Marx"
+  ],
+  "Base.Resources.hero.KingMinos_Desc": [
+    "Used to increase the Awakening Level of King Minos and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.KingMinos_Name": [
+    "Essence of King Minos"
+  ],
+  "Base.Resources.hero.Kiviuq_Desc": [
+    "Used to increase the Awakening Level of Kiviuq and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Kiviuq_Name": [
+    "Essence of Kiviuq"
+  ],
+  "Base.Resources.hero.LadyKasuga_Desc": [
+    "Used to increase the Awakening Level of Lady Kasuga and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.LadyKasuga_Name": [
+    "Essence of Lady Kasuga"
+  ],
+  "Base.Resources.hero.LadySixSky_Desc": [
+    "Used to increase the Awakening Level of Lady Six Sky and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.LadySixSky_Name": [
+    "Essence of Lady Six Sky"
+  ],
+  "Base.Resources.hero.Lagertha_Desc": [
+    "Used to increase the awakening level of Lagertha and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Lagertha_Name": [
+    "Essence of Lagertha"
+  ],
+  "Base.Resources.hero.LeifErikson_Desc": [
+    "Used to increase the awakening level of Leif Erikson and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.LeifErikson_Name": [
+    "Essence of Leif Erikson"
+  ],
+  "Base.Resources.hero.LeonardoDaVinci_Desc": [
+    "Used to increase the Awakening Level of Leonardo da Vinci and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.LeonardoDaVinci_Name": [
+    "Essence of Leonardo da Vinci"
+  ],
+  "Base.Resources.hero.Leonidas_Desc": [
+    "Used to increase the Awakening Level of Leonidas I and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Leonidas_Name": [
+    "Essence of Leonidas I"
+  ],
+  "Base.Resources.hero.LouisPasteur_Desc": [
+    "Used to increase the awakening level of Louis Pasteur and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.LouisPasteur_Name": [
+    "Essence of Louis Pasteur"
+  ],
+  "Base.Resources.hero.LouisXIV_Desc": [
+    "Used to increase the Awakening Level of Louis XIV and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.LouisXIV_Name": [
+    "Essence of Louis XIV"
+  ],
+  "Base.Resources.hero.LudwigII_Desc": [
+    "Used to increase the Awakening Level of Ludwig II of Bavaria and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.LudwigII_Name": [
+    "Essence of Ludwig II of Bavaria"
+  ],
+  "Base.Resources.hero.LudwigVanBeethoven_Desc": [
+    "Used to increase the Awakening Level of Ludwig van Beethoven and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.LudwigVanBeethoven_Name": [
+    "Essence of Ludwig van Beethoven"
+  ],
+  "Base.Resources.hero.Maiherpri_Desc": [
+    "Used to increase the Awakening Level of Maiherpri and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Maiherpri_Name": [
+    "Essence of Maiherpri"
+  ],
+  "Base.Resources.hero.MansaMusa_Desc": [
+    "Used to increase the Awakening Level of Mansa Musa and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.MansaMusa_Name": [
+    "Essence of Mansa Musa"
+  ],
+  "Base.Resources.hero.MaoriChief_Desc": [
+    "Used to increase the awakening level of Te Wherowhero and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.MaoriChief_Name": [
+    "Essence of Te Wherowhero"
+  ],
+  "Base.Resources.hero.MarcoPolo_Desc": [
+    "Used to increase the Awakening Level of Marco Polo and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.MarcoPolo_Name": [
+    "Essence of Marco Polo"
+  ],
+  "Base.Resources.hero.MargaretIOfDenmark_Desc": [
+    "Used to increase the Awakening Level of Margaret I of Denmark and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.MargaretIOfDenmark_Name": [
+    "Essence of Margaret I of Denmark"
+  ],
+  "Base.Resources.hero.MarieCurie_Desc": [
+    "Used to increase the Awakening Level of Marie Curie and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.MarieCurie_Name": [
+    "Essence of Marie Curie"
+  ],
+  "Base.Resources.hero.MarieLaveau_Desc": [
+    "Used to increase the Awakening Level of Marie Laveau and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.MarieLaveau_Name": [
+    "Essence of Marie Laveau"
+  ],
+  "Base.Resources.hero.MayanAstronomer_Desc": [
+    "Used to increase the awakening level of Itzamnaaj Bahlam III and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.MayanAstronomer_Name": [
+    "Essence of Itzamnaaj Bahlam III"
+  ],
+  "Base.Resources.hero.Medusa_Desc": [
+    "Used to increase the Awakening Level of Medusa and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Medusa_Name": [
+    "Essence of Medusa"
+  ],
+  "Base.Resources.hero.Menelaus_Desc": [
+    "Used to increase the Awakening Level of Menelaus and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Menelaus_Name": [
+    "Essence of Menelaus"
+  ],
+  "Base.Resources.hero.Menes_Desc": [
+    "Used to increase the Awakening Level of Menes and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Menes_Name": [
+    "Essence of Menes"
+  ],
+  "Base.Resources.hero.MiyamotoMusashi_Desc": [
+    "Used to increase the Awakening Level of Miyamoto Musashi and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.MiyamotoMusashi_Name": [
+    "Essence of Miyamoto Musashi"
+  ],
+  "Base.Resources.hero.MontezumaI_Desc": [
+    "Used to increase the Awakening Level of Montezuma I and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.MontezumaI_Name": [
+    "Essence of Montezuma I"
+  ],
+  "Base.Resources.hero.Mozart_Desc": [
+    "Used to increase the awakening level of Wolfgang Amadeus Mozart and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Mozart_Name": [
+    "Essence of Wolfgang Amadeus Mozart"
+  ],
+  "Base.Resources.hero.MrsHudson_Desc": [
+    "Used to increase the Awakening Level of Mrs. Hudson and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.MrsHudson_Name": [
+    "Essence of Mrs. Hudson"
+  ],
+  "Base.Resources.hero.MycroftHolmes_Desc": [
+    "Used to increase the Awakening Level of Mycroft Holmes and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.MycroftHolmes_Name": [
+    "Essence of Mycroft Holmes"
+  ],
+  "Base.Resources.hero.NapoleonBonaparte_Desc": [
+    "Used to increase the Awakening Level of Napoleon Bonaparte and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.NapoleonBonaparte_Name": [
+    "Essence of Napoleon Bonaparte"
+  ],
+  "Base.Resources.hero.Nefertiti_Desc": [
+    "Used to increase the Awakening Level of Nefertiti and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Nefertiti_Name": [
+    "Essence of Nefertiti"
+  ],
+  "Base.Resources.hero.Ninja_Desc": [
+    "Used to increase the awakening level of Mochizuki Chiyome and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Ninja_Name": [
+    "Essence of Mochizuki Chiyome"
+  ],
+  "Base.Resources.hero.Nitocris_Desc": [
+    "Used to increase the Awakening Level of Nitocris and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Nitocris_Name": [
+    "Essence of Nitocris"
+  ],
+  "Base.Resources.hero.Nostradamus_Desc": [
+    "Used to increase the Awakening Level of Nostradamus and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Nostradamus_Name": [
+    "Essence of Nostradamus"
+  ],
+  "Base.Resources.hero.NubianMercenary_Desc": [
+    "Used to increase the awakening level of Kandake of Nubia and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.NubianMercenary_Name": [
+    "Essence of Kandake of Nubia"
+  ],
+  "Base.Resources.hero.OdaNobunaga_Desc": [
+    "Used to increase the Awakening Level of Oda Nobunaga and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.OdaNobunaga_Name": [
+    "Essence of Oda Nobunaga"
+  ],
+  "Base.Resources.hero.Odysseus_Desc": [
+    "Used to increase the Awakening Level of Odysseus and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Odysseus_Name": [
+    "Essence of Odysseus"
+  ],
+  "Base.Resources.hero.OracleOfDephi_Desc": [
+    "Used to increase the awakening level of Oracle of Delphi and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.OracleOfDephi_Name": [
+    "Essence of Oracle of Delphi"
+  ],
+  "Base.Resources.hero.OttoVonBismarck_Desc": [
+    "Used to increase the Awakening Level of Otto von Bismarck and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.OttoVonBismarck_Name": [
+    "Essence of Otto von Bismarck"
+  ],
+  "Base.Resources.hero.OttomanGeneral_Desc": [
+    "Used to increase the awakening level of Hasan Pasha and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.OttomanGeneral_Name": [
+    "Essence of Hasan Pasha"
+  ],
+  "Base.Resources.hero.PakalTheGreat_Desc": [
+    "Used to increase the Awakening Level of Pakal the Great and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.PakalTheGreat_Name": [
+    "Essence of Pakal the Great"
+  ],
+  "Base.Resources.hero.Penelope_Desc": [
+    "Used to increase the Awakening Level of Penelope and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Penelope_Name": [
+    "Essence of Penelope"
+  ],
+  "Base.Resources.hero.PhilipIIOfMacedon_Desc": [
+    "Used to increase the awakening level of Philip II of Macedon and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.PhilipIIOfMacedon_Name": [
+    "Essence of Philip II of Macedon"
+  ],
+  "Base.Resources.hero.Plato_Desc": [
+    "Used to increase the Awakening Level of Plato and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Plato_Name": [
+    "Essence of Plato"
+  ],
+  "Base.Resources.hero.ProfessorJamesMoriarty_Desc": [
+    "Used to increase the Awakening Level of Prof. James Moriarty and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.ProfessorJamesMoriarty_Name": [
+    "Essence of Prof. James Moriarty"
+  ],
+  "Base.Resources.hero.Pythagoras_Desc": [
+    "Used to increase the Awakening Level of Pythagoras and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Pythagoras_Name": [
+    "Essence of Pythagoras"
+  ],
+  "Base.Resources.hero.QinShiHuang_Desc": [
+    "Used to increase the Awakening Level of Qin Shi Huang and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.QinShiHuang_Name": [
+    "Essence of Qin Shi Huang"
+  ],
+  "Base.Resources.hero.QueenBoudicca_Desc": [
+    "Used to increase the Awakening Level of Queen Boudicca and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.QueenBoudicca_Name": [
+    "Essence of Queen Boudicca"
+  ],
+  "Base.Resources.hero.QueenElizabethI_Desc": [
+    "Used to increase the Awakening Level of Queen Elizabeth I and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.QueenElizabethI_Name": [
+    "Essence of Queen Elizabeth I"
+  ],
+  "Base.Resources.hero.QueenSeondeokOfSilla_Desc": [
+    "Used to increase the Awakening Level of Queen Seondeok of Silla and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.QueenSeondeokOfSilla_Name": [
+    "Essence of Queen Seondeok of Silla"
+  ],
+  "Base.Resources.hero.QueenVictoria_Desc": [
+    "Used to increase the Awakening Level of Queen Victoria and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.QueenVictoria_Name": [
+    "Essence of Queen Victoria"
+  ],
+  "Base.Resources.hero.RagnarLodbrok_Desc": [
+    "Used to increase the Awakening Level of Ragnar Lodbrok and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.RagnarLodbrok_Name": [
+    "Essence of Ragnar Lodbrok"
+  ],
+  "Base.Resources.hero.RamsesII_Desc": [
+    "Used to increase the Awakening Level of Ramses II and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.RamsesII_Name": [
+    "Essence of Ramses II"
+  ],
+  "Base.Resources.hero.RobinHood_Desc": [
+    "Used to increase the Awakening Level of Robin Hood and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.RobinHood_Name": [
+    "Essence of Robin Hood"
+  ],
+  "Base.Resources.hero.RomanCenturion_Desc": [
+    "Used to increase the awakening level of Titus Pullo and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.RomanCenturion_Name": [
+    "Essence of Titus Pullo"
+  ],
+  "Base.Resources.hero.RomanPraetor_Desc": [
+    "Used to increase the awakening level of Aemilia Tertia and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.RomanPraetor_Name": [
+    "Essence of Aemilia Tertia"
+  ],
+  "Base.Resources.hero.Sacagawea_Desc": [
+    "Used to increase the Awakening Level of Sacagawea and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Sacagawea_Name": [
+    "Essence of Sacagawea"
+  ],
+  "Base.Resources.hero.SaintLucy_Desc": [
+    "Used to increase the Awakening Level of Saint Lucy and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.SaintLucy_Name": [
+    "Essence of Saint Lucy"
+  ],
+  "Base.Resources.hero.SaintNicholas_Desc": [
+    "Used to increase the Awakening Level of Saint Nicholas and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.SaintNicholas_Name": [
+    "Essence of Saint Nicholas"
+  ],
+  "Base.Resources.hero.Saladin_Desc": [
+    "Used to increase the Awakening Level of Saladin and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Saladin_Name": [
+    "Essence of Saladin"
+  ],
+  "Base.Resources.hero.Scheherazade_Desc": [
+    "Used to increase the Awakening Level of Scheherazade and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Scheherazade_Name": [
+    "Essence of Scheherazade"
+  ],
+  "Base.Resources.hero.ShakaZulu_Desc": [
+    "Used to increase the Awakening Level of Shaka Zulu and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.ShakaZulu_Name": [
+    "Essence of Shaka Zulu"
+  ],
+  "Base.Resources.hero.Shaolin_Desc": [
+    "Used to increase the awakening level of Xueting Fuyu and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Shaolin_Name": [
+    "Essence of Xueting Fuyu"
+  ],
+  "Base.Resources.hero.SherlockHolmes_Desc": [
+    "Used to increase the Awakening Level of Sherlock Holmes and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.SherlockHolmes_Name": [
+    "Essence of Sherlock Holmes"
+  ],
+  "Base.Resources.hero.SiouxShaman_Desc": [
+    "Used to increase the awakening level of Sitting Bull and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.SiouxShaman_Name": [
+    "Essence of Sitting Bull"
+  ],
+  "Base.Resources.hero.SirLancelot_Desc": [
+    "Used to increase the Awakening Level of Sir Lancelot and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.SirLancelot_Name": [
+    "Essence of Sir Lancelot"
+  ],
+  "Base.Resources.hero.Spartacus_Desc": [
+    "Used to increase the Awakening Level of Spartacus and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Spartacus_Name": [
+    "Essence of Spartacus"
+  ],
+  "Base.Resources.hero.SunTzu_Desc": [
+    "Used to increase the Awakening Level of Sun Tzu and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.SunTzu_Name": [
+    "Essence of Sun Tzu"
+  ],
+  "Base.Resources.hero.Tansen_Desc": [
+    "Used to increase the awakening level of Mian Tansen and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Tansen_Name": [
+    "Essence of Mian Tansen"
+  ],
+  "Base.Resources.hero.Telemachus_Desc": [
+    "Used to increase the Awakening Level of Telemachus and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Telemachus_Name": [
+    "Essence of Telemachus"
+  ],
+  "Base.Resources.hero.ThomasAlvaEdison_Desc": [
+    "Used to increase the Awakening Level of Thomas Alva Edison and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.ThomasAlvaEdison_Name": [
+    "Essence of Thomas Alva Edison"
+  ],
+  "Base.Resources.hero.ThomasJefferson_Desc": [
+    "Used to increase the Awakening Level of Thomas Jefferson and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.ThomasJefferson_Name": [
+    "Essence of Thomas Jefferson"
+  ],
+  "Base.Resources.hero.TigerLily_Desc": [
+    "Used to increase the awakening level of Tiger Lily and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.TigerLily_Name": [
+    "Essence of Tiger Lily"
+  ],
+  "Base.Resources.hero.TomoeGozen_Desc": [
+    "Used to increase the Awakening Level of Tomoe Gozen and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.TomoeGozen_Name": [
+    "Essence of Tomoe Gozen"
+  ],
+  "Base.Resources.hero.TribalHealer_Desc": [
+    "Used to increase the awakening level of Naya of the Cave Clan and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.TribalHealer_Name": [
+    "Essence of Naya of the Cave Clan"
+  ],
+  "Base.Resources.hero.Tutankhamun_Desc": [
+    "Used to increase the Awakening Level of Tutankhamun and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.Tutankhamun_Name": [
+    "Essence of Tutankhamun"
+  ],
+  "Base.Resources.hero.UlyssesSGrant_Desc": [
+    "Used to increase the Awakening Level of Ulysses S. Grant and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.UlyssesSGrant_Name": [
+    "Essence of Ulysses S. Grant"
+  ],
+  "Base.Resources.hero.VanHelsing_Desc": [
+    "Used to increase the awakening level of Abraham Van Helsing and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.VanHelsing_Name": [
+    "Essence of Abraham Van Helsing"
+  ],
+  "Base.Resources.hero.VascoDaGama_Desc": [
+    "Used to increase the Awakening Level of Vasco Da Gama and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.VascoDaGama_Name": [
+    "Essence of Vasco Da Gama"
+  ],
+  "Base.Resources.hero.VikingJarl_Desc": [
+    "Used to increase the awakening level of Erik the Red and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.VikingJarl_Name": [
+    "Essence of Erik the Red"
+  ],
+  "Base.Resources.hero.VikingRaider_Desc": [
+    "Used to increase the awakening level of Freydís Eiríksdóttir and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.VikingRaider_Name": [
+    "Essence of Freydís Eiríksdóttir"
+  ],
+  "Base.Resources.hero.VincentVanGogh_Desc": [
+    "Used to increase the Awakening Level of Vincent van Gogh and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.VincentVanGogh_Name": [
+    "Essence of Vincent van Gogh"
+  ],
+  "Base.Resources.hero.WilliamTell_Desc": [
+    "Used to increase the Awakening Level of William Tell and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.WilliamTell_Name": [
+    "Essence of William Tell"
+  ],
+  "Base.Resources.hero.WilliamWallace_Desc": [
+    "Used to increase the Awakening Level of William Wallace and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.WilliamWallace_Name": [
+    "Essence of William Wallace"
+  ],
+  "Base.Resources.hero.WuZetian_Desc": [
+    "Used to increase the Awakening Level of Wu Zetian and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.WuZetian_Name": [
+    "Essence of Wu Zetian"
+  ],
+  "Base.Resources.hero.YiSunSin_Desc": [
+    "Used to increase the Awakening Level of Yi Sun-sin and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.YiSunSin_Name": [
+    "Essence of Yi Sun-sin"
+  ],
+  "Base.Resources.hero.ZhengYiSao_Desc": [
+    "Used to increase the Awakening Level of Zheng Yi Sao and thus unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.hero.ZhengYiSao_Name": [
+    "Essence of Zheng Yi Sao"
+  ],
+  "Base.Resources.homecoming_chrism_Desc": [
+    "Homecoming Chrism is an exotic good crafted from Olive Oil and Mastic. It can be produced at Oil Presses."
+  ],
+  "Base.Resources.homecoming_chrism_Name": [
+    "Homecoming Chrism"
+  ],
+  "Base.Resources.homecoming_feast_Desc": [
+    "Homecoming Feast is an exotic good crafted from Dried Octopus and Mastic. It can be produced at Drying Racks."
+  ],
+  "Base.Resources.homecoming_feast_Name": [
+    "Homecoming Feast"
+  ],
+  "Base.Resources.homecoming_wine_Desc": [
+    "Homecoming Wine is an exotic good crafted from Laertes' Wine and Mastic. It can be produced at Vintners."
+  ],
+  "Base.Resources.homecoming_wine_Name": [
+    "Homecoming Wine"
+  ],
+  "Base.Resources.honey_Desc": [
+    "Honey is an essential resource which is needed to craft refined resources. It can be produced in Beehives."
+  ],
+  "Base.Resources.honey_Name": [
+    "Honey"
+  ],
+  "Base.Resources.hortus_sanitatis_Desc": [
+    "An <style=epic>epic</style> Ascension Material used to ascend heroes."
+  ],
+  "Base.Resources.hortus_sanitatis_Name": [
+    "Hortus Sanitatis"
+  ],
+  "Base.Resources.iberian_torc_necklace_Desc": [
+    "A golden neck ring that is required to research certain Iberian Era technologies."
+  ],
+  "Base.Resources.iberian_torc_necklace_Name": [
+    "Iberian Torc Necklace"
+  ],
+  "Base.Resources.illuminated_locket_Desc": [
+    "Illuminated Lockets are goods that can be produced in Jewelers - Level 1."
+  ],
+  "Base.Resources.illuminated_locket_Name": [
+    "Illuminated Locket"
+  ],
+  "Base.Resources.imperial_war_drum_Desc": [
+    "A <style=legendary>legendary</style> Ascension Material used to ascend heroes."
+  ],
+  "Base.Resources.imperial_war_drum_Name": [
+    "Imperial War Drum"
+  ],
+  "Base.Resources.incense_Desc": [
+    "Incense is a refined resource. It can be produced at Incense Makers and Luxurious Workshops - Level 1 upwards."
+  ],
+  "Base.Resources.incense_Name": [
+    "Incense"
+  ],
+  "Base.Resources.ink_Desc": [
+    "Ink is a good that can be produced in Scribes - Level 2 upwards."
+  ],
+  "Base.Resources.ink_Name": [
+    "Ink"
+  ],
+  "Base.Resources.ink_TechnologyName": [
+    "Ink"
+  ],
+  "Base.Resources.iron_pendant_Desc": [
+    "Iron Pendants are goods that can be produced in Artisans - Level 2 upwards."
+  ],
+  "Base.Resources.iron_pendant_Name": [
+    "Iron Pendant"
+  ],
+  "Base.Resources.iron_pendant_TechnologyName": [
+    "Iron Pendant"
+  ],
+  "Base.Resources.ithaka_ranking_points_Name": [
+    "Allied Culture Crate",
+    "Allied Culture Crates"
+  ],
+  "Base.Resources.jade_Desc": [
+    "Jade is an essential resource which is needed to craft refined resources. It can be produced in Jade Quarries."
+  ],
+  "Base.Resources.jade_Name": [
+    "Jade"
+  ],
+  "Base.Resources.jasper_Desc": [
+    "A valuable gem that is required to research certain Minoan Era technologies."
+  ],
+  "Base.Resources.jasper_Name": [
+    "Jasper"
+  ],
+  "Base.Resources.kaolin_Desc": [
+    "Kaolin is an essential resource which is needed to craft refined resources. It can be produced in Kaolin Quarries."
+  ],
+  "Base.Resources.kaolin_Name": [
+    "Kaolin"
+  ],
+  "Base.Resources.king_minos_legendary_fragment_Desc": [
+    "Used to eternalize King Minos, upgrading him to a Legendary 5-Star Hero."
+  ],
+  "Base.Resources.king_minos_legendary_fragment_Name": [
+    "Fragment of King Minos"
+  ],
+  "Base.Resources.laertes_wine_Desc": [
+    "Laertes' Wine is a refined good fermented from Grapes. It can be produced at Vintners."
+  ],
+  "Base.Resources.laertes_wine_Name": [
+    "Laertes' Wine"
+  ],
+  "Base.Resources.lantern_of_vigilance_Desc": [
+    "A <style=legendary>legendary</style> Ascension Material that can only be found in the Treasure Hunt."
+  ],
+  "Base.Resources.lantern_of_vigilance_Name": [
+    "Lantern of Vigilance"
+  ],
+  "Base.Resources.lapis_lazuli_Desc": [
+    "A valuable gem that is required to research certain Bronze Age technologies."
+  ],
+  "Base.Resources.lapis_lazuli_Name": [
+    "Lapis Lazuli"
+  ],
+  "Base.Resources.lava_stone_Desc": [
+    "A valuable gem that is required to research certain Kingdom of Sicily technologies."
+  ],
+  "Base.Resources.lava_stone_Name": [
+    "Lava Stone"
+  ],
+  "Base.Resources.lead_glass_Desc": [
+    "Lead Glass are goods that can be produced in Glassblowers - Level 1."
+  ],
+  "Base.Resources.lead_glass_Name": [
+    "Lead Glass"
+  ],
+  "Base.Resources.lethean_water_Desc": [
+    "Drawn from the river of oblivion, spending one vial resets a hero's entire Pantheon tree."
+  ],
+  "Base.Resources.lethean_water_Name": [
+    "Lethean Water"
+  ],
+  "Base.Resources.linen_shirt_Desc": [
+    "Linen Shirts are goods that can be produced in Tailors - Level 2 upwards."
+  ],
+  "Base.Resources.linen_shirt_Name": [
+    "Linen Shirt"
+  ],
+  "Base.Resources.linen_shirt_TechnologyName": [
+    "Linen Shirt"
+  ],
+  "Base.Resources.lunarnewyear2026_milestone_rally_of_heroes_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.lunarnewyear2026_milestone_rally_of_heroes_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.manuscript_Desc": [
+    "Manuscripts are goods that can be produced in Scribes - Level 3 upwards."
+  ],
+  "Base.Resources.manuscript_Name": [
+    "Manuscript"
+  ],
+  "Base.Resources.manuscript_TechnologyName": [
+    "Manuscript"
+  ],
+  "Base.Resources.marble_bust_Desc": [
+    "Marble Busts are goods that can be produced in Stone Masons - Level 2 upwards."
+  ],
+  "Base.Resources.marble_bust_Name": [
+    "Marble Bust"
+  ],
+  "Base.Resources.marble_bust_TechnologyName": [
+    "Marble Working"
+  ],
+  "Base.Resources.marine_sandglass_Desc": [
+    "Marine Sandglasses are goods that can be produced in Glassblowers - Level 3."
+  ],
+  "Base.Resources.marine_sandglass_Name": [
+    "Marine Sandglass"
+  ],
+  "Base.Resources.mastic_Desc": [
+    "Mastic is a rare resin used as a secondary ingredient for all of Ithaca's exotic goods. It can be produced in Mastic Groves."
+  ],
+  "Base.Resources.mastic_Name": [
+    "Mastic"
+  ],
+  "Base.Resources.material_arena_Desc": [
+    "This special material can be used to upgrade Arena Wonders."
+  ],
+  "Base.Resources.material_arena_Name": [
+    "Arena Material",
+    "Arena Materials"
+  ],
+  "Base.Resources.material_fortress_Desc": [
+    "This special material can be used to upgrade Fortress Wonders."
+  ],
+  "Base.Resources.material_fortress_Name": [
+    "Fortress Material",
+    "Fortress Materials"
+  ],
+  "Base.Resources.material_nature_Desc": [
+    "This special material can be used to upgrade Nature Wonders."
+  ],
+  "Base.Resources.material_nature_Name": [
+    "Nature Material",
+    "Nature Materials"
+  ],
+  "Base.Resources.material_naval_Desc": [
+    "This special material can be used to upgrade Naval Wonders."
+  ],
+  "Base.Resources.material_naval_Name": [
+    "Naval Material",
+    "Naval Materials"
+  ],
+  "Base.Resources.material_palace_Desc": [
+    "This special material can be used to upgrade Palace Wonders."
+  ],
+  "Base.Resources.material_palace_Name": [
+    "Palace Material",
+    "Palace Materials"
+  ],
+  "Base.Resources.material_statue_Desc": [
+    "This special material can be used to upgrade Statue Wonders."
+  ],
+  "Base.Resources.material_statue_Name": [
+    "Statue Material",
+    "Statue Materials"
+  ],
+  "Base.Resources.material_temple_Desc": [
+    "This special material can be used to upgrade Temple Wonders."
+  ],
+  "Base.Resources.material_temple_Name": [
+    "Temple Material",
+    "Temple Materials"
+  ],
+  "Base.Resources.mead_Desc": [
+    "Mead is an essential resource which is needed to craft refined resources. It can be produced in Taverns."
+  ],
+  "Base.Resources.mead_Name": [
+    "Mead"
+  ],
+  "Base.Resources.medieval_tapestry_Desc": [
+    "A piece of medieval tapestry art that is required to research certain Feudal Age technologies."
+  ],
+  "Base.Resources.medieval_tapestry_Name": [
+    "Medieval Tapestry"
+  ],
+  "Base.Resources.merchant_scale_Desc": [
+    "A precise tool that is required to research certain Late Gothic Era technologies."
+  ],
+  "Base.Resources.merchant_scale_Name": [
+    "Merchant Scale"
+  ],
+  "Base.Resources.minoan_frescoes_Desc": [
+    "A piece of a mural painting that is required to research certain Minoan Era technologies."
+  ],
+  "Base.Resources.minoan_frescoes_Name": [
+    "Minoan Frescoes"
+  ],
+  "Base.Resources.miyamoto_musashi_legendary_fragment_Desc": [
+    "Used to eternalize Musashi, upgrading him to a Legendary 5-Star Hero."
+  ],
+  "Base.Resources.miyamoto_musashi_legendary_fragment_Name": [
+    "Fragment of Musashi"
+  ],
+  "Base.Resources.mosaic_Desc": [
+    "Mosaics are goods that can be produced in Stone Masons - Level 5."
+  ],
+  "Base.Resources.mosaic_Name": [
+    "Mosaic"
+  ],
+  "Base.Resources.mosaic_TechnologyName": [
+    "Mosaic"
+  ],
+  "Base.Resources.moth_cocoons_Desc": [
+    "Moth Cocoons are an essential resource which are needed to craft refined resources. It can be produced in Moth Glades."
+  ],
+  "Base.Resources.moth_cocoons_Name": [
+    "Moth cocoon",
+    "Moth cocoons"
+  ],
+  "Base.Resources.mycroft_holmes_legendary_fragment_Desc": [
+    "Used to eternalize Mycroft Holmes, upgrading him to a Legendary 5-Star Hero."
+  ],
+  "Base.Resources.mycroft_holmes_legendary_fragment_Name": [
+    "Fragment of Mycroft Holmes"
+  ],
+  "Base.Resources.myrrh_Desc": [
+    "Myrrh is an essential resource which is needed to craft refined resources. It can be traded at the Bazaar."
+  ],
+  "Base.Resources.myrrh_Name": [
+    "Myrrh"
+  ],
+  "Base.Resources.negotiation_wildcard_Name": [
+    "Negotiation Joker",
+    "Negotiation Jokers"
+  ],
+  "Base.Resources.niello_embellishment_Desc": [
+    "Niello Embellishments are goods that can be produced in Jewelers - Level 2."
+  ],
+  "Base.Resources.niello_embellishment_Name": [
+    "Niello Embellishment"
+  ],
+  "Base.Resources.obsidian_Desc": [
+    "Obsidian is an essential resource which is needed to craft refined resources. It can be produced in Obsidian Quarries."
+  ],
+  "Base.Resources.obsidian_Name": [
+    "Obsidian"
+  ],
+  "Base.Resources.octopus_Desc": [
+    "Octopus is an essential resource which is needed to craft refined resources. It can be caught at Ithacan Piers."
+  ],
+  "Base.Resources.octopus_Name": [
+    "Octopus"
+  ],
+  "Base.Resources.odyssey_event_scylla_dungeon_trophies_Desc": [
+    "Solve the given task to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.odyssey_event_scylla_dungeon_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.odysseyodysseus2026_milestone_login_trophies_Desc": [
+    "Solve the given tasks to earn Trophy Points in this event."
+  ],
+  "Base.Resources.odysseyodysseus2026_milestone_login_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.odysseyopening2026_milestone_rally_of_heroes_trophies_Desc": [
+    "Solve the given tasks to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.odysseyopening2026_milestone_rally_of_heroes_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.oil_Desc": [
+    "Oil is an essential resource which is needed to craft refined resources. It can be traded at the Bazaar."
+  ],
+  "Base.Resources.oil_Name": [
+    "Oil"
+  ],
+  "Base.Resources.oil_lamp_Desc": [
+    "Oil Lamps are a refined resource. They can be produced at Oil Lamp Makers and Luxurious Workshops - Level 3 upwards."
+  ],
+  "Base.Resources.oil_lamp_Name": [
+    "Oil Lamp"
+  ],
+  "Base.Resources.olive_oil_Desc": [
+    "Olive Oil is a refined good pressed from Olives. It can be produced at Oil Presses."
+  ],
+  "Base.Resources.olive_oil_Name": [
+    "Olive Oil"
+  ],
+  "Base.Resources.olives_Desc": [
+    "Olives are an essential resource which is needed to craft refined resources. They can be produced in Olive Groves."
+  ],
+  "Base.Resources.olives_Name": [
+    "Olives"
+  ],
+  "Base.Resources.onboarding_staminarush_milestone_trophies_Desc": [
+    "Solve the given tasks to earn Trophy Points in this event."
+  ],
+  "Base.Resources.onboarding_staminarush_milestone_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.opal_Desc": [
+    "A valuable gem that is required to research certain Byzantine Era technologies."
+  ],
+  "Base.Resources.opal_Name": [
+    "Opal"
+  ],
+  "Base.Resources.orichalcum_ingot_areaattacker_Desc": [
+    "A premium Orichalcum token forged exclusively for Area Attacker-class heroes, spent to power the highest Pantheon tiers on Layers 5 and 6."
+  ],
+  "Base.Resources.orichalcum_ingot_areaattacker_Name": [
+    "Orichalcum Ingot Area Attacker"
+  ],
+  "Base.Resources.orichalcum_ingot_defender_Desc": [
+    "A premium Orichalcum token forged exclusively for Defender-class heroes, spent to power the highest Pantheon tiers on Layers 5 and 6."
+  ],
+  "Base.Resources.orichalcum_ingot_defender_Name": [
+    "Orichalcum Ingot Defender"
+  ],
+  "Base.Resources.orichalcum_ingot_healer_Desc": [
+    "A premium Orichalcum token forged exclusively for Healer-class heroes, spent to power the highest Pantheon tiers on Layers 5 and 6."
+  ],
+  "Base.Resources.orichalcum_ingot_healer_Name": [
+    "Orichalcum Ingot Healer"
+  ],
+  "Base.Resources.orichalcum_ingot_manipulator_Desc": [
+    "A premium Orichalcum token forged exclusively for Manipulator-class heroes, spent to power the highest Pantheon tiers on Layers 5 and 6."
+  ],
+  "Base.Resources.orichalcum_ingot_manipulator_Name": [
+    "Orichalcum Ingot Manipulator"
+  ],
+  "Base.Resources.orichalcum_ingot_singlestriker_Desc": [
+    "A premium Orichalcum token forged exclusively for Single Striker-class heroes, spent to power the highest Pantheon tiers on Layers 5 and 6."
+  ],
+  "Base.Resources.orichalcum_ingot_singlestriker_Name": [
+    "Orichalcum Ingot Single Striker"
+  ],
+  "Base.Resources.orichalcum_ingot_supporter_Desc": [
+    "A premium Orichalcum token forged exclusively for Supporter-class heroes, spent to power the highest Pantheon tiers on Layers 5 and 6."
+  ],
+  "Base.Resources.orichalcum_ingot_supporter_Name": [
+    "Orichalcum Ingot Supporter"
+  ],
+  "Base.Resources.orichalcum_ore_Desc": [
+    "A refined piece of Orichalcum, required to activate the more advanced nodes on Pantheon Layers 3 and 4."
+  ],
+  "Base.Resources.orichalcum_ore_Name": [
+    "Orichalcum Ore"
+  ],
+  "Base.Resources.orichalcum_shard_Desc": [
+    "A raw fragment of Orichalcum, used to unlock nodes on Pantheon Layers 1 and 2. "
+  ],
+  "Base.Resources.orichalcum_shard_Name": [
+    "Orichalcum Shard"
+  ],
+  "Base.Resources.papyrus_Desc": [
+    "Papyrus is an essential resource which is needed to craft refined resources. It can be produced in Papyrus Farms."
+  ],
+  "Base.Resources.papyrus_Name": [
+    "Papyrus"
+  ],
+  "Base.Resources.papyrus_scroll_Desc": [
+    "Papyrus Scrolls are a refined resource. It can be produced in Papyrus Workshops - Level 1 upwards."
+  ],
+  "Base.Resources.papyrus_scroll_Name": [
+    "Papyrus Scroll"
+  ],
+  "Base.Resources.parchment_Desc": [
+    "Parchments are goods that can be produced in Scribes - Level 1 upwards."
+  ],
+  "Base.Resources.parchment_Name": [
+    "Parchment"
+  ],
+  "Base.Resources.parchment_TechnologyName": [
+    "Parchment"
+  ],
+  "Base.Resources.passage_ticket_Desc": [
+    "This ticket can be used to instantly receive the reward for an Anubis' Awakening dungeon encounter that has been completed with 3 stars."
+  ],
+  "Base.Resources.passage_ticket_Name": [
+    "Passage Ticket",
+    "Passage Tickets"
+  ],
+  "Base.Resources.pennies_Desc": [
+    "Pennies are an essential resource for city development in the viking kingdom. They are generated automatically in all homes."
+  ],
+  "Base.Resources.pennies_Name": [
+    "Pennies"
+  ],
+  "Base.Resources.pepper_Desc": [
+    "Pepper is a good that can be produced in Spice Merchants - Level 1 upwards."
+  ],
+  "Base.Resources.pepper_Name": [
+    "Pepper"
+  ],
+  "Base.Resources.pepper_TechnologyName": [
+    "Pepper"
+  ],
+  "Base.Resources.petroglyph_Desc": [
+    "A piece of rock art created by early humans that is required to research certain Bronze Age technologies."
+  ],
+  "Base.Resources.petroglyph_Name": [
+    "Petroglyph"
+  ],
+  "Base.Resources.philosophers_stone_Desc": [
+    "A <style=legendary>legendary</style> Ascension Material used to ascend heroes."
+  ],
+  "Base.Resources.philosophers_stone_Name": [
+    "Philosopher's Stone"
+  ],
+  "Base.Resources.planks_Desc": [
+    "Planks are goods that can be produced in Carpenters - Level 1 upwards."
+  ],
+  "Base.Resources.planks_Name": [
+    "Planks"
+  ],
+  "Base.Resources.planks_TechnologyName": [
+    "Planks"
+  ],
+  "Base.Resources.porcelain_Desc": [
+    "Porcelain is a refined resource. It can be produced in Porcelain Workshops - Level 1 upwards."
+  ],
+  "Base.Resources.porcelain_Name": [
+    "Porcelain"
+  ],
+  "Base.Resources.premium_Desc": [
+    "Gems are a valuable premium resource that can be used in many ways in all areas of the game."
+  ],
+  "Base.Resources.premium_Name": [
+    "Gems"
+  ],
+  "Base.Resources.prism_of_fate_Desc": [
+    "A <style=legendary>legendary</style> Ascension Material that can only be found in the Arena Shop."
+  ],
+  "Base.Resources.prism_of_fate_Name": [
+    "Prism of Fate"
+  ],
+  "Base.Resources.prunted_beaker_Desc": [
+    "Prunted Beakers are goods that can be produced in Glassblowers - Level 2."
+  ],
+  "Base.Resources.prunted_beaker_Name": [
+    "Prunted Beaker"
+  ],
+  "Base.Resources.purple_crest_common_Desc": [
+    "Purple crests are needed to ascend purple heroes."
+  ],
+  "Base.Resources.purple_crest_common_Name": [
+    "Common Purple Crest"
+  ],
+  "Base.Resources.purple_crest_enhanced_Desc": [
+    "Purple crests are needed to ascend purple heroes."
+  ],
+  "Base.Resources.purple_crest_enhanced_Name": [
+    "Enhanced Purple Crest"
+  ],
+  "Base.Resources.purple_crest_epic_Desc": [
+    "Purple crests are needed to ascend purple heroes."
+  ],
+  "Base.Resources.purple_crest_epic_Name": [
+    "Midnight Purple Crest"
+  ],
+  "Base.Resources.purple_crest_superior_Desc": [
+    "Purple crests are needed to ascend purple heroes."
+  ],
+  "Base.Resources.purple_crest_superior_Name": [
+    "Superior Purple Crest"
+  ],
+  "Base.Resources.pvp_energy_Desc": [
+    "Arena tokens are required to fight in the Battle Arena. They regenerate over time."
+  ],
+  "Base.Resources.pvp_energy_Name": [
+    "Arena Token"
+  ],
+  "Base.Resources.red_crest_common_Desc": [
+    "Red crests are needed to ascend red heroes."
+  ],
+  "Base.Resources.red_crest_common_Name": [
+    "Common Red Crest"
+  ],
+  "Base.Resources.red_crest_enhanced_Desc": [
+    "Red crests are needed to ascend red heroes."
+  ],
+  "Base.Resources.red_crest_enhanced_Name": [
+    "Enhanced Red Crest"
+  ],
+  "Base.Resources.red_crest_epic_Desc": [
+    "Red crests are needed to ascend red heroes."
+  ],
+  "Base.Resources.red_crest_epic_Name": [
+    "Midnight Red Crest"
+  ],
+  "Base.Resources.red_crest_superior_Desc": [
+    "Red crests are needed to ascend red heroes."
+  ],
+  "Base.Resources.red_crest_superior_Name": [
+    "Superior Red Crest"
+  ],
+  "Base.Resources.relic_dust_Desc": [
+    "Relic Dust is used to upgrade and transcend Relics. It can be found by searching the Excavation Site and the Grand Excavation Site, or obtained as a reward in certain Events."
+  ],
+  "Base.Resources.relic_dust_Name": [
+    "Relic dust"
+  ],
+  "Base.Resources.research_points_Desc": [
+    "Research Points are generated automatically over time. They are used to research new Technologies or can be turned into Experience Scrolls in the Hero Academy."
+  ],
+  "Base.Resources.research_points_Name": [
+    "Research Points"
+  ],
+  "Base.Resources.resource.hero_xp_Desc": [
+    "Experience points are used to level up your heroes and can be gained in various features within the game."
+  ],
+  "Base.Resources.resource.hero_xp_Name": [
+    "Experience points"
+  ],
+  "Base.Resources.resource.mastery_points_Desc": [
+    "Use Mastery Points to level up Hero Abilities instantly. You can get them by training your Heroes in the Barracks, or as an exclusive reward in the Treasure Hunt."
+  ],
+  "Base.Resources.resource.mastery_points_Name": [
+    "Mastery Point",
+    "Mastery Points"
+  ],
+  "Base.Resources.retort_Desc": [
+    "Retorts are goods that can be produced in Alchemists - Level 1."
+  ],
+  "Base.Resources.retort_Name": [
+    "Retort"
+  ],
+  "Base.Resources.rice_Desc": [
+    "Rice is an essential resource which is needed to craft refined resources. It can be produced in Rice Farms."
+  ],
+  "Base.Resources.rice_Name": [
+    "Rice"
+  ],
+  "Base.Resources.rift_relics_token_common_Desc": [
+    "This <style=rare>rare</style> resource is used to power the Excavation Site, offering a chance at finding ancient <style=epic>epic</style> and <style=legendary>legendary</style> Relics. Assemble new Explorer's Maps from 20 Map Pieces, earned by salvaging Relics you no longer need in the Inventory. Both Explorer's Maps and Map Pieces may also be obtained as rewards from certain Events."
+  ],
+  "Base.Resources.rift_relics_token_common_Name": [
+    "Explorer's Map",
+    "Explorer's Maps"
+  ],
+  "Base.Resources.rift_relics_token_common_part_Desc": [
+    "Collect 20 Map Pieces to assemble one Explorer's Map. Map Pieces can be obtained by salvaging Relics you no longer need."
+  ],
+  "Base.Resources.rift_relics_token_common_part_Name": [
+    "Map Piece",
+    "Map Pieces"
+  ],
+  "Base.Resources.rift_relics_token_legendary_Desc": [
+    "This <style=legendary>legendary</style> resource is used to power the Grand Excavation Site. It can be obtained as a reward in certain Events. At the end of the active Event, any remaining Gilded Explorer's Maps fade to ordinary Explorer's Maps."
+  ],
+  "Base.Resources.rift_relics_token_legendary_Name": [
+    "Gilded Explorer's Map",
+    "Gilded Explorer's Maps"
+  ],
+  "Base.Resources.rift_token_ancient_egypt_common_Desc": [
+    "This <style=rare>rare</style> resource is used to power the Anubis' Awakening Time Portal."
+  ],
+  "Base.Resources.rift_token_ancient_egypt_common_Name": [
+    "Anubis' Awakening Antimatter"
+  ],
+  "Base.Resources.rift_token_arabia_common_Desc": [
+    "This <style=rare>rare</style> resource is used to power the Arabian Time Portal."
+  ],
+  "Base.Resources.rift_token_arabia_common_Name": [
+    "Arabian Antimatter"
+  ],
+  "Base.Resources.rift_token_china_common_Desc": [
+    "This <style=rare>rare</style> resource is used to power the Chinese Time Portal."
+  ],
+  "Base.Resources.rift_token_china_common_Name": [
+    "Chinese antimatter"
+  ],
+  "Base.Resources.rift_token_common_Desc": [
+    "This <style=rare>rare</style> resource is used to power the Time Portal."
+  ],
+  "Base.Resources.rift_token_common_Name": [
+    "Antimatter",
+    "Antimatter"
+  ],
+  "Base.Resources.rift_token_common_part_Desc": [
+    "Collect 20 Antimatter Pieces to create one Antimatter. This <style=rare>rare</style> resource is used to power the Time Portal."
+  ],
+  "Base.Resources.rift_token_common_part_Name": [
+    "Antimatter Piece",
+    "Antimatter Pieces"
+  ],
+  "Base.Resources.rift_token_egypt_common_Desc": [
+    "This <style=rare>rare</style> resource is used to power the Egyptian Time Portal."
+  ],
+  "Base.Resources.rift_token_egypt_common_Name": [
+    "Egyptian Antimatter"
+  ],
+  "Base.Resources.rift_token_legendary_Desc": [
+    "This <style=legendary>legendary</style> resource is used to power the Legendary Time Portal. It guarantees an Epic or Legendary Hero or Chrono Crystals, in case you summon a fully awakened Hero."
+  ],
+  "Base.Resources.rift_token_legendary_Name": [
+    "Legendary Antimatter",
+    "Legendary Antimatter"
+  ],
+  "Base.Resources.rift_token_legendary_part_Desc": [
+    "Collect 20 Legendary Antimatter Pieces to create one Legendary Antimatter. This <style=legendary>legendary</style> resource is used to power the Legendary Time Portal."
+  ],
+  "Base.Resources.rift_token_legendary_part_Name": [
+    "Legendary antimatter piece",
+    "Legendary antimatter pieces"
+  ],
+  "Base.Resources.rift_token_mayas_common_Desc": [
+    "This <style=rare>rare</style> resource is used to power the Maya Time Portal."
+  ],
+  "Base.Resources.rift_token_mayas_common_Name": [
+    "Maya Antimatter"
+  ],
+  "Base.Resources.rift_token_odyssey_common_Desc": [
+    "This <style=rare>rare</style> resource is used to power the The Great Odyssey Time Portal."
+  ],
+  "Base.Resources.rift_token_odyssey_common_Name": [
+    "The Great Odyssey Antimatter"
+  ],
+  "Base.Resources.rift_token_quantum_Desc": [
+    "This <style=legendary>legendary</style> resource is used to power the Quantum Flux Time Portal. It guarantees an Epic or Legendary Hero or Chrono Crystals, in case you summon a fully awakened Hero."
+  ],
+  "Base.Resources.rift_token_quantum_Name": [
+    "Quantum Flux Antimatter",
+    "Quantum Flux Antimatter"
+  ],
+  "Base.Resources.rift_token_quantum_part_Desc": [
+    "Collect 80 Quantum Flux Antimatter Pieces to create one Quantum Flux Antimatter. This <style=legendary>legendary</style> resource is used to power the Quantum Flux Time Portal."
+  ],
+  "Base.Resources.rift_token_quantum_part_Name": [
+    "Quantum Flux Antimatter Piece",
+    "Quantum Flux Antimatter Pieces"
+  ],
+  "Base.Resources.rift_token_seasonpass_common_Desc": [
+    "This <style=epic>epic</style> resource is used to power the Arcane time portal. This portal has boosted chances for <sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star> and <sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star><sprite name=icon_hero_star> heroes and features exclusive seasonal heroes."
+  ],
+  "Base.Resources.rift_token_seasonpass_common_Name": [
+    "Arcane antimatter"
+  ],
+  "Base.Resources.rift_token_sherlockholmes_common_Desc": [
+    "This <style=rare>rare</style> resource is used to power the Victorian Time Portal."
+  ],
+  "Base.Resources.rift_token_sherlockholmes_common_Name": [
+    "Victorian Antimatter"
+  ],
+  "Base.Resources.rift_token_sherlockholmes_part_Desc": [
+    "Collect 20 Victorian Antimatter Pieces to create one Victorian Antimatter. This <style=rare>rare</style> resource is used to power the Victorian Time Portal."
+  ],
+  "Base.Resources.rift_token_sherlockholmes_part_Name": [
+    "Victorian Antimatter Piece",
+    "Victorian Antimatter Pieces"
+  ],
+  "Base.Resources.rift_token_vikings_common_Desc": [
+    "This <style=rare>rare</style> resource is used to power the Viking Time Portal."
+  ],
+  "Base.Resources.rift_token_vikings_common_Name": [
+    "Viking Antimatter"
+  ],
+  "Base.Resources.ritual_dagger_Desc": [
+    "Ritual Daggers are a refined resource. They can be produced in Ritual Carvers and Luxurious Workshops."
+  ],
+  "Base.Resources.ritual_dagger_Name": [
+    "Ritual Dagger"
+  ],
+  "Base.Resources.roman_cameo_ring_Desc": [
+    "A valuable ring that is required to research certain Roman Empire technologies."
+  ],
+  "Base.Resources.roman_cameo_ring_Name": [
+    "Roman Cameo Ring"
+  ],
+  "Base.Resources.rose_quartz_Desc": [
+    "A valuable mineral that is required to research certain Hanseatic Era technologies."
+  ],
+  "Base.Resources.rose_quartz_Name": [
+    "Rose Quartz"
+  ],
+  "Base.Resources.rose_window_Desc": [
+    "An exquisite masterwork of colored glass that is required to research certain Early Gothic Era technologies."
+  ],
+  "Base.Resources.rose_window_Name": [
+    "Rose Window"
+  ],
+  "Base.Resources.saffron_Desc": [
+    "Saffron is a good that can be produced in Spice Merchants - Level 4 upwards."
+  ],
+  "Base.Resources.saffron_Name": [
+    "Saffron"
+  ],
+  "Base.Resources.saffron_TechnologyName": [
+    "Saffron"
+  ],
+  "Base.Resources.salt_Desc": [
+    "Salt is a good that can be produced in Spice Merchants - Level 2 upwards."
+  ],
+  "Base.Resources.salt_Name": [
+    "Salt"
+  ],
+  "Base.Resources.salt_TechnologyName": [
+    "Salt"
+  ],
+  "Base.Resources.seasonpass_progress_Name": [
+    "Season Pass points"
+  ],
+  "Base.Resources.secretary_Desc": [
+    "Secretaries are goods that can be produced in Carpenters - Level 6 upwards."
+  ],
+  "Base.Resources.secretary_Name": [
+    "Secretary"
+  ],
+  "Base.Resources.secretary_TechnologyName": [
+    "Secretary"
+  ],
+  "Base.Resources.shadow_dial_Desc": [
+    "An <style=uncommon>uncommon</style> ascension material used to ascend heroes."
+  ],
+  "Base.Resources.shadow_dial_Name": [
+    "Shadow Dial"
+  ],
+  "Base.Resources.sherlock_holmes_evidence_Desc": [
+    "Defeat Mini-Bosses to collect Evidence. Gather all Evidence of a case to unlock its final encounter. Evidence does not carry over to the next case."
+  ],
+  "Base.Resources.sherlock_holmes_evidence_Name": [
+    "Evidence"
+  ],
+  "Base.Resources.sherlock_holmes_fragment_Desc": [
+    "Used to eternalize Sherlock Holmes, upgrading him step by step to a Legendary 5-Star Hero, and to increase his Awakening Level to unlock more powerful battle bonuses."
+  ],
+  "Base.Resources.sherlock_holmes_fragment_Name": [
+    "Fragment of Sherlock Holmes"
+  ],
+  "Base.Resources.sherlock_holmes_medkit_Desc": [
+    "Dr. Watson's pills heal a wounded hero or revive a fallen one. They carry over between cases and expire when the event ends."
+  ],
+  "Base.Resources.sherlock_holmes_medkit_Name": [
+    "Watson's Pills"
+  ],
+  "Base.Resources.sherlock_holmes_steps_Desc": [
+    "Steps are spent when you resolve an encounter in the Labyrinth. They regenerate over time and carry over between cases for the whole event."
+  ],
+  "Base.Resources.sherlock_holmes_steps_Name": [
+    "Steps"
+  ],
+  "Base.Resources.sherlockholmes2027_labyrinth_trophies_Desc": [
+    "Win battles while solving cases to earn Trophy Points in this competition."
+  ],
+  "Base.Resources.sherlockholmes2027_labyrinth_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.sherlockholmesopening2027_milestone_rally_of_heroes_trophies_Desc": [
+    "Solve the given tasks to earn Trophy Points in this event."
+  ],
+  "Base.Resources.sherlockholmesopening2027_milestone_rally_of_heroes_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.sherlockholmessherlock2027_milestone_login_trophies_Desc": [
+    "Solve the given tasks to earn Trophy Points in this event."
+  ],
+  "Base.Resources.sherlockholmessherlock2027_milestone_login_trophies_Name": [
+    "Trophy Point",
+    "Trophy Points"
+  ],
+  "Base.Resources.silk_Desc": [
+    "Silk is a refined resource. It can be produced in Silk Workshops - Level 1 upwards."
+  ],
+  "Base.Resources.silk_Name": [
+    "Silk"
+  ],
+  "Base.Resources.silk_threads_Desc": [
+    "Silk threads are an intermediate resource which are refined from moth cocoons within a thread processor. It is used to craft Silk."
+  ],
+  "Base.Resources.silk_threads_Name": [
+    "Silk threads"
+  ],
+  "Base.Resources.silver_ring_Desc": [
+    "Silver Rings are goods that can be produced in Artisans - Level 3 upwards."
+  ],
+  "Base.Resources.silver_ring_Name": [
+    "Silver Ring"
+  ],
+  "Base.Resources.silver_ring_TechnologyName": [
+    "Silver Ring"
+  ],
+  "Base.Resources.siren_seal_Desc": [
+    "This seal can be used to instantly receive the reward for a Scylla's Ambush dungeon encounter that has been completed with 3 stars."
+  ],
+  "Base.Resources.siren_seal_Name": [
+    "Siren Seal",
+    "Siren Seals"
+  ],
+  "Base.Resources.siren_shell_Desc": [
+    "Siren Shells grant you access to the Siren’s Depths. They are required to fight Scylla's Ambush dungeon encounters. They regenerate over time."
+  ],
+  "Base.Resources.siren_shell_Name": [
+    "Siren Shell",
+    "Siren Shells"
+  ],
+  "Base.Resources.spessartine_Desc": [
+    "A valuable gem that is required to research certain Age of the Franks technologies."
+  ],
+  "Base.Resources.spessartine_Name": [
+    "Spessartine"
+  ],
+  "Base.Resources.spice_treasure_Desc": [
+    "Spice Treasures are a refined resource. They can be produced in Sailor Ports and Luxurious Sailor Ports."
+  ],
+  "Base.Resources.spice_treasure_Name": [
+    "Spice treasure"
+  ],
+  "Base.Resources.stardust_quartz_Desc": [
+    "An <style=epic>epic</style> ascension material that can only be found in the Chrono Shop."
+  ],
+  "Base.Resources.stardust_quartz_Name": [
+    "Stardust Quartz"
+  ],
+  "Base.Resources.stockfish_Desc": [
+    "Stockfish is an essential resource which is needed to craft refined resources. It can be produced in Taverns."
+  ],
+  "Base.Resources.stockfish_Name": [
+    "Stockfish"
+  ],
+  "Base.Resources.stone_tablet_Desc": [
+    "Stone Tablets are goods that can be produced in Stone Masons - Level 4 upwards."
+  ],
+  "Base.Resources.stone_tablet_Name": [
+    "Stone Tablet"
+  ],
+  "Base.Resources.stone_tablet_TechnologyName": [
+    "Stone Tablet"
+  ],
+  "Base.Resources.tesla_core_Desc": [
+    "A <style=legendary>legendary</style> Ascension Material that can only be found in Tesla Boss Encounters."
+  ],
+  "Base.Resources.tesla_core_Name": [
+    "Tesla Core"
+  ],
+  "Base.Resources.time_keys_Desc": [
+    "Time Keys are required to fight in Historic Battles. They regenerate over time."
+  ],
+  "Base.Resources.time_keys_Name": [
+    "Time Key",
+    "Time Keys"
+  ],
+  "Base.Resources.toga_Desc": [
+    "Togas are goods that can be produced in Tailors - Level 3 upwards."
+  ],
+  "Base.Resources.toga_Name": [
+    "Toga"
+  ],
+  "Base.Resources.toga_TechnologyName": [
+    "Toga"
+  ],
+  "Base.Resources.tome_Desc": [
+    "Tomes are goods that can be produced in Scribes - Level 5."
+  ],
+  "Base.Resources.tome_Name": [
+    "Tome"
+  ],
+  "Base.Resources.tome_TechnologyName": [
+    "Tome"
+  ],
+  "Base.Resources.travelers_compass_Desc": [
+    "An <style=epic>epic</style> Ascension Material used to ascend heroes."
+  ],
+  "Base.Resources.travelers_compass_Name": [
+    "Traveler's Compass"
+  ],
+  "Base.Resources.treasure_hunt_attempt_Desc": [
+    "Compasses are required to fight in the Alliance Treasure Hunt. They regenerate over time."
+  ],
+  "Base.Resources.treasure_hunt_attempt_Name": [
+    "Compass"
+  ],
+  "Base.Resources.tritons_Desc": [
+    "Tritons can be used to purchase items in the Atlantis Shop. They can be acquired in Battle for Atlantis."
+  ],
+  "Base.Resources.tritons_Name": [
+    "Tritons"
+  ],
+  "Base.Resources.tunic_Desc": [
+    "Tunics are goods that can be produced in Tailors - Level 4 upwards."
+  ],
+  "Base.Resources.tunic_Name": [
+    "Tunic"
+  ],
+  "Base.Resources.tunic_TechnologyName": [
+    "Tunic"
+  ],
+  "Base.Resources.ulysses_grant_legendary_fragment_Desc": [
+    "Used to eternalize Ulysses S. Grant, upgrading him to a Legendary 5-Star Hero."
+  ],
+  "Base.Resources.ulysses_grant_legendary_fragment_Name": [
+    "Fragment of Ulysses S. Grant"
+  ],
+  "Base.Resources.vermilion_Desc": [
+    "Vermilion are goods that can be produced in Alchemists - Level 3."
+  ],
+  "Base.Resources.vermilion_Name": [
+    "Vermilion"
+  ],
+  "Base.Resources.war_horn_Desc": [
+    "An <style=uncommon>uncommon</style> ascension material used to ascend heroes."
+  ],
+  "Base.Resources.war_horn_Name": [
+    "War Horn"
+  ],
+  "Base.Resources.wardrobe_Desc": [
+    "Wardrobes are goods that can be produced in Carpenters - Level 5."
+  ],
+  "Base.Resources.wardrobe_Name": [
+    "Wardrobe"
+  ],
+  "Base.Resources.wardrobe_TechnologyName": [
+    "Wardrobe"
+  ],
+  "Base.Resources.wax_seal_Desc": [
+    "Wax Seals are goods that can be produced in Scribes - Level 4 upwards."
+  ],
+  "Base.Resources.wax_seal_Name": [
+    "Wax Seal"
+  ],
+  "Base.Resources.wax_seal_TechnologyName": [
+    "Wax Seal"
+  ],
+  "Base.Resources.william_tell_fragment_Desc": [
+    "Used to eternalize William Tell, upgrading him to a Legendary 5-Star Hero."
+  ],
+  "Base.Resources.william_tell_fragment_Name": [
+    "Fragment of William Tell"
+  ],
+  "Base.Resources.woa_healing_item_Desc": [
+    "Use Medkits to heal wounded heroes during Battle for Atlantis. Medkits expire when the event ends."
+  ],
+  "Base.Resources.woa_healing_item_Name": [
+    "Medkit"
+  ],
+  "Base.Resources.woa_stamina_Desc": [
+    "Atlantis Energy is used to attack Points of Interest during Battle for Atlantis. It regenerates over time."
+  ],
+  "Base.Resources.woa_stamina_Name": [
+    "Atlantis Energy"
+  ],
+  "Base.Resources.wonder_orb_Name": [
+    "Wonder Orb"
+  ],
+  "Base.Resources.wool_Desc": [
+    "Wool is a goods that can be produced in Tailors - Level 1 upwards."
+  ],
+  "Base.Resources.wool_Name": [
+    "Wool"
+  ],
+  "Base.Resources.wool_TechnologyName": [
+    "Wool"
+  ],
+  "Base.Resources.wu_zhu_Desc": [
+    "Wu Zhu is an essential resource for city development in China. They are generated automatically in homes."
+  ],
+  "Base.Resources.wu_zhu_Name": [
+    "Wu Zhu"
+  ],
+  "Base.Resources.yellow_crest_common_Desc": [
+    "Yellow crests are needed to ascend yellow heroes."
+  ],
+  "Base.Resources.yellow_crest_common_Name": [
+    "Common Yellow Crest"
+  ],
+  "Base.Resources.yellow_crest_enhanced_Desc": [
+    "Yellow crests are needed to ascend yellow heroes."
+  ],
+  "Base.Resources.yellow_crest_enhanced_Name": [
+    "Enhanced Yellow Crest"
+  ],
+  "Base.Resources.yellow_crest_epic_Desc": [
+    "Yellow crests are needed to ascend yellow heroes."
+  ],
+  "Base.Resources.yellow_crest_epic_Name": [
+    "Midnight Yellow Crest"
+  ],
+  "Base.Resources.yellow_crest_superior_Desc": [
+    "Yellow crests are needed to ascend yellow heroes."
+  ],
+  "Base.Resources.yellow_crest_superior_Name": [
+    "Superior Yellow Crest"
+  ]
+}

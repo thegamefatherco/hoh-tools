@@ -1,0 +1,17 @@
+{
+  "Base.TreasureHuntResultPopup.LeagueDemoted": [
+    "Moved down to {0} League"
+  ],
+  "Base.TreasureHuntResultPopup.LeaguePromoted": [
+    "Moved up to {0} League"
+  ],
+  "Base.TreasureHuntResultPopup.LeagueStayed": [
+    "Stayed in {0} League"
+  ],
+  "Base.TreasureHuntResultPopup.RankingNotAccessible": [
+    "You can't access the rankings since you are not part of the previous alliance anymore."
+  ],
+  "Base.TreasureHuntResultPopup.Title": [
+    "Treasure hunt result"
+  ]
+}

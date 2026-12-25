@@ -1,0 +1,33 @@
+{
+  "name": "@hoh-tools/equipment",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./builds": "./src/builds.ts",
+    "./data": "./src/data.ts",
+    "./icons": "./src/icons.ts",
+    "./model": "./src/model.ts",
+    "./review": "./src/review.ts",
+    "./score": "./src/score.ts",
+    "./snapshot": "./src/snapshot.ts",
+    "./stats": "./src/stats.ts",
+    "./strength": "./src/strength.ts",
+    "./team": "./src/team.ts"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "test": "bun test",
+    "build:fixture": "bun scripts/build-fixture.ts",
+    "build:icons": "bun scripts/build-icons.ts"
+  },
+  "dependencies": {
+    "@hoh-tools/gamedata": "workspace:*"
+  },
+  "devDependencies": {
+    "@hoh-tools/config": "workspace:*",
+    "@types/bun": "latest",
+    "sharp": "^0.35.5",
+    "typescript": "^6.0.3"
+  }
+}

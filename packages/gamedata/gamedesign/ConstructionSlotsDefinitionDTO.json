@@ -1,0 +1,64 @@
+[
+  {
+    "id": "construction_slots.City_Vikings",
+    "default_construction_slots": 100,
+    "@type": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+  },
+  {
+    "id": "construction_slots.City_China",
+    "default_construction_slots": 100,
+    "@type": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+  },
+  {
+    "id": "construction_slots.City_Ithaka",
+    "default_construction_slots": 100,
+    "@type": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+  },
+  {
+    "id": "construction_slots.City_Arabia_NoriasOfHama",
+    "default_construction_slots": 100,
+    "@type": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+  },
+  {
+    "id": "construction_slots.City_Arabia_Petra",
+    "default_construction_slots": 100,
+    "@type": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+  },
+  {
+    "id": "construction_slots.City_Mayas_Tikal",
+    "default_construction_slots": 100,
+    "@type": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+  },
+  {
+    "id": "construction_slots.default",
+    "default_construction_slots": 2,
+    "subscription_benefit": "subscription_benefit.CONSTRUCTION_SLOTS",
+    "subscription_constructon_slots": 2,
+    "@type": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+  },
+  {
+    "id": "construction_slots.City_Mayas_ChichenItza",
+    "default_construction_slots": 100,
+    "@type": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+  },
+  {
+    "id": "construction_slots.City_Egypt",
+    "default_construction_slots": 100,
+    "@type": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+  },
+  {
+    "id": "construction_slots.City_Mayas_SayilPalace",
+    "default_construction_slots": 100,
+    "@type": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+  },
+  {
+    "id": "construction_slots.City_AncientEgyptEvent",
+    "default_construction_slots": 100,
+    "@type": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+  },
+  {
+    "id": "construction_slots.City_Arabia_CityOfBrass",
+    "default_construction_slots": 100,
+    "@type": "type.googleapis.com/ConstructionSlotsDefinitionDTO"
+  }
+]

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+message EquipmentRecommendationDefinitionDTO {
+  string definition_id = 1;
+  int32 thumbs_up_top_count = 2;
+  map<string, EquipmentRecommendationStatPointsDTO> stat_points_by_hero_definition_id = 3;
+  map<string, float> potential_sub_attribute_value_by_attribute_definition_id = 4;
+  float thumbs_up_min_fit = 5;
+  map<string, EquipmentRecommendationSlotAttributesDTO> attributes_by_slot_definition_id = 6;
+  float auto_equip_min_gain = 7;
+}
+
+message EquipmentRecommendationStatPointsDTO {
+  map<string, float> points_by_unit_stat_definition_id = 1;
+}
+
+message EquipmentRecommendationSlotAttributesDTO {
+  repeated string main_attribute_definition_ids = 1;
+  repeated string sub_attribute_definition_ids = 2;
+}

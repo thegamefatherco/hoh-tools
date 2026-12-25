@@ -1,0 +1,278 @@
+{
+  "Base.Alerts.AccountBannedReason": [
+    "Reason:"
+  ],
+  "Base.Alerts.AccountBannedText": [
+    "Your game account has been suspended."
+  ],
+  "Base.Alerts.AccountBannedTextToC": [
+    "Thank you for observing our <link=\"{0}\"><u>game rules</u></link> in the future."
+  ],
+  "Base.Alerts.AccountBannedTimeRemaining": [
+    "Remaining suspension time:"
+  ],
+  "Base.Alerts.AccountBannedTitle": [
+    "Account Suspended"
+  ],
+  "Base.Alerts.AccountSoftDeletedText": [
+    "Your account is currently in the process of being deleted. This will take several days and you will not be able to access the game during this time. If you want to cancel the deletion, or have other questions, please contact our support team."
+  ],
+  "Base.Alerts.AccountSoftDeletedTitle": [
+    "Account Being Deleted"
+  ],
+  "Base.Alerts.AreYouSure": [
+    "Are you sure you want to delete your account?"
+  ],
+  "Base.Alerts.AuthenticationFailedPasswordOptionText": [
+    "If you have registered an account, you can log in with email and password."
+  ],
+  "Base.Alerts.AuthenticationFailedRecoveryOptionText": [
+    "You can contact Support to get a Recovery Token or use Reset to start a new Account."
+  ],
+  "Base.Alerts.AuthenticationFailedSSOOptionText": [
+    "In case you were connected via {0}, please try '{1}'."
+  ],
+  "Base.Alerts.AuthenticationFailedText": [
+    "We have problems connecting your account. Please check your internet connection."
+  ],
+  "Base.Alerts.ClientOutOfDateText": [
+    "Your game version is out of date. Please update to the latest version."
+  ],
+  "Base.Alerts.ClientOutOfDateTitle": [
+    "Update required"
+  ],
+  "Base.Alerts.ConfirmDeletion": [
+    "Confirm Deletion"
+  ],
+  "Base.Alerts.DeleteAccountButton": [
+    "Delete Account"
+  ],
+  "Base.Alerts.FullRequestCount": [
+    "Remaining requests: {0}"
+  ],
+  "Base.Alerts.FullRequestQueue": [
+    "We have been trying to reconnect you, but it seems that the connection is unstable.\n\nReloading may help, but a few most recent actions will be reverted and you will have to do them again.\n"
+  ],
+  "Base.Alerts.FullRequestQueueHeader": [
+    "Unstable connection"
+  ],
+  "Base.Alerts.GameBackendErrorText": [
+    "Something went wrong. Please press '{0}' to reload your game."
+  ],
+  "Base.Alerts.GenericErrorText": [
+    "Seems like we stumbled into an error!\n\n{0}\n\nPlease click '{1}' to get back to your city!\n"
+  ],
+  "Base.Alerts.InvalidCredentialsText": [
+    "We can't seem to find your account. Please contact support."
+  ],
+  "Base.Alerts.InvalidCredentialsTitle": [
+    "Invalid credentials"
+  ],
+  "Base.Alerts.InvalidSessionText": [
+    "Seems like your session has expired or became invalid. Please try again."
+  ],
+  "Base.Alerts.InvalidSessionTitle": [
+    "Session expired"
+  ],
+  "Base.Alerts.LoginNotPossibleText": [
+    "Login is currently not possible on this world. Please use another world or contact support."
+  ],
+  "Base.Alerts.LoginNotPossibleTitle": [
+    "Login not possible"
+  ],
+  "Base.Alerts.NoInternetConnection": [
+    "Looks like there are some connection problems.\n\nPlease click '{0}' to establish a new connection.\n"
+  ],
+  "Base.Alerts.NoInternetConnectionHeader": [
+    "Connection Issues"
+  ],
+  "Base.Alerts.NotAuthenticated": [
+    "You are not authenticated anymore. Please reload!"
+  ],
+  "Base.Alerts.PremiumSpendMismatch": [
+    "The required amount of Gems has changed. No Gems were used. Please use the 'Reload' button to refresh."
+  ],
+  "Base.Alerts.PremiumSpendMismatchHeader": [
+    "Premium"
+  ],
+  "Base.Alerts.PrepareVideo": [
+    "We are preparing the video for you. It may take a moment."
+  ],
+  "Base.Alerts.PrepareVideoHeader": [
+    "Preparing Video"
+  ],
+  "Base.Alerts.RegistrationFailedText": [
+    "We have problems creating a new account. Please check your internet connection."
+  ],
+  "Base.Alerts.ReloadScheduled": [
+    "Heroes of History has been updated and will now reload. Thank you for playing!"
+  ],
+  "Base.Alerts.ResendConfirmationMailFailed": [
+    "Something went wrong resending the confirmation mail. Please try again later."
+  ],
+  "Base.Alerts.ResendConfirmationMailFailedHeader": [
+    "Resend Confirmation Mail"
+  ],
+  "Base.Alerts.ResetButton": [
+    "Reset"
+  ],
+  "Base.Alerts.SSOLoginNotPossibleText": [
+    "We couldn't find any account connected to {0} on {1}. Please contact support to get a recovery token or press '{2}' to start a new Account."
+  ],
+  "Base.Alerts.ServerMaintenanceText": [
+    "We are currently improving Heroes of History!\nPlease come back in a few minutes.\n"
+  ],
+  "Base.Alerts.ServerMaintenanceTitle": [
+    "Under Maintenance"
+  ],
+  "Base.Alerts.ServerShutDownWarningBody": [
+    "The game will be undergoing server maintenance. You may have difficulties accessing the game until the maintenance is complete."
+  ],
+  "Base.Alerts.ServerShutDownWarningEstimation": [
+    "Estimated maintenance duration: {0}"
+  ],
+  "Base.Alerts.ServerShutdownBattleBlocked": [
+    "New battles are paused while server maintenance is incoming."
+  ],
+  "Base.Alerts.ServerShutdownWarningAlert": [
+    "Server maintenance in:"
+  ],
+  "Base.Alerts.ServerShutdownWarningTitle": [
+    "Attention!"
+  ],
+  "Base.Alerts.ServerUnavailableText": [
+    "The Heroes of History servers are temporarily unavailable.\n\nThank you for your patience while we are working to fix this issue.\n"
+  ],
+  "Base.Alerts.ServerUnavailableTitle": [
+    "Server unavailable"
+  ],
+  "Base.Alerts.SingleSignOn.AccountConflict.ContinueLocal": [
+    "Continue on local account"
+  ],
+  "Base.Alerts.SingleSignOn.AccountConflict.Headline": [
+    "Account Conflict"
+  ],
+  "Base.Alerts.SingleSignOn.AccountConflict.LastLogin": [
+    "Last login:"
+  ],
+  "Base.Alerts.SingleSignOn.AccountConflict.Message": [
+    "It seems like you already have an account connected.<br>Would you like to load the account from {0}, or instead save your local progress and continue playing it in the future?"
+  ],
+  "Base.Alerts.SingleSignOn.AccountConflict.SwitchTo": [
+    "Switch to my {0} account"
+  ],
+  "Base.Alerts.SingleSignOn.AccountConnectionCancelled.Headline": [
+    "Account connection cancelled"
+  ],
+  "Base.Alerts.SingleSignOn.AccountConnectionCancelled.Message": [
+    "If you want to connect your account at a later point you might need to login via the device's system settings."
+  ],
+  "Base.Alerts.SingleSignOn.AdditionalWarningIfThePlayerDoesNotHaveASocialAccountLinked.CancelButton": [
+    "Keep Local Account"
+  ],
+  "Base.Alerts.SingleSignOn.AdditionalWarningIfThePlayerDoesNotHaveASocialAccountLinked.ConfirmButton": [
+    "Continue with {0}"
+  ],
+  "Base.Alerts.SingleSignOn.AdditionalWarningIfThePlayerDoesNotHaveASocialAccountLinked.Headline": [
+    "Account warning"
+  ],
+  "Base.Alerts.SingleSignOn.AdditionalWarningIfThePlayerDoesNotHaveASocialAccountLinked.Message": [
+    "Are you sure you want to load the {0} account?<br>WARNING: This will delete your local account."
+  ],
+  "Base.Alerts.SingleSignOn.AlreadyConnected.CancelButton": [
+    "No"
+  ],
+  "Base.Alerts.SingleSignOn.AlreadyConnected.ConfirmButton": [
+    "Yes"
+  ],
+  "Base.Alerts.SingleSignOn.AlreadyConnected.Headline": [
+    "Account already connected"
+  ],
+  "Base.Alerts.SingleSignOn.AlreadyConnected.Message": [
+    "Your Current Game Account is already linked to {0} do you want to link {0} to the Account you login right now?"
+  ],
+  "Base.Alerts.SingleSignOn.CannotOpenNativeDialog.Headline": [
+    "Can't connect account"
+  ],
+  "Base.Alerts.SingleSignOn.CannotOpenNativeDialog.Message": [
+    "Please try logging into {0} via the device's system settings."
+  ],
+  "Base.Alerts.SingleSignOn.ConflictAlreadyConnected.CancelButton": [
+    "Skip social login"
+  ],
+  "Base.Alerts.SingleSignOn.ConflictAlreadyConnected.ConfirmButton": [
+    "Contact Support"
+  ],
+  "Base.Alerts.SingleSignOn.ConflictAlreadyConnected.Headline": [
+    "Account already connected"
+  ],
+  "Base.Alerts.SingleSignOn.ConflictAlreadyConnected.Message": [
+    "Your game account is already linked to another social account."
+  ],
+  "Base.Alerts.SingleSignOn.Failed.Headline": [
+    "Login not possible"
+  ],
+  "Base.Alerts.SingleSignOn.Failed.Message": [
+    "Login to Heroes of History failed.\nPlease try again in a few minutes or contact support if the issue persists.\n"
+  ],
+  "Base.Alerts.SingleSignOn.Linked.Headline": [
+    "Connected"
+  ],
+  "Base.Alerts.SingleSignOn.Linked.Message": [
+    "Your game account has been linked to {0}."
+  ],
+  "Base.Alerts.SingleSignOn.NewCredentialsInvalid.Headline": [
+    "Token mismatch"
+  ],
+  "Base.Alerts.SingleSignOn.NewCredentialsInvalid.Message": [
+    "Linking your account resulted in an invalid social token. Please contact our support."
+  ],
+  "Base.Alerts.SingleSignOn.NoAccount.Headline": [
+    "No account data"
+  ],
+  "Base.Alerts.SingleSignOn.NoAccount.Message": [
+    "Unfortunately there is no account data to connect to."
+  ],
+  "Base.Alerts.SingleSignOn.PossibilityToRestartOrGoOn.CancelButton": [
+    "Retry to connect"
+  ],
+  "Base.Alerts.SingleSignOn.PossibilityToRestartOrGoOn.ConfirmButton": [
+    "Continue anyway"
+  ],
+  "Base.Alerts.SingleSignOn.PossibilityToRestartOrGoOn.Headline": [
+    "Account connection failed"
+  ],
+  "Base.Alerts.SingleSignOn.PossibilityToRestartOrGoOn.Message": [
+    "There was an account connection error."
+  ],
+  "Base.Alerts.SingleSignOn.SignatureFailed.Headline": [
+    "Can't verify account"
+  ],
+  "Base.Alerts.SingleSignOn.SignatureFailed.Message": [
+    "We couldn't get a verification token from {0}. Please try again in a few minutes."
+  ],
+  "Base.Alerts.SingleSignOn.Unknown.Headline": [
+    "Account connect failed"
+  ],
+  "Base.Alerts.SingleSignOn.Unknown.Message": [
+    "Unable to connect to your account. Try again at a later point."
+  ],
+  "Base.Alerts.SingleSignOn.Unlinked.Headline": [
+    "Disconnected"
+  ],
+  "Base.Alerts.SingleSignOn.Unlinked.Message": [
+    "Your game account has been unlinked from {0}."
+  ],
+  "Base.Alerts.SlowConnection": [
+    "It looks like the internet connection is slow. Please check your reception!\n\nUse '{0}' to reload your game or '{1}' to keep waiting!\n"
+  ],
+  "Base.Alerts.SlowConnectionHeader": [
+    "Slow Internet Connection"
+  ],
+  "Base.Alerts.SlowConnectionRecovered": [
+    "We caught up! Thanks for waiting."
+  ],
+  "Base.Alerts.VideoCouldNotBeLoaded": [
+    "Video could not be loaded. Please try again later!"
+  ]
+}

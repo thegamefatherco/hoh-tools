@@ -1,0 +1,35 @@
+{
+  "Base.EquipmentInfoPopup.BestDesc": [
+    "Items with the <size=125%><sprite name=\"icon_flat_recommended\" color=#5E9A1F></size> thumbs-up icon are the best choice for this hero at their current level. Quick Equip picks exactly these items.<br><br>An item shows only one icon, so these items can still be worth leveling."
+  ],
+  "Base.EquipmentInfoPopup.BestHeader": [
+    "Best Right Now"
+  ],
+  "Base.EquipmentInfoPopup.PotentialDesc": [
+    "Once fully leveled, items with the <sprite name=\"icon_flat_plain_upgrade\" color=#3E8F90> arrow icon could beat the item this hero wears in that slot, on their own or by completing a set, and their stats suit this hero well. Spend your Embers on these first.<br><br>Items other heroes wear can show the arrow too, and unequipping is free. Locked sub attributes are estimated, so the final stats can differ slightly."
+  ],
+  "Base.EquipmentInfoPopup.PotentialHeader": [
+    "Worth Leveling"
+  ],
+  "Base.EquipmentInfoPopup.PowerDesc": [
+    "Quick Equip picks what helps this hero most in battle, not what raises Power the most. Stats like Single Damage, Area Damage, Heal Given and Initial Charge make a hero stronger without raising Power.<br><br>So Power can drop with Quick Equip, especially when it completes a set with Lvl 1 items."
+  ],
+  "Base.EquipmentInfoPopup.PowerHeader": [
+    "Why Power Can Drop"
+  ],
+  "Base.EquipmentInfoPopup.QuickEquipDesc": [
+    "Quick Equip picks the best items for this hero from your unequipped items and the ones the hero already wears. It never takes items from other heroes.<br><br>Each hero values stats differently: a Healer benefits from Heal Given, a Defender from Defense and Hit Points. So the same item can be great for one hero and weak for another."
+  ],
+  "Base.EquipmentInfoPopup.QuickEquipHeader": [
+    "Quick Equip"
+  ],
+  "Base.EquipmentInfoPopup.SetBonusDesc": [
+    "Fill the Hand and Garment slots, or the Hat, Neck and Ring slots, with items from the same set to unlock its Set Bonus.<br><br>The Set Bonus is the same at every rarity and level. So a lower-rarity item that completes a set can be the better pick, especially on Lvl 1 items. For example, a Rare item that completes a set can beat an Epic item."
+  ],
+  "Base.EquipmentInfoPopup.SetBonusHeader": [
+    "Set Bonus"
+  ],
+  "Base.EquipmentInfoPopup.Title": [
+    "Equipment Info"
+  ]
+}

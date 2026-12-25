@@ -1,0 +1,14 @@
+{
+  "Base.SellEquipmentPanel.HideEnhancedEquipment": [
+    "Hide Enhanced Equipment"
+  ],
+  "Base.SellEquipmentPanel.Selected": [
+    "Selected:"
+  ],
+  "Base.SellEquipmentPanel.Sell": [
+    "Sell"
+  ],
+  "Base.SellEquipmentPanel.SellFor": [
+    "Sell for:"
+  ]
+}

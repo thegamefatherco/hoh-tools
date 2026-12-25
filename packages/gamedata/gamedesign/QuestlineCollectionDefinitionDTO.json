@@ -1,0 +1,102 @@
+[
+  {
+    "id": "questlines_collection.QuestlineCollection_Equipment_Tasks",
+    "order": 6,
+    "hex_color": "#8764A6",
+    "questlines": [
+      "questline.Questline_Equipment_Tasks"
+    ],
+    "@type": "type.googleapis.com/QuestlineCollectionDefinitionDTO"
+  },
+  {
+    "id": "questlines_collection.QuestlineCollection_TeslaStorm2",
+    "order": 5,
+    "hex_color": "#7C3BE8",
+    "questlines": [
+      "questline.Questline_TeslaStorm_SolveStages2",
+      "questline.Questline_TeslaStorm_SolveStages3",
+      "questline.Questline_TeslaStorm_SolveStages4",
+      "questline.Questline_TeslaStorm_SolveStages5"
+    ],
+    "@type": "type.googleapis.com/QuestlineCollectionDefinitionDTO"
+  },
+  {
+    "id": "questlines_collection.QuestlineCollection_MapProgress",
+    "order": 3,
+    "hex_color": "#FF4C31",
+    "questlines": [
+      "questline.Questline_CampaignMap_Continent1",
+      "questline.Questline_CampaignMap_Continent2",
+      "questline.Questline_CampaignMap_Continent3",
+      "questline.Questline_CampaignMap_Continent4",
+      "questline.Questline_CampaignMap_Continent5",
+      "questline.Questline_CampaignMap_Continent6_1",
+      "questline.Questline_CampaignMap_Continent6_2",
+      "questline.Questline_CampaignMap_Continent6_3",
+      "questline.Questline_CampaignMap_Continent6_4",
+      "questline.Questline_CollectStars_Continent1",
+      "questline.Questline_CollectStars_Continent1_Part3",
+      "questline.Questline_CollectStars_Continent2",
+      "questline.Questline_CollectStars_Continent3",
+      "questline.Questline_CollectStars_Continent4",
+      "questline.Questline_CollectStars_Continent5",
+      "questline.Questline_CollectStars_Continent6_1",
+      "questline.Questline_CollectStars_Continent6_2",
+      "questline.Questline_CollectStars_Continent6_3",
+      "questline.Questline_CollectStars_Continent6_4"
+    ],
+    "@type": "type.googleapis.com/QuestlineCollectionDefinitionDTO"
+  },
+  {
+    "id": "questlines_collection.QuestlineCollection_TeslaStorm1",
+    "order": 2,
+    "hex_color": "#7C3BE8",
+    "questlines": [
+      "questline.Questline_TeslaStorm_SolveStages1"
+    ],
+    "@type": "type.googleapis.com/QuestlineCollectionDefinitionDTO"
+  },
+  {
+    "id": "questlines_collection.QuestlineCollection_Alliance",
+    "order": 4,
+    "hex_color": "#FFAA00",
+    "questlines": [
+      "questline.Questline_Alliances_JoinAlliance"
+    ],
+    "@type": "type.googleapis.com/QuestlineCollectionDefinitionDTO"
+  },
+  {
+    "id": "questlines_collection.QuestlineCollection_CityProgress",
+    "order": 1,
+    "hex_color": "#479AFF",
+    "questlines": [
+      "questline.Questline_Research_MinoanEra",
+      "questline.Questline_Research_ClassicGreece",
+      "questline.Questline_Research_EarlyRome",
+      "questline.Questline_Research_RomanEmpire",
+      "questline.Questline_Research_ByzantineEra",
+      "questline.Questline_Research_AgeOfTheFranks",
+      "questline.Questline_Research_FeudalAge",
+      "questline.Questline_Research_IberianEra",
+      "questline.Questline_Research_KingdomOfSicily",
+      "questline.Questline_Research_HighMiddleAges",
+      "questline.Questline_Research_EarlyGothicEra",
+      "questline.Questline_Research_LateGothicEra",
+      "questline.Questline_Research_HanseaticEra",
+      "questline.Questline_CityBuilding_MinoanEra",
+      "questline.Questline_CityBuilding_ClassicGreece",
+      "questline.Questline_CityBuilding_EarlyRome",
+      "questline.Questline_CityBuilding_RomanEmpire",
+      "questline.Questline_CityBuilding_ByzantineEra",
+      "questline.Questline_CityBuilding_AgeOfTheFranks",
+      "questline.Questline_CityBuilding_FeudalAge",
+      "questline.Questline_CityBuilding_IberianEra",
+      "questline.Questline_CityBuilding_KingdomOfSicily",
+      "questline.Questline_CityBuilding_HighMiddleAges",
+      "questline.Questline_CityBuilding_EarlyGothicEra",
+      "questline.Questline_CityBuilding_LateGothicEra",
+      "questline.Questline_CityBuilding_HanseaticEra"
+    ],
+    "@type": "type.googleapis.com/QuestlineCollectionDefinitionDTO"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "Base.ResourceTypes.ascension_material_Name": [
+    "Ascension Material",
+    "Ascension Materials"
+  ],
+  "Base.ResourceTypes.building_piece_Name": [
+    "Building Pieces"
+  ],
+  "Base.ResourceTypes.event_city_highscore_Name": [
+    "Allied Culture Crate",
+    "Allied Culture Crates"
+  ],
+  "Base.ResourceTypes.evolution_token_Name": [
+    "Evolution tokens"
+  ],
+  "Base.ResourceTypes.good_Name": [
+    "Goods"
+  ],
+  "Base.ResourceTypes.mastery_points_Name": [
+    "Mastery point",
+    "Mastery points"
+  ],
+  "Base.ResourceTypes.material_Name": [
+    "Material"
+  ],
+  "Base.ResourceTypes.premium_Name": [
+    "Gems"
+  ],
+  "Base.ResourceTypes.research_points_Name": [
+    "Research Points"
+  ],
+  "Base.ResourceTypes.rift_token_Name": [
+    "Portal Token",
+    "Portal Tokens"
+  ],
+  "Base.ResourceTypes.soft_currency_Name": [
+    "Technology material"
+  ],
+  "Base.ResourceTypes.xp_scroll_Name": [
+    "Experience point",
+    "Experience points"
+  ]
+}

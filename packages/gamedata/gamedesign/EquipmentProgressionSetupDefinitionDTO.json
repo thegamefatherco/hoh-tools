@@ -1,0 +1,40 @@
+[
+  {
+    "definition_id": "equipment_progression_setup.rarity_2",
+    "max_level": 4,
+    "sub_attribute_unlocks": [
+      4
+    ],
+    "@type": "type.googleapis.com/EquipmentProgressionSetupDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_progression_setup.rarity_3",
+    "max_level": 8,
+    "sub_attribute_unlocks": [
+      4,
+      8
+    ],
+    "@type": "type.googleapis.com/EquipmentProgressionSetupDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_progression_setup.rarity_4",
+    "max_level": 12,
+    "sub_attribute_unlocks": [
+      4,
+      8,
+      12
+    ],
+    "@type": "type.googleapis.com/EquipmentProgressionSetupDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_progression_setup.rarity_5",
+    "max_level": 16,
+    "sub_attribute_unlocks": [
+      4,
+      8,
+      12,
+      16
+    ],
+    "@type": "type.googleapis.com/EquipmentProgressionSetupDefinitionDTO"
+  }
+]

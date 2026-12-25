@@ -1,0 +1,401 @@
+{
+  "Base.UnitStats.unit_stat.AoeDamageAmp": [
+    "Area Damage"
+  ],
+  "Base.UnitStats.unit_stat.AoeDamageAmp_Abbrev": [
+    "AREA DMG"
+  ],
+  "Base.UnitStats.unit_stat.AoeDamageAmp_Desc": [
+    "Special ability damage that is dealt to multiple targets in an area."
+  ],
+  "Base.UnitStats.unit_stat.AoeDamageAmp_Percent": [
+    "Area Damage %"
+  ],
+  "Base.UnitStats.unit_stat.AoeDamageAmp_Percent_Abbrev": [
+    "AREA DMG %"
+  ],
+  "Base.UnitStats.unit_stat.Attack": [
+    "Attack"
+  ],
+  "Base.UnitStats.unit_stat.AttackRadius": [
+    "Attack Radius"
+  ],
+  "Base.UnitStats.unit_stat.AttackRadius_Abbrev": [
+    "RADIUS"
+  ],
+  "Base.UnitStats.unit_stat.AttackRadius_Desc": [
+    "Defines the radius in which the hero will deal damage to enemy units."
+  ],
+  "Base.UnitStats.unit_stat.AttackRadius_Percent": [
+    "Attack Radius %"
+  ],
+  "Base.UnitStats.unit_stat.AttackRadius_Percent_Abbrev": [
+    "RADIUS %"
+  ],
+  "Base.UnitStats.unit_stat.AttackRange": [
+    "Attack Range"
+  ],
+  "Base.UnitStats.unit_stat.AttackRange_Abbrev": [
+    "RANGE"
+  ],
+  "Base.UnitStats.unit_stat.AttackRange_Desc": [
+    "Defines the distance to attack the enemy target."
+  ],
+  "Base.UnitStats.unit_stat.AttackRange_Percent": [
+    "Attack Range %"
+  ],
+  "Base.UnitStats.unit_stat.AttackRange_Percent_Abbrev": [
+    "RANGE %"
+  ],
+  "Base.UnitStats.unit_stat.AttackSpeed": [
+    "Attack Speed"
+  ],
+  "Base.UnitStats.unit_stat.AttackSpeed_Abbrev": [
+    "ATK SPEED"
+  ],
+  "Base.UnitStats.unit_stat.AttackSpeed_Desc": [
+    "Determines how often a unit attacks with their Basic Attack per second."
+  ],
+  "Base.UnitStats.unit_stat.AttackSpeed_Percent": [
+    "Attack Speed %"
+  ],
+  "Base.UnitStats.unit_stat.AttackSpeed_Percent_Abbrev": [
+    "ATK SPEED %"
+  ],
+  "Base.UnitStats.unit_stat.Attack_Abbrev": [
+    "ATK"
+  ],
+  "Base.UnitStats.unit_stat.Attack_Desc": [
+    "Offensive stat that determines how much damage the Hero deals. The higher the ATK compared to the enemy's DEF, the more damage is dealt."
+  ],
+  "Base.UnitStats.unit_stat.Attack_Percent": [
+    "Attack %"
+  ],
+  "Base.UnitStats.unit_stat.Attack_Percent_Abbrev": [
+    "ATK %"
+  ],
+  "Base.UnitStats.unit_stat.BaseDamage": [
+    "Base Damage"
+  ],
+  "Base.UnitStats.unit_stat.BaseDamage_Abbrev": [
+    "Base DMG"
+  ],
+  "Base.UnitStats.unit_stat.BaseDamage_Desc": [
+    "Multiplies all damage output and serves as the base value for certain abilities like heals."
+  ],
+  "Base.UnitStats.unit_stat.BaseDamage_Percent": [
+    "Base Damage %"
+  ],
+  "Base.UnitStats.unit_stat.BaseDamage_Percent_Abbrev": [
+    "Base DMG %"
+  ],
+  "Base.UnitStats.unit_stat.BasicAttackDamageAmp": [
+    "Basic Attack Damage"
+  ],
+  "Base.UnitStats.unit_stat.BasicAttackDamageAmp_Abbrev": [
+    "BASIC ATTACK DMG"
+  ],
+  "Base.UnitStats.unit_stat.BasicAttackDamageAmp_Desc": [
+    "Defines how much additional damage Basic Attacks deal."
+  ],
+  "Base.UnitStats.unit_stat.BasicAttackDamageAmp_Percent": [
+    "Basic Attack Damage %"
+  ],
+  "Base.UnitStats.unit_stat.BasicAttackDamageAmp_Percent_Abbrev": [
+    "BASIC ATTACK DMG %"
+  ],
+  "Base.UnitStats.unit_stat.BasicAttackDamageTakenAmp": [
+    "Basic Attack Damage Taken"
+  ],
+  "Base.UnitStats.unit_stat.BasicAttackDamageTakenAmp_Abbrev": [
+    "BASIC ATTACK DMG TAKEN"
+  ],
+  "Base.UnitStats.unit_stat.BasicAttackDamageTakenAmp_Desc": [
+    "Defines how much Basic Damage taken"
+  ],
+  "Base.UnitStats.unit_stat.CritChance": [
+    "Crit Chance"
+  ],
+  "Base.UnitStats.unit_stat.CritChance_Abbrev": [
+    "CRIT CHANCE"
+  ],
+  "Base.UnitStats.unit_stat.CritChance_Desc": [
+    "Defines how high the chance of a critical hit is."
+  ],
+  "Base.UnitStats.unit_stat.CritChance_Percent": [
+    "Crit Chance %"
+  ],
+  "Base.UnitStats.unit_stat.CritChance_Percent_Abbrev": [
+    "CRIT CHANCE %"
+  ],
+  "Base.UnitStats.unit_stat.CritDamage": [
+    "Crit Damage"
+  ],
+  "Base.UnitStats.unit_stat.CritDamage_Abbrev": [
+    "CRIT DMG"
+  ],
+  "Base.UnitStats.unit_stat.CritDamage_Desc": [
+    "Defines how high the critical damage is."
+  ],
+  "Base.UnitStats.unit_stat.CritDamage_Percent": [
+    "Crit Damage %"
+  ],
+  "Base.UnitStats.unit_stat.CritDamage_Percent_Abbrev": [
+    "CRIT DMG %"
+  ],
+  "Base.UnitStats.unit_stat.Defense": [
+    "Defense"
+  ],
+  "Base.UnitStats.unit_stat.Defense_Abbrev": [
+    "DEF"
+  ],
+  "Base.UnitStats.unit_stat.Defense_Desc": [
+    "Defensive stat that determines how much damage the Hero receives. The higher the DEF compared to the enemy's ATK, the less damage is received."
+  ],
+  "Base.UnitStats.unit_stat.Defense_Percent": [
+    "Defense %"
+  ],
+  "Base.UnitStats.unit_stat.Defense_Percent_Abbrev": [
+    "DEF %"
+  ],
+  "Base.UnitStats.unit_stat.DotDamageAmp": [
+    "Damage-Over-Time"
+  ],
+  "Base.UnitStats.unit_stat.DotDamageAmp_Abbrev": [
+    "DAMAGE-OVER-TIME"
+  ],
+  "Base.UnitStats.unit_stat.DotDamageAmp_Desc": [
+    "Defines how much additional damage Damage-Over-Time effects (like Burn, Poison or Bleed) deal."
+  ],
+  "Base.UnitStats.unit_stat.DotDamageAmp_Percent": [
+    "Damage-Over-Time %"
+  ],
+  "Base.UnitStats.unit_stat.DotDamageAmp_Percent_Abbrev": [
+    "DAMAGE-OVER-TIME %"
+  ],
+  "Base.UnitStats.unit_stat.Evasion": [
+    "Evasion"
+  ],
+  "Base.UnitStats.unit_stat.Evasion_Abbrev": [
+    "EVASION"
+  ],
+  "Base.UnitStats.unit_stat.Evasion_Desc": [
+    "Chance to avoid <nobr><sprite name=unit_stat_dmg> <style=ability_link><link=\"Tooltip:BasicAttackDMG\">Basic Attacks</link></style></nobr>, <nobr><sprite name=unit_stat_singledmg> <style=ability_link><link=\"Tooltip:SingleDMG\">Single DMG</link></style></nobr> and <nobr><sprite name=unit_stat_areadmg> <style=ability_link><link=\"Tooltip:AreaDMG\">Area DMG</link></style></nobr>."
+  ],
+  "Base.UnitStats.unit_stat.Evasion_Percent": [
+    "Evasion %"
+  ],
+  "Base.UnitStats.unit_stat.Evasion_Percent_Abbrev": [
+    "EVASION %"
+  ],
+  "Base.UnitStats.unit_stat.Focus": [
+    "Initial Charge"
+  ],
+  "Base.UnitStats.unit_stat.FocusRegen": [
+    "Regular Charge"
+  ],
+  "Base.UnitStats.unit_stat.FocusRegen_Abbrev": [
+    "REGULAR CHARGE"
+  ],
+  "Base.UnitStats.unit_stat.FocusRegen_Desc": [
+    "Defines how fast the Hero can trigger their Ability."
+  ],
+  "Base.UnitStats.unit_stat.FocusRegen_Percent": [
+    "Regular Charge %"
+  ],
+  "Base.UnitStats.unit_stat.FocusRegen_Percent_Abbrev": [
+    "REGULAR CHARGE %"
+  ],
+  "Base.UnitStats.unit_stat.Focus_Abbrev": [
+    "INITIAL CHARGE"
+  ],
+  "Base.UnitStats.unit_stat.Focus_Desc": [
+    "Defines how fast the Hero can trigger their Ability initially."
+  ],
+  "Base.UnitStats.unit_stat.Focus_Percent": [
+    "Initial Charge %"
+  ],
+  "Base.UnitStats.unit_stat.Focus_Percent_Abbrev": [
+    "INITIAL CHARGE %"
+  ],
+  "Base.UnitStats.unit_stat.FrostDamageAmp": [
+    "Frost Damage"
+  ],
+  "Base.UnitStats.unit_stat.FrostDamageAmp_Abbrev": [
+    "FROST DMG"
+  ],
+  "Base.UnitStats.unit_stat.FrostDamageAmp_Desc": [
+    "Special ability damage that can be delivered as either Single DMG or Area DMG."
+  ],
+  "Base.UnitStats.unit_stat.FrostDamageAmp_Percent": [
+    "Frost Damage %"
+  ],
+  "Base.UnitStats.unit_stat.FrostDamageAmp_Percent_Abbrev": [
+    "FROST DMG %"
+  ],
+  "Base.UnitStats.unit_stat.HealGivenAmp": [
+    "Heal Given"
+  ],
+  "Base.UnitStats.unit_stat.HealGivenAmp_Abbrev": [
+    "HEAL GIVEN"
+  ],
+  "Base.UnitStats.unit_stat.HealGivenAmp_Desc": [
+    "Defines how much additional healing a unit gives to others."
+  ],
+  "Base.UnitStats.unit_stat.HealGivenAmp_Percent": [
+    "Heal Given %"
+  ],
+  "Base.UnitStats.unit_stat.HealGivenAmp_Percent_Abbrev": [
+    "HEAL GIVEN %"
+  ],
+  "Base.UnitStats.unit_stat.HealTakenAmp": [
+    "Heal Taken"
+  ],
+  "Base.UnitStats.unit_stat.HealTakenAmp_Abbrev": [
+    "HEAL TAKEN"
+  ],
+  "Base.UnitStats.unit_stat.HealTakenAmp_Desc": [
+    "Defines how much additional healing the unit receives."
+  ],
+  "Base.UnitStats.unit_stat.HealTakenAmp_Percent": [
+    "Heal Taken %"
+  ],
+  "Base.UnitStats.unit_stat.HealTakenAmp_Percent_Abbrev": [
+    "HEAL TAKEN %"
+  ],
+  "Base.UnitStats.unit_stat.InitialFocusInSecondsBonus": [
+    "Initial Charge"
+  ],
+  "Base.UnitStats.unit_stat.InitialFocusInSecondsBonus_Abbrev": [
+    "INITIAL CHARGE"
+  ],
+  "Base.UnitStats.unit_stat.InitialFocusInSecondsBonus_Desc": [
+    "Defines how fast the Hero can trigger their Ability initially."
+  ],
+  "Base.UnitStats.unit_stat.InitialFocusInSecondsBonus_Percent": [
+    "Initial Charge %"
+  ],
+  "Base.UnitStats.unit_stat.InitialFocusInSecondsBonus_Percent_Abbrev": [
+    "INITIAL CHARGE %"
+  ],
+  "Base.UnitStats.unit_stat.LightningDamageAmp": [
+    "Lightning Damage"
+  ],
+  "Base.UnitStats.unit_stat.LightningDamageAmp_Abbrev": [
+    "LIGHTNING DMG"
+  ],
+  "Base.UnitStats.unit_stat.LightningDamageAmp_Desc": [
+    "Special ability damage that can be delivered as either Single DMG or Area DMG."
+  ],
+  "Base.UnitStats.unit_stat.LightningDamageAmp_Percent": [
+    "Lightning Damage %"
+  ],
+  "Base.UnitStats.unit_stat.LightningDamageAmp_Percent_Abbrev": [
+    "LIGHTNING DMG %"
+  ],
+  "Base.UnitStats.unit_stat.MaxHitPoints": [
+    "Hit Points"
+  ],
+  "Base.UnitStats.unit_stat.MaxHitPoints_Abbrev": [
+    "HP"
+  ],
+  "Base.UnitStats.unit_stat.MaxHitPoints_Desc": [
+    "Maximum health capacity. Determines how much damage the Hero can receive before being defeated."
+  ],
+  "Base.UnitStats.unit_stat.MaxHitPoints_Percent": [
+    "Hit Points %"
+  ],
+  "Base.UnitStats.unit_stat.MaxHitPoints_Percent_Abbrev": [
+    "HP %"
+  ],
+  "Base.UnitStats.unit_stat.MoveSpeed": [
+    "Move Speed"
+  ],
+  "Base.UnitStats.unit_stat.MoveSpeed_Abbrev": [
+    "MOVE SPEED"
+  ],
+  "Base.UnitStats.unit_stat.MoveSpeed_Desc": [
+    "Determines how fast a unit moves on the battlefield."
+  ],
+  "Base.UnitStats.unit_stat.MoveSpeed_Percent": [
+    "Move Speed %"
+  ],
+  "Base.UnitStats.unit_stat.MoveSpeed_Percent_Abbrev": [
+    "MOVE SPEED %"
+  ],
+  "Base.UnitStats.unit_stat.Shield": [
+    "Shield"
+  ],
+  "Base.UnitStats.unit_stat.ShieldGivenAmp": [
+    "Shield Given"
+  ],
+  "Base.UnitStats.unit_stat.ShieldGivenAmp_Abbrev": [
+    "SHIELD GIVEN"
+  ],
+  "Base.UnitStats.unit_stat.ShieldGivenAmp_Desc": [
+    "Defines how much additional Shield Points a unit gives to others."
+  ],
+  "Base.UnitStats.unit_stat.ShieldGivenAmp_Percent": [
+    "Shield Given %"
+  ],
+  "Base.UnitStats.unit_stat.ShieldGivenAmp_Percent_Abbrev": [
+    "SHIELD GIVEN %"
+  ],
+  "Base.UnitStats.unit_stat.ShieldTakenAmp": [
+    "Shield Taken"
+  ],
+  "Base.UnitStats.unit_stat.ShieldTakenAmp_Abbrev": [
+    "SHIELD TAKEN"
+  ],
+  "Base.UnitStats.unit_stat.ShieldTakenAmp_Desc": [
+    "Defines how much additional Shield Points a unit receives from others."
+  ],
+  "Base.UnitStats.unit_stat.ShieldTakenAmp_Percent": [
+    "Shield Taken %"
+  ],
+  "Base.UnitStats.unit_stat.ShieldTakenAmp_Percent_Abbrev": [
+    "SHIELD TAKEN %"
+  ],
+  "Base.UnitStats.unit_stat.Shield_Abbrev": [
+    "SHIELD"
+  ],
+  "Base.UnitStats.unit_stat.Shield_Desc": [
+    "Defines how strong the initial shield of the unit is."
+  ],
+  "Base.UnitStats.unit_stat.Shield_Percent": [
+    "Shield %"
+  ],
+  "Base.UnitStats.unit_stat.Shield_Percent_Abbrev": [
+    "SHIELD %"
+  ],
+  "Base.UnitStats.unit_stat.SingleTargetDamageAmp": [
+    "Single Damage"
+  ],
+  "Base.UnitStats.unit_stat.SingleTargetDamageAmp_Abbrev": [
+    "SINGLE DMG"
+  ],
+  "Base.UnitStats.unit_stat.SingleTargetDamageAmp_Desc": [
+    "Special ability damage that is dealt to single targets."
+  ],
+  "Base.UnitStats.unit_stat.SingleTargetDamageAmp_Percent": [
+    "Single Damage %"
+  ],
+  "Base.UnitStats.unit_stat.SingleTargetDamageAmp_Percent_Abbrev": [
+    "SINGLE DMG %"
+  ],
+  "Base.UnitStats.unit_stat.SplashDamageDivisor": [
+    "Attack Targets"
+  ],
+  "Base.UnitStats.unit_stat.SplashDamageDivisor_Abbrev": [
+    "ATK TARGETS"
+  ],
+  "Base.UnitStats.unit_stat.SplashDamageDivisor_Desc": [
+    "Defines how many enemies the hero will target with a basic attack."
+  ],
+  "Base.UnitStats.unit_stat.SplashDamageDivisor_Percent": [
+    "Attack Targets %"
+  ],
+  "Base.UnitStats.unit_stat.SplashDamageDivisor_Percent_Abbrev": [
+    "ATK TARGETS %"
+  ]
+}

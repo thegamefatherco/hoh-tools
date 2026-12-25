@@ -1,0 +1,44 @@
+[
+  {
+    "id": "hero_tier_list_battle_mode.SpartasLastStand",
+    "battle_location": "HISTORIC_BATTLE",
+    "world_id": "world.SpartasLastStand",
+    "@type": "type.googleapis.com/HeroTierListBattleModeDefinitionDTO"
+  },
+  {
+    "id": "hero_tier_list_battle_mode.FallOfTroy",
+    "battle_location": "HISTORIC_BATTLE",
+    "world_id": "world.FallOfTroy",
+    "@type": "type.googleapis.com/HeroTierListBattleModeDefinitionDTO"
+  },
+  {
+    "id": "hero_tier_list_battle_mode.TeslaStorm",
+    "battle_location": "TESLA_STORM",
+    "@type": "type.googleapis.com/HeroTierListBattleModeDefinitionDTO"
+  },
+  {
+    "id": "hero_tier_list_battle_mode.PvP",
+    "battle_location": "PVP",
+    "@type": "type.googleapis.com/HeroTierListBattleModeDefinitionDTO"
+  },
+  {
+    "id": "hero_tier_list_battle_mode.AvA",
+    "battle_location": "WAR_OF_ATLANTIS",
+    "@type": "type.googleapis.com/HeroTierListBattleModeDefinitionDTO"
+  },
+  {
+    "id": "hero_tier_list_battle_mode.SiegeOfOrleans",
+    "battle_location": "HISTORIC_BATTLE",
+    "world_id": "world.SiegeOfOrleans",
+    "@type": "type.googleapis.com/HeroTierListBattleModeDefinitionDTO"
+  },
+  {
+    "id": "hero_tier_list_battle_mode.Campaign",
+    "@type": "type.googleapis.com/HeroTierListBattleModeDefinitionDTO"
+  },
+  {
+    "id": "hero_tier_list_battle_mode.ATH",
+    "battle_location": "HERO_TREASURE_HUNT",
+    "@type": "type.googleapis.com/HeroTierListBattleModeDefinitionDTO"
+  }
+]

@@ -1,0 +1,381 @@
+[
+  {
+    "id": "constants.default",
+    "max_hero_deck_size": 5,
+    "tutorial": {
+      "tutorial_battle_questline_id": "questline.Questline_StoneAge_ConquerAndExpand",
+      "tutorial_support_units_encounter_id": "encounter.Panganea_1_2",
+      "tutorial_hero_level_encounter_id": "encounter.Panganea_1_3",
+      "tutorial_rift_id": "rift.Tutorial",
+      "tutorial_rewards": [
+        {
+          "tutorial_key": "EmbersTutorial",
+          "reward": {
+            "rewards": [
+              {
+                "@type": "type.googleapis.com/ResourceRewardDTO",
+                "base_data": {},
+                "resource": "resource.embers",
+                "amount": "350"
+              }
+            ]
+          },
+          "building_group": "furnace"
+        },
+        {
+          "tutorial_key": "MainTutorialFarm",
+          "reward": {
+            "rewards": [
+              {
+                "@type": "type.googleapis.com/ResourceRewardDTO",
+                "base_data": {},
+                "resource": "resource.food",
+                "amount": "3"
+              }
+            ]
+          },
+          "base_tutorial_key": "MainTutorial",
+          "building_group": "ruralFarm"
+        },
+        {
+          "tutorial_key": "MainTutorialHome",
+          "reward": {
+            "rewards": [
+              {
+                "@type": "type.googleapis.com/ResourceRewardDTO",
+                "base_data": {},
+                "resource": "resource.coins",
+                "amount": "5"
+              }
+            ]
+          },
+          "base_tutorial_key": "MainTutorial",
+          "building_group": "smallHome"
+        }
+      ],
+      "tutorial_rift_questline_id": "questline.Questline_NewOnboardingStoneAge_AgeOfHeroes",
+      "tutorial_research_questline_id": "questline.Questline_NewOnboardingStoneAge_ConquerAndExpand",
+      "tutorial_foundations_questline_id": "questline.Questline_NewOnboardingStoneAge_Foundations",
+      "tutorial_support_units_questline_id": "questline.Questline_NewOnboardingStoneAge_ConquerAndExpand",
+      "tutorial_hero_level_questline_id": "questline.Questline_NewOnboardingStoneAge_TheHerosJourney",
+      "tutorial_naya_recover_encounter_id": "encounter.Panganea_1_5",
+      "tutorial_expansion_questline_id": "questline.Questline_NewOnboardingStoneAge_KingOfTheBeasts",
+      "tutorial_heroes": [
+        {
+          "tutorial_key": "JoystickBattleTutorial",
+          "battle_definition_id": "hero_battle.JoystickBattleTutorial_1",
+          "hero_definition_id": "hero.TribalHealer"
+        },
+        {
+          "tutorial_key": "JoystickBattleTutorial",
+          "battle_definition_id": "hero_battle.JoystickBattleTutorial_2",
+          "hero_definition_id": "hero.TribalHealer"
+        },
+        {
+          "tutorial_key": "JoystickBattleTutorial",
+          "battle_definition_id": "hero_battle.JoystickBattleTutorial_2",
+          "hero_definition_id": "hero.AlbertEinstein"
+        },
+        {
+          "tutorial_key": "JoystickBattleTutorial",
+          "battle_definition_id": "hero_battle.JoystickBattleTutorial_3",
+          "hero_definition_id": "hero.TribalHealer"
+        },
+        {
+          "tutorial_key": "JoystickBattleTutorial",
+          "battle_definition_id": "hero_battle.JoystickBattleTutorial_3",
+          "hero_definition_id": "hero.AlbertEinstein"
+        },
+        {
+          "tutorial_key": "JoystickBattleTutorial",
+          "battle_definition_id": "hero_battle.JoystickBattleTutorial_3",
+          "hero_definition_id": "hero.Leonidas"
+        },
+        {
+          "tutorial_key": "JoystickBattleTutorial",
+          "battle_definition_id": "hero_battle.JoystickBattleTutorial_3_Classic",
+          "hero_definition_id": "hero.TribalHealer"
+        },
+        {
+          "tutorial_key": "JoystickBattleNayaRecoverTutorial",
+          "battle_definition_id": "hero_battle.Panganea_1_6_B",
+          "hero_definition_id": "hero.TribalHealer",
+          "star_up_definition_id": "hero_star_up.TribalHealerLegendary"
+        },
+        {
+          "tutorial_key": "QueenBoudiccaOfferShowCaseTutorial",
+          "battle_definition_id": "hero_battle.Panganea_2_5_D0D1",
+          "hero_definition_id": "hero.QueenBoudicca"
+        }
+      ],
+      "tutorial_expansion_encounter_id": "encounter.Panganea_1_4",
+      "tutorial_auto_battle_encounter_id": "encounter.Panganea_2_1",
+      "tutorial_culture_questline_id": "questline.Questline_NewOnboardingStoneAge_CultureIntroduction",
+      "tutorial_battle_speed_encounter_id": "encounter.Panganea_1_3",
+      "tutorial_building_a_community_questline_id": "questline.Questline_NewOnboardingStoneAge_BuildingACommunity",
+      "tutorial_medium_farm_questline_id": "questline.Questline_NewOnboardingStoneAge_MediumFarm",
+      "tutorial_agriculture_questline_id": "questline.Questline_NewOnboardingStoneAge_Agriculture",
+      "tutorial_battle_tactics_questline_id": "questline.Questline_NewOnboardingStoneAge_BattleTactics",
+      "tutorial_city_planning_questline_id": "questline.Questline_NewOnboardingStoneAge_CityPlanning",
+      "tutorial_dawn_of_a_new_age_questline_id": "questline.Questline_NewOnboardingStoneAge_DawnOfANewAge",
+      "tutorial_age_of_heroes_questline_id": "questline.Questline_NewOnboardingStoneAge_AgeOfHeroes",
+      "tutorial_follow_quest_book_encounter_id": "encounter.Panganea_1_3",
+      "tutorial_tesla_storm_event_encounter_id": "encounter.Panganea_3_9",
+      "tutorial_naya_recover_target_encounter_id": "encounter.Panganea_1_6",
+      "tutorial_queen_boudicca_offer_show_case_encounter_id": "encounter.Panganea_2_4",
+      "tutorial_queen_boudicca_offer_show_case_target_encounter_id": "encounter.Panganea_2_5",
+      "tutorial_spear_fighting_technology_id": "technology.Technology_StoneAge_SpearFighting",
+      "tutorial_city_hall_building_id": "building.Building_Tutorial_CityHall_Mammoths_2",
+      "tutorial_farm_building_id": "building.Building_StoneAge_Farm_Rural_1",
+      "tutorial_town_hall_building_id": "building.Building_StoneAge_City_CityHall_1",
+      "tutorial_browser_registration_prompt_ids": [
+        "browser_registration_prompt.FirstOptional",
+        "browser_registration_prompt.SecondOptional",
+        "browser_registration_prompt.Mandatory"
+      ],
+      "tutorial_hero_type_single_striker_encounter_id": "encounter.Panganea_1_3"
+    },
+    "building_group_sorting": [
+      "smallHome",
+      "averageHome",
+      "mediumHome",
+      "premiumHome",
+      "ruralFarm",
+      "domesticFarm",
+      "premiumFarm",
+      "averagePapyrusField",
+      "premiumPapyrusField",
+      "averageGoldMine",
+      "premiumGoldMine",
+      "averageRiceFarm",
+      "premiumRiceFarm",
+      "infantryBarracks",
+      "rangedBarracks",
+      "cavalryBarracks",
+      "stoneMason",
+      "artisan",
+      "tailor",
+      "papyrusPress",
+      "goldsmith",
+      "threadProcessor",
+      "silkWorkshop",
+      "clayProcessor",
+      "porcelainWorkshop",
+      "littleCulture",
+      "compactCulture",
+      "moderateCulture",
+      "largeCulture",
+      "premiumCulture",
+      "smallWell",
+      "smallIrrigation",
+      "irrigationStation",
+      "mediumIrrigation",
+      "channel",
+      "waterPump",
+      "oasis",
+      "fountain",
+      "workerHome",
+      "priestHome",
+      "premiumHome",
+      "jadeQuarry",
+      "obsidianQuarry",
+      "premiumQuarry",
+      "averageAviary",
+      "premiumAviary",
+      "maskSculptor",
+      "chronicler",
+      "ceremonyOutfitter",
+      "ritualCarver",
+      "coffeeBrewer",
+      "incenseMaker",
+      "oilPress",
+      "vintner",
+      "dryingRacks",
+      "premiumWorkshop",
+      "smallRitualSite",
+      "averageRitualSite",
+      "premiumRitualSite",
+      "sailorHome",
+      "averageBeehive",
+      "averagePier",
+      "premiumPier",
+      "tavern",
+      "expeditionPier",
+      "expeditionPort",
+      "premiumSailorPort",
+      "averageCamelFarm",
+      "averageMerchant",
+      "premiumMerchant",
+      "oasisIrrigation",
+      "premiumIrrigation",
+      "fisherHome",
+      "averageOliveGrove",
+      "averageVineyard",
+      "averageMasticGrove",
+      "premiumPlantation",
+      "heroAcademy"
+    ],
+    "incident": {
+      "incident_spawn_interval": 10800,
+      "incident_spawn_delay": 105,
+      "incident_spawn_delay_variance": 20,
+      "incident_skip_spawn_delay_after_offline_seconds": 3600,
+      "max_concurrent_incidents": 2,
+      "incident_cap": 3
+    },
+    "announcement_mark_as_read_after_days": "1209600s",
+    "player_name": {
+      "min_length": 4,
+      "max_length": 15,
+      "pattern": "^[0-9A-Za-z \\-.?*=áÁčČďĎéÉěĚňŇóÓřŘšŠťŤůŮúÚžŽíÍýÝäöüÄÖÜőŐűŰßÑñçÇÀàÂâÆæÈèÊêËëÎîÏïÔôŒœÙùÛûìòÌÒŁłŃńĆćŹźŻżĄąŚśĘęãõёъÃÕЁЪА-Яа-я]*$"
+    },
+    "construction_skip_cost_base": 5.5,
+    "construction_skip_cost_exponent": 0.6,
+    "upgrade_skip_cost_base": 5.5,
+    "upgrade_skip_cost_exponent": 0.6,
+    "expansion_skip_cost_base": 8.5,
+    "expansion_skip_cost_exponent": 0.6,
+    "negotiation_game_turn_cost": 25,
+    "crm": {
+      "poll_interval": "900s",
+      "max_content_fetch_delay": "10s",
+      "max_instant_content_fetch_delay": "5s"
+    },
+    "wonders": {
+      "gears_to_wonder_orb_exchange_rate": 200,
+      "orb_multi_purchase_amount": 10,
+      "maximum_wonder_level": 50,
+      "maximum_contribution_requests_per_level": 3,
+      "crate_research_point_amounts": [
+        3,
+        5,
+        10
+      ],
+      "promotion_runtime": "0s"
+    },
+    "event_multi_purchase_amount": 5,
+    "default_construction_slots": "construction_slots.default",
+    "max_happiness_level": 4,
+    "hero_deaths_to_stars": {
+      "0": 3,
+      "1": 2,
+      "2": 2,
+      "3": 1
+    },
+    "star_requirement_for_instant_play": 3,
+    "hero_unit_power_formula_definition_id": "formula.unit_power_hero",
+    "support_unit_power_formula_definition_id": "formula.unit_power_hero",
+    "app_rating_encounter_id": "encounter.Panganea_2_8",
+    "focus_stat_labels": {
+      "labels": [
+        {
+          "label": "low",
+          "upper_bound": 50.0
+        },
+        {
+          "label": "medium",
+          "upper_bound": 80.0
+        },
+        {
+          "label": "high",
+          "upper_bound": 999.0
+        }
+      ]
+    },
+    "focus_regen_stat_labels": {
+      "labels": [
+        {
+          "label": "low",
+          "upper_bound": 8.0
+        },
+        {
+          "label": "medium",
+          "upper_bound": 13.1
+        },
+        {
+          "label": "high",
+          "upper_bound": 999.0
+        }
+      ]
+    },
+    "default_support_units": {
+      "unit_type.Infantry": {
+        "definition_id": "unit.Unit_StoneAge_Player_Spearfighters",
+        "level": 1
+      },
+      "unit_type.Cavalry": {
+        "definition_id": "unit.Unit_StoneAge_Player_Cavalry",
+        "level": 1
+      },
+      "unit_type.Ranged": {
+        "definition_id": "unit.Unit_StoneAge_Player_Slingers",
+        "level": 1
+      },
+      "unit_type.Siege": {
+        "definition_id": "unit.Unit_StoneAge_Player_Siege",
+        "level": 1
+      },
+      "unit_type.HeavyInfantry": {
+        "definition_id": "unit.Unit_StoneAge_Player_HeavyInfantry",
+        "level": 1
+      }
+    },
+    "well_known_resources": [
+      "resource.coins",
+      "resource.food",
+      "resource.research_points",
+      "resource.deben",
+      "resource.papyrus",
+      "resource.gold_ore",
+      "resource.wu_zhu",
+      "resource.rice",
+      "resource.pennies",
+      "resource.fish",
+      "resource.honey",
+      "resource.cocoa",
+      "resource.jade",
+      "resource.obsidian",
+      "resource.feathers",
+      "resource.dirham",
+      "resource.gold_fal",
+      "resource.camel",
+      "resource.coffee_beans",
+      "resource.brass",
+      "resource.myrrh",
+      "resource.oil",
+      "resource.cotton",
+      "resource.ancient_egypt_deben",
+      "resource.ancient_egypt_papyrus",
+      "resource.ancient_egypt_gold_ore",
+      "resource.ancient_egypt_papyrus_scroll",
+      "resource.ancient_egypt_ceremonial_dress",
+      "resource.ancient_egypt_ankh",
+      "resource.ancient_egypt_golden_mask",
+      "resource.drachma",
+      "resource.olives",
+      "resource.grapes",
+      "resource.mastic",
+      "resource.octopus",
+      "resource.olive_oil",
+      "resource.laertes_wine",
+      "resource.dried_octopus",
+      "resource.homecoming_chrism",
+      "resource.homecoming_wine",
+      "resource.homecoming_feast"
+    ],
+    "daily_free_pull_notification_offers": [
+      "shop_offer.DailyFreePull_1"
+    ],
+    "expected_unit_power_formula_definition_id": "formula.expected_unit_power",
+    "season_pass_upselling_checkpoint": 10,
+    "resource_conversion": {
+      "min_conversion_factor": 0.01,
+      "med_conversion_factor": 0.1
+    },
+    "equipment_constants_definition_id": "equipment_constants.default",
+    "max_multi_auto_battle_count": 25,
+    "max_harbor_shop_purchase_count": 250,
+    "alliance_online_status_poll_interval": "120s",
+    "@type": "type.googleapis.com/ConstantsDefinitionDTO"
+  }
+]

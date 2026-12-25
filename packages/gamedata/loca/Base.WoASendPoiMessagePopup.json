@@ -1,0 +1,8 @@
+{
+  "Base.WoASendPoiMessagePopup.AddMessageLabel": [
+    "Add a message (optional):"
+  ],
+  "Base.WoASendPoiMessagePopup.Heading": [
+    "Send {0} to Atlantis Chat"
+  ]
+}

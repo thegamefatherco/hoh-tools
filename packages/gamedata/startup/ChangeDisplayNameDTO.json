@@ -1,0 +1,15 @@
+[
+  {
+    "last_change": "2026-11-20T07:59:03.637289Z",
+    "change_cost": {
+      "costs": [
+        {
+          "@type": "type.googleapis.com/ResourceDTO",
+          "definition_id": "resource.premium",
+          "amount": "200"
+        }
+      ]
+    },
+    "@type": "type.googleapis.com/ChangeDisplayNameDTO"
+  }
+]

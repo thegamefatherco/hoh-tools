@@ -1,0 +1,49 @@
+[
+  {
+    "definition_id": "role.allianceMinister",
+    "permission": [
+      "MANAGE_APPLICATIONS",
+      "INVITE",
+      "SETTINGS_CHANGE",
+      "WOA_MAP_MARKER",
+      "PIN_MESSAGE"
+    ],
+    "lower_rank": {
+      "definition_id": "role.allianceTrainee"
+    },
+    "@type": "type.googleapis.com/RoleDefinitionDTO"
+  },
+  {
+    "definition_id": "role.allianceLeader",
+    "permission": [
+      "MANAGE_APPLICATIONS",
+      "ROLE_CHANGE",
+      "KICK",
+      "SETTINGS_CHANGE",
+      "INVITE",
+      "ROLE_CHANGE_AFFECT_SAME_RANK",
+      "MANAGE_INTERNAL_MESSAGES",
+      "WOA_MAP_MARKER",
+      "SEND_BROADCAST",
+      "PIN_MESSAGE"
+    ],
+    "lower_rank": {
+      "definition_id": "role.allianceMinister",
+      "permission": [
+        "MANAGE_APPLICATIONS",
+        "INVITE",
+        "SETTINGS_CHANGE",
+        "WOA_MAP_MARKER",
+        "PIN_MESSAGE"
+      ],
+      "lower_rank": {
+        "definition_id": "role.allianceTrainee"
+      }
+    },
+    "@type": "type.googleapis.com/RoleDefinitionDTO"
+  },
+  {
+    "definition_id": "role.allianceTrainee",
+    "@type": "type.googleapis.com/RoleDefinitionDTO"
+  }
+]

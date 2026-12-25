@@ -1,0 +1,38 @@
+[
+  {
+    "event_id": "98417",
+    "alliance_id": "3601",
+    "version": "2026-12-18T17:04:50.007733Z",
+    "vp": 104618.18,
+    "vp_generation_rate": 0.40555558,
+    "last_vp_generation": "2026-12-18T17:03:10.005408Z",
+    "@type": "type.googleapis.com/WoAAlliancePush"
+  },
+  {
+    "event_id": "98417",
+    "alliance_id": "4301",
+    "version": "2026-12-18T16:49:32.004842Z",
+    "vp": 46331.723,
+    "vp_generation_rate": 0.11111111,
+    "last_vp_generation": "2026-12-18T16:49:14.004322Z",
+    "@type": "type.googleapis.com/WoAAlliancePush"
+  },
+  {
+    "event_id": "98417",
+    "alliance_id": "12606",
+    "version": "2026-12-18T17:03:10.005408Z",
+    "vp": 279568.0,
+    "vp_generation_rate": 2.538889,
+    "last_vp_generation": "2026-12-18T17:03:10.005408Z",
+    "@type": "type.googleapis.com/WoAAlliancePush"
+  },
+  {
+    "event_id": "98417",
+    "alliance_id": "24001",
+    "version": "2026-12-18T16:49:14.004322Z",
+    "vp": 315194.2,
+    "vp_generation_rate": 2.5777779,
+    "last_vp_generation": "2026-12-18T16:49:14.004322Z",
+    "@type": "type.googleapis.com/WoAAlliancePush"
+  }
+]

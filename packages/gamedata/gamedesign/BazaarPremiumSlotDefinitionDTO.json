@@ -1,0 +1,178 @@
+[
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_12",
+    "order": 12,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-190"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_11",
+    "order": 11,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-190"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_14",
+    "order": 14,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-190"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_13",
+    "order": 13,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-190"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_10",
+    "order": 10,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-190"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_1",
+    "order": 1,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-50"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_3",
+    "order": 3,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-120"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_2",
+    "order": 2,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-90"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_5",
+    "order": 5,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-190"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_4",
+    "order": 4,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-150"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_7",
+    "order": 7,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-190"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_6",
+    "order": 6,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-190"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_9",
+    "order": 9,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-190"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_8",
+    "order": 8,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-190"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_16",
+    "order": 16,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-190"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  },
+  {
+    "id": "bazaar_premium_slot.BazaarPremiumSlot_15",
+    "order": 15,
+    "resource_changes": [
+      {
+        "definition_id": "resource.premium",
+        "amount": "-190"
+      }
+    ],
+    "@type": "type.googleapis.com/BazaarPremiumSlotDefinitionDTO"
+  }
+]

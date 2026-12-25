@@ -1,0 +1,33 @@
+---
+title: Team planner
+description: Plan a team for every battle of a Treasure Hunt tier, around Exhaustion.
+---
+
+The **Treasure Hunt planner** is a tool of the [browser extension](/docs/treasure-hunt/extension). It picks a team from your heroes for every battle of a tier at once, so your best heroes are rested when you need them.
+
+## Exhaustion
+
+Every tier has an Exhaustion number, from 1 (Rookie) to 6 (Legend I). With Exhaustion 5, a hero used in battle 1 can fight again in battle 6. Negotiations (healing shrines) are not battles, so they don't count.
+
+## Plan a tier
+
+1. Open or reload the game, so the extension can read your heroes, gear and Treasure Hunt progress.
+2. Pick the tool from the menu at the top of the panel, then pick a **tier**. If you are in the middle of a hunt, yours is already picked.
+3. Choose where to **start**: where you are, or any battle. From where you are, heroes who are still exhausted are left out until they are rested, and defeated heroes until after the next shrine.
+4. Click **Plan teams**. It takes a few seconds.
+
+The plan stays on screen while you fight. If a battle goes differently, click **Plan teams** again.
+
+**Gear this team** opens the battle in the Team optimizer with the heroes placed, to find the best equipment for them.
+
+## How teams are chosen
+
+- **Battles against enemy heroes come first.** An enemy hero counts as three regular squads, both for how hard a battle is and for which colours are good against it. Harder battles get stronger teams.
+- **Hero strength** is an estimate from the game's own Treasure Hunt tier list, the hero's level, ascension and awakening, the colour matchup and the gear the hero wears now.
+- **Balanced teams.** A team without a Defender, or without a Healer or Supporter, counts as 15% weaker for each.
+
+The planner doesn't simulate battles. It doesn't know about hero synergies, or health lost in earlier battles.
+
+## Empty slots
+
+With Exhaustion 5 you need about 25 usable heroes to fill every team: 5 for each battle until the first ones are rested. With fewer, some slots stay empty. Ambrosia lets an exhausted hero fill one.

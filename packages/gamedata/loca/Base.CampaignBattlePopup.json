@@ -1,0 +1,34 @@
+{
+  "Base.CampaignBattlePopup.Adversaries": [
+    "Adversaries"
+  ],
+  "Base.CampaignBattlePopup.AutoVictory": [
+    "Auto Victory"
+  ],
+  "Base.CampaignBattlePopup.Continue": [
+    "Continue"
+  ],
+  "Base.CampaignBattlePopup.FirstVictoryBonus": [
+    "1st Victory Bonus"
+  ],
+  "Base.CampaignBattlePopup.MissingStarsRequirement": [
+    "You need {0} star for encounter {1} to unlock this feature.",
+    "You need {0} stars for encounter {1} to unlock this feature."
+  ],
+  "Base.CampaignBattlePopup.Restrictions": [
+    "Restrictions"
+  ],
+  "Base.CampaignBattlePopup.RestrictionsDescription": [
+    "This battlefield restricts the available heroes which are able to participate in the battle."
+  ],
+  "Base.CampaignBattlePopup.Stage": [
+    "Stage",
+    "Stages"
+  ],
+  "Base.CampaignBattlePopup.Stars": [
+    "Stars"
+  ],
+  "Base.CampaignBattlePopup.WavesCount": [
+    "Waves: {0}"
+  ]
+}

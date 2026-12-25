@@ -1,0 +1,22 @@
+[
+  {
+    "city_incidents": [
+      {
+        "city_definition_id": "city.City_Capital",
+        "incidents": [
+          {
+            "id": "5635626",
+            "definition_id": "incident.Incident_ByzantineEra_Capital_Chest_2",
+            "city_definition_id": "city.City_Capital",
+            "spot": 10,
+            "spawned_at": "2026-12-18T10:39:42.623778Z"
+          }
+        ]
+      },
+      {
+        "city_definition_id": "city.City_Arabia_Petra"
+      }
+    ],
+    "@type": "type.googleapis.com/PlayerIncidentsDTO"
+  }
+]

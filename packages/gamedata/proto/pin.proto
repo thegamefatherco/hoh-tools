@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+enum PinnedItemType {
+  PinnedItemType_HERO = 0;
+  PinnedItemType_EQUIPMENT = 1;
+  PinnedItemType_RELIC = 2;
+}
+
+message PinPush {
+  repeated PinnedItemDTO pinned_items = 1;
+}
+
+message PinnedItemDTO {
+  PinnedItemType type = 1;
+  string definition_id = 2;
+  int64 item_id = 3;
+}
+
+message TogglePinnedRequest {
+  PinnedItemType type = 1;
+  string definition_id = 2;
+  int64 item_id = 3;
+  bool is_pinned = 4;
+}

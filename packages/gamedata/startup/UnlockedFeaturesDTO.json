@@ -1,0 +1,63 @@
+[
+  {
+    "player": {
+      "id": "26820",
+      "name": "facelessvoid",
+      "portrait_id": 88,
+      "age": "age.ByzantineEra",
+      "locale": "en_DK"
+    },
+    "features": [
+      {},
+      {
+        "feature": "UnlockableFeatureConstant_EVENTS"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_TREASURE_HUNT"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_SEASON_PASS"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_PVP"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_RIFT"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_BATTLE_SPEED_UP"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_AUTO_BATTLE"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_EVENT_CITIES"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_RELICS"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_CHRONO_SHOP"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_EQUIPMENT"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_EQUIPMENT_MODE_2"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_EQUIPMENT_MODE_3"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_ELITEARENA"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_PRIVATE_CHAT"
+      },
+      {
+        "feature": "UnlockableFeatureConstant_PANTHEON"
+      }
+    ],
+    "@type": "type.googleapis.com/UnlockedFeaturesDTO"
+  }
+]

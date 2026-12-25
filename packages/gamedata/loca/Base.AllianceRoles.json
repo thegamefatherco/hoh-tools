@@ -1,0 +1,11 @@
+{
+  "Base.AllianceRoles.allianceLeader_Name": [
+    "Leader"
+  ],
+  "Base.AllianceRoles.allianceMinister_Name": [
+    "Officer"
+  ],
+  "Base.AllianceRoles.allianceTrainee_Name": [
+    "Member"
+  ]
+}

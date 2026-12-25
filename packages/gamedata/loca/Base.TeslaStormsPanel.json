@@ -1,0 +1,35 @@
+{
+  "Base.TeslaStormsPanel.CurrentStage": [
+    "Current stage"
+  ],
+  "Base.TeslaStormsPanel.Description": [
+    "Select a color to fight in Tesla Storm"
+  ],
+  "Base.TeslaStormsPanel.Drops": [
+    "Drops"
+  ],
+  "Base.TeslaStormsPanel.DropsSubline": [
+    "Higher stages drop rarer rewards"
+  ],
+  "Base.TeslaStormsPanel.FirstTimeReward": [
+    "First time reward"
+  ],
+  "Base.TeslaStormsPanel.NoHeroForSelectedColor": [
+    "You need at least 1 hero of this color in order to fight here."
+  ],
+  "Base.TeslaStormsPanel.OnlySpecificColorHeroes": [
+    "{0} hero challenge"
+  ],
+  "Base.TeslaStormsPanel.RecommendedHeroes": [
+    "Recommended heroes"
+  ],
+  "Base.TeslaStormsPanel.StageNumber": [
+    "Stage {0}"
+  ],
+  "Base.TeslaStormsPanel.SuggestedBattlePower": [
+    "Suggested BP:"
+  ],
+  "Base.TeslaStormsPanel.TeslaStorms": [
+    "Tesla Storms"
+  ]
+}

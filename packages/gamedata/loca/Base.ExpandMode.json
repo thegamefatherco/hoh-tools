@@ -1,0 +1,11 @@
+{
+  "Base.ExpandMode.SelectExpansion": [
+    "Please select the expansion you want to unlock."
+  ],
+  "Base.ExpandMode.UnlockPremiumExpansionConfirmation": [
+    "Do you want to spend {0} to unlock this expansion?"
+  ],
+  "Base.ExpandMode.UnlockRegularExpansionConfirmation": [
+    "Do you want to unlock this expansion?"
+  ]
+}

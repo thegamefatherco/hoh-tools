@@ -4,6 +4,7 @@ import { useMemo } from "react";
 
 import { AnalysisPanel } from "./analysis-panel";
 import { ItemPool } from "./item-pool";
+import type { LiveGame } from "./session";
 import { SetupBar } from "./setup-bar";
 import type { SolverWorker } from "./solver-client";
 import { TurnPanel } from "./turn-panel";
@@ -12,15 +13,20 @@ import { useNegotiation } from "./use-negotiation";
 const NO_ITEMS: readonly number[] = [];
 
 /**
- * The solver page. Client-only: it reads local storage and runs a web worker.
- * `createWorker` must be a stable (module-level) function; it starts the solver worker.
+ * The solver page (client-only). `createWorker` must be module-level; `liveGame` (extension
+ * only) switches to the game's encounter and fills played turns.
  */
 export const NegotiationSolver = ({
   createWorker,
+  liveGame = null,
 }: {
   createWorker: () => SolverWorker;
+  liveGame?: LiveGame | null;
 }) => {
-  const { dispatch, game, session, status } = useNegotiation(createWorker);
+  const { dispatch, game, session, status } = useNegotiation(
+    createWorker,
+    liveGame
+  );
   const { history, result, setup } = session;
   const turnsPlayed = history.length;
 

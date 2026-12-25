@@ -1,0 +1,73 @@
+[
+  {
+    "id": "customization_collection.CustomizationCollection_TreasureHunt_1",
+    "customization_definition_ids": [
+      "building_customization.BuildingCustomization_TreasureHunt_PirateDen",
+      "building_customization.BuildingCustomization_TreasureHunt_BelltowerCottage",
+      "building_customization.BuildingCustomization_TreasureHunt_SugarcaneDistillery",
+      "building_customization.BuildingCustomization_TreasureHunt_ScallywagsShanty",
+      "building_customization.BuildingCustomization_TreasureHunt_CoconutTree",
+      "building_customization.BuildingCustomization_TreasureHunt_HammockTrees",
+      "building_customization.BuildingCustomization_TreasureHunt_RobberCrab",
+      "building_customization.BuildingCustomization_TreasureHunt_SkullHome",
+      "building_customization.BuildingCustomization_TreasureHunt_TropicalFruitFarm",
+      "building_customization.BuildingCustomization_TreasureHunt_CrowsInn",
+      "building_customization.BuildingCustomization_TreasureHunt_VoodooHead",
+      "building_customization.BuildingCustomization_TreasureHunt_JollyRoger",
+      "building_customization.BuildingCustomization_TreasureHunt_LongNine",
+      "building_customization.BuildingCustomization_TreasureHunt_TreasureTrove",
+      "building_customization.BuildingCustomization_TreasureHunt_SparklingFortune"
+    ],
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_CustomizationCollection_TreasureHunt_1",
+        "type": "feature",
+        "name": "event.TreasureHunt"
+      }
+    ],
+    "@type": "type.googleapis.com/CustomizationCollectionDefinitionDTO"
+  },
+  {
+    "id": "customization_collection.CustomizationCollection_WorldFair2024_1",
+    "customization_definition_ids": [
+      "building_customization.BuildingCustomization_EventWorldFair2024_Home_Small",
+      "building_customization.BuildingCustomization_EventWorldFair2024_Home_Average",
+      "building_customization.BuildingCustomization_EventWorldFair2024_Farm_Rural",
+      "building_customization.BuildingCustomization_EventWorldFair2024_Farm_Domestic",
+      "building_customization.BuildingCustomization_EventWorldFair2024_CultureSite_Moderate"
+    ],
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_CustomizationCollection_WorldFair2024_1",
+        "type": "inGameEvent",
+        "name": "event.WorldFair_2024",
+        "order": 1000
+      }
+    ],
+    "@type": "type.googleapis.com/CustomizationCollectionDefinitionDTO"
+  },
+  {
+    "id": "customization_collection.CustomizationCollection_EventWinter_1",
+    "customization_definition_ids": [
+      "building_customization.BuildingCustomization_EventWinter_Home_Small",
+      "building_customization.BuildingCustomization_EventWinter_Home_Average",
+      "building_customization.BuildingCustomization_EventWinter_Farm_Rural",
+      "building_customization.BuildingCustomization_EventWinter_Farm_Domestic",
+      "building_customization.BuildingCustomization_EventWinter_CultureSite_Little",
+      "building_customization.BuildingCustomization_EventWinter_CultureSite_Compact",
+      "building_customization.BuildingCustomization_EventWinter_CultureSite_Moderate"
+    ],
+    "components": [
+      {
+        "@type": "type.googleapis.com/OriginComponentDTO",
+        "id": "OriginComponent_CustomizationCollection_EventWinter_1",
+        "type": "inGameEvent",
+        "name": "event.Event_Winter",
+        "order": 2000
+      }
+    ],
+    "@type": "type.googleapis.com/CustomizationCollectionDefinitionDTO"
+  }
+]

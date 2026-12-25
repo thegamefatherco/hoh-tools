@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+import "ingame_event.proto";
+import "init.proto";
+
+message RewardLaneEventCollectRequest {
+  int64 event_id = 2;
+  string reward_lane_event_component_id = 3;
+  int32 progress = 4;
+}
+
+message RewardLaneEventCollectAllRequest {
+  int64 event_id = 1;
+  string reward_lane_event_component_id = 2;
+}
+
+message RewardLaneEventStateDTO {
+  repeated int32 collected_rewards = 1;
+  int32 progress_at_event_end = 2;
+}
+
+message RewardLaneEventComponentDTO {
+  string definition_id = 1;
+  string progress_resource_definition_id = 2;
+  map<int32, ActionComponentDTO> rewards = 3;
+  InGameEventStateDTO minimum_state_to_collect = 4;
+  string primary_reward_resource_definition_id = 5;
+}

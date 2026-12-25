@@ -1,0 +1,14 @@
+{
+  "Base.TreasureHuntMilestonePanel.MilestonesHeading": [
+    "Alliance Checkpoint Rewards"
+  ],
+  "Base.TreasureHuntMilestonePanel.MilestonesSubline": [
+    "Contribute points based on your current difficulty:"
+  ],
+  "Base.TreasureHuntMilestonePanel.PointsLabel": [
+    "Points per Encounter:"
+  ],
+  "Base.TreasureHuntMilestonePanel.ShopDescription": [
+    "The Treasure Hunt Shop offers items in exchange for Doubloons"
+  ]
+}

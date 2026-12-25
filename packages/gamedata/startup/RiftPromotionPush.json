@@ -1,0 +1,146 @@
+[
+  {
+    "promotion": [
+      {
+        "id": "1256732",
+        "asset_id": "rift_promotion.SeasonPass_32_Special_5_1",
+        "valid_from": "2026-12-16T13:00:39.375404Z",
+        "valid_until": "1970-01-01T00:00:00Z",
+        "promoted_hero_definition_ids": [
+          "hero.QueenVictoria"
+        ],
+        "affected_rift_definition_ids": [
+          "rift.SeasonPass_32"
+        ],
+        "display_heroes": [
+          "hero.QueenVictoria",
+          "hero.MrsHudson"
+        ],
+        "display_priority": 100,
+        "chance_multiplier": 10.0,
+        "guaranteed_pull_after": 1,
+        "persistence_group": "SeasonPass_5",
+        "promoted_definition_ids": [
+          "hero.QueenVictoria"
+        ],
+        "display_definitions": [
+          "hero.QueenVictoria",
+          "hero.MrsHudson"
+        ]
+      },
+      {
+        "id": "1256733",
+        "asset_id": "rift_promotion.SeasonPass_32_Special_4_1",
+        "valid_from": "2026-12-16T13:00:39.375404Z",
+        "valid_until": "1970-01-01T00:00:00Z",
+        "promoted_hero_definition_ids": [
+          "hero.MrsHudson"
+        ],
+        "affected_rift_definition_ids": [
+          "rift.SeasonPass_32"
+        ],
+        "chance_multiplier": 10.0,
+        "guaranteed_pull_after": 1,
+        "persistence_group": "SeasonPass_4",
+        "promoted_definition_ids": [
+          "hero.MrsHudson"
+        ]
+      },
+      {
+        "id": "1269362",
+        "asset_id": "rift_promotion.SingleHeroRateUp_AlexanderTheGreat",
+        "valid_from": "2026-12-18T12:00:28.379778Z",
+        "valid_until": "1970-01-01T00:00:00Z",
+        "promoted_hero_definition_ids": [
+          "hero.AlexanderTheGreat"
+        ],
+        "affected_rift_definition_ids": [
+          "rift.Common"
+        ],
+        "display_heroes": [
+          "hero.AlexanderTheGreat"
+        ],
+        "display_priority": 90,
+        "display_padding": 1,
+        "chance_multiplier": 10.0,
+        "guaranteed_pull_after": 1,
+        "display_highlight_in_client": true,
+        "promoted_definition_ids": [
+          "hero.AlexanderTheGreat"
+        ],
+        "display_definitions": [
+          "hero.AlexanderTheGreat"
+        ]
+      },
+      {
+        "id": "1262105",
+        "asset_id": "rift_promotion.EventCity_Arabia_Special_5_1",
+        "valid_from": "2026-12-17T12:06:57.977099Z",
+        "valid_until": "1970-01-01T00:00:00Z",
+        "promoted_hero_definition_ids": [
+          "hero.Saladin",
+          "hero.HarunAlRashid"
+        ],
+        "affected_rift_definition_ids": [
+          "rift.Arabia"
+        ],
+        "display_heroes": [
+          "hero.Saladin",
+          "hero.HarunAlRashid",
+          "hero.Scheherazade"
+        ],
+        "display_priority": 100,
+        "chance_multiplier": 10.0,
+        "guaranteed_pull_after": 1,
+        "persistence_group": "EventCity_Arabia_5",
+        "promoted_definition_ids": [
+          "hero.Saladin",
+          "hero.HarunAlRashid"
+        ],
+        "display_definitions": [
+          "hero.Saladin",
+          "hero.HarunAlRashid",
+          "hero.Scheherazade"
+        ]
+      },
+      {
+        "id": "1262106",
+        "asset_id": "rift_promotion.EventCity_Arabia_Special_4_1",
+        "valid_from": "2026-12-17T12:06:57.977099Z",
+        "valid_until": "1970-01-01T00:00:00Z",
+        "promoted_hero_definition_ids": [
+          "hero.Scheherazade"
+        ],
+        "affected_rift_definition_ids": [
+          "rift.Arabia"
+        ],
+        "chance_multiplier": 10.0,
+        "guaranteed_pull_after": 2,
+        "persistence_group": "EventCity_Arabia_4",
+        "promoted_definition_ids": [
+          "hero.Scheherazade"
+        ]
+      },
+      {
+        "id": "1262107",
+        "asset_id": "rift_promotion.EventCity_Arabia_Generic_1",
+        "valid_from": "2026-12-17T12:06:57.977099Z",
+        "valid_until": "1970-01-01T00:00:00Z",
+        "promoted_hero_definition_ids": [
+          "hero.OttomanGeneral",
+          "hero.CyrusTheGreat"
+        ],
+        "affected_rift_definition_ids": [
+          "rift.Arabia"
+        ],
+        "display_priority": 50,
+        "chance_multiplier": 3.0,
+        "promoted_definition_ids": [
+          "hero.OttomanGeneral",
+          "hero.CyrusTheGreat"
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/RiftPromotionPush"
+  }
+]

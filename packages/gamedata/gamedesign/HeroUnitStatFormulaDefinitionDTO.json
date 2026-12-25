@@ -1,0 +1,230 @@
+[
+  {
+    "id": "unit_stat_formula.noScaling",
+    "fallback": {
+      "level_factor": {},
+      "ascension_level_factor": {}
+    },
+    "@type": "type.googleapis.com/HeroUnitStatFormulaDefinitionDTO"
+  },
+  {
+    "id": "unit_stat_formula.attack",
+    "fallback": {
+      "level_factor": {
+        "raw_value": "3932"
+      },
+      "ascension_level_factor": {}
+    },
+    "formula_by_rarity": {
+      "unit_rarity.5": {
+        "level_factor": {
+          "raw_value": "2949"
+        },
+        "ascension_level_factor": {
+          "raw_value": "13107"
+        }
+      },
+      "unit_rarity.4": {
+        "level_factor": {
+          "raw_value": "2949"
+        },
+        "ascension_level_factor": {
+          "raw_value": "13107"
+        }
+      },
+      "unit_rarity.3": {
+        "level_factor": {
+          "raw_value": "2949"
+        },
+        "ascension_level_factor": {
+          "raw_value": "13107"
+        }
+      },
+      "unit_rarity.2": {
+        "level_factor": {
+          "raw_value": "2949"
+        },
+        "ascension_level_factor": {
+          "raw_value": "13107"
+        }
+      }
+    },
+    "@type": "type.googleapis.com/HeroUnitStatFormulaDefinitionDTO"
+  },
+  {
+    "id": "unit_stat_formula.baseDamage",
+    "fallback": {
+      "level_factor": {
+        "raw_value": "3047"
+      },
+      "ascension_level_factor": {}
+    },
+    "formula_by_rarity": {
+      "unit_rarity.5": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      },
+      "unit_rarity.4": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      },
+      "unit_rarity.3": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      },
+      "unit_rarity.2": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      }
+    },
+    "@type": "type.googleapis.com/HeroUnitStatFormulaDefinitionDTO"
+  },
+  {
+    "id": "unit_stat_formula.shield",
+    "fallback": {
+      "level_factor": {
+        "raw_value": "3047"
+      },
+      "ascension_level_factor": {}
+    },
+    "formula_by_rarity": {
+      "unit_rarity.5": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      },
+      "unit_rarity.4": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      },
+      "unit_rarity.3": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      },
+      "unit_rarity.2": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      }
+    },
+    "@type": "type.googleapis.com/HeroUnitStatFormulaDefinitionDTO"
+  },
+  {
+    "id": "unit_stat_formula.defense",
+    "fallback": {
+      "level_factor": {
+        "raw_value": "3932"
+      },
+      "ascension_level_factor": {}
+    },
+    "formula_by_rarity": {
+      "unit_rarity.5": {
+        "level_factor": {
+          "raw_value": "2949"
+        },
+        "ascension_level_factor": {
+          "raw_value": "13107"
+        }
+      },
+      "unit_rarity.4": {
+        "level_factor": {
+          "raw_value": "2949"
+        },
+        "ascension_level_factor": {
+          "raw_value": "13107"
+        }
+      },
+      "unit_rarity.3": {
+        "level_factor": {
+          "raw_value": "2949"
+        },
+        "ascension_level_factor": {
+          "raw_value": "13107"
+        }
+      },
+      "unit_rarity.2": {
+        "level_factor": {
+          "raw_value": "2949"
+        },
+        "ascension_level_factor": {
+          "raw_value": "13107"
+        }
+      }
+    },
+    "@type": "type.googleapis.com/HeroUnitStatFormulaDefinitionDTO"
+  },
+  {
+    "id": "unit_stat_formula.hitPoints",
+    "fallback": {
+      "level_factor": {
+        "raw_value": "3047"
+      },
+      "ascension_level_factor": {}
+    },
+    "formula_by_rarity": {
+      "unit_rarity.5": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      },
+      "unit_rarity.4": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      },
+      "unit_rarity.3": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      },
+      "unit_rarity.2": {
+        "level_factor": {
+          "raw_value": "2621"
+        },
+        "ascension_level_factor": {
+          "raw_value": "3932"
+        }
+      }
+    },
+    "@type": "type.googleapis.com/HeroUnitStatFormulaDefinitionDTO"
+  }
+]

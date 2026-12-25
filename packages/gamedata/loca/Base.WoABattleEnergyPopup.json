@@ -1,0 +1,20 @@
+{
+  "Base.WoABattleEnergyPopup.AtCapacityWarning": [
+    "Spend energy in {0} to save your +1."
+  ],
+  "Base.WoABattleEnergyPopup.AvailableHint": [
+    "Available in:"
+  ],
+  "Base.WoABattleEnergyPopup.EnergyAtCapacity": [
+    "Your Atlantis Energy is already full!"
+  ],
+  "Base.WoABattleEnergyPopup.Header": [
+    "Get more Atlantis Energy!"
+  ],
+  "Base.WoABattleEnergyPopup.PurchasesLeft": [
+    "Purchases left today: {0}/{1}"
+  ],
+  "Base.WoABattleEnergyPopup.RegenTimer": [
+    "+1 in {0}"
+  ]
+}

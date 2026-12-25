@@ -1,0 +1,20 @@
+{
+  "Base.PiggyBankPopup.AmountWithCheckmark": [
+    "{0} <sprite name=icon_checkmark_brown>"
+  ],
+  "Base.PiggyBankPopup.Bonus": [
+    "Bonus"
+  ],
+  "Base.PiggyBankPopup.BuyAmountLeft": [
+    "{0} left"
+  ],
+  "Base.PiggyBankPopup.Full": [
+    "Full!"
+  ],
+  "Base.PiggyBankPopup.HelpText": [
+    "{0} to fill the vault with {1} and then buy it."
+  ],
+  "Base.PiggyBankPopup.HelpTextFull": [
+    "The vault is full! Hurry up and open it!"
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "group": "TreasureHunt",
+    "unlocked_difficulty": 6,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerStoredStateDTO"
+  },
+  {
+    "group": "TreasureHunt",
+    "unlocked_difficulty": 6,
+    "@type": "type.googleapis.com/HeroTreasureHuntPlayerStoredStateDTO"
+  }
+]

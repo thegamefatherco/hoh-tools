@@ -1,0 +1,101 @@
+[
+  {
+    "id": "battle_constants.default",
+    "max_battle_duration": "120s",
+    "attack_calculation_values": {
+      "min_random_attack_factor": {
+        "raw_value": "56361"
+      },
+      "max_random_attack_factor": {
+        "raw_value": "62259"
+      },
+      "attack_exponent": {
+        "raw_value": "65536"
+      }
+    },
+    "formula_fallback_by_stat": {
+      "unit_stat.Attack": "unit_stat_formula.attack",
+      "unit_stat.Defense": "unit_stat_formula.defense",
+      "unit_stat.BaseDamage": "unit_stat_formula.baseDamage",
+      "unit_stat.MaxHitPoints": "unit_stat_formula.hitPoints",
+      "unit_stat.Shield": "unit_stat_formula.shield"
+    },
+    "fallback_formula_definition_id": "unit_stat_formula.noScaling",
+    "splash_damage_exponent": {
+      "raw_value": "-52429"
+    },
+    "speed_up_option_feature": 1.5,
+    "speed_up_option_benefit": 2.0,
+    "use_bidirectional_color_factor": true,
+    "unit_stat_fallbacks": {
+      "unit_stat.SplashDamageDivisor": {
+        "raw_value": "65536"
+      },
+      "unit_stat.MaxFocus": {
+        "raw_value": "6553600"
+      },
+      "unit_stat.AttackBuffTakenAmp": {},
+      "unit_stat.DefenseDebuffGivenAmp": {},
+      "unit_stat.BleedDamageAmp": {},
+      "unit_stat.PoisonDamageTakenAmp": {},
+      "unit_stat.AoeDamageTakenAmp": {},
+      "unit_stat.LightningDamageTakenAmp": {},
+      "unit_stat.StatusEffectDurationAmp": {},
+      "unit_stat.DefenseBuffGivenAmp": {},
+      "unit_stat.StunDurationAmp": {},
+      "unit_stat.HealTakenAmp": {},
+      "unit_stat.BurnDamageTakenAmp": {},
+      "unit_stat.SingleTargetDamageAmp": {},
+      "unit_stat.FrostDamageAmp": {},
+      "unit_stat.FrostDamageTakenAmp": {},
+      "unit_stat.StormcastDamageTakenAmp": {},
+      "unit_stat.LightningDamageAmp": {},
+      "unit_stat.ShieldTakenAmp": {},
+      "unit_stat.SingleTargetDamageTakenAmp": {},
+      "unit_stat.AuraRangeAmp": {},
+      "unit_stat.DefenseDebuffTakenAmp": {},
+      "unit_stat.FocusRegen": {},
+      "unit_stat.AoeDamageAmp": {},
+      "unit_stat.CritHealChance": {},
+      "unit_stat.BasicAttackDamageTakenAmp": {},
+      "unit_stat.StormcastDamageAmp": {},
+      "unit_stat.HealGivenAmp": {},
+      "unit_stat.SquadRows": {
+        "raw_value": "65536"
+      },
+      "unit_stat.StunDurationTakenAmp": {},
+      "unit_stat.SquadSize": {
+        "raw_value": "65536"
+      },
+      "unit_stat.BleedDamageTakenAmp": {},
+      "unit_stat.ExpectedSquadSize": {
+        "raw_value": "65536"
+      },
+      "unit_stat.BurnDamageAmp": {},
+      "unit_stat.DotDamageTakenAmp": {},
+      "unit_stat.ShieldGivenAmp": {},
+      "unit_stat.PoisonDamageAmp": {},
+      "unit_stat.Shield": {},
+      "unit_stat.AttackBuffGivenAmp": {},
+      "unit_stat.InitialFocusInSecondsBonus": {},
+      "unit_stat.DotDamageAmp": {},
+      "unit_stat.BaseDamage": {
+        "raw_value": "5898240"
+      },
+      "unit_stat.DefenseBuffTakenAmp": {},
+      "unit_stat.Focus": {},
+      "unit_stat.BasicAttackDamageAmp": {}
+    },
+    "status_effect_interactions_ids": [
+      "battle_status_effect_interaction.DousedBurnExplosion"
+    ],
+    "joystick_battle_config": {
+      "influence_circle_radius": 4.0,
+      "min_follower_distance": 1.0,
+      "max_follower_distance": 1.75,
+      "min_follower_spacing": 1.0
+    },
+    "temporary_unit_id_base": 10000,
+    "@type": "type.googleapis.com/HeroBattleConstantsDefinitionDTO"
+  }
+]

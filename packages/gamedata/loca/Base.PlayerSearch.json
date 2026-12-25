@@ -1,0 +1,77 @@
+{
+  "Base.PlayerSearch.CloseSearch": [
+    "Clear Search"
+  ],
+  "Base.PlayerSearch.ColumnProgress": [
+    "Progress"
+  ],
+  "Base.PlayerSearch.EndOfSearchResults": [
+    "End of search results"
+  ],
+  "Base.PlayerSearch.FilterAthLabel": [
+    "Min. Treasure Hunt"
+  ],
+  "Base.PlayerSearch.FilterBattlepowerLabel": [
+    "Battle Power"
+  ],
+  "Base.PlayerSearch.FilterBattlepowerMax": [
+    "Max"
+  ],
+  "Base.PlayerSearch.FilterBattlepowerMin": [
+    "Min"
+  ],
+  "Base.PlayerSearch.FilterEraLabel": [
+    "Min. Age"
+  ],
+  "Base.PlayerSearch.FilterExcludeInAllianceLabel": [
+    "Exclude Players already in an Alliance"
+  ],
+  "Base.PlayerSearch.FilterLookingForAllianceLabel": [
+    "Only show Players looking for an Alliance"
+  ],
+  "Base.PlayerSearch.FilterPvPLabel": [
+    "Minimum Arena Tier"
+  ],
+  "Base.PlayerSearch.FilterShowActiveLabel": [
+    "Only show active Players"
+  ],
+  "Base.PlayerSearch.FilterTierOption": [
+    "{0}: {1}"
+  ],
+  "Base.PlayerSearch.InvitationSent": [
+    "Invite sent!"
+  ],
+  "Base.PlayerSearch.InvitedMarker": [
+    "Previously invited"
+  ],
+  "Base.PlayerSearch.PlayerSearchFieldPlaceholderText": [
+    "Search Player Name or #ID"
+  ],
+  "Base.PlayerSearch.PlayerSearchTitle": [
+    "Player Search"
+  ],
+  "Base.PlayerSearch.PlayersFoundByIdTitle": [
+    "Players found by id"
+  ],
+  "Base.PlayerSearch.PlayersFoundByNameTitle": [
+    "Players found by name"
+  ],
+  "Base.PlayerSearch.SearchHelpDescription": [
+    "Per default, the player search displays other active players that are within a similar power range as you are. Optionally, you can display players that speak any language.\n\nWhen searching for players using a name, the search will show you all players whose name is similar to the search term.\n\nIt is also possible to search a player by the player id, in which case the number must be prefixed with a #.\n"
+  ],
+  "Base.PlayerSearch.SearchHelpTitle": [
+    "Player search"
+  ],
+  "Base.PlayerSearch.SearchTermTooShortMessage": [
+    "Search term must be at least 3 characters long"
+  ],
+  "Base.PlayerSearch.SolvedTreasureHuntEncounters": [
+    "Solved Treasure Hunt Encounters"
+  ],
+  "Base.PlayerSearch.SuggestionListTitle": [
+    "Suggested Players"
+  ],
+  "Base.PlayerSearch.ToggleAllLanguages": [
+    "All languages"
+  ]
+}

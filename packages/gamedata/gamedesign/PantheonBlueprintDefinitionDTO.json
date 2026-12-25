@@ -1,0 +1,4706 @@
+[
+  {
+    "id": "pantheon_blueprint.Healer",
+    "layers": [
+      {
+        "layer_index": 1,
+        "node_definition_ids": [
+          "pantheon_node.layer1_node1_Healer",
+          "pantheon_node.layer1_node2_Healer",
+          "pantheon_node.layer1_node3_Healer",
+          "pantheon_node.layer1_node4_Healer"
+        ],
+        "select_node_action": [
+          {
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-50",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-50",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 2,
+        "node_definition_ids": [
+          "pantheon_node.layer2_node1_Healer",
+          "pantheon_node.layer2_node2_Healer",
+          "pantheon_node.layer2_node3_Healer",
+          "pantheon_node.layer2_node4_Healer"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 1,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-60",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 1,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-60",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 3,
+        "node_definition_ids": [
+          "pantheon_node.layer3_node1_Healer",
+          "pantheon_node.layer3_node2_Healer",
+          "pantheon_node.layer3_node3_Healer",
+          "pantheon_node.layer3_node4_Healer"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 2,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-20",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 2,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-20",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 4,
+        "node_definition_ids": [
+          "pantheon_node.layer4_node1_Healer",
+          "pantheon_node.layer4_node2_Healer",
+          "pantheon_node.layer4_node3_Healer",
+          "pantheon_node.layer4_node4_Healer"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 3,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.3",
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-25",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 3,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.3",
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-25",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 5,
+        "node_definition_ids": [
+          "pantheon_node.layer5_node1_Healer",
+          "pantheon_node.layer5_node2_Healer",
+          "pantheon_node.layer5_node3_Healer",
+          "pantheon_node.layer5_node4_Healer"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 4,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 4,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 6,
+        "node_definition_ids": [
+          "pantheon_node.layer6_node1_Healer",
+          "pantheon_node.layer6_node2_Healer"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_healer",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reset_action": [
+      {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.lethean_water",
+            "amount": "-1",
+            "from_resource_change": true
+          }
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonBlueprintDefinitionDTO"
+  },
+  {
+    "id": "pantheon_blueprint.Manipulator",
+    "layers": [
+      {
+        "layer_index": 1,
+        "node_definition_ids": [
+          "pantheon_node.layer1_node1_Manipulator",
+          "pantheon_node.layer1_node2_Manipulator",
+          "pantheon_node.layer1_node3_Manipulator",
+          "pantheon_node.layer1_node4_Manipulator"
+        ],
+        "select_node_action": [
+          {
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-50",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-50",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 2,
+        "node_definition_ids": [
+          "pantheon_node.layer2_node1_Manipulator",
+          "pantheon_node.layer2_node2_Manipulator",
+          "pantheon_node.layer2_node3_Manipulator",
+          "pantheon_node.layer2_node4_Manipulator"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 1,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-60",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 1,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-60",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 3,
+        "node_definition_ids": [
+          "pantheon_node.layer3_node1_Manipulator",
+          "pantheon_node.layer3_node2_Manipulator",
+          "pantheon_node.layer3_node3_Manipulator",
+          "pantheon_node.layer3_node4_Manipulator"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 2,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-20",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 2,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-20",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 4,
+        "node_definition_ids": [
+          "pantheon_node.layer4_node1_Manipulator",
+          "pantheon_node.layer4_node2_Manipulator",
+          "pantheon_node.layer4_node3_Manipulator",
+          "pantheon_node.layer4_node4_Manipulator"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 3,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.3",
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-25",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 3,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.3",
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-25",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 5,
+        "node_definition_ids": [
+          "pantheon_node.layer5_node1_Manipulator",
+          "pantheon_node.layer5_node2_Manipulator",
+          "pantheon_node.layer5_node3_Manipulator",
+          "pantheon_node.layer5_node4_Manipulator"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 4,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 4,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 6,
+        "node_definition_ids": [
+          "pantheon_node.layer6_node1_Manipulator",
+          "pantheon_node.layer6_node2_Manipulator"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_manipulator",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reset_action": [
+      {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.lethean_water",
+            "amount": "-1",
+            "from_resource_change": true
+          }
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonBlueprintDefinitionDTO"
+  },
+  {
+    "id": "pantheon_blueprint.Supporter",
+    "layers": [
+      {
+        "layer_index": 1,
+        "node_definition_ids": [
+          "pantheon_node.layer1_node1_Supporter",
+          "pantheon_node.layer1_node2_Supporter",
+          "pantheon_node.layer1_node3_Supporter",
+          "pantheon_node.layer1_node4_Supporter"
+        ],
+        "select_node_action": [
+          {
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-50",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-50",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 2,
+        "node_definition_ids": [
+          "pantheon_node.layer2_node1_Supporter",
+          "pantheon_node.layer2_node2_Supporter",
+          "pantheon_node.layer2_node3_Supporter",
+          "pantheon_node.layer2_node4_Supporter"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 1,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-60",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 1,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-60",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 3,
+        "node_definition_ids": [
+          "pantheon_node.layer3_node1_Supporter",
+          "pantheon_node.layer3_node2_Supporter",
+          "pantheon_node.layer3_node3_Supporter",
+          "pantheon_node.layer3_node4_Supporter"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 2,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-20",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 2,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-20",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 4,
+        "node_definition_ids": [
+          "pantheon_node.layer4_node1_Supporter",
+          "pantheon_node.layer4_node2_Supporter",
+          "pantheon_node.layer4_node3_Supporter",
+          "pantheon_node.layer4_node4_Supporter"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 3,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.3",
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-25",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 3,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.3",
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-25",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 5,
+        "node_definition_ids": [
+          "pantheon_node.layer5_node1_Supporter",
+          "pantheon_node.layer5_node2_Supporter",
+          "pantheon_node.layer5_node3_Supporter",
+          "pantheon_node.layer5_node4_Supporter"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 4,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 4,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 6,
+        "node_definition_ids": [
+          "pantheon_node.layer6_node1_Supporter",
+          "pantheon_node.layer6_node2_Supporter"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_supporter",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reset_action": [
+      {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.lethean_water",
+            "amount": "-1",
+            "from_resource_change": true
+          }
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonBlueprintDefinitionDTO"
+  },
+  {
+    "id": "pantheon_blueprint.SingleStriker",
+    "layers": [
+      {
+        "layer_index": 1,
+        "node_definition_ids": [
+          "pantheon_node.layer1_node1_SingleStriker",
+          "pantheon_node.layer1_node2_SingleStriker",
+          "pantheon_node.layer1_node3_SingleStriker",
+          "pantheon_node.layer1_node4_SingleStriker"
+        ],
+        "select_node_action": [
+          {
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-50",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-50",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 2,
+        "node_definition_ids": [
+          "pantheon_node.layer2_node1_SingleStriker",
+          "pantheon_node.layer2_node2_SingleStriker",
+          "pantheon_node.layer2_node3_SingleStriker",
+          "pantheon_node.layer2_node4_SingleStriker"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 1,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-60",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 1,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-60",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 3,
+        "node_definition_ids": [
+          "pantheon_node.layer3_node1_SingleStriker",
+          "pantheon_node.layer3_node2_SingleStriker",
+          "pantheon_node.layer3_node3_SingleStriker",
+          "pantheon_node.layer3_node4_SingleStriker"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 2,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-20",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 2,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-20",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 4,
+        "node_definition_ids": [
+          "pantheon_node.layer4_node1_SingleStriker",
+          "pantheon_node.layer4_node2_SingleStriker",
+          "pantheon_node.layer4_node3_SingleStriker",
+          "pantheon_node.layer4_node4_SingleStriker"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 3,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.3",
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-25",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 3,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.3",
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-25",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 5,
+        "node_definition_ids": [
+          "pantheon_node.layer5_node1_SingleStriker",
+          "pantheon_node.layer5_node2_SingleStriker",
+          "pantheon_node.layer5_node3_SingleStriker",
+          "pantheon_node.layer5_node4_SingleStriker"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 4,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 4,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 6,
+        "node_definition_ids": [
+          "pantheon_node.layer6_node1_SingleStriker",
+          "pantheon_node.layer6_node2_SingleStriker"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_singlestriker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reset_action": [
+      {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.lethean_water",
+            "amount": "-1",
+            "from_resource_change": true
+          }
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonBlueprintDefinitionDTO"
+  },
+  {
+    "id": "pantheon_blueprint.Defender",
+    "layers": [
+      {
+        "layer_index": 1,
+        "node_definition_ids": [
+          "pantheon_node.layer1_node1_Defender",
+          "pantheon_node.layer1_node2_Defender",
+          "pantheon_node.layer1_node3_Defender",
+          "pantheon_node.layer1_node4_Defender"
+        ],
+        "select_node_action": [
+          {
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-50",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-50",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 2,
+        "node_definition_ids": [
+          "pantheon_node.layer2_node1_Defender",
+          "pantheon_node.layer2_node2_Defender",
+          "pantheon_node.layer2_node3_Defender",
+          "pantheon_node.layer2_node4_Defender"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 1,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-60",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 1,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-60",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 3,
+        "node_definition_ids": [
+          "pantheon_node.layer3_node1_Defender",
+          "pantheon_node.layer3_node2_Defender",
+          "pantheon_node.layer3_node3_Defender",
+          "pantheon_node.layer3_node4_Defender"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 2,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-20",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 2,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-20",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 4,
+        "node_definition_ids": [
+          "pantheon_node.layer4_node1_Defender",
+          "pantheon_node.layer4_node2_Defender",
+          "pantheon_node.layer4_node3_Defender",
+          "pantheon_node.layer4_node4_Defender"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 3,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.3",
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-25",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 3,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.3",
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-25",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 5,
+        "node_definition_ids": [
+          "pantheon_node.layer5_node1_Defender",
+          "pantheon_node.layer5_node2_Defender",
+          "pantheon_node.layer5_node3_Defender",
+          "pantheon_node.layer5_node4_Defender"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 4,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 4,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 6,
+        "node_definition_ids": [
+          "pantheon_node.layer6_node1_Defender",
+          "pantheon_node.layer6_node2_Defender"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_defender",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reset_action": [
+      {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.lethean_water",
+            "amount": "-1",
+            "from_resource_change": true
+          }
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonBlueprintDefinitionDTO"
+  },
+  {
+    "id": "pantheon_blueprint.AreaAttacker",
+    "layers": [
+      {
+        "layer_index": 1,
+        "node_definition_ids": [
+          "pantheon_node.layer1_node1_AreaAttacker",
+          "pantheon_node.layer1_node2_AreaAttacker",
+          "pantheon_node.layer1_node3_AreaAttacker",
+          "pantheon_node.layer1_node4_AreaAttacker"
+        ],
+        "select_node_action": [
+          {
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-50",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-50",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 2,
+        "node_definition_ids": [
+          "pantheon_node.layer2_node1_AreaAttacker",
+          "pantheon_node.layer2_node2_AreaAttacker",
+          "pantheon_node.layer2_node3_AreaAttacker",
+          "pantheon_node.layer2_node4_AreaAttacker"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 1,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-60",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 1,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_shard",
+                "amount": "-60",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 3,
+        "node_definition_ids": [
+          "pantheon_node.layer3_node1_AreaAttacker",
+          "pantheon_node.layer3_node2_AreaAttacker",
+          "pantheon_node.layer3_node3_AreaAttacker",
+          "pantheon_node.layer3_node4_AreaAttacker"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 2,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-20",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 2,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-20",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 4,
+        "node_definition_ids": [
+          "pantheon_node.layer4_node1_AreaAttacker",
+          "pantheon_node.layer4_node2_AreaAttacker",
+          "pantheon_node.layer4_node3_AreaAttacker",
+          "pantheon_node.layer4_node4_AreaAttacker"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 3,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.3",
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-25",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 3,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.3",
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ore",
+                "amount": "-25",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 5,
+        "node_definition_ids": [
+          "pantheon_node.layer5_node1_AreaAttacker",
+          "pantheon_node.layer5_node2_AreaAttacker",
+          "pantheon_node.layer5_node3_AreaAttacker",
+          "pantheon_node.layer5_node4_AreaAttacker"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 4,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 4,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.4",
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "layer_index": 6,
+        "node_definition_ids": [
+          "pantheon_node.layer6_node1_AreaAttacker",
+          "pantheon_node.layer6_node2_AreaAttacker"
+        ],
+        "select_node_action": [
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          },
+          {
+            "requirements": [
+              {
+                "@type": "type.googleapis.com/PantheonLayerNodesRequirementDTO",
+                "layer_index": 5,
+                "min_nodes": 2,
+                "max_nodes": 2147483647,
+                "max_node_levels": 2147483647
+              },
+              {
+                "@type": "type.googleapis.com/HeroRarityRequirementDTO",
+                "allowed_rarities": [
+                  "unit_rarity.5"
+                ]
+              }
+            ],
+            "costs": [
+              {
+                "@type": "type.googleapis.com/ResourceDTO",
+                "definition_id": "resource.orichalcum_ingot_areaattacker",
+                "amount": "-3",
+                "from_resource_change": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reset_action": [
+      {
+        "costs": [
+          {
+            "@type": "type.googleapis.com/ResourceDTO",
+            "definition_id": "resource.lethean_water",
+            "amount": "-1",
+            "from_resource_change": true
+          }
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/PantheonBlueprintDefinitionDTO"
+  }
+]

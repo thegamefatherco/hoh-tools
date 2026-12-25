@@ -1,0 +1,194 @@
+{
+  "Base.AlliancePanel.AcceptApplicationDesc": [
+    "Are you sure you want to accept {0}'s application?"
+  ],
+  "Base.AlliancePanel.AcceptApplicationTitle": [
+    "Accept Application"
+  ],
+  "Base.AlliancePanel.AcceptInvitationDesc": [
+    "Are you sure you want to accept {0}'s invite to {1}?"
+  ],
+  "Base.AlliancePanel.AcceptInvitationTitle": [
+    "Accept Invite"
+  ],
+  "Base.AlliancePanel.Activity": [
+    "Activity"
+  ],
+  "Base.AlliancePanel.AdmissionType": [
+    "Admission Type"
+  ],
+  "Base.AlliancePanel.AllianceApplications": [
+    "Alliance Applications"
+  ],
+  "Base.AlliancePanel.AllianceInvitationJoinMessage": [
+    "{0} invites you to join:"
+  ],
+  "Base.AlliancePanel.AllianceInvitationMessage": [
+    "{0} invites you to their alliance!"
+  ],
+  "Base.AlliancePanel.AllianceInvitationReject": [
+    "Reject"
+  ],
+  "Base.AlliancePanel.AllianceInvitations": [
+    "Invites"
+  ],
+  "Base.AlliancePanel.AllianceInviteHeader": [
+    "Alliance Invites"
+  ],
+  "Base.AlliancePanel.AllianceInviteTab": [
+    "My Invites"
+  ],
+  "Base.AlliancePanel.AllianceLeader": [
+    "Alliance Leader"
+  ],
+  "Base.AlliancePanel.AllianceLeaderChangeDesc": [
+    "Do you really want to transfer leadership?"
+  ],
+  "Base.AlliancePanel.AllianceLeaderChangeTitle": [
+    "Change Leader"
+  ],
+  "Base.AlliancePanel.AllianceMemberLimit": [
+    "Members:"
+  ],
+  "Base.AlliancePanel.AllianceMembers": [
+    "Alliance Members"
+  ],
+  "Base.AlliancePanel.AllianceMyApplicationsTab": [
+    "My Applications"
+  ],
+  "Base.AlliancePanel.AllianceNoApplicationText": [
+    "You have no open applications."
+  ],
+  "Base.AlliancePanel.AllianceOverview": [
+    "Alliance Overview"
+  ],
+  "Base.AlliancePanel.AllianceRank": [
+    "Alliance Rank"
+  ],
+  "Base.AlliancePanel.AllianceRecruitment": [
+    "Alliance Recruitment"
+  ],
+  "Base.AlliancePanel.AllianceRequestsTab": [
+    "Alliance requests"
+  ],
+  "Base.AlliancePanel.Applicant": [
+    "Applicant"
+  ],
+  "Base.AlliancePanel.ApplicationDeclined": [
+    "Application Declined"
+  ],
+  "Base.AlliancePanel.ApplicationPending": [
+    "Application Pending"
+  ],
+  "Base.AlliancePanel.Applications": [
+    "Applications Received"
+  ],
+  "Base.AlliancePanel.ApplyToAlliance": [
+    "Apply"
+  ],
+  "Base.AlliancePanel.BackgroundHint": [
+    "Select Receive Invites to see invites here"
+  ],
+  "Base.AlliancePanel.BackgroundNoInvites": [
+    "You have no open invites."
+  ],
+  "Base.AlliancePanel.BattleForAtlantisVictories": [
+    "Battle for Atlantis Victories"
+  ],
+  "Base.AlliancePanel.CantAcceptAllianceIsFull": [
+    "You can't accept the invite, because this alliance is full"
+  ],
+  "Base.AlliancePanel.CantAcceptInvitationAllianceIsFull": [
+    "You can't accept more applications because alliance is full"
+  ],
+  "Base.AlliancePanel.Chat": [
+    "Chat"
+  ],
+  "Base.AlliancePanel.CurrentLeague": [
+    "Current League"
+  ],
+  "Base.AlliancePanel.EditAlliance": [
+    "Edit Alliance"
+  ],
+  "Base.AlliancePanel.InviteDenied": [
+    "Denied"
+  ],
+  "Base.AlliancePanel.InviteExpiresIn": [
+    "Expires in {0}"
+  ],
+  "Base.AlliancePanel.KickPlayerDesc": [
+    "Are you sure you want to kick {0} from your alliance?"
+  ],
+  "Base.AlliancePanel.KickPlayerTitle": [
+    "Kick Member"
+  ],
+  "Base.AlliancePanel.LastOnlineLessThanDays": [
+    "< {0} Days"
+  ],
+  "Base.AlliancePanel.LastOnlineMoreThanDays": [
+    "> {0} Days"
+  ],
+  "Base.AlliancePanel.LeaveAlliance": [
+    "Leave Alliance"
+  ],
+  "Base.AlliancePanel.LeaveAllianceDesc": [
+    "Are you sure you want to leave your alliance?"
+  ],
+  "Base.AlliancePanel.LeaveAllianceTitle": [
+    "Leave Alliance"
+  ],
+  "Base.AlliancePanel.MemberChat": [
+    "Member Chat"
+  ],
+  "Base.AlliancePanel.NavBarTitle": [
+    "Alliance"
+  ],
+  "Base.AlliancePanel.NoApplicationsFound": [
+    "No applications found"
+  ],
+  "Base.AlliancePanel.NoInvitesSent": [
+    "No invites have been sent out"
+  ],
+  "Base.AlliancePanel.NoOffers": [
+    "No Offers"
+  ],
+  "Base.AlliancePanel.Overview": [
+    "Overview"
+  ],
+  "Base.AlliancePanel.PendingInvitesCount": [
+    "Pending invites: {0}/{1}"
+  ],
+  "Base.AlliancePanel.ReceiveInvites": [
+    "Receive Invites"
+  ],
+  "Base.AlliancePanel.Recruitment": [
+    "Recruitment"
+  ],
+  "Base.AlliancePanel.RejectApplicationDesc": [
+    "Are you sure you want to reject {0}'s application?"
+  ],
+  "Base.AlliancePanel.RejectApplicationTitle": [
+    "Reject Application"
+  ],
+  "Base.AlliancePanel.RejectInvitationDesc": [
+    "Are you sure you want to reject {0}'s invite to {1}?"
+  ],
+  "Base.AlliancePanel.RejectInvitationTitle": [
+    "Reject Invite"
+  ],
+  "Base.AlliancePanel.RemovedFromAllianceDesc": [
+    "You have been removed from the alliance {0}."
+  ],
+  "Base.AlliancePanel.RemovedFromAllianceInactivityDesc": [
+    "You were automatically removed from the alliance {0} because you were inactive for a long time."
+  ],
+  "Base.AlliancePanel.RevokeOrDeleteInvite": [
+    "Revoke/Delete"
+  ],
+  "Base.AlliancePanel.SentInvites": [
+    "Invites Sent"
+  ],
+  "Base.AlliancePanel.Welcome": [
+    "Welcome"
+  ]
+}

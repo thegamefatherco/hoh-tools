@@ -1,0 +1,65 @@
+{
+  "Base.LabyrinthBoostOffering.AlreadyActiveCurses": [
+    "+{0} curse already active",
+    "+{0} curses already active"
+  ],
+  "Base.LabyrinthBoostOffering.BattlesLeft": [
+    "({0} battle left)",
+    "({0} battles left)"
+  ],
+  "Base.LabyrinthBoostOffering.ChooseOne": [
+    "Choose one Boost!"
+  ],
+  "Base.LabyrinthBoostOffering.Continue": [
+    "Continue"
+  ],
+  "Base.LabyrinthBoostOffering.DurationNextBattles": [
+    "Next battle",
+    "Next {0} battles"
+  ],
+  "Base.LabyrinthBoostOffering.Hint": [
+    "Choose a mighty Boost for your heroes."
+  ],
+  "Base.LabyrinthBoostOffering.LevelBadge": [
+    "Lv. {0}"
+  ],
+  "Base.LabyrinthBoostOffering.OverviewButton": [
+    "Boost Overview"
+  ],
+  "Base.LabyrinthBoostOffering.OverviewEmpty": [
+    "No Boosts collected yet."
+  ],
+  "Base.LabyrinthBoostOffering.OverviewTitle": [
+    "Boost Overview"
+  ],
+  "Base.LabyrinthBoostOffering.TargetAllAllies": [
+    "All Heroes"
+  ],
+  "Base.LabyrinthBoostOffering.TargetBattleWide": [
+    "Whole Battle"
+  ],
+  "Base.LabyrinthBoostOffering.TargetFilteredHeroes": [
+    "Eligible Heroes"
+  ],
+  "Base.LabyrinthBoostOffering.TargetHeroGroup": [
+    "{0} Heroes"
+  ],
+  "Base.LabyrinthBoostOffering.TeamPowerGain": [
+    "{0} Team Power"
+  ],
+  "Base.LabyrinthBoostOffering.Title": [
+    "Choose a Boost"
+  ],
+  "Base.LabyrinthBoostOffering.TitleBattleLost": [
+    "Battle lost!"
+  ],
+  "Base.LabyrinthBoostOffering.TitleBattleWon": [
+    "Battle won!"
+  ],
+  "Base.LabyrinthBoostOffering.TitleRiddleFailed": [
+    "Riddle failed!"
+  ],
+  "Base.LabyrinthBoostOffering.TitleRiddleSolved": [
+    "Riddle correctly solved!"
+  ]
+}

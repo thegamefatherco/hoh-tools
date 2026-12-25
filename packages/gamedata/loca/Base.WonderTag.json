@@ -1,0 +1,23 @@
+{
+  "Base.WonderTag.Arena_Name": [
+    "Arena"
+  ],
+  "Base.WonderTag.Fortress_Name": [
+    "Fortress"
+  ],
+  "Base.WonderTag.Nature_Name": [
+    "Nature"
+  ],
+  "Base.WonderTag.Naval_Name": [
+    "Naval"
+  ],
+  "Base.WonderTag.Palace_Name": [
+    "Palace"
+  ],
+  "Base.WonderTag.Statue_Name": [
+    "Statue"
+  ],
+  "Base.WonderTag.Temple_Name": [
+    "Temple"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "Base.Rarities.Common": [
+    "Common"
+  ],
+  "Base.Rarities.Epic": [
+    "Epic"
+  ],
+  "Base.Rarities.Legendary": [
+    "Legendary"
+  ],
+  "Base.Rarities.Rare": [
+    "Rare"
+  ],
+  "Base.Rarities.Uncommon": [
+    "Uncommon"
+  ]
+}

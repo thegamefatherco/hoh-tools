@@ -1,0 +1,11 @@
+{
+  "Base.PlariumPlay.ShopInfo.AbortPurchase": [
+    "Abort Purchase"
+  ],
+  "Base.PlariumPlay.ShopInfo.Message": [
+    "The payment window has opened in your default browser or on Plarium Play. To complete your in-game purchase, minimize the game window and continue within the payment window."
+  ],
+  "Base.PlariumPlay.ShopInfo.Title": [
+    "Payment Checkout"
+  ]
+}

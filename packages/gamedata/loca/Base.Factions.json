@@ -1,0 +1,65 @@
+{
+  "Base.Factions.Faction_AgeOfTheFranks_Carolingians_Name": [
+    "Carolingians"
+  ],
+  "Base.Factions.Faction_AgeOfTheFranks_Merovingians_Name": [
+    "Merovingians"
+  ],
+  "Base.Factions.Faction_BronzeAge_SumerianEmpire_Name": [
+    "Sumerian Empire"
+  ],
+  "Base.Factions.Faction_ByzantineEra_ByzantineEmpire_Name": [
+    "Byzantine Empire"
+  ],
+  "Base.Factions.Faction_ByzantineEra_Toltecs_Name": [
+    "Toltecs"
+  ],
+  "Base.Factions.Faction_ClassicGreece_PersianEmpire_Name": [
+    "Persian Empire"
+  ],
+  "Base.Factions.Faction_EarlyRome_Huns_Name": [
+    "Huns"
+  ],
+  "Base.Factions.Faction_EarlyRome_MacedonianKingdom_Name": [
+    "Macedonian Kingdom"
+  ],
+  "Base.Factions.Faction_FeudalAge_DarkKnights_Name": [
+    "Dark Knights"
+  ],
+  "Base.Factions.Faction_FeudalAge_KnightsOfRoundtable_Name": [
+    "Knights of the Round Table"
+  ],
+  "Base.Factions.Faction_IberianEra_ReinoDeCastilla_Name": [
+    "Reino de Castilla"
+  ],
+  "Base.Factions.Faction_IberianEra_Vikings_Name": [
+    "Vikings"
+  ],
+  "Base.Factions.Faction_KingdomOfSicily_AbbasidCaliphate_Name": [
+    "Abbasid Caliphate"
+  ],
+  "Base.Factions.Faction_KingdomOfSicily_HouseOfSicily_Name": [
+    "House of Sicily"
+  ],
+  "Base.Factions.Faction_MinoanEra_EgyptianAcolytes_Name": [
+    "Egyptian Acolytes"
+  ],
+  "Base.Factions.Faction_MinoanEra_Minoans_Name": [
+    "Minoans"
+  ],
+  "Base.Factions.Faction_MinoanEra_Spartans_Name": [
+    "Spartans"
+  ],
+  "Base.Factions.Faction_RomanEmpire_Carthaginians_Name": [
+    "Carthaginians"
+  ],
+  "Base.Factions.Faction_RomanEmpire_GermanicTribes_Name": [
+    "Germanic Tribes"
+  ],
+  "Base.Factions.Faction_StoneAge_FeralBeasts_Name": [
+    "Feral Beasts"
+  ],
+  "Base.Factions.Faction_StoneAge_SkullSmasherTribe_Name": [
+    "Skull Smasher Tribe"
+  ]
+}

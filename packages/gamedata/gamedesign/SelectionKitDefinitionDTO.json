@@ -1,0 +1,2409 @@
+[
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestEnhanced_50",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_50_1"
+        },
+        "resource": "resource.red_crest_enhanced",
+        "amount": "50"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_50_2"
+        },
+        "resource": "resource.blue_crest_enhanced",
+        "amount": "50"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_50_3"
+        },
+        "resource": "resource.green_crest_enhanced",
+        "amount": "50"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_50_4"
+        },
+        "resource": "resource.yellow_crest_enhanced",
+        "amount": "50"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_50_5"
+        },
+        "resource": "resource.purple_crest_enhanced",
+        "amount": "50"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_enhanced",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestCommon_80",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_80_1"
+        },
+        "resource": "resource.red_crest_common",
+        "amount": "80"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_80_2"
+        },
+        "resource": "resource.blue_crest_common",
+        "amount": "80"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_80_3"
+        },
+        "resource": "resource.green_crest_common",
+        "amount": "80"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_80_4"
+        },
+        "resource": "resource.yellow_crest_common",
+        "amount": "80"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_80_5"
+        },
+        "resource": "resource.purple_crest_common",
+        "amount": "80"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_common",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.Selection_Kit_Coin_Food_1",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Coin_Food_1_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_Coins_500",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Coin_Food_1_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_Food_500",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_food_coin",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestSuperior_70",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_70_1"
+        },
+        "resource": "resource.red_crest_superior",
+        "amount": "70"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_70_2"
+        },
+        "resource": "resource.blue_crest_superior",
+        "amount": "70"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_70_3"
+        },
+        "resource": "resource.green_crest_superior",
+        "amount": "70"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_70_4"
+        },
+        "resource": "resource.yellow_crest_superior",
+        "amount": "70"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_70_5"
+        },
+        "resource": "resource.purple_crest_superior",
+        "amount": "70"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_superior",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_SupportAscenionMaterial_Tier4_2",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier4_2_1"
+        },
+        "resource": "resource.imperial_war_drum",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier4_2_2"
+        },
+        "resource": "resource.philosophers_stone",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier4_2_3"
+        },
+        "resource": "resource.astrolabe_majesticum",
+        "amount": "2"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_tier4",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_SupportAscenionMaterial_Tier2_2",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier2_2_1"
+        },
+        "resource": "resource.crested_guidon",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier2_2_2"
+        },
+        "resource": "resource.herbal_poultice",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier2_2_3"
+        },
+        "resource": "resource.charta_terrestre",
+        "amount": "2"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_tier2",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestCommon_100",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_100_1"
+        },
+        "resource": "resource.red_crest_common",
+        "amount": "100"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_100_2"
+        },
+        "resource": "resource.blue_crest_common",
+        "amount": "100"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_100_3"
+        },
+        "resource": "resource.green_crest_common",
+        "amount": "100"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_100_4"
+        },
+        "resource": "resource.yellow_crest_common",
+        "amount": "100"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_100_5"
+        },
+        "resource": "resource.purple_crest_common",
+        "amount": "100"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_common",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_SupportAscenionMaterial_Tier2_1",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier2_1_1"
+        },
+        "resource": "resource.crested_guidon",
+        "amount": "1"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier2_1_2"
+        },
+        "resource": "resource.herbal_poultice",
+        "amount": "1"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier2_1_3"
+        },
+        "resource": "resource.charta_terrestre",
+        "amount": "1"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_tier2",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestEnhanced_100",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_100_1"
+        },
+        "resource": "resource.red_crest_enhanced",
+        "amount": "100"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_100_2"
+        },
+        "resource": "resource.blue_crest_enhanced",
+        "amount": "100"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_100_3"
+        },
+        "resource": "resource.green_crest_enhanced",
+        "amount": "100"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_100_4"
+        },
+        "resource": "resource.yellow_crest_enhanced",
+        "amount": "100"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_100_5"
+        },
+        "resource": "resource.purple_crest_enhanced",
+        "amount": "100"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_enhanced",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestEpic_80",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEpic_80_1"
+        },
+        "resource": "resource.red_crest_epic",
+        "amount": "80"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEpic_80_2"
+        },
+        "resource": "resource.blue_crest_epic",
+        "amount": "80"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEpic_80_3"
+        },
+        "resource": "resource.green_crest_epic",
+        "amount": "80"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEpic_80_4"
+        },
+        "resource": "resource.yellow_crest_epic",
+        "amount": "80"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEpic_80_5"
+        },
+        "resource": "resource.purple_crest_epic",
+        "amount": "80"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_epic",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_ATH_Goods_60",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_ATH_Goods_60_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_ATH_Good1_60_PA",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_ATH_Goods_60_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_ATH_Good2_60_PA",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_ATH_Goods_60_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_ATH_Good3_60_PA",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_three_goods",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestEnhanced_20",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_20_1"
+        },
+        "resource": "resource.red_crest_enhanced",
+        "amount": "20"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_20_2"
+        },
+        "resource": "resource.blue_crest_enhanced",
+        "amount": "20"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_20_3"
+        },
+        "resource": "resource.green_crest_enhanced",
+        "amount": "20"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_20_4"
+        },
+        "resource": "resource.yellow_crest_enhanced",
+        "amount": "20"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_20_5"
+        },
+        "resource": "resource.purple_crest_enhanced",
+        "amount": "20"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_enhanced",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestSuperior_200",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_200_1"
+        },
+        "resource": "resource.red_crest_superior",
+        "amount": "200"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_200_2"
+        },
+        "resource": "resource.blue_crest_superior",
+        "amount": "200"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_200_3"
+        },
+        "resource": "resource.green_crest_superior",
+        "amount": "200"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_200_4"
+        },
+        "resource": "resource.yellow_crest_superior",
+        "amount": "200"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_200_5"
+        },
+        "resource": "resource.purple_crest_superior",
+        "amount": "200"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_superior",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestSuperior_120",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_120_1"
+        },
+        "resource": "resource.red_crest_superior",
+        "amount": "120"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_120_2"
+        },
+        "resource": "resource.blue_crest_superior",
+        "amount": "120"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_120_3"
+        },
+        "resource": "resource.green_crest_superior",
+        "amount": "120"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_120_4"
+        },
+        "resource": "resource.yellow_crest_superior",
+        "amount": "120"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_120_5"
+        },
+        "resource": "resource.purple_crest_superior",
+        "amount": "120"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_superior",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.Selection_Kit_Anniversary_2_StarUp_HeroFragments_5",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Anniversary_2_StarUp_HeroFragments_5_1",
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/ResourceCapNotReachedRequirementDTO",
+              "resource": "resource.william_tell_fragment"
+            },
+            {
+              "@type": "type.googleapis.com/NotRequirementDTO",
+              "requirement": {
+                "@type": "type.googleapis.com/HaveHeroRequirementDTO",
+                "filter": {
+                  "hero_definition_id": "hero.WilliamTell",
+                  "unit_rarity_definition_id": "unit_rarity.5"
+                }
+              }
+            }
+          ]
+        },
+        "resource": "resource.william_tell_fragment",
+        "amount": "5"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Anniversary_2_StarUp_HeroFragments_5_2",
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/ResourceCapNotReachedRequirementDTO",
+              "resource": "resource.ashoka_the_great_legendary_fragment"
+            },
+            {
+              "@type": "type.googleapis.com/NotRequirementDTO",
+              "requirement": {
+                "@type": "type.googleapis.com/HaveHeroRequirementDTO",
+                "filter": {
+                  "hero_definition_id": "hero.AshokaTheGreat",
+                  "unit_rarity_definition_id": "unit_rarity.5"
+                }
+              }
+            }
+          ]
+        },
+        "resource": "resource.ashoka_the_great_legendary_fragment",
+        "amount": "5"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Anniversary_2_StarUp_HeroFragments_5_3",
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/ResourceCapNotReachedRequirementDTO",
+              "resource": "resource.hatshepsut_legendary_fragment"
+            },
+            {
+              "@type": "type.googleapis.com/NotRequirementDTO",
+              "requirement": {
+                "@type": "type.googleapis.com/HaveHeroRequirementDTO",
+                "filter": {
+                  "hero_definition_id": "hero.Hatshepsut",
+                  "unit_rarity_definition_id": "unit_rarity.5"
+                }
+              }
+            }
+          ]
+        },
+        "resource": "resource.hatshepsut_legendary_fragment",
+        "amount": "5"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Anniversary_2_StarUp_HeroFragments_5_4",
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/ResourceCapNotReachedRequirementDTO",
+              "resource": "resource.miyamoto_musashi_legendary_fragment"
+            },
+            {
+              "@type": "type.googleapis.com/NotRequirementDTO",
+              "requirement": {
+                "@type": "type.googleapis.com/HaveHeroRequirementDTO",
+                "filter": {
+                  "hero_definition_id": "hero.MiyamotoMusashi",
+                  "unit_rarity_definition_id": "unit_rarity.5"
+                }
+              }
+            }
+          ]
+        },
+        "resource": "resource.miyamoto_musashi_legendary_fragment",
+        "amount": "5"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Anniversary_2_StarUp_HeroFragments_5_5",
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/ResourceCapNotReachedRequirementDTO",
+              "resource": "resource.king_minos_legendary_fragment"
+            },
+            {
+              "@type": "type.googleapis.com/NotRequirementDTO",
+              "requirement": {
+                "@type": "type.googleapis.com/HaveHeroRequirementDTO",
+                "filter": {
+                  "hero_definition_id": "hero.KingMinos",
+                  "unit_rarity_definition_id": "unit_rarity.5"
+                }
+              }
+            }
+          ]
+        },
+        "resource": "resource.king_minos_legendary_fragment",
+        "amount": "5"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Anniversary_2_StarUp_HeroFragments_5_6",
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/ResourceCapNotReachedRequirementDTO",
+              "resource": "resource.ada_lovelace_legendary_fragment"
+            },
+            {
+              "@type": "type.googleapis.com/NotRequirementDTO",
+              "requirement": {
+                "@type": "type.googleapis.com/HaveHeroRequirementDTO",
+                "filter": {
+                  "hero_definition_id": "hero.AdaLovelace",
+                  "unit_rarity_definition_id": "unit_rarity.5"
+                }
+              }
+            }
+          ]
+        },
+        "resource": "resource.ada_lovelace_legendary_fragment",
+        "amount": "5"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Anniversary_2_StarUp_HeroFragments_5_7"
+        },
+        "resource": "resource.rift_token_legendary_part",
+        "amount": "5"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_anniversary_2_starup_herofragments_5",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_current_era_ascensionmaterials_14",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_14_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_battleinsignia_14",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_14_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_herbology_14",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_14_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_timespace_14",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_all",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.Selection_Kit_Food_RP_2",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Food_RP_2_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_Food_500",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Food_RP_2_2"
+        },
+        "resource": "resource.research_points",
+        "amount": "3"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_rp_food",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.Selection_Kit_Food_RP_3",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Food_RP_3_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_Food_500",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Food_RP_3_2"
+        },
+        "resource": "resource.research_points",
+        "amount": "5"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_rp_food",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_current_era_teslacrests_110",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_110_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_110_red",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_110_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_110_blue",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_110_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_110_green",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_110_4"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_110_yellow",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_110_5"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_110_purple",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_all",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.Selection_Kit_Food_RP_1",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Food_RP_1_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_Food_500",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Food_RP_1_2"
+        },
+        "resource": "resource.research_points",
+        "amount": "1"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_rp_food",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestCommon_350",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_350_1"
+        },
+        "resource": "resource.red_crest_common",
+        "amount": "350"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_350_2"
+        },
+        "resource": "resource.blue_crest_common",
+        "amount": "350"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_350_3"
+        },
+        "resource": "resource.green_crest_common",
+        "amount": "350"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_350_4"
+        },
+        "resource": "resource.yellow_crest_common",
+        "amount": "350"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_350_5"
+        },
+        "resource": "resource.purple_crest_common",
+        "amount": "350"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_common",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_current_era_teslacrests_50",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_50_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_50_red",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_50_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_50_blue",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_50_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_50_green",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_50_4"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_50_yellow",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_50_5"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_50_purple",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_all",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestEnhanced_150",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_150_1"
+        },
+        "resource": "resource.red_crest_enhanced",
+        "amount": "150"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_150_2"
+        },
+        "resource": "resource.blue_crest_enhanced",
+        "amount": "150"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_150_3"
+        },
+        "resource": "resource.green_crest_enhanced",
+        "amount": "150"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_150_4"
+        },
+        "resource": "resource.yellow_crest_enhanced",
+        "amount": "150"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_150_5"
+        },
+        "resource": "resource.purple_crest_enhanced",
+        "amount": "150"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_enhanced",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestEnhanced_30",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_30_1"
+        },
+        "resource": "resource.red_crest_enhanced",
+        "amount": "30"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_30_2"
+        },
+        "resource": "resource.blue_crest_enhanced",
+        "amount": "30"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_30_3"
+        },
+        "resource": "resource.green_crest_enhanced",
+        "amount": "30"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_30_4"
+        },
+        "resource": "resource.yellow_crest_enhanced",
+        "amount": "30"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_30_5"
+        },
+        "resource": "resource.purple_crest_enhanced",
+        "amount": "30"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_enhanced",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_current_era_ascensionmaterials_2",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_2_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_battleinsignia_2",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_2_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_herbology_2",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_2_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_timespace_2",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_all",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestCommon_20",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_20_1"
+        },
+        "resource": "resource.red_crest_common",
+        "amount": "20"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_20_2"
+        },
+        "resource": "resource.blue_crest_common",
+        "amount": "20"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_20_3"
+        },
+        "resource": "resource.green_crest_common",
+        "amount": "20"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_20_4"
+        },
+        "resource": "resource.yellow_crest_common",
+        "amount": "20"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_20_5"
+        },
+        "resource": "resource.purple_crest_common",
+        "amount": "20"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_common",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.Selection_Kit_Ingots_2",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Ingots_2_1"
+        },
+        "resource": "resource.orichalcum_ingot_manipulator",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Ingots_2_2"
+        },
+        "resource": "resource.orichalcum_ingot_areaattacker",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Ingots_2_3"
+        },
+        "resource": "resource.orichalcum_ingot_singlestriker",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Ingots_2_4"
+        },
+        "resource": "resource.orichalcum_ingot_supporter",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Ingots_2_5"
+        },
+        "resource": "resource.orichalcum_ingot_defender",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "Selection_Kit_Ingots_2_6"
+        },
+        "resource": "resource.orichalcum_ingot_healer",
+        "amount": "2"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_ingots_2",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_current_era_ascensionmaterials_4",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_4_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_battleinsignia_4",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_4_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_herbology_4",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_4_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_timespace_4",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_all",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_current_era_ascensionmaterials_7",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_7_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_battleinsignia_7",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_7_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_herbology_7",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_7_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_timespace_7",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_all",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_SupportAscenionMaterial_Tier1_5",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier1_5_1"
+        },
+        "resource": "resource.war_horn",
+        "amount": "5"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier1_5_2"
+        },
+        "resource": "resource.fragrant_potpourri",
+        "amount": "5"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier1_5_3"
+        },
+        "resource": "resource.shadow_dial",
+        "amount": "5"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_tier1",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_current_era_ascensionmaterials_20",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_20_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_battleinsignia_20",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_20_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_herbology_20",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_20_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_timespace_20",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_all",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_SupportAscenionMaterial_Tier3_2",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier3_2_1"
+        },
+        "resource": "resource.gilded_pennant",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier3_2_2"
+        },
+        "resource": "resource.hortus_sanitatis",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier3_2_3"
+        },
+        "resource": "resource.travelers_compass",
+        "amount": "2"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_tier3",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_SupportAscenionMaterial_Tier3_1",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier3_1_1"
+        },
+        "resource": "resource.gilded_pennant",
+        "amount": "1"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier3_1_2"
+        },
+        "resource": "resource.hortus_sanitatis",
+        "amount": "1"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier3_1_3"
+        },
+        "resource": "resource.travelers_compass",
+        "amount": "1"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_tier3",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_SupportAscenionMaterial_Tier1_2",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier1_2_1"
+        },
+        "resource": "resource.war_horn",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier1_2_2"
+        },
+        "resource": "resource.fragrant_potpourri",
+        "amount": "2"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier1_2_3"
+        },
+        "resource": "resource.shadow_dial",
+        "amount": "2"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_tier1",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_current_era_teslacrests_300",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_300_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_300_red",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_300_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_300_blue",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_300_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_300_green",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_300_4"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_300_yellow",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_teslacrests_300_5"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_teslacrests_300_purple",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_all",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_SupportAscenionMaterial_Tier3_5",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier3_5_1"
+        },
+        "resource": "resource.gilded_pennant",
+        "amount": "5"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier3_5_2"
+        },
+        "resource": "resource.hortus_sanitatis",
+        "amount": "5"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier3_5_3"
+        },
+        "resource": "resource.travelers_compass",
+        "amount": "5"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_tier3",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_SupportAscenionMaterial_Tier1_7",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier1_7_1"
+        },
+        "resource": "resource.war_horn",
+        "amount": "7"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier1_7_2"
+        },
+        "resource": "resource.fragrant_potpourri",
+        "amount": "7"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier1_7_3"
+        },
+        "resource": "resource.shadow_dial",
+        "amount": "7"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_tier1",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestEnhanced_120",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_120_1"
+        },
+        "resource": "resource.red_crest_enhanced",
+        "amount": "120"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_120_2"
+        },
+        "resource": "resource.blue_crest_enhanced",
+        "amount": "120"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_120_3"
+        },
+        "resource": "resource.green_crest_enhanced",
+        "amount": "120"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_120_4"
+        },
+        "resource": "resource.yellow_crest_enhanced",
+        "amount": "120"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_120_5"
+        },
+        "resource": "resource.purple_crest_enhanced",
+        "amount": "120"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_enhanced",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestEnhanced_240",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_240_1"
+        },
+        "resource": "resource.red_crest_enhanced",
+        "amount": "240"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_240_2"
+        },
+        "resource": "resource.blue_crest_enhanced",
+        "amount": "240"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_240_3"
+        },
+        "resource": "resource.green_crest_enhanced",
+        "amount": "240"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_240_4"
+        },
+        "resource": "resource.yellow_crest_enhanced",
+        "amount": "240"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_240_5"
+        },
+        "resource": "resource.purple_crest_enhanced",
+        "amount": "240"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_enhanced",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_ATH_Goods_40",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_ATH_Goods_40_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_ATH_Good1_40_PA",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_ATH_Goods_40_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_ATH_Good2_40_PA",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_ATH_Goods_40_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_ATH_Good3_40_PA",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_three_goods",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_SupportAscenionMaterial_Tier1_1",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier1_1_1"
+        },
+        "resource": "resource.war_horn",
+        "amount": "1"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier1_1_2"
+        },
+        "resource": "resource.fragrant_potpourri",
+        "amount": "1"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_SupportAscenionMaterial_Tier1_1_3"
+        },
+        "resource": "resource.shadow_dial",
+        "amount": "1"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_tier1",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_ATH_Goods_80",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_ATH_Goods_80_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_ATH_Good1_80_PA",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_ATH_Goods_80_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_ATH_Good2_80_PA",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_ATH_Goods_80_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_ATH_Good3_80_PA",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_three_goods",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestCommon_30",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_30_1"
+        },
+        "resource": "resource.red_crest_common",
+        "amount": "30"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_30_2"
+        },
+        "resource": "resource.blue_crest_common",
+        "amount": "30"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_30_3"
+        },
+        "resource": "resource.green_crest_common",
+        "amount": "30"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_30_4"
+        },
+        "resource": "resource.yellow_crest_common",
+        "amount": "30"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_30_5"
+        },
+        "resource": "resource.purple_crest_common",
+        "amount": "30"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_common",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestEnhanced_80",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_80_1"
+        },
+        "resource": "resource.red_crest_enhanced",
+        "amount": "80"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_80_2"
+        },
+        "resource": "resource.blue_crest_enhanced",
+        "amount": "80"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_80_3"
+        },
+        "resource": "resource.green_crest_enhanced",
+        "amount": "80"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_80_4"
+        },
+        "resource": "resource.yellow_crest_enhanced",
+        "amount": "80"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_80_5"
+        },
+        "resource": "resource.purple_crest_enhanced",
+        "amount": "80"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_enhanced",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_current_era_ascensionmaterials_40",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_40_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_battleinsignia_40",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_40_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_herbology_40",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_current_era_ascensionmaterials_40_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_Reward_current_era_ascensionmaterials_timespace_40",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_supportascensionmaterial_all",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestCommon_70",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_70_1"
+        },
+        "resource": "resource.red_crest_common",
+        "amount": "70"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_70_2"
+        },
+        "resource": "resource.blue_crest_common",
+        "amount": "70"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_70_3"
+        },
+        "resource": "resource.green_crest_common",
+        "amount": "70"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_70_4"
+        },
+        "resource": "resource.yellow_crest_common",
+        "amount": "70"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_70_5"
+        },
+        "resource": "resource.purple_crest_common",
+        "amount": "70"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_common",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestCommon_210",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_210_1"
+        },
+        "resource": "resource.red_crest_common",
+        "amount": "210"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_210_2"
+        },
+        "resource": "resource.blue_crest_common",
+        "amount": "210"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_210_3"
+        },
+        "resource": "resource.green_crest_common",
+        "amount": "210"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_210_4"
+        },
+        "resource": "resource.yellow_crest_common",
+        "amount": "210"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestCommon_210_5"
+        },
+        "resource": "resource.purple_crest_common",
+        "amount": "210"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_common",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestSuperior_40",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_40_1"
+        },
+        "resource": "resource.red_crest_superior",
+        "amount": "40"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_40_2"
+        },
+        "resource": "resource.blue_crest_superior",
+        "amount": "40"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_40_3"
+        },
+        "resource": "resource.green_crest_superior",
+        "amount": "40"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_40_4"
+        },
+        "resource": "resource.yellow_crest_superior",
+        "amount": "40"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestSuperior_40_5"
+        },
+        "resource": "resource.purple_crest_superior",
+        "amount": "40"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_superior",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestEpic_50",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEpic_50_1"
+        },
+        "resource": "resource.red_crest_epic",
+        "amount": "50"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEpic_50_2"
+        },
+        "resource": "resource.blue_crest_epic",
+        "amount": "50"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEpic_50_3"
+        },
+        "resource": "resource.green_crest_epic",
+        "amount": "50"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEpic_50_4"
+        },
+        "resource": "resource.yellow_crest_epic",
+        "amount": "50"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEpic_50_5"
+        },
+        "resource": "resource.purple_crest_epic",
+        "amount": "50"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_epic",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_ATH_Goods_100",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_ATH_Goods_100_1"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_ATH_Good1_100_PA",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_ATH_Goods_100_2"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_ATH_Good2_100_PA",
+        "amount": 1
+      },
+      {
+        "@type": "type.googleapis.com/DynamicActionChangeRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_ATH_Goods_100_3"
+        },
+        "dynamic_definition_id": "dynamic_action_change.Dac_ATH_Good3_100_PA",
+        "amount": 1
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_three_goods",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  },
+  {
+    "id": "selection_kit.SelectionKit_TeslaStorm_CrestEnhanced_250",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_250_1"
+        },
+        "resource": "resource.red_crest_enhanced",
+        "amount": "250"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_250_2"
+        },
+        "resource": "resource.blue_crest_enhanced",
+        "amount": "250"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_250_3"
+        },
+        "resource": "resource.green_crest_enhanced",
+        "amount": "250"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_250_4"
+        },
+        "resource": "resource.yellow_crest_enhanced",
+        "amount": "250"
+      },
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SelectionKit_TeslaStorm_CrestEnhanced_250_5"
+        },
+        "resource": "resource.purple_crest_enhanced",
+        "amount": "250"
+      }
+    ],
+    "selectable_rewards_amount": 1,
+    "asset_id": "icon_selection_kit_teslastorm_crest_enhanced",
+    "traits": [
+      {
+        "@type": "type.googleapis.com/NotSmallerZeroTraitDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/SelectionKitDefinitionDTO"
+  }
+]

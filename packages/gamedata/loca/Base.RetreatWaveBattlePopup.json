@@ -1,0 +1,14 @@
+{
+  "Base.RetreatWaveBattlePopup.Continue": [
+    "Continue"
+  ],
+  "Base.RetreatWaveBattlePopup.Message": [
+    "You will have to fight this whole battle over if you leave now. Do you really want to retreat?"
+  ],
+  "Base.RetreatWaveBattlePopup.Retreat": [
+    "Retreat"
+  ],
+  "Base.RetreatWaveBattlePopup.Title": [
+    "Retreat?"
+  ]
+}

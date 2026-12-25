@@ -1,0 +1,11 @@
+{
+  "Base.SessionExpiredPopup.Confirm": [
+    "Let's go!"
+  ],
+  "Base.SessionExpiredPopup.Message": [
+    "Your session has expired. Please log in again."
+  ],
+  "Base.SessionExpiredPopup.Title": [
+    "Session Expired"
+  ]
+}

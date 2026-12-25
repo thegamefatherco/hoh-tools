@@ -1,0 +1,33 @@
+[
+  {
+    "promotion_data": [
+      {
+        "last_action_at": "2026-05-09T12:39:37.784141Z",
+        "persistence_group": "EventCity_China_5"
+      },
+      {
+        "last_action_at": "2026-11-28T14:27:11.601921Z",
+        "persistence_group": "SeasonPass_4"
+      },
+      {
+        "failed_pulls": 2,
+        "last_action_at": "2026-06-05T10:16:40.519955Z",
+        "persistence_group": "EventCity_Egypt_4"
+      },
+      {
+        "last_action_at": "2026-10-04T20:04:13.317511Z",
+        "persistence_group": "EventCity_Odyssey_4"
+      },
+      {
+        "failed_pulls": 2,
+        "last_action_at": "2026-09-18T20:43:25.589682Z",
+        "persistence_group": "EventCity_AncientEgyptEvent_4"
+      },
+      {
+        "last_action_at": "2026-12-04T14:39:20.174524Z",
+        "persistence_group": "EventCity_China_4"
+      }
+    ],
+    "@type": "type.googleapis.com/RiftPromotionPlayerDataPush"
+  }
+]

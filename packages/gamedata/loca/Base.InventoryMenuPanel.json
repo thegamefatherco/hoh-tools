@@ -1,0 +1,50 @@
+{
+  "Base.InventoryMenuPanel.AllTargetsAreProducing": [
+    "All relevant buildings are occupied with productions."
+  ],
+  "Base.InventoryMenuPanel.Antimatter": [
+    "Antimatter"
+  ],
+  "Base.InventoryMenuPanel.Buildings": [
+    "Buildings"
+  ],
+  "Base.InventoryMenuPanel.Commanders": [
+    "Commanders"
+  ],
+  "Base.InventoryMenuPanel.CustomizationCollectionCompleted": [
+    "Complete"
+  ],
+  "Base.InventoryMenuPanel.CustomizationNotAcquired": [
+    "Not acquired yet"
+  ],
+  "Base.InventoryMenuPanel.Customizations": [
+    "Customizations"
+  ],
+  "Base.InventoryMenuPanel.Fragments": [
+    "Fragments"
+  ],
+  "Base.InventoryMenuPanel.Header": [
+    "Inventory"
+  ],
+  "Base.InventoryMenuPanel.Items": [
+    "Items"
+  ],
+  "Base.InventoryMenuPanel.Keystones": [
+    "Maps"
+  ],
+  "Base.InventoryMenuPanel.NoCustomizationTargets": [
+    "No valid targets in your city!"
+  ],
+  "Base.InventoryMenuPanel.NothingAvailable": [
+    "Nothing in inventory"
+  ],
+  "Base.InventoryMenuPanel.OneOffCommander": [
+    "Mercenary Commander"
+  ],
+  "Base.InventoryMenuPanel.OtherRewards": [
+    "Other Rewards"
+  ],
+  "Base.InventoryMenuPanel.WrongCity": [
+    "You need to visit the respective city."
+  ]
+}

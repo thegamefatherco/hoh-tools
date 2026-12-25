@@ -1,0 +1,56 @@
+{
+  "Base.Numbers.AddedPercentage": [
+    "<nobr>+{0}%</nobr>"
+  ],
+  "Base.Numbers.AddedValue": [
+    "+{0}"
+  ],
+  "Base.Numbers.Billion": [
+    "{0} B"
+  ],
+  "Base.Numbers.Capacity": [
+    "{0}/{1}"
+  ],
+  "Base.Numbers.Chances": [
+    "{0}x chance"
+  ],
+  "Base.Numbers.Kilo": [
+    "{0} K"
+  ],
+  "Base.Numbers.Million": [
+    "{0} M"
+  ],
+  "Base.Numbers.Percentage": [
+    "<nobr>{0}%</nobr>"
+  ],
+  "Base.Numbers.ProductionRate": [
+    "{0}/<style=alpha66>{1}</style>"
+  ],
+  "Base.Numbers.Progress": [
+    "{0}/{1}"
+  ],
+  "Base.Numbers.ProgressWide": [
+    "{0} / {1}"
+  ],
+  "Base.Numbers.ProgressWithIcon": [
+    "{0}/{1} {2}"
+  ],
+  "Base.Numbers.StackCount": [
+    "×{0}"
+  ],
+  "Base.Numbers.SubtractedPercentage": [
+    "<nobr>-{0}%</nobr>"
+  ],
+  "Base.Numbers.SubtractedValue": [
+    "-{0}"
+  ],
+  "Base.Numbers.TimesCount": [
+    "{0}x"
+  ],
+  "Base.Numbers.Trillion": [
+    "{0} T"
+  ],
+  "Base.Numbers.ValuesWithHyphen": [
+    "{0}-{1}"
+  ]
+}

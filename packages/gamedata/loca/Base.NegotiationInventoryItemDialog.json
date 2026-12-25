@@ -1,0 +1,8 @@
+{
+  "Base.NegotiationInventoryItemDialog.DialogText1": [
+    "This item can be used in a ongoing negotiation game."
+  ],
+  "Base.NegotiationInventoryItemDialog.DialogTitle": [
+    "Negotiation Game Item"
+  ]
+}

@@ -1,0 +1,1045 @@
+[
+  {
+    "id": "26820",
+    "username": "guesta63cf92c11aa4556b22",
+    "display_name": "facelessvoid",
+    "unlocked_cities": [
+      {
+        "id": "196677",
+        "definition_id": "city.City_Capital",
+        "building_limits": {
+          "limits_by_group": [
+            {
+              "group": "siegeBarracks",
+              "amount": 1
+            },
+            {
+              "group": "collectableSchoolV2",
+              "amount": 1
+            },
+            {
+              "group": "collectableArchitectsStudioV2",
+              "amount": 1
+            },
+            {
+              "group": "collectableMinoanWatchtowerV2",
+              "amount": 1
+            },
+            {
+              "group": "furnace",
+              "amount": 1
+            },
+            {
+              "group": "premiumFarm",
+              "amount": 3
+            },
+            {
+              "group": "evolvingGarden",
+              "amount": 1
+            },
+            {
+              "group": "cavalryBarracks",
+              "amount": 1
+            },
+            {
+              "group": "evolvingFountainOfYouth",
+              "amount": 1
+            },
+            {
+              "group": "heroAcademy",
+              "amount": 2
+            },
+            {
+              "group": "heavyInfantryBarracks",
+              "amount": 1
+            },
+            {
+              "group": "rangedBarracks",
+              "amount": 1
+            },
+            {
+              "group": "infantryBarracks",
+              "amount": 1
+            }
+          ]
+        },
+        "placed_building_amounts": {
+          "building.Building_TreasureHunt_Evolving_FountainOfYouth_1": 1,
+          "building.Building_RomanEmpire_Home_Small_1": 26,
+          "building.Building_ByzantineEra_Special_Furnace_1": 1,
+          "building.Building_MinoanEra_Collectable_MinoanWatchtowerV2_1": 1,
+          "building.Building_ByzantineEra_Barracks_Ranged_1": 1,
+          "building.Building_RomanEmpire_CultureSite_Little_1": 2,
+          "building.Building_ByzantineEra_Barracks_Siege_1": 1,
+          "building.Building_RomanEmpire_Workshop_Tailor_1": 2,
+          "building.Building_ByzantineEra_Barracks_HeavyInfantry_1": 1,
+          "building.Building_ByzantineEra_Workshop_SpiceMerchant_1": 1,
+          "building.Building_ByzantineEra_Workshop_Scribe_1": 1,
+          "building.Building_RomanEmpire_CultureSite_Compact_1": 4,
+          "building.Building_ByzantineEra_Barracks_Cavalry_1": 1,
+          "building.Building_ByzantineEra_City_CityHall_1": 1,
+          "building.Building_ByzantineEra_Home_Small_1": 33,
+          "building.Building_RomanEmpire_Workshop_Artisan_1": 2,
+          "building.Building_ByzantineEra_CultureSite_Compact_1": 11,
+          "building.Building_ByzantineEra_Barracks_Infantry_2": 1,
+          "building.Building_ByzantineEra_Farm_Rural_1": 7,
+          "building.Building_ByzantineEra_CultureSite_Moderate_1": 22,
+          "building.Building_RomanEmpire_Workshop_StoneMason_1": 2,
+          "building.Building_BronzeAge_Collectable_SchoolV2_2": 1,
+          "building.Building_EarlyRome_CultureSite_Compact_1": 2,
+          "building.Building_RomanEmpire_Farm_Domestic_3": 4
+        },
+        "workers": [
+          {
+            "id": {
+              "bytes": "kqdGoo41RlijEbmXoWpv5w=="
+            },
+            "location": {
+              "id": {
+                "bytes": "oYFdRvGtR8qYfvwGkKQbjQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "vPNLNXa4SUmyGThrIyc01w=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "qNHozNfySsWBr6a+2Cu16Q=="
+            },
+            "location": {
+              "id": {
+                "bytes": "zE9h+8+ZSaGl94yM2BlflA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "kFL7rNxqSKyIHAUPEQFMoA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "8OhPq5tFTEWVrufxOekKRg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "dxYEWYWKRWKzNjSyU6jXwg=="
+            },
+            "location": {
+              "id": {
+                "bytes": "oYFdRvGtR8qYfvwGkKQbjQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "fOl0YuYiRbuE5sX0pyycFw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "8OhPq5tFTEWVrufxOekKRg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "Q9tbPj1HRUCEANL1KJ5Cbw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "rGXMXckMSIKxnb2tQkKqmw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "wkw3/GKXQxSh2+78LPMn1A=="
+            },
+            "location": {
+              "id": {
+                "bytes": "rGXMXckMSIKxnb2tQkKqmw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "JfJbNM5vRjyPtX3qt3iIjA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "cl61rHfKRA+3wChAKwqLPA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "0IDM+g98TsKgTmic9dwihg=="
+            },
+            "location": {
+              "id": {
+                "bytes": "ksO50kKoS+GSIzJz+WcxcA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "wU/f96wJSrm/5FHpV9yvyA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "8vWw5nYrRAS265BxlfR9KQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "V7cUspklSV2LxLNWBxNJKQ=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "n9BQOgHJTxm8T3YczundUA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "2qAE06XzThSFRXpHvSS7Zw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "iGq7vQodQTG42sKFT6C5+g=="
+            },
+            "location": {
+              "id": {
+                "bytes": "ScmGs+2rT0asMQsiwoKpLg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "Dm5KEmxUSCSlnBsJy2RxaQ=="
+            },
+            "location": {
+              "id": {
+                "bytes": "J5/wrQmtTjenq38+EF7LHQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "EUaVOD/wRIG1mjB1sPKnMQ=="
+            },
+            "location": {
+              "id": {
+                "bytes": "rGXMXckMSIKxnb2tQkKqmw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "3R3pVzWPSjWu9PAoOOTctA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "ScmGs+2rT0asMQsiwoKpLg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "0sn0Ov8bROGObaEd+FA78w=="
+            },
+            "location": {
+              "id": {
+                "bytes": "J5/wrQmtTjenq38+EF7LHQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "SeUuU0SVQmONh0WGPpCXzA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "ksO50kKoS+GSIzJz+WcxcA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "CBpnwwX7TYya/pmIFJHlJw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "2MknW+lBTzGgJCtRkTGBWw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "uA5pqN4/QMSCuWi26jh0Kg=="
+            },
+            "location": {
+              "id": {
+                "bytes": "2MknW+lBTzGgJCtRkTGBWw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "MlCB4KtwTf2eLJ2shUBLvQ=="
+            },
+            "location": {
+              "id": {
+                "bytes": "ksO50kKoS+GSIzJz+WcxcA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "rTRDtBuxTAyTM93CnDzYTQ=="
+            },
+            "location": {
+              "id": {
+                "bytes": "oveAsx6NQrOcSdEHc0pbzA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "MwX6/gpuTnGWi9HmbrOygw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "2MknW+lBTzGgJCtRkTGBWw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "EVaDYh4TSDqaBzfjAXRMuw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "ScmGs+2rT0asMQsiwoKpLg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "qbZBenhFSAOlKFW7aib6tg=="
+            },
+            "location": {
+              "id": {
+                "bytes": "I8algaDiTq6rK7QUShoHxg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "ykXWCTqUTkKwQuWD5wB49g=="
+            },
+            "location": {
+              "id": {
+                "bytes": "gYDQU1I8RYOVniALGizkDw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "bzXnCrz0QIug/C0fePAyPA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "cl61rHfKRA+3wChAKwqLPA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "Wvt6lt1dQH+ByNDYmRpPJA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "ScmGs+2rT0asMQsiwoKpLg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "uTb4XYiESJ6NLHbWbpxWJg=="
+            },
+            "location": {
+              "id": {
+                "bytes": "I8algaDiTq6rK7QUShoHxg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "bERSAFHhTo2RoAPV4Zyw1g=="
+            },
+            "location": {
+              "id": {
+                "bytes": "2MknW+lBTzGgJCtRkTGBWw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "z2mfHVCJTSWMJNcUzqfjog=="
+            },
+            "location": {
+              "id": {
+                "bytes": "I8algaDiTq6rK7QUShoHxg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "d8Ee1HHzTfy6wpIf8ikCCw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "9inbAWcgT6WK6x/HOdhHBQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "k5BeenB4SQG/1vW+H94xHQ=="
+            },
+            "location": {
+              "id": {
+                "bytes": "rGXMXckMSIKxnb2tQkKqmw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "6SmcQRNOSmG5Vv6fg560yg=="
+            },
+            "location": {
+              "id": {
+                "bytes": "I8algaDiTq6rK7QUShoHxg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "7XHMy9kgTj67j43I+/1iKw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "0Q/AOeurSDe/lX/ia7Mo+g=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "DYepRtHPTou1zv5WDZBQgw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "9inbAWcgT6WK6x/HOdhHBQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "05a2n47uTVe+bZZEc9qIdg=="
+            },
+            "location": {
+              "id": {
+                "bytes": "oYFdRvGtR8qYfvwGkKQbjQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "iBmZ3jbrSa2k3tPW8nIPnQ=="
+            },
+            "location": {
+              "id": {
+                "bytes": "zE9h+8+ZSaGl94yM2BlflA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "1Y1iO1giRDO/Ir9dw79Sgw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "0Q/AOeurSDe/lX/ia7Mo+g=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "pn0Q+YwvQzOvoHlp2QRrtA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "oveAsx6NQrOcSdEHc0pbzA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "4pIlCXfsRZmzCRwdaaZhFQ=="
+            },
+            "location": {
+              "id": {
+                "bytes": "8vWw5nYrRAS265BxlfR9KQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "bndZyO9SS+OiZaD0LlxQng=="
+            },
+            "location": {
+              "id": {
+                "bytes": "K/G5+WZvROWuRU/UbCuLdg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "hnGCpjgvRJ2vs0E/ZZYmMA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "oveAsx6NQrOcSdEHc0pbzA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "GaLjMBKmSPWcMMmi2/W4aw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "2qAE06XzThSFRXpHvSS7Zw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "IzQ9vKDUQXqQqK7B73D0Ew=="
+            },
+            "location": {
+              "id": {
+                "bytes": "2qAE06XzThSFRXpHvSS7Zw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "flLaOgGlRdSo0M321JBNBQ=="
+            },
+            "location": {
+              "id": {
+                "bytes": "gYDQU1I8RYOVniALGizkDw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "wVk/5xrqR96wpxOE5ZIAsw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "K/G5+WZvROWuRU/UbCuLdg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "sP/uQmWRTWuOIiSUjYpfGg=="
+            },
+            "location": {
+              "id": {
+                "bytes": "gYDQU1I8RYOVniALGizkDw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "t3NjG3VARhirDzTWOiYOnw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "zE9h+8+ZSaGl94yM2BlflA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "9dyd1lZnR8SGEyEPUjSyEw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "K/G5+WZvROWuRU/UbCuLdg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "8NnlhlvAS2eon3GYLNnEFA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "czPJa/UZS2u3zGO5hCmWbQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "ZxXlW06/SwCNqpK/AR9YFg=="
+            },
+            "location": {
+              "id": {
+                "bytes": "czPJa/UZS2u3zGO5hCmWbQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "QRb/DPmTTFG0MvvfWMn2RA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "J5/wrQmtTjenq38+EF7LHQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "YoShXAlwRJSZUVSDBwzGjA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "K/G5+WZvROWuRU/UbCuLdg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "qG8GBatLQGaZn1NEddfVag=="
+            },
+            "location": {
+              "id": {
+                "bytes": "K/G5+WZvROWuRU/UbCuLdg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "dIRc4uDtTReklzMEmWbfRQ=="
+            },
+            "location": {
+              "id": {
+                "bytes": "DT5h7OyAQJyg1BWzo7Cn/g=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "qLNZVlsqQzWiMlbvsUjKww=="
+            },
+            "location": {
+              "id": {
+                "bytes": "DT5h7OyAQJyg1BWzo7Cn/g=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "/O0lGlNiSOWPFOlw+K8bLA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "zE9h+8+ZSaGl94yM2BlflA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "/C5kN1W+R4i0yLbe/tcsTQ=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "Tgr/qswlSw2QpwlNT/GQ/w=="
+            },
+            "location": {
+              "id": {
+                "bytes": "zE9h+8+ZSaGl94yM2BlflA=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "WqSKCRQSR2CZmWDNX7Oazg=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "oHfgrb4HSSuvtDzaZldgTQ=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "RmnpDq5WStKtXS1aD54h0g=="
+            }
+          }
+        ]
+      },
+      {
+        "id": "322961",
+        "definition_id": "city.City_Arabia_Petra",
+        "building_limits": {},
+        "placed_building_amounts": {
+          "building.Building_Arabia_CamelFarm_Average_2": 2,
+          "building.Building_Arabia_Home_Medium_2": 1,
+          "building.Building_Arabia_City_CityHall_1": 1,
+          "building.Building_Arabia_Merchant_Average_2": 5,
+          "building.Building_Arabia_Home_Medium_3": 9,
+          "building.Building_Arabia_Workshop_Coffee_2": 1,
+          "building.Building_Arabia_Irrigation_Small_2": 6,
+          "building.Building_Arabia_Workshop_Incense_2": 1,
+          "building.Building_Arabia_Irrigation_Oasis_2": 1,
+          "building.Building_Arabia_Irrigation_Noria_1": 1
+        },
+        "workers": [
+          {
+            "id": {
+              "bytes": "CvWtzAIMRLKPrJSlRQ1R8Q=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "fZwErbVbSd67Ajf1NRpCCw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "1iV2reM7QMmwWRRqFRxWEQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "6FKutkqjQXKf7db14KmoqA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "1iV2reM7QMmwWRRqFRxWEQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "+scGgq2iT52B1e4dtf9PpA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "lTz+q3ffT8qKHvfj4davrw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "R006EMbnTei/+V11x0KemA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "lTz+q3ffT8qKHvfj4davrw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "nW5bTK7ESISz83ywifp32Q=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "FMlp9zmeS4GOQriscpu6gQ=="
+            },
+            "location": {
+              "id": {
+                "bytes": "rUbw3o5aTW2+191WlZGZLg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "zi4R76poR12zyJhFzx3kOA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "rUbw3o5aTW2+191WlZGZLg=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "ZMlhGp4aRrOhbgWN184Q+A=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "23aJ5cfXQSmmWGcpXWlvTw=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "r54qnZnlTRWrNuEEpgy2Nw=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "fHKREjpiQnC2QQd/Pi2VEw=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "8sgp4ddaSZuygJfbYchF9Q=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "S0j3GSpxRVm6Spnqdqcqhw=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "IO2L/PtkTEi790Bgx3cR/Q=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "a5N6cOILTei5v67u8Lr9Rg=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "C/uKfeQCSMCEmxvR09jyWw=="
+            },
+            "location": {
+              "id": {
+                "bytes": "Z8bJvUGrR1iAbr8dPVeJIw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "+7jb8PdPSSyjRH0/w2KwMA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "Z8bJvUGrR1iAbr8dPVeJIw=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "olEG2FRLS4u+KzlYVS6enA=="
+            },
+            "location": {
+              "id": {
+                "bytes": "zdjFRU46QKyW76fuLDC4xQ=="
+              }
+            }
+          },
+          {
+            "id": {
+              "bytes": "GI3VevakTnOqvCEFHAdqqw=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "LIk6wINaTBqQx8NE5P+7fw=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "SgrXldL8Q2aatZEIxVhd6Q=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "YQnByHg+SB+z9qvezTbXeg=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "FmZXkUqHRgytuyi7s88iMg=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "13k4DoE9SBm3pQ6/6lZqlg=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "kVkafL1qRUqceX5fCA406Q=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "8D2m/NRPRyuPI3bPKw96uQ=="
+            }
+          },
+          {
+            "id": {
+              "bytes": "AAMO/AKZRAyJHPIV3Uo9Xg=="
+            },
+            "location": {
+              "id": {
+                "bytes": "zdjFRU46QKyW76fuLDC4xQ=="
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "player_specific": {
+      "unlocked_goods": [
+        "resource.bronze_bracelet",
+        "resource.alabaster_idol",
+        "resource.wool",
+        "resource.linen_shirt",
+        "resource.iron_pendant",
+        "resource.marble_bust",
+        "resource.silver_ring",
+        "resource.column",
+        "resource.toga",
+        "resource.tunic",
+        "resource.gold_laurel",
+        "resource.stone_tablet",
+        "resource.cape",
+        "resource.mosaic",
+        "resource.goblet",
+        "resource.planks",
+        "resource.pepper",
+        "resource.parchment"
+      ]
+    },
+    "current_age": "age.ByzantineEra",
+    "random_seed": "3849263848852167410",
+    "finished_tutorials": [
+      "MainTutorialFarm",
+      "MainTutorialHome",
+      "MainTutorial",
+      "BattleTutorial",
+      "BattleSupportUnitsTutorial",
+      "CultureTutorial",
+      "BuildingRotationTutorial",
+      "BattleHeroesTutorial",
+      "HeroLevelTutorial",
+      "RiftTutorial",
+      "TeslaStormsTutorial",
+      "ProduceFoodReinforcementTutorial",
+      "PvpTutorial",
+      "EliteArenaTutorial",
+      "WoaTutorial",
+      "BattleRestrictionTutorial",
+      "JoystickBattleTutorial",
+      "WoaCaptureTutorial",
+      "WoaBreachTutorial",
+      "EquipmentIntroTutorial",
+      "EquipmentTasksTutorial",
+      "EquipmentEquipTutorial",
+      "EquipmentLevelUpWithEmbersTutorial",
+      "EmbersTutorial"
+    ],
+    "registration_date": "2026-05-01T15:03:42.450Z",
+    "last_login": "2026-12-18T10:39:40.110226Z",
+    "portrait_id": 88,
+    "receives_alliance_invites": true,
+    "finished_stories": [
+      "story.Story_Panganea_1_7_BattleEnd",
+      "story.Story_Panganea_1_8_BattleEnd",
+      "story.Story_Panganea_2_1_BattleStart",
+      "story.Story_Panganea_2_4_BattleEnd",
+      "story.Story_Panganea_2_5_BattleStart",
+      "story.Story_Technology_StoneAge_DomesticatedGoats_TechUnlock",
+      "story.Story_Panganea_2_8_BattleStart",
+      "story.Story_Panganea_2_9_BattleStart",
+      "story.Story_Panganea_3_1_BattleStart",
+      "story.Story_Panganea_3_4_BattleStart",
+      "story.Story_Panganea_3_9_BattleStart",
+      "story.Story_Panganea_3_9_BattleEnd",
+      "story.Story_Panganea_4_1_BattleStart",
+      "story.Story_Panganea_4_3_BattleStart",
+      "story.Story_Panganea_4_4_BattleStart",
+      "story.Story_Panganea_5_1_BattleStart",
+      "story.Story_Panganea_5_3_BattleStart",
+      "story.Story_Panganea_5_9_BattleEnd",
+      "story.Story_Panganea_6_1_BattleStart",
+      "story.Story_Panganea_6_4_BattleStart",
+      "story.Story_Panganea_6_9_BattleStart",
+      "story.Story_Panganea_6_9_BattleEnd",
+      "story.Story_Panganea_7_1_BattleStart",
+      "story.Story_Panganea_7_4_BattleStart",
+      "story.Story_Panganea_7_6_BattleStart",
+      "story.Story_Panganea_7_9_BattleStart",
+      "story.Story_Panganea_7_9_BattleEnd",
+      "story.Story_Panganea_8_1_BattleStart",
+      "story.Story_Panganea_8_7_BattleStart",
+      "story.Story_Panganea_8_9_BattleStart",
+      "story.Story_Panganea_8_9_BattleEnd",
+      "story.Story_DesertDelta_1_1_BattleStart",
+      "story.Story_DesertDelta_1_4_BattleStart",
+      "story.Story_Technology_MinoanEra_Masonry_TechUnlock",
+      "story.Story_DesertDelta_1_8_BattleStart",
+      "story.Story_DesertDelta_2_1_BattleStart",
+      "story.Story_DesertDelta_2_3_BattleStart",
+      "story.Story_DesertDelta_2_7_BattleStart",
+      "story.Story_DesertDelta_2_8_BattleStart",
+      "story.Story_DesertDelta_2_9_BattleStart",
+      "story.Story_DesertDelta_2_9_BattleEnd",
+      "story.Story_DesertDelta_3_1_BattleStart",
+      "story.Story_DesertDelta_3_5_BattleStart",
+      "story.Story_DesertDelta_3_9_BattleStart",
+      "story.Story_DesertDelta_4_1_BattleStart",
+      "story.Story_DesertDelta_4_2_BattleStart",
+      "story.Story_DesertDelta_4_4_BattleStart",
+      "story.Story_DesertDelta_4_6_BattleStart",
+      "story.Story_DesertDelta_4_6_BattleEnd",
+      "story.Story_DesertDelta_4_9_BattleEnd",
+      "story.Story_DesertDelta_5_1_BattleStart",
+      "story.Story_DesertDelta_5_3_BattleStart",
+      "story.Story_DesertDelta_5_7_BattleStart",
+      "story.Story_DesertDelta_5_7_BattleEnd",
+      "story.Story_DesertDelta_5_9_BattleStart",
+      "story.Story_DesertDelta_5_9_BattleEnd",
+      "story.Story_DesertDelta_6_1_BattleStart",
+      "story.Story_DesertDelta_6_6_BattleStart",
+      "story.Story_DesertDelta_6_9_BattleEnd",
+      "story.Story_DesertDelta_7_1_BattleStart",
+      "story.Story_DesertDelta_7_1_BattleEnd",
+      "story.Story_DesertDelta_7_2_BattleStart",
+      "story.Story_DesertDelta_7_2_BattleEnd",
+      "story.Story_DesertDelta_7_3_BattleStart",
+      "story.Story_DesertDelta_7_9_BattleStart",
+      "story.Story_DesertDelta_7_9_BattleEnd",
+      "story.Story_DesertDelta_8_1_BattleStart",
+      "story.Story_DesertDelta_8_2_BattleStart",
+      "story.Story_DesertDelta_8_4_BattleStart",
+      "story.Story_DesertDelta_8_9_BattleStart",
+      "story.Story_DesertDelta_8_9_BattleEnd"
+    ],
+    "public1_on1_allowed": true,
+    "@type": "type.googleapis.com/PlayerDTO"
+  }
+]

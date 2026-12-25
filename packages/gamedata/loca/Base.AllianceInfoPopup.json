@@ -1,0 +1,11 @@
+{
+  "Base.AllianceInfoPopup.AllianceInfoTitle": [
+    "Alliance Info"
+  ],
+  "Base.AllianceInfoPopup.AllianceJoinedMessage": [
+    "You successfully joined {0}"
+  ],
+  "Base.AllianceInfoPopup.AllianceNotFoundError": [
+    "This alliance no longer exists."
+  ]
+}

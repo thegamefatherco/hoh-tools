@@ -1,0 +1,50 @@
+{
+  "Base.WoARankingPanel.AllianceTier": [
+    "Alliance Tier"
+  ],
+  "Base.WoARankingPanel.AmountPoiControlled": [
+    "Nodes Controlled"
+  ],
+  "Base.WoARankingPanel.AtlantisPoints": [
+    "<sprite name=icon_flat_atlantis_rating> Atlantis Points"
+  ],
+  "Base.WoARankingPanel.AttacksStarted": [
+    "Attacks Started"
+  ],
+  "Base.WoARankingPanel.AttacksStartedTooltipInfo": [
+    "<color=#3DA229>Won: {0}</color>\n<color=#CD2A25>Lost: {1}</color>\nWin rate: {2}\n"
+  ],
+  "Base.WoARankingPanel.Calculating": [
+    "Calculating"
+  ],
+  "Base.WoARankingPanel.Contributed": [
+    "Contribution Points"
+  ],
+  "Base.WoARankingPanel.DefensesWon": [
+    "Defenses Won"
+  ],
+  "Base.WoARankingPanel.GenerationRate": [
+    "<sprite name=victory_points> Generation Rate"
+  ],
+  "Base.WoARankingPanel.HealingDone": [
+    "Healing Done"
+  ],
+  "Base.WoARankingPanel.NextSeasonTier": [
+    "Next Season Tier"
+  ],
+  "Base.WoARankingPanel.RepairsStarted": [
+    "Repairs"
+  ],
+  "Base.WoARankingPanel.RewardAtSeasonEnd": [
+    "Reward at Season End"
+  ],
+  "Base.WoARankingPanel.TritonsForRank": [
+    "Tritons for Rank"
+  ],
+  "Base.WoARankingPanel.TritonsForVictoryPoints": [
+    "Tritons for <sprite name=victory_points> Victory Points"
+  ],
+  "Base.WoARankingPanel.VictoryPoints": [
+    "<sprite name=victory_points> Victory Points"
+  ]
+}

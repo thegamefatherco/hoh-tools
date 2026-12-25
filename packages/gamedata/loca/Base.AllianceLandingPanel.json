@@ -1,0 +1,20 @@
+{
+  "Base.AllianceLandingPanel.CreateAlliance": [
+    "Create Alliance"
+  ],
+  "Base.AllianceLandingPanel.Description": [
+    "Welcome to the Alliance Center, here you can join an Alliance or you can create one yourself"
+  ],
+  "Base.AllianceLandingPanel.Description2": [
+    "Join an Alliance or create one yourself:"
+  ],
+  "Base.AllianceLandingPanel.FindAlliance": [
+    "Alliance Search"
+  ],
+  "Base.AllianceLandingPanel.Header": [
+    "Alliance Center"
+  ],
+  "Base.AllianceLandingPanel.NotEnoughResources": [
+    "You are missing resources to create an alliance"
+  ]
+}

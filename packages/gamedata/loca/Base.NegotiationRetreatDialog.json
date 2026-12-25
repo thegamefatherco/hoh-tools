@@ -1,0 +1,14 @@
+{
+  "Base.NegotiationRetreatDialog.CancelRetreatButton": [
+    "Continue negotiation"
+  ],
+  "Base.NegotiationRetreatDialog.ConfirmRetreatButton": [
+    "Stop negotiation"
+  ],
+  "Base.NegotiationRetreatDialog.DialogText": [
+    "Do you really want to stop the negotiation? You will lose everything you've already spent."
+  ],
+  "Base.NegotiationRetreatDialog.DialogTitle": [
+    "End negotiation?"
+  ]
+}

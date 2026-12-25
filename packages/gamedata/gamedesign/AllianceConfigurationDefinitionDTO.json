@@ -1,0 +1,26 @@
+[
+  {
+    "definition_id": "alliance_configurations.default",
+    "max_members_count": 20,
+    "cost": [
+      {
+        "definition_id": "resource.research_points",
+        "amount": "-2"
+      }
+    ],
+    "rejoin_timeout": "172800s",
+    "application_timeout": "604800s",
+    "battle_power_filter_steps": [
+      0,
+      10000,
+      50000,
+      100000,
+      200000,
+      500000,
+      1000000
+    ],
+    "ath_difficulty_count": 11,
+    "max_pending_invites_for_alliance": 15,
+    "@type": "type.googleapis.com/AllianceConfigurationDefinitionDTO"
+  }
+]

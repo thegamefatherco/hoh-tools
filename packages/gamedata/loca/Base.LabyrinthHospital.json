@@ -1,0 +1,8 @@
+{
+  "Base.LabyrinthHospital.Heal": [
+    "Heal Team"
+  ],
+  "Base.LabyrinthHospital.Hint": [
+    "+{0}% max HP for everyone, and the fallen are back on their feet."
+  ]
+}

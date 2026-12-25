@@ -1,0 +1,2751 @@
+[
+  {
+    "encounters": [
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_1_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_1_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_1_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_1_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_1_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_1_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_1_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_1_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_1_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_1_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_1_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_1_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_1_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_1_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_1_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_1_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_1_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_1_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_2_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_2_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_2_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_2_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_2_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_2_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_2_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_2_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_2_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_2_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_2_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_2_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_2_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_2_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_2_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_2_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_2_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_2_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_3_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_3_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_3_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_3_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_3_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_3_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_3_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_3_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_3_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_3_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_3_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_3_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_3_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_3_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_3_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_3_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_3_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_3_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_4_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_4_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_4_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_4_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_4_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_4_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_4_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_4_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_4_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_4_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_4_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_4_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_4_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_4_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_4_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_4_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_4_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_4_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_5_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_5_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_5_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_5_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_5_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_5_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_5_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_5_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_5_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_5_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_5_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_5_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_5_7",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_5_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_5_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_5_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_5_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_5_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_6_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_6_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_6_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_6_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_6_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_6_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_6_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_6_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_6_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_6_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_6_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_6_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_6_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_6_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_6_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_6_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_6_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_6_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_7_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_7_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_7_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_7_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_7_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_7_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_7_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_7_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_7_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_7_5",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_7_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_7_6",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_7_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_7_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_7_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_7_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_7_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_7_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_8_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_8_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_8_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_8_2",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_8_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_8_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_8_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_8_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_8_5",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_8_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_8_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_8_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_8_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_8_7",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_8_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_8_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.DesertDelta_8_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.DesertDelta_8_9",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_1_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_1_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_1_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_1_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_1_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_1_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_1_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_1_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_1_5",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_1_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_1_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_1_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_1_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_1_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_1_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_1_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_1_9",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_1_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_2_1",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_2_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_2_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_2_2",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_2_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_2_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_2_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_2_4",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_2_5",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_2_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_2_6",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_2_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.EasternValley_2_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_2_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_2_8",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_2_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_3_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_3_2",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_3_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_3_4",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_3_5",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_3_6",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_3_7",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_3_8",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_3_9",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_4_1",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_4_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_4_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_4_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_4_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_4_6",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_4_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_4_8",
+        "stars": 1
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_4_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_5_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_5_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_5_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_5_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_5_5",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_5_6",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_5_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_5_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_5_9",
+        "stars": 1
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_6_1",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_6_2",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_6_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_6_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_6_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_6_6",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_6_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_6_8",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_6_9",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_7_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_7_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_7_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_7_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_7_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_7_6",
+        "stars": 1
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_7_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_7_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_7_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_8_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_8_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_8_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_8_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_8_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_8_6",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_8_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_8_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.EasternValley_8_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FallOfTroy_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FallOfTroy_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FallOfTroy_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FallOfTroy_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FallOfTroy_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FallOfTroy_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_1_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_1_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_1_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_1_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_1_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_1_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_1_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_1_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_1_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_2_1",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_2_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_2_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_2_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_2_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_2_6",
+        "stars": 1
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_2_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.FrozenFjord_2_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_1_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_1_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_1_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_1_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_1_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_1_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_1_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_1_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_1_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_1_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_1_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_1_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_1_7",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_1_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_1_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_1_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_2_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_2_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_2_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_2_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_2_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_2_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_2_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_2_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_2_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_2_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_2_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_2_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_2_7",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_2_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_2_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_2_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_2_9",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_2_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_3_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_3_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_3_2",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_3_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_3_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_3_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_3_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_3_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_3_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_3_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_3_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_3_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_3_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_3_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_3_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_3_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_3_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_3_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_4_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_4_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_4_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_4_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_4_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_4_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_4_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_4_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_4_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_4_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_4_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_4_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_4_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_4_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_4_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_4_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_4_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_4_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_5_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_5_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_5_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_5_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_5_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_5_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_5_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_5_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_5_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_5_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_5_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_5_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_5_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_5_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_5_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_5_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_5_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_5_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_6_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_6_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_6_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_6_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_6_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_6_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_6_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_6_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_6_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_6_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_6_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_6_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_6_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_6_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_6_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_6_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_6_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_6_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_7_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_7_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_7_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_7_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_7_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_7_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_7_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_7_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_7_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_7_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_7_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_7_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_7_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_7_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_7_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_7_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_7_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_7_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_8_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_8_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_8_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_8_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_8_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_8_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_8_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_8_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_8_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_8_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_8_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_8_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_8_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_8_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_8_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_8_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "encounter_definition_id": "encounter.Panganea_8_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.Panganea_8_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.SiegeOfOrleans_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.SiegeOfOrleans_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.SiegeOfOrleans_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.SiegeOfOrleans_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.SiegeOfOrleans_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.SiegeOfOrleans_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.SpartasLastStand_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.SpartasLastStand_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.SpartasLastStand_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.SpartasLastStand_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.SpartasLastStand_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.SpartasLastStand_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_10",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_11",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_12",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_13",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_14",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_5",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_8",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormBlue_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormGreen_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormGreen_10",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormGreen_11",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormGreen_12",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormGreen_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormGreen_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormGreen_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormGreen_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormGreen_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormGreen_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormGreen_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormGreen_9",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_10",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_11",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_12",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_13",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormPurple_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_10",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_11",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_12",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_13",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormRed_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_10",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_11",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_12",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_13",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_6",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_8",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.TeslaStormYellow_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_1_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_1_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_1_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_1_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_1_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_1_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_1_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_1_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_1_9",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_2_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_2_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_2_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_2_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_2_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_2_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_2_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_2_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_2_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_3_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_3_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_3_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_3_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_3_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_3_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_3_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_3_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_3_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_4_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_4_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_4_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_4_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_4_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_4_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_4_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_4_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_4_9",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_5_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_5_2",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_5_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_5_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_5_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_5_6",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_5_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_5_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_5_9",
+        "stars": 1
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_6_1",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_6_2",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_6_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_6_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_6_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_6_6",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_6_7",
+        "stars": 1
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_6_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_6_9",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_7_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_7_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_7_3",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_7_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_7_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_7_6",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_7_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_7_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_7_9",
+        "stars": 2
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_8_1",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_8_2",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_8_3",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_8_4",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_8_5",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_8_6",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_8_7",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_8_8",
+        "stars": 3
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "encounter_definition_id": "encounter.VolcanicJungle_8_9",
+        "stars": 3
+      }
+    ],
+    "difficulty_states": [
+      {
+        "difficulty_definition_id": "difficulty.Hard",
+        "last_collected_rewards": {
+          "region": "region.EasternValley_1"
+        }
+      },
+      {
+        "difficulty_definition_id": "difficulty.Normal",
+        "last_collected_rewards": {
+          "region": "region.FrozenFjord_1"
+        }
+      }
+    ],
+    "@type": "type.googleapis.com/CampaignStateDTO"
+  }
+]

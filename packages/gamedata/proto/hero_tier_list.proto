@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+import "hero_battle.proto";
+
+message HeroTierListDefinitionDTO {
+  string id = 1;
+  repeated string battle_mode_definition_id = 2;
+  repeated string quality_definition_id = 3;
+  map<string, HeroTierListEntryDTO> by_unit_id = 5;
+}
+
+message HeroTierListEntryDTO {
+  map<string, string> quality_by_battlemode = 1;
+}
+
+message HeroTierListBattleModeDefinitionDTO {
+  string id = 1;
+  HeroBattleLocationTypeWrapper.HeroBattleLocationTypeDTO battle_location = 2;
+  string world_id = 3;
+}
+
+message HeroTierListQualityDefinitionDTO {
+  string id = 1;
+}

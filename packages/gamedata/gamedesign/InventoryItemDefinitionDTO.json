@@ -1,0 +1,85 @@
+[
+  {
+    "definition_id": "inventory_item.InventoryItem_Production_Skip",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/SkipProductionRewardDTO",
+        "base_data": {
+          "id": "InventoryItem_Production_Skip_Reward1"
+        }
+      }
+    ],
+    "possible_targets": [
+      {
+        "@type": "type.googleapis.com/PossibleInBuildingTargetDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/InventoryItemDefinitionDTO"
+  },
+  {
+    "definition_id": "inventory_item.InventoryItem_Negotiation_one_more_Turn",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/NegotiationTurnRewardDTO",
+        "base_data": {
+          "id": "InventoryItem_Negotiation_one_more_Turn_Reward1"
+        }
+      }
+    ],
+    "possible_targets": [
+      {
+        "@type": "type.googleapis.com/PossibleNegotiationGameTargetDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/InventoryItemDefinitionDTO"
+  },
+  {
+    "definition_id": "inventory_item.InventoryItem_ConstructionUpgrade_Skip",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/SkipConstructionUpgradeRewardDTO",
+        "base_data": {
+          "id": "InventoryItem_ConstructionUpgrade_Skip_Reward1"
+        }
+      }
+    ],
+    "possible_targets": [
+      {
+        "@type": "type.googleapis.com/PossibleInBuildingTargetDTO"
+      }
+    ],
+    "@type": "type.googleapis.com/InventoryItemDefinitionDTO"
+  },
+  {
+    "definition_id": "inventory_item.InventoryItem_ResearchPoints_Bundle",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "InventoryItem_ResearchPoints_Bundle_Reward1"
+        },
+        "resource": "resource.research_points",
+        "amount": "10"
+      }
+    ],
+    "@type": "type.googleapis.com/InventoryItemDefinitionDTO"
+  },
+  {
+    "definition_id": "inventory_item.InventoryItem_AgeUpgradeKit_Evolving",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/BuildingAgeUpgradeRewardDTO",
+        "base_data": {
+          "id": "InventoryItem_AgeUpgradeKit_Evolving_Reward1"
+        }
+      }
+    ],
+    "possible_targets": [
+      {
+        "@type": "type.googleapis.com/PossibleBuildingTargetDTO",
+        "building_type": "evolving"
+      }
+    ],
+    "@type": "type.googleapis.com/InventoryItemDefinitionDTO"
+  }
+]

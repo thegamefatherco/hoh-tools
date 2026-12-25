@@ -1,0 +1,22 @@
+{
+  "name": "@hoh-tools/proxy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@hoh-tools/config": "workspace:*",
+    "@types/bun": "latest",
+    "typescript": "^6.0.3"
+  }
+}

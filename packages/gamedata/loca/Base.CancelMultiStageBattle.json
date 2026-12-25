@@ -1,0 +1,11 @@
+{
+  "Base.CancelMultiStageBattle.Header": [
+    "Leave Battle?"
+  ],
+  "Base.CancelMultiStageBattle.LeaveButton": [
+    "Leave"
+  ],
+  "Base.CancelMultiStageBattle.Warning": [
+    "If you exit the battle now, all non played battle rounds are lost. Do you really want to leave?"
+  ]
+}

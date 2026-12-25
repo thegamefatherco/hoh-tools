@@ -1,0 +1,223 @@
+syntax = "proto3";
+
+message HeroBattleLogDTO {
+  repeated HeroBattleLogEntry logs = 1;
+}
+
+message HeroBattleLogEntry {
+  int64 millis_since_wave_start = 1;
+  oneof log {
+  HeroBattleAttackLogEntry attack = 10;
+  HeroAbilityLogEntry ability = 11;
+  HeroEffectLogEntry effect = 12;
+  HeroEffectEndLogEntry effect_end = 13;
+  HeroAbilityEffectCleansedLogEntry cleanse = 14;
+  HeroBattleEndLogEntry battle_end = 15;
+  HeroStatusEffectInteractionLogEntry status_effect_interaction = 16;
+  HeroUnitDeathLogEntry unit_death = 17;
+  HeroStatusEffectLogEntry status_effect = 18;
+  HeroVfxLogEntry vfx = 19;
+  }
+}
+
+message HeroStatusEffectLogEntry {
+  int32 unit_id_in_battle = 1;
+  string stack_group = 2;
+  bool added = 3;
+}
+
+message HeroVfxLogEntry {
+  message Spawn {
+    string vfx_type = 1;
+    int32 origin_unit_id_in_battle = 2;
+    int32 origin_lane_index = 3;
+    repeated HeroVfxLogEntry.Target targets = 4;
+    repeated int32 reference_unit_ids_in_battle = 5;
+    float target_position_x = 6;
+    float target_position_y = 7;
+    float target_position_z = 8;
+    float duration_seconds = 9;
+    float radius = 10;
+  }
+  message Target {
+    int32 unit_id_in_battle = 1;
+    float adjusted_duration_seconds = 2;
+    int32 effect_instance_count = 3;
+  }
+  message Clear {
+    string vfx_type = 1;
+    int32 unit_id_in_battle = 2;
+  }
+  oneof action {
+  HeroVfxLogEntry.Spawn spawn = 1;
+  HeroVfxLogEntry.Clear clear = 2;
+  }
+}
+
+message HeroUnitDeathLogEntry {
+  int32 unit_id_in_battle = 1;
+}
+
+message HeroAbilityLogEntry {
+  enum Trigger {
+    OTHER = 0;
+    PLAYER_MANUAL = 1;
+    ENEMY_MANUAL = 2;
+  }
+  string ability_definition_id = 1;
+  int32 ability_id = 2;
+  Trigger trigger = 3;
+  HeroBattleLogUnitDTO trigger_unit = 4;
+  int32 windup_duration = 5;
+  bool disable_pause_for_ability = 6;
+}
+
+message HeroStatusEffectInteractionLogEntry {
+  string definition_id = 1;
+  int32 interaction_id = 2;
+}
+
+message HeroEffectEndLogEntry {
+  int32 effect_id = 1;
+  int32 effect_target_index = 2;
+}
+
+message HeroEffectLogEntry {
+  message AbilityBlock {
+  }
+  message Aura {
+  }
+  message Cast {
+  }
+  message Chance {
+    bool active = 1;
+  }
+  message Cleanse {
+  }
+  message Freeze {
+  }
+  message Invincibility {
+  }
+  message MindControl {
+  }
+  message MoveDistance {
+    float new_x = 1;
+    float new_y = 2;
+  }
+  message Recurring {
+  }
+  message SpawnSquad {
+    int32 hero_id = 1;
+    repeated int32 support_unit_ids = 2;
+  }
+  message SpiritLink {
+  }
+  message DamageTransfer {
+    float damage_percent = 1;
+  }
+  message StatChange {
+    string stat_definition_id = 1;
+    float change = 2;
+    bool crit = 10;
+    bool dodge = 11;
+  }
+  message Stun {
+  }
+  message NonTargetable {
+  }
+  message MultiLaneTargetable {
+  }
+  message Taunt {
+    int32 target_unit_id = 1;
+  }
+  message Charm {
+  }
+  message Damage {
+    bool apply_evasion = 2;
+    bool apply_accuracy = 3;
+    bool piercing_damage = 4;
+    bool calculate_damage = 5;
+  }
+  message Temporary {
+    int32 duration = 1;
+  }
+  message Immunity {
+  }
+  message Ghosting {
+  }
+  message DespawnEffect {
+  }
+  message UnitCountStatChange {
+    HeroEffectLogEntry.StatChange stat_change = 1;
+    int32 unit_count = 2;
+  }
+  int32 effect_parent_id = 1;
+  int32 origin_effect_id = 2;
+  int32 origin_target_index = 3;
+  int32 effect_id = 4;
+  int32 effect_target_index = 5;
+  int32 effect_index = 6;
+  HeroBattleLogUnitDTO origin_unit = 7;
+  HeroBattleLogUnitDTO target_unit = 8;
+  oneof effect {
+  HeroEffectLogEntry.AbilityBlock ability_block = 100;
+  HeroEffectLogEntry.Aura aura = 101;
+  HeroEffectLogEntry.Cast cast = 102;
+  HeroEffectLogEntry.Chance chance = 103;
+  HeroEffectLogEntry.Cleanse cleanse = 104;
+  HeroEffectLogEntry.Freeze freeze = 105;
+  HeroEffectLogEntry.Invincibility invincibility = 106;
+  HeroEffectLogEntry.MindControl mind_control = 107;
+  HeroEffectLogEntry.MoveDistance move_distance = 108;
+  HeroEffectLogEntry.Recurring recurring = 109;
+  HeroEffectLogEntry.SpawnSquad spawn_squad = 110;
+  HeroEffectLogEntry.SpiritLink spirit_link = 111;
+  HeroEffectLogEntry.StatChange stat_change = 112;
+  HeroEffectLogEntry.Stun stun = 113;
+  HeroEffectLogEntry.Taunt taunt = 114;
+  HeroEffectLogEntry.Temporary temporary = 115;
+  HeroEffectLogEntry.NonTargetable non_targetable = 116;
+  HeroEffectLogEntry.Immunity immunity = 117;
+  HeroEffectLogEntry.UnitCountStatChange unit_count_stat_change = 118;
+  HeroEffectLogEntry.DamageTransfer damage_transfer = 119;
+  HeroEffectLogEntry.MultiLaneTargetable multi_lane_targetable = 120;
+  HeroEffectLogEntry.Charm charm = 121;
+  HeroEffectLogEntry.Damage damage = 122;
+  HeroEffectLogEntry.Ghosting ghosting = 123;
+  HeroEffectLogEntry.DespawnEffect despawn_effect = 124;
+  }
+}
+
+message HeroAbilityEffectCleansedLogEntry {
+  int32 cleanse_effect_id = 1;
+  int32 cleanse_effect_target_index = 2;
+  int32 removed_effect_id = 3;
+  int32 removed_effect_target_index = 4;
+}
+
+message HeroBattleAttackLogEntry {
+  HeroBattleLogUnitDTO attacker = 1;
+  repeated HeroBattleAttackLogTargetDTO targets = 2;
+  int64 projectile_fired_at_millis = 3;
+}
+
+message HeroBattleAttackLogTargetDTO {
+  HeroBattleLogUnitDTO target = 1;
+  float damage_dealt = 2;
+  bool crit = 3;
+  bool dodge = 4;
+}
+
+message HeroBattleLogUnitDTO {
+  int32 unit_id_in_battle = 1;
+  float location_x = 2;
+  float location_y = 3;
+}
+
+message HeroBattleEndLogEntry {
+  enum BattleEndTypeDTO {
+    ByTime = 0;
+    ByTeamDeath = 1;
+  }
+  BattleEndTypeDTO type = 1;
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "pities": [
+      {
+        "definition_id": "pities.Pity_CommonSpecialPool_Pity_Star_5"
+      },
+      {
+        "definition_id": "pities.Pity_Rift_Common_Star_5",
+        "pool_fill": 79
+      },
+      {
+        "definition_id": "pities.Pity_Rift_Legendary_Star_5",
+        "pool_fill": 5
+      },
+      {
+        "definition_id": "pities.Pity_Rift_Quantum_Star_5",
+        "pool_fill": 2
+      },
+      {
+        "definition_id": "pities.Pity_Rift_Relics_Common_Star_5"
+      },
+      {
+        "definition_id": "pities.Pity_Rift_Relics_Legendary_Star_5",
+        "pool_fill": 3
+      },
+      {
+        "definition_id": "pities.Pity_Rift_SeasonPass_Star_5",
+        "pool_fill": 79
+      },
+      {
+        "definition_id": "pities.Rift_AncientEgypt_Event_Pity_Star_5",
+        "pool_fill": 34
+      },
+      {
+        "definition_id": "pities.Rift_Arabia_Common_Pity_Star_5",
+        "pool_fill": 9
+      },
+      {
+        "definition_id": "pities.Rift_China_Common_Pity_Star_5",
+        "pool_fill": 47
+      },
+      {
+        "definition_id": "pities.Rift_Egypt_Common_Pity_Star_5",
+        "pool_fill": 43
+      },
+      {
+        "definition_id": "pities.Rift_Mayas_Common_Pity_Star_5",
+        "pool_fill": 9
+      },
+      {
+        "definition_id": "pities.Rift_Odyssey_Event_Pity_Star_5",
+        "pool_fill": 35
+      },
+      {
+        "definition_id": "pities.Rift_Vikings_Common_Pity_Star_5",
+        "pool_fill": 1
+      }
+    ],
+    "@type": "type.googleapis.com/PitiesDTO"
+  }
+]

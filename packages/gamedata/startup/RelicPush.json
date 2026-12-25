@@ -1,0 +1,167 @@
+[
+  {
+    "relics": [
+      {
+        "id": "123113",
+        "definition_id": "relic.HamsaHand",
+        "level": 5,
+        "equipped_on_hero_definition_id": "hero.Achilles"
+      },
+      {
+        "id": "70436",
+        "definition_id": "relic.Ouroboros",
+        "level": 10,
+        "equipped_on_hero_definition_id": "hero.AshokaTheGreat"
+      },
+      {
+        "id": "232719",
+        "definition_id": "relic.ArkOfTheCovenant",
+        "level": 6,
+        "equipped_on_hero_definition_id": "hero.BartholomewRoberts"
+      },
+      {
+        "id": "208191",
+        "definition_id": "relic.Mjolnir",
+        "level": 3,
+        "equipped_on_hero_definition_id": "hero.DArtagnan"
+      },
+      {
+        "id": "171225",
+        "definition_id": "relic.NarmerPalette",
+        "level": 6,
+        "equipped_on_hero_definition_id": "hero.Hatshepsut"
+      },
+      {
+        "id": "80989",
+        "definition_id": "relic.Cornucopia",
+        "level": 11,
+        "equipped_on_hero_definition_id": "hero.HuaMulan"
+      },
+      {
+        "id": "71822",
+        "definition_id": "relic.MaskOfTutankhamun",
+        "level": 4,
+        "equipped_on_hero_definition_id": "hero.InspectorLestrade"
+      },
+      {
+        "id": "123120",
+        "definition_id": "relic.Planisphere",
+        "level": 10,
+        "equipped_on_hero_definition_id": "hero.Ishtar"
+      },
+      {
+        "id": "181921",
+        "definition_id": "relic.BernoulliBird",
+        "level": 5,
+        "equipped_on_hero_definition_id": "hero.JoanOfArc"
+      },
+      {
+        "id": "89070",
+        "definition_id": "relic.TheSirenVase",
+        "level": 4,
+        "equipped_on_hero_definition_id": "hero.KarlMarx"
+      },
+      {
+        "id": "192147",
+        "definition_id": "relic.BaguaMirror",
+        "level": 10,
+        "equipped_on_hero_definition_id": "hero.KingMinos"
+      },
+      {
+        "id": "165302",
+        "definition_id": "relic.TheLycurgusCup",
+        "level": 3,
+        "equipped_on_hero_definition_id": "hero.LouisPasteur"
+      },
+      {
+        "id": "123121",
+        "definition_id": "relic.GoldenRaftOfElDorado",
+        "level": 1,
+        "equipped_on_hero_definition_id": "hero.MargaretIOfDenmark"
+      },
+      {
+        "id": "89076",
+        "definition_id": "relic.TorchOfPrometheus",
+        "level": 3,
+        "equipped_on_hero_definition_id": "hero.Menes"
+      },
+      {
+        "id": "246673",
+        "definition_id": "relic.SantasBoot",
+        "level": 6,
+        "equipped_on_hero_definition_id": "hero.NapoleonBonaparte"
+      },
+      {
+        "id": "73551",
+        "definition_id": "relic.OdysseusBow",
+        "level": 5,
+        "equipped_on_hero_definition_id": "hero.Odysseus"
+      },
+      {
+        "id": "93515",
+        "definition_id": "relic.RhinocerosOfMapungubwe",
+        "level": 1,
+        "equipped_on_hero_definition_id": "hero.OttoVonBismarck"
+      },
+      {
+        "id": "232727",
+        "definition_id": "relic.UncleSamsCigar",
+        "level": 5,
+        "equipped_on_hero_definition_id": "hero.PhilipIIOfMacedon"
+      },
+      {
+        "id": "68567",
+        "definition_id": "relic.BookOfTheDead",
+        "level": 3,
+        "equipped_on_hero_definition_id": "hero.QinShiHuang"
+      },
+      {
+        "id": "183924",
+        "definition_id": "relic.CanopicJar",
+        "level": 7,
+        "equipped_on_hero_definition_id": "hero.SaintLucy"
+      },
+      {
+        "id": "123118",
+        "definition_id": "relic.Excalibur",
+        "level": 1,
+        "equipped_on_hero_definition_id": "hero.SirLancelot"
+      },
+      {
+        "id": "123117",
+        "definition_id": "relic.AquilaStandard",
+        "level": 10,
+        "equipped_on_hero_definition_id": "hero.Spartacus"
+      },
+      {
+        "id": "179361",
+        "definition_id": "relic.ScarabBeetle",
+        "level": 10,
+        "equipped_on_hero_definition_id": "hero.Tansen"
+      },
+      {
+        "id": "76187",
+        "definition_id": "relic.Lyre",
+        "level": 11,
+        "equipped_on_hero_definition_id": "hero.ThomasAlvaEdison"
+      },
+      {
+        "id": "244503",
+        "definition_id": "relic.ScarabBeetle",
+        "level": 10,
+        "equipped_on_hero_definition_id": "hero.Tutankhamun"
+      },
+      {
+        "id": "258032",
+        "definition_id": "relic.TheLewisChessmen",
+        "level": 1
+      },
+      {
+        "id": "186046",
+        "definition_id": "relic.FalconryGlove",
+        "level": 10
+      }
+    ],
+    "@type": "type.googleapis.com/RelicPush"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "Base.LabyrinthEndPopup.Message": [
+    "The investigation has come to an end. Thank you for your help, Detective!"
+  ],
+  "Base.LabyrinthEndPopup.SuccessfulRuns": [
+    "You solved {0} Case.",
+    "You solved {0} Cases."
+  ],
+  "Base.LabyrinthEndPopup.Title": [
+    "{0} Has Ended"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Base.LabyrinthHeroRoster.BuyMedkitMessage": [
+    "Buy {0} dose of Watson's Pills to heal or revive a Hero.",
+    "Buy {0} doses of Watson's Pills to heal or revive your Heroes."
+  ],
+  "Base.LabyrinthHeroRoster.BuyMedkitTitle": [
+    "Buy Watson's Pill",
+    "Buy Watson's Pills"
+  ],
+  "Base.LabyrinthHeroRoster.Close": [
+    "Close"
+  ],
+  "Base.LabyrinthHeroRoster.Heal": [
+    "Heal"
+  ],
+  "Base.LabyrinthHeroRoster.Hint": [
+    "Defeated Heroes can't fight until Watson's Pills revive them. Select Heroes to give each one dose."
+  ],
+  "Base.LabyrinthHeroRoster.MedkitsLeft": [
+    "Watson's Pills left:"
+  ],
+  "Base.LabyrinthHeroRoster.Title": [
+    "Your Team"
+  ]
+}

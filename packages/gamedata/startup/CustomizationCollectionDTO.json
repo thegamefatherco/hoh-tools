@@ -1,0 +1,14 @@
+[
+  {
+    "definition_id": "customization_collection.CustomizationCollection_TreasureHunt_1",
+    "@type": "type.googleapis.com/CustomizationCollectionDTO"
+  },
+  {
+    "definition_id": "customization_collection.CustomizationCollection_WorldFair2024_1",
+    "@type": "type.googleapis.com/CustomizationCollectionDTO"
+  },
+  {
+    "definition_id": "customization_collection.CustomizationCollection_EventWinter_1",
+    "@type": "type.googleapis.com/CustomizationCollectionDTO"
+  }
+]

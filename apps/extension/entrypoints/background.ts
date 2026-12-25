@@ -1,6 +1,17 @@
+import { recordCapture } from "@/lib/capture-log";
+import { CAPTURE_MESSAGE } from "@/lib/game-cities";
+import { saveEquipment } from "@/lib/save-equipment";
+import { saveHunt } from "@/lib/save-hunt";
+import { saveNegotiation } from "@/lib/save-negotiation";
+import { saveStartupCities } from "@/lib/save-startup";
+
 /** Game pages: the side panel and the toolbar button are enabled on these tabs only. */
-const GAME_URL = /^https?:\/\/(?:[^/]+\.)?heroesgame\.com\//u;
-const GAME_URL_PATTERN = "*://*.heroesgame.com/*";
+const GAME_URL =
+  /^https?:\/\/(?:[^/]+\.)?(?:heroesgame|heroesofhistorygame)\.com\//u;
+const GAME_URL_PATTERNS = [
+  "*://*.heroesgame.com/*",
+  "*://*.heroesofhistorygame.com/*",
+];
 const PANEL_PATH = "sidepanel.html";
 
 /** Enables the panel and the button on game tabs, and disables (and closes) them elsewhere. */
@@ -29,7 +40,7 @@ const configure = async (): Promise<void> => {
     browser.sidePanel.setPanelBehavior({ openPanelOnActionClick: true }),
     browser.action.disable(),
   ]);
-  const gameTabs = await browser.tabs.query({ url: GAME_URL_PATTERN });
+  const gameTabs = await browser.tabs.query({ url: GAME_URL_PATTERNS });
   await Promise.all(
     gameTabs.map((tab) =>
       tab.id === undefined ? Promise.resolve() : syncTab(tab.id, tab.url)
@@ -37,7 +48,58 @@ const configure = async (): Promise<void> => {
   );
 };
 
+const saveCapture = async (payload: unknown): Promise<void> => {
+  try {
+    await recordCapture(payload);
+  } catch (error) {
+    console.error("[hoh-tools] Could not record a game call", error);
+  }
+  try {
+    await saveEquipment(payload);
+  } catch (error) {
+    console.error("[hoh-tools] Could not read equipment from the game", error);
+  }
+  try {
+    await saveHunt(payload);
+  } catch (error) {
+    console.error(
+      "[hoh-tools] Could not read the Treasure Hunt from the game",
+      error
+    );
+  }
+  try {
+    await saveNegotiation(payload);
+  } catch (error) {
+    console.error(
+      "[hoh-tools] Could not read the negotiation from the game",
+      error
+    );
+  }
+  try {
+    await saveStartupCities(payload);
+  } catch (error) {
+    console.error("[hoh-tools] Could not read the city from the game", error);
+  }
+};
+
+/** Responses the content script captured from the game (see entrypoints/content.ts). */
+const listenForCaptures = (): void => {
+  browser.runtime.onMessage.addListener((message: unknown, sender) => {
+    const isCapture =
+      typeof message === "object" &&
+      message !== null &&
+      (message as { type?: unknown }).type === CAPTURE_MESSAGE &&
+      sender.id === browser.runtime.id &&
+      sender.tab !== undefined;
+    if (isCapture) {
+      void saveCapture((message as { payload: unknown }).payload);
+    }
+  });
+};
+
 export default defineBackground(() => {
+  listenForCaptures();
+
   // Firefox has no side panel API: there the panel is a sidebar, available on every site.
   if (browser.sidePanel === undefined) {
     return;

@@ -1,8 +1,11 @@
 {
-  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.defaultFormatter": "oxc.oxc-vscode",
   "editor.formatOnPaste": true,
   "editor.formatOnSave": true,
   "emmet.showExpandedAbbreviation": "never",
+  "oxc.disableNestedConfig": true,
+  "oxc.fmt.disableNestedConfig": true,
+  "editor.formatOnSaveMode": "file",
   "js/ts.tsdk.path": "node_modules/typescript/lib",
   "js/ts.tsdk.promptToUseWorkspaceVersion": true,
   "[astro]": {
@@ -58,5 +61,70 @@
   },
   "editor.codeActionsOnSave": {
     "source.fixAll.oxc": "explicit"
+  },
+  "vite.autoStart": false,
+  "tailwindCSS.classAttributes": [
+    "class",
+    "className",
+    "ngClass",
+    "class:list",
+    "classNames",
+    ".*Classes.*",
+    "tw",
+    "twMerge",
+    "twJoin",
+    "cva",
+    "cn",
+    "clsx"
+  ],
+  "tailwindCSS.lint.recommendedVariantOrder": "error",
+  "tailwindCSS.codeLens": true,
+  "tailwindCSS.suggestions": true,
+  "tailwindCSS.colorDecorators": true,
+  "tailwindCSS.classFunctions": [
+    "tw",
+    "twMerge",
+    "twJoin",
+    "cn",
+    "clsx",
+    "cva"
+  ],
+  "tailwindCSS.hovers": true,
+  "tailwindCSS.lint.cssConflict": "error",
+  "tailwindCSS.lint.invalidApply": "error",
+  "tailwindCSS.lint.invalidScreen": "error",
+  "tailwindCSS.lint.invalidVariant": "error",
+  "tailwindCSS.lint.invalidConfigPath": "error",
+  "tailwindCSS.lint.invalidTailwindDirective": "error",
+  "tailwindCSS.experimental.configFile": {
+    "apps/web/src/index.css": "apps/web/**/*",
+    "packages/ui/src/styles/globals.css": "packages/ui/src/**/*"
+  },
+  "tailwindCSS.showPixelEquivalents": true,
+  "files.exclude": {
+    "**/.wxt/chrome-data": true,
+    "**/node_modules": true
+  },
+  "files.watcherExclude": {
+    "**/.wxt/chrome-data/**": true,
+    "**/node_modules/**": true,
+    "**/.turbo/**": true,
+    "**/.output/**": true,
+    "**/dist/**": true,
+    "**/build/**": true
+  },
+  "search.exclude": {
+    "**/.wxt/chrome-data": true,
+    "**/node_modules": true,
+    "**/.turbo": true,
+    "**/.output": true,
+    "**/dist": true
+  },
+  "files.readonlyInclude": {
+    "**/routeTree.gen.ts": true,
+    "**/node_modules/**": true
+  },
+  "files.associations": {
+    "*.css": "tailwindcss"
   }
 }

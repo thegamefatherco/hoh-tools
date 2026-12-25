@@ -1,0 +1,3257 @@
+[
+  {
+    "event_id": "98417",
+    "player_id": 7543,
+    "version": "2026-12-18T15:43:54.035058Z",
+    "heroes": [
+      {
+        "version": "2026-12-18T15:43:03.116001Z",
+        "hero_definition_id": "hero.HuaMulan",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:43:03.116001183Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:15:46.184860946Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:15:46.184860Z",
+        "hero_definition_id": "hero.Dracula",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T14:15:46.184860946Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:15:46.184860946Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:15:46.184860Z",
+        "hero_definition_id": "hero.Odysseus",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T14:15:46.184860946Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:15:46.184860946Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:15:46.184860Z",
+        "hero_definition_id": "hero.YiSunSin",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T14:15:46.184860946Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:15:46.184860946Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:43:07.980207Z",
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:43:07.980207947Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:15:46.184860946Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:43:37.109831Z",
+        "hero_definition_id": "hero.Tutankhamun",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:43:37.109831952Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:48.040465908Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:48.040465Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T14:14:48.040465908Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:48.040465908Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:43:13.901678Z",
+        "hero_definition_id": "hero.TomoeGozen",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:43:13.901678897Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:19.375606629Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:48.040465Z",
+        "hero_definition_id": "hero.ZhengYiSao",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T14:14:48.040465908Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:48.040465908Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:48.040465Z",
+        "hero_definition_id": "hero.Charlemagne",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T14:14:48.040465908Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:48.040465908Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:19.375606Z",
+        "hero_definition_id": "hero.AnneBonny",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T14:14:19.375606629Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:19.375606629Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:19.375606Z",
+        "hero_definition_id": "hero.Medusa",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T14:14:19.375606629Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:19.375606629Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:43:27.499494Z",
+        "hero_definition_id": "hero.Leonidas",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:43:27.499494676Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:43:50.767053923Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:43:45.922247Z",
+        "hero_definition_id": "hero.MiyamotoMusashi",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:43:45.922247505Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:43:27.927195464Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:48.040465Z",
+        "hero_definition_id": "hero.Spartacus",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T14:14:48.040465908Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:48.040465908Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:43:29.640882Z",
+        "hero_definition_id": "hero.WilliamTell",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:43:29.640882483Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:43:50.767053923Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:43:25.167552Z",
+        "hero_definition_id": "hero.BartholomewRoberts",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:43:25.167552977Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:43:50.767053923Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:19.375606Z",
+        "hero_definition_id": "hero.BessieColeman",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T14:14:19.375606629Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:19.375606629Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:13:50.767053Z",
+        "hero_definition_id": "hero.LeonardoDaVinci",
+        "regen_starting_at": "2026-12-18T14:13:50.767053923Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:43:50.767053923Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:43:54.031177Z",
+        "hero_definition_id": "hero.UlyssesSGrant",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:43:54.031177029Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:43:27.927195464Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:43:51.503588Z",
+        "hero_definition_id": "hero.DArtagnan",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:43:51.503588250Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:43:27.927195464Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:19.375606Z",
+        "hero_definition_id": "hero.VanHelsing",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T14:14:19.375606629Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:19.375606629Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:13:27.927195Z",
+        "hero_definition_id": "hero.MarcoPolo",
+        "regen_starting_at": "2026-12-18T14:13:27.927195464Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:43:27.927195464Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:13:27.927195Z",
+        "hero_definition_id": "hero.KingMinos",
+        "regen_starting_at": "2026-12-18T14:13:27.927195464Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:43:27.927195464Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:13:50.767053Z",
+        "hero_definition_id": "hero.AttilaTheHun",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T14:13:50.767053923Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:43:50.767053923Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  },
+  {
+    "event_id": "98417",
+    "player_id": 32159,
+    "version": "2026-12-18T16:24:02.826899Z",
+    "heroes": [
+      {
+        "version": "2026-12-18T14:14:28.835717Z",
+        "hero_definition_id": "hero.AlbertEinstein",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T14:14:28.835717791Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:23.326542944Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:29.335542Z",
+        "hero_definition_id": "hero.AnneBonny",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T14:14:29.335542649Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:23.326542944Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:29.835614Z",
+        "hero_definition_id": "hero.Gilgamesh",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T14:14:29.835614938Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:23.326542944Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:44.013647Z",
+        "hero_definition_id": "hero.AshokaTheGreat",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T14:14:44.013647354Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:40.094673993Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:30.252067Z",
+        "hero_definition_id": "hero.TomoeGozen",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T14:14:30.252067050Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:23.326542944Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:28.386892Z",
+        "hero_definition_id": "hero.TigerLily",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T14:14:28.386892915Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:23.326542944Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:45.515676Z",
+        "hero_definition_id": "hero.QueenElizabethI",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T14:14:45.515676624Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:40.094673993Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:45.031120Z",
+        "hero_definition_id": "hero.QinShiHuang",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T14:14:45.031120402Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:40.094673993Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T09:09:57.820747Z",
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T09:09:05.696815835Z",
+        "stationed_in_poi": 380,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T13:39:07.730342781Z"
+      },
+      {
+        "version": "2026-12-18T09:09:57.820747Z",
+        "hero_definition_id": "hero.QueenBoudicca",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T09:08:21.160694080Z",
+        "stationed_in_poi": 380,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T19:16:15.729559818Z"
+      },
+      {
+        "version": "2026-12-18T09:09:57.820747Z",
+        "hero_definition_id": "hero.JaneAusten",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T09:08:21.160694080Z",
+        "stationed_in_poi": 380,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T19:16:15.729559818Z"
+      },
+      {
+        "version": "2026-12-18T16:24:02.813282Z",
+        "hero_definition_id": "hero.Tansen",
+        "regen_starting_at": "2026-12-18T16:24:02.813282097Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T19:16:15.729559818Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:45.965517Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T14:14:45.965517119Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:40.094673993Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:14:44.614697Z",
+        "hero_definition_id": "hero.GeorgeWashington",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T14:14:44.614697805Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:44:40.094673993Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:24:02.813282Z",
+        "hero_definition_id": "hero.PhilipIIOfMacedon",
+        "regen_starting_at": "2026-12-18T16:24:02.813282097Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T13:39:07.730342781Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:50:10.673339Z",
+        "hero_definition_id": "hero.LouisPasteur",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:50:10.673339859Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:56:56.790096838Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:24:02.813282Z",
+        "hero_definition_id": "hero.BessieColeman",
+        "regen_starting_at": "2026-12-18T16:24:02.813282097Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T13:39:07.730342781Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:24:02.813282Z",
+        "hero_definition_id": "hero.UlyssesSGrant",
+        "regen_starting_at": "2026-12-18T16:24:02.813282097Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T19:16:15.729559818Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T09:09:57.820747Z",
+        "hero_definition_id": "hero.VanHelsing",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T09:08:21.160694080Z",
+        "stationed_in_poi": 380,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T12:34:52.613161559Z"
+      },
+      {
+        "version": "2026-12-18T15:50:10.673339Z",
+        "hero_definition_id": "hero.AttilaTheHun",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:50:10.673339859Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:56:56.790096838Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:24:02.813282Z",
+        "hero_definition_id": "hero.ArtemisiaIOfCaria",
+        "regen_starting_at": "2026-12-18T16:24:02.813282097Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T13:39:07.730342781Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:50:10.673339Z",
+        "hero_definition_id": "hero.LeifErikson",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:50:10.673339859Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:56:56.790096838Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:50:10.673339Z",
+        "hero_definition_id": "hero.KingMinos",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:50:10.673339859Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:56:56.790096838Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T09:09:57.820747Z",
+        "hero_definition_id": "hero.WilliamTell",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T09:09:05.696815835Z",
+        "stationed_in_poi": 380,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T13:39:07.730342781Z"
+      },
+      {
+        "version": "2026-12-18T15:50:10.673339Z",
+        "hero_definition_id": "hero.LudwigVanBeethoven",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T15:50:10.673339859Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:56:56.790096838Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  },
+  {
+    "event_id": "98417",
+    "player_id": 26667,
+    "version": "2026-12-17T22:21:48.007179Z",
+    "heroes": [
+      {
+        "version": "2026-12-17T22:21:48.005707Z",
+        "hero_definition_id": "hero.MarieCurie",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T22:21:48.005707548Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:51:48.005707548Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T22:21:48.005707Z",
+        "hero_definition_id": "hero.Odysseus",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T22:21:48.005707548Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:51:48.005707548Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T22:21:48.005707Z",
+        "hero_definition_id": "hero.AshokaTheGreat",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T22:21:48.005707548Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:51:48.005707548Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:29.988374Z",
+        "hero_definition_id": "hero.DArtagnan",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:29.988374835Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:29.988374835Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T22:21:48.005707Z",
+        "hero_definition_id": "hero.CecileFatiman",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T22:21:48.005707548Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:51:48.005707548Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T22:21:48.005707Z",
+        "hero_definition_id": "hero.Spartacus",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T22:21:48.005707548Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:51:48.005707548Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:41.228599Z",
+        "hero_definition_id": "hero.PhilipIIOfMacedon",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:41.228599496Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:41.228599496Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:41.228599Z",
+        "hero_definition_id": "hero.InspectorLestrade",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:41.228599496Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:41.228599496Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:29.988374Z",
+        "hero_definition_id": "hero.GeorgeWashington",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:29.988374835Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:29.988374835Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:29.988374Z",
+        "hero_definition_id": "hero.JuliusCaesar",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:29.988374835Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:29.988374835Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:29.988374Z",
+        "hero_definition_id": "hero.Hercules",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:29.988374835Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:29.988374835Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:52.968523Z",
+        "hero_definition_id": "hero.Telemachus",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:52.968523472Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:52.968523472Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:41.228599Z",
+        "hero_definition_id": "hero.LeonardoDaVinci",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:41.228599496Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:41.228599496Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:41.228599Z",
+        "hero_definition_id": "hero.WilliamTell",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:41.228599496Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:41.228599496Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:52.968523Z",
+        "hero_definition_id": "hero.AdaLovelace",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:52.968523472Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:52.968523472Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:52.968523Z",
+        "hero_definition_id": "hero.OttoVonBismarck",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:52.968523472Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:52.968523472Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:52.968523Z",
+        "hero_definition_id": "hero.LouisXIV",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:52.968523472Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:52.968523472Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:52.968523Z",
+        "hero_definition_id": "hero.TigerLily",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:52.968523472Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:52.968523472Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:29.988374Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:29.988374835Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:29.988374835Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:55:41.228599Z",
+        "hero_definition_id": "hero.LouisPasteur",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:55:41.228599496Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:25:41.228599496Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:56:03.904399Z",
+        "hero_definition_id": "hero.UlyssesSGrant",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:56:03.904399114Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:26:03.904399114Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:56:03.904399Z",
+        "hero_definition_id": "hero.AttilaTheHun",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:56:03.904399114Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:26:03.904399114Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:56:03.904399Z",
+        "hero_definition_id": "hero.MargaretIOfDenmark",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:56:03.904399114Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:26:03.904399114Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:56:03.904399Z",
+        "hero_definition_id": "hero.Tansen",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:56:03.904399114Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:26:03.904399114Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:56:03.904399Z",
+        "hero_definition_id": "hero.LudwigVanBeethoven",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:56:03.904399114Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T22:26:03.904399114Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  },
+  {
+    "event_id": "98417",
+    "player_id": 15533,
+    "version": "2026-12-18T17:02:44.202040Z",
+    "heroes": [
+      {
+        "version": "2026-12-18T12:14:20.916770Z",
+        "hero_definition_id": "hero.RagnarLodbrok",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T12:14:20.916770449Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:44:20.916770449Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T12:14:46.767693Z",
+        "hero_definition_id": "hero.QueenBoudicca",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T12:14:46.767693768Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:44:46.767693768Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T12:14:46.767693Z",
+        "hero_definition_id": "hero.Lagertha",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T12:14:46.767693768Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:44:46.767693768Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T12:14:46.767693Z",
+        "hero_definition_id": "hero.Cleopatra",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T12:14:46.767693768Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:44:46.767693768Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:29:05.284010Z",
+        "hero_definition_id": "hero.QueenElizabethI",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:29:05.284010988Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:29:05.284010988Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T12:14:46.767693Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T12:14:46.767693768Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:44:46.767693768Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T12:14:20.916770Z",
+        "hero_definition_id": "hero.AshokaTheGreat",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T12:14:20.916770449Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:44:20.916770449Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T12:14:46.767693Z",
+        "hero_definition_id": "hero.Odysseus",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T12:14:46.767693768Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:44:46.767693768Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:28:45.333421Z",
+        "hero_definition_id": "hero.JaneAusten",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:28:45.333421358Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:28:45.333421358Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T12:14:20.916770Z",
+        "hero_definition_id": "hero.Medusa",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T12:14:20.916770449Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:44:20.916770449Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:29:05.284010Z",
+        "hero_definition_id": "hero.JoanOfArc",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:29:05.284010988Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:29:05.284010988Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:28:45.333421Z",
+        "hero_definition_id": "hero.GeorgeWashington",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:28:45.333421358Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:28:45.333421358Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:28:45.333421Z",
+        "hero_definition_id": "hero.Tutankhamun",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:28:45.333421358Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:28:45.333421358Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:29:05.284010Z",
+        "hero_definition_id": "hero.Hercules",
+        "stored_stat_value": 0.6646881,
+        "regen_starting_at": "2026-12-18T16:29:05.284010988Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:29:05.284010988Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:28:45.333421Z",
+        "hero_definition_id": "hero.LadySixSky",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:28:45.333421358Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:28:45.333421358Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:02:44.177519Z",
+        "hero_definition_id": "hero.Mozart",
+        "stored_stat_value": 0.32126585,
+        "regen_starting_at": "2026-12-18T17:02:44.177519651Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T02:25:08.958254479Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:02:44.177519Z",
+        "hero_definition_id": "hero.WilliamWallace",
+        "stored_stat_value": 0.32126585,
+        "regen_starting_at": "2026-12-18T17:02:44.177519651Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T02:25:08.958254479Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:29:05.284010Z",
+        "hero_definition_id": "hero.AdaLovelace",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:29:05.284010988Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:29:05.284010988Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:29:05.284010Z",
+        "hero_definition_id": "hero.LouisPasteur",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:29:05.284010988Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:29:05.284010988Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T12:14:20.916770Z",
+        "hero_definition_id": "hero.Menes",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T12:14:20.916770449Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:44:20.916770449Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:28:45.333421Z",
+        "hero_definition_id": "hero.TigerLily",
+        "stored_stat_value": 0.68992615,
+        "regen_starting_at": "2026-12-18T16:28:45.333421358Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:28:45.333421358Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:02:44.177519Z",
+        "hero_definition_id": "hero.MargaretIOfDenmark",
+        "stored_stat_value": 0.32126585,
+        "regen_starting_at": "2026-12-18T17:02:44.177519651Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T02:25:08.958254479Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:02:44.177519Z",
+        "hero_definition_id": "hero.Telemachus",
+        "stored_stat_value": 0.32126585,
+        "regen_starting_at": "2026-12-18T17:02:44.177519651Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T02:25:08.958254479Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T12:14:20.916770Z",
+        "hero_definition_id": "hero.SirLancelot",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T12:14:20.916770449Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:44:20.916770449Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:02:44.177519Z",
+        "hero_definition_id": "hero.HarunAlRashid",
+        "stored_stat_value": 0.32126585,
+        "regen_starting_at": "2026-12-18T17:02:44.177519651Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T02:25:08.958254479Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  },
+  {
+    "event_id": "98417",
+    "player_id": 31404,
+    "version": "2026-12-18T16:48:43.845015Z",
+    "heroes": [
+      {
+        "version": "2026-12-18T16:09:20.327455Z",
+        "hero_definition_id": "hero.JoanOfArc",
+        "regen_starting_at": "2026-12-18T16:09:20.327455476Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T06:27:29.167777202Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:09:20.327455Z",
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "regen_starting_at": "2026-12-18T16:09:20.327455476Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T06:27:29.167777202Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:09:20.327455Z",
+        "hero_definition_id": "hero.CecileFatiman",
+        "regen_starting_at": "2026-12-18T16:09:20.327455476Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T06:27:29.167777202Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:48:43.843274Z",
+        "hero_definition_id": "hero.AdaLovelace",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:48:43.843274669Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:48:43.843274669Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:48:43.843274Z",
+        "hero_definition_id": "hero.TomoeGozen",
+        "regen_starting_at": "2026-12-18T16:48:43.843274669Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:48:43.843274669Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:48:43.843274Z",
+        "hero_definition_id": "hero.VanHelsing",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:48:43.843274669Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:48:43.843274669Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:47:34.919732Z",
+        "hero_definition_id": "hero.VincentVanGogh",
+        "regen_starting_at": "2026-12-18T16:47:34.919732898Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:47:34.919732898Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:09:20.327455Z",
+        "hero_definition_id": "hero.Odysseus",
+        "regen_starting_at": "2026-12-18T16:09:20.327455476Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T06:27:29.167777202Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:48:43.843274Z",
+        "hero_definition_id": "hero.KarlMarx",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:48:43.843274669Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:48:43.843274669Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:09:20.327455Z",
+        "hero_definition_id": "hero.KingMinos",
+        "regen_starting_at": "2026-12-18T16:09:20.327455476Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T06:27:29.167777202Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:47:34.919732Z",
+        "hero_definition_id": "hero.LudwigVanBeethoven",
+        "regen_starting_at": "2026-12-18T16:47:34.919732898Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:47:34.919732898Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:48:32.195442Z",
+        "hero_definition_id": "hero.Hector",
+        "regen_starting_at": "2026-12-18T16:48:32.195442639Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:48:32.195442639Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:48:32.195442Z",
+        "hero_definition_id": "hero.MiyamotoMusashi",
+        "regen_starting_at": "2026-12-18T16:48:32.195442639Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:48:32.195442639Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:48:43.843274Z",
+        "hero_definition_id": "hero.Tansen",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:48:43.843274669Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:48:43.843274669Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:47:34.919732Z",
+        "hero_definition_id": "hero.OttoVonBismarck",
+        "regen_starting_at": "2026-12-18T16:47:34.919732898Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:47:34.919732898Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:48:32.195442Z",
+        "hero_definition_id": "hero.AshokaTheGreat",
+        "regen_starting_at": "2026-12-18T16:48:32.195442639Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:48:32.195442639Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:48:32.195442Z",
+        "hero_definition_id": "hero.AlexanderTheGreat",
+        "regen_starting_at": "2026-12-18T16:48:32.195442639Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:48:32.195442639Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:48:32.195442Z",
+        "hero_definition_id": "hero.DArtagnan",
+        "regen_starting_at": "2026-12-18T16:48:32.195442639Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:48:32.195442639Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:47:34.919732Z",
+        "hero_definition_id": "hero.TigerLily",
+        "regen_starting_at": "2026-12-18T16:47:34.919732898Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:47:34.919732898Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:47:43.493058Z",
+        "hero_definition_id": "hero.LouisPasteur",
+        "regen_starting_at": "2026-12-18T16:47:43.493058606Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:47:43.493058606Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:47:34.919732Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "regen_starting_at": "2026-12-18T16:47:34.919732898Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:47:34.919732898Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:47:43.493058Z",
+        "hero_definition_id": "hero.Leonidas",
+        "regen_starting_at": "2026-12-18T16:47:43.493058606Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:47:43.493058606Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:47:43.493058Z",
+        "hero_definition_id": "hero.MargaretIOfDenmark",
+        "regen_starting_at": "2026-12-18T16:47:43.493058606Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:47:43.493058606Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:47:43.493058Z",
+        "hero_definition_id": "hero.UlyssesSGrant",
+        "regen_starting_at": "2026-12-18T16:47:43.493058606Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:47:43.493058606Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:47:43.493058Z",
+        "hero_definition_id": "hero.BessieColeman",
+        "regen_starting_at": "2026-12-18T16:47:43.493058606Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:47:43.493058606Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  },
+  {
+    "event_id": "98417",
+    "player_id": 14794,
+    "version": "2026-12-18T16:51:19.405846Z",
+    "heroes": [
+      {
+        "version": "2026-12-18T11:25:23.535102Z",
+        "hero_definition_id": "hero.Odysseus",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T19:10:31.543344976Z",
+        "stationed_in_poi": 362,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T18:15:24.401177467Z"
+      },
+      {
+        "version": "2026-12-17T18:55:31.779990Z",
+        "hero_definition_id": "hero.Dracula",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T18:55:31.779990365Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T21:55:31.779990365Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:25:23.535102Z",
+        "hero_definition_id": "hero.MarieCurie",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T19:10:31.543344976Z",
+        "stationed_in_poi": 362,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T18:15:24.401177467Z"
+      },
+      {
+        "version": "2026-12-18T11:25:23.535102Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T19:10:31.543344976Z",
+        "stationed_in_poi": 362,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T18:15:24.401177467Z"
+      },
+      {
+        "version": "2026-12-18T11:25:23.535102Z",
+        "hero_definition_id": "hero.Mozart",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T19:10:31.543344976Z",
+        "stationed_in_poi": 362,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T18:15:11.933262985Z"
+      },
+      {
+        "version": "2026-12-18T16:51:19.404163Z",
+        "hero_definition_id": "hero.WilliamWallace",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:51:19.404163995Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:21:19.404163995Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T18:55:07.719051Z",
+        "hero_definition_id": "hero.QueenElizabethI",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T18:55:07.719051562Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T21:25:07.719051562Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:51:19.404163Z",
+        "hero_definition_id": "hero.Tutankhamun",
+        "stored_stat_value": 0.4226532,
+        "regen_starting_at": "2026-12-18T16:51:19.404163995Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:21:19.404163995Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:25:23.535102Z",
+        "hero_definition_id": "hero.KingMinos",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T19:10:31.543344976Z",
+        "stationed_in_poi": 362,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T18:15:24.401177467Z"
+      },
+      {
+        "version": "2026-12-18T16:50:57.557437Z",
+        "hero_definition_id": "hero.Achilles",
+        "stored_stat_value": 0.7313385,
+        "regen_starting_at": "2026-12-18T16:50:57.557437208Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:20:57.557437208Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:50:57.557437Z",
+        "hero_definition_id": "hero.Charlemagne",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:50:57.557437208Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:20:57.557437208Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:51:19.404163Z",
+        "hero_definition_id": "hero.QueenBoudicca",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:51:19.404163995Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:21:19.404163995Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T18:55:31.779990Z",
+        "hero_definition_id": "hero.TigerLily",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T18:55:31.779990365Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T21:55:31.779990365Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:51:19.404163Z",
+        "hero_definition_id": "hero.Tansen",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:51:19.404163995Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:21:19.404163995Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:50:31.977960Z",
+        "hero_definition_id": "hero.Nitocris",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:50:31.977960860Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:50:31.977960860Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:50:57.557437Z",
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "stored_stat_value": 0.75946045,
+        "regen_starting_at": "2026-12-18T16:50:57.557437208Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:20:57.557437208Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:50:31.977960Z",
+        "hero_definition_id": "hero.QinShiHuang",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:50:31.977960860Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:50:31.977960860Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:50:31.977960Z",
+        "hero_definition_id": "hero.BartholomewRoberts",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:50:31.977960860Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:50:31.977960860Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:51:19.404163Z",
+        "hero_definition_id": "hero.RobinHood",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:51:19.404163995Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:21:19.404163995Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T18:55:31.779990Z",
+        "hero_definition_id": "hero.RamsesII",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T18:55:31.779990365Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T21:55:31.779990365Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T18:55:07.719051Z",
+        "hero_definition_id": "hero.AlbertEinstein",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T18:55:07.719051562Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T21:25:07.719051562Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:50:57.557437Z",
+        "hero_definition_id": "hero.BessieColeman",
+        "stored_stat_value": 0.42788696,
+        "regen_starting_at": "2026-12-18T16:50:57.557437208Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:20:57.557437208Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:50:57.557437Z",
+        "hero_definition_id": "hero.LouisPasteur",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:50:57.557437208Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:20:57.557437208Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:50:31.977960Z",
+        "hero_definition_id": "hero.HowardCarter",
+        "stored_stat_value": 0.73353577,
+        "regen_starting_at": "2026-12-18T16:50:31.977960860Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:50:31.977960860Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:50:31.977960Z",
+        "hero_definition_id": "hero.TomoeGozen",
+        "stored_stat_value": 0.74835205,
+        "regen_starting_at": "2026-12-18T16:50:31.977960860Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:50:31.977960860Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  },
+  {
+    "event_id": "98417",
+    "player_id": 7642,
+    "version": "2026-12-18T15:25:41.999762Z",
+    "heroes": [
+      {
+        "version": "2026-12-18T15:25:41.998033Z",
+        "hero_definition_id": "hero.Tutankhamun",
+        "stored_stat_value": 0.36918598,
+        "regen_starting_at": "2026-12-18T15:25:41.998033496Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:25:41.998033496Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:52:56.167681Z",
+        "hero_definition_id": "hero.LeonardoDaVinci",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:52:56.167681031Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:52:56.167681031Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:25:41.998033Z",
+        "hero_definition_id": "hero.AbrahamLincoln",
+        "stored_stat_value": 0.36918598,
+        "regen_starting_at": "2026-12-18T15:25:41.998033496Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:25:41.998033496Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:52:56.167681Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:52:56.167681031Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:52:56.167681031Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:53:09.792493Z",
+        "hero_definition_id": "hero.MarieCurie",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:53:09.792493169Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:53:09.792493169Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:25:41.998033Z",
+        "hero_definition_id": "hero.Odysseus",
+        "stored_stat_value": 0.36918598,
+        "regen_starting_at": "2026-12-18T15:25:41.998033496Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:25:41.998033496Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:52:56.167681Z",
+        "hero_definition_id": "hero.AnneBonny",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:52:56.167681031Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:52:56.167681031Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:53:09.792493Z",
+        "hero_definition_id": "hero.Nefertiti",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:53:09.792493169Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:53:09.792493169Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:53:09.792493Z",
+        "hero_definition_id": "hero.TigerLily",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:53:09.792493169Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:53:09.792493169Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:53:09.792493Z",
+        "hero_definition_id": "hero.CatherineTheGreat",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:53:09.792493169Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:53:09.792493169Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:52:56.167681Z",
+        "hero_definition_id": "hero.QueenElizabethI",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:52:56.167681031Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:52:56.167681031Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:54:09.372963Z",
+        "hero_definition_id": "hero.JoanOfArc",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:54:09.372963304Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:54:09.372963304Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:25:41.998033Z",
+        "hero_definition_id": "hero.Hercules",
+        "stored_stat_value": 0.36918598,
+        "regen_starting_at": "2026-12-18T15:25:41.998033496Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:25:41.998033496Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:55:01.005111Z",
+        "hero_definition_id": "hero.RobinHood",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:55:01.005111071Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:25:01.005111071Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:55:01.005111Z",
+        "hero_definition_id": "hero.Plato",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:55:01.005111071Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:25:01.005111071Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:54:09.372963Z",
+        "hero_definition_id": "hero.BessieColeman",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:54:09.372963304Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:54:09.372963304Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:54:09.372963Z",
+        "hero_definition_id": "hero.SunTzu",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:54:09.372963304Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:54:09.372963304Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T15:25:41.998033Z",
+        "hero_definition_id": "hero.Tansen",
+        "stored_stat_value": 0.36918598,
+        "regen_starting_at": "2026-12-18T15:25:41.998033496Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:25:41.998033496Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:55:01.005111Z",
+        "hero_definition_id": "hero.LeifErikson",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:55:01.005111071Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:25:01.005111071Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:55:01.005111Z",
+        "hero_definition_id": "hero.VanHelsing",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:55:01.005111071Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:25:01.005111071Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:55:01.005111Z",
+        "hero_definition_id": "hero.Confucius",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:55:01.005111071Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T18:25:01.005111071Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:52:56.167681Z",
+        "hero_definition_id": "hero.GeorgeWashington",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:52:56.167681031Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:52:56.167681031Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:53:09.792493Z",
+        "hero_definition_id": "hero.QueenBoudicca",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:53:09.792493169Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:53:09.792493169Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:54:09.372963Z",
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:54:09.372963304Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:54:09.372963304Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T11:54:09.372963Z",
+        "hero_definition_id": "hero.Medusa",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T11:54:09.372963304Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T17:54:09.372963304Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  },
+  {
+    "event_id": "98417",
+    "player_id": 26820,
+    "version": "2026-12-18T17:04:08.795533Z",
+    "heroes": [
+      {
+        "version": "2026-12-18T05:37:39.747229Z",
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "regen_starting_at": "2026-12-18T05:37:39.747229897Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T20:30:44.028229702Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T05:37:39.747229Z",
+        "hero_definition_id": "hero.Tansen",
+        "regen_starting_at": "2026-12-18T05:37:39.747229897Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T20:30:44.028229702Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T05:37:39.747229Z",
+        "hero_definition_id": "hero.Odysseus",
+        "regen_starting_at": "2026-12-18T05:37:39.747229897Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T20:30:44.028229702Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:20:01.803729Z",
+        "hero_definition_id": "hero.Menes",
+        "regen_starting_at": "2026-12-18T14:20:01.803729529Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T20:30:46.984476954Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T05:37:39.747229Z",
+        "hero_definition_id": "hero.Tutankhamun",
+        "regen_starting_at": "2026-12-18T05:37:39.747229897Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T20:30:44.028229702Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:20:01.803729Z",
+        "hero_definition_id": "hero.KingMinos",
+        "regen_starting_at": "2026-12-18T14:20:01.803729529Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T20:30:46.984476954Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:02:44.177519Z",
+        "hero_definition_id": "hero.HuaMulan",
+        "regen_starting_at": "2026-12-18T17:02:44.177519651Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T21:00:51.747497624Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:20:01.803729Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "regen_starting_at": "2026-12-18T14:20:01.803729529Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T20:30:46.984476954Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T14:20:01.803729Z",
+        "hero_definition_id": "hero.NapoleonBonaparte",
+        "regen_starting_at": "2026-12-18T14:20:01.803729529Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T20:30:46.984476954Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:02:44.177519Z",
+        "hero_definition_id": "hero.Achilles",
+        "regen_starting_at": "2026-12-18T17:02:44.177519651Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T21:00:51.747497624Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:02:44.177519Z",
+        "hero_definition_id": "hero.OttoVonBismarck",
+        "regen_starting_at": "2026-12-18T17:02:44.177519651Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T21:00:51.747497624Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:02:44.177519Z",
+        "hero_definition_id": "hero.AshokaTheGreat",
+        "regen_starting_at": "2026-12-18T17:02:44.177519651Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T21:00:51.747497624Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T05:09:27.511590Z",
+        "hero_definition_id": "hero.QueenBoudicca",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T05:09:27.511590729Z",
+        "stationed_in_poi": 9,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T15:01:25.559664601Z"
+      },
+      {
+        "version": "2026-12-18T05:09:27.511590Z",
+        "hero_definition_id": "hero.LouisPasteur",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T05:09:27.511590729Z",
+        "stationed_in_poi": 9,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T15:01:25.559664601Z"
+      },
+      {
+        "version": "2026-12-18T05:37:39.747229Z",
+        "hero_definition_id": "hero.BartholomewRoberts",
+        "regen_starting_at": "2026-12-18T05:37:39.747229897Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T20:30:44.028229702Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T05:09:27.511590Z",
+        "hero_definition_id": "hero.MargaretIOfDenmark",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T05:09:27.511590729Z",
+        "stationed_in_poi": 9,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T15:01:25.559664601Z"
+      },
+      {
+        "version": "2026-12-18T05:09:27.511590Z",
+        "hero_definition_id": "hero.PhilipIIOfMacedon",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T05:09:27.511590729Z",
+        "stationed_in_poi": 9,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T15:01:25.559664601Z"
+      },
+      {
+        "version": "2026-12-18T17:02:44.177519Z",
+        "hero_definition_id": "hero.LouisXIV",
+        "regen_starting_at": "2026-12-18T17:02:44.177519651Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T21:00:51.747497624Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:04:08.782586Z",
+        "hero_definition_id": "hero.AttilaTheHun",
+        "regen_starting_at": "2026-12-18T17:04:08.782586271Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T15:01:30.430927658Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:04:08.782586Z",
+        "hero_definition_id": "hero.Menelaus",
+        "regen_starting_at": "2026-12-18T17:04:08.782586271Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T15:01:30.430927658Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:04:08.782586Z",
+        "hero_definition_id": "hero.TigerLily",
+        "regen_starting_at": "2026-12-18T17:04:08.782586271Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T15:01:30.430927658Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:04:08.782586Z",
+        "hero_definition_id": "hero.AbrahamLincoln",
+        "regen_starting_at": "2026-12-18T17:04:08.782586271Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T15:01:30.430927658Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:04:08.782586Z",
+        "hero_definition_id": "hero.Ishtar",
+        "regen_starting_at": "2026-12-18T17:04:08.782586271Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T15:01:30.430927658Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T05:09:27.511590Z",
+        "hero_definition_id": "hero.Hector",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T05:09:27.511590729Z",
+        "stationed_in_poi": 9,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T15:01:25.559664601Z"
+      },
+      {
+        "version": "2026-12-18T14:20:01.803729Z",
+        "hero_definition_id": "hero.DArtagnan",
+        "regen_starting_at": "2026-12-18T14:20:01.803729529Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-16T20:30:46.984476954Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  },
+  {
+    "event_id": "98417",
+    "player_id": 25777,
+    "version": "2026-12-18T17:04:29.667391Z",
+    "heroes": [
+      {
+        "version": "2026-12-18T13:33:59.365164Z",
+        "hero_definition_id": "hero.Odysseus",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T13:33:59.365164510Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:03:59.365164510Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T13:33:59.365164Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T13:33:59.365164510Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:03:59.365164510Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:03:08.565326Z",
+        "hero_definition_id": "hero.Mozart",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T17:03:08.565326540Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:03:38.299642301Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T13:33:59.365164Z",
+        "hero_definition_id": "hero.Dracula",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T13:33:59.365164510Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:03:59.365164510Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:03:08.565326Z",
+        "hero_definition_id": "hero.Tutankhamun",
+        "stored_stat_value": 0.9788219,
+        "regen_starting_at": "2026-12-18T17:03:08.565326540Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:03:38.299642301Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:41:18.338814Z",
+        "hero_definition_id": "hero.Hercules",
+        "stored_stat_value": 0.6809082,
+        "regen_starting_at": "2026-12-18T16:41:18.338814633Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:41:18.338814633Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:03:08.565326Z",
+        "hero_definition_id": "hero.QueenBoudicca",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T17:03:08.565326540Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:03:59.365164510Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:03:08.565326Z",
+        "hero_definition_id": "hero.LeonardoDaVinci",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T17:03:08.565326540Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:03:38.299642301Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T13:33:59.365164Z",
+        "hero_definition_id": "hero.AdaLovelace",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T13:33:59.365164510Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:03:59.365164510Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:41:18.338814Z",
+        "hero_definition_id": "hero.JaneAusten",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:41:18.338814633Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:41:18.338814633Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T22:20:35.649829Z",
+        "hero_definition_id": "hero.AshokaTheGreat",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T20:50:47.987448024Z",
+        "stationed_in_poi": 126,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T14:57:46.083264687Z"
+      },
+      {
+        "version": "2026-12-17T22:20:35.649829Z",
+        "hero_definition_id": "hero.WilliamTell",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T20:50:47.987448024Z",
+        "stationed_in_poi": 126,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T14:57:46.083264687Z"
+      },
+      {
+        "version": "2026-12-18T17:04:29.654310Z",
+        "hero_definition_id": "hero.TigerLily",
+        "regen_starting_at": "2026-12-18T17:04:29.654310803Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T00:52:06.231917993Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:41:18.338814Z",
+        "hero_definition_id": "hero.JuliusCaesar",
+        "stored_stat_value": 0.6876373,
+        "regen_starting_at": "2026-12-18T16:41:18.338814633Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:41:18.338814633Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:04:29.654310Z",
+        "hero_definition_id": "hero.LudwigVanBeethoven",
+        "regen_starting_at": "2026-12-18T17:04:29.654310803Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T00:52:20.855640052Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:41:18.338814Z",
+        "hero_definition_id": "hero.KingMinos",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:41:18.338814633Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:41:18.338814633Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:04:29.654310Z",
+        "hero_definition_id": "hero.DArtagnan",
+        "regen_starting_at": "2026-12-18T17:04:29.654310803Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T00:52:20.855640052Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T22:20:35.649829Z",
+        "hero_definition_id": "hero.OttoVonBismarck",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T20:50:47.987448024Z",
+        "stationed_in_poi": 126,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T14:57:46.083264687Z"
+      },
+      {
+        "version": "2026-12-18T17:04:29.654310Z",
+        "hero_definition_id": "hero.MargaretIOfDenmark",
+        "regen_starting_at": "2026-12-18T17:04:29.654310803Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T00:52:20.855640052Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T22:20:35.649829Z",
+        "hero_definition_id": "hero.QinShiHuang",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T20:50:47.987448024Z",
+        "stationed_in_poi": 126,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T14:57:46.083264687Z"
+      },
+      {
+        "version": "2026-12-17T22:20:35.649829Z",
+        "hero_definition_id": "hero.TomoeGozen",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T20:50:47.987448024Z",
+        "stationed_in_poi": 126,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T14:57:46.083264687Z"
+      },
+      {
+        "version": "2026-12-18T16:41:18.338814Z",
+        "hero_definition_id": "hero.Scheherazade",
+        "stored_stat_value": 0.3944397,
+        "regen_starting_at": "2026-12-18T16:41:18.338814633Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T19:41:18.338814633Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:03:08.565326Z",
+        "hero_definition_id": "hero.UlyssesSGrant",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T17:03:08.565326540Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:03:38.299642301Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T13:33:14.407056Z",
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "stored_stat_value": 0.46199036,
+        "regen_starting_at": "2026-12-18T13:33:14.407056171Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T16:03:14.407056171Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:04:29.654310Z",
+        "hero_definition_id": "hero.Spartacus",
+        "regen_starting_at": "2026-12-18T17:04:29.654310803Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T00:52:20.855640052Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  },
+  {
+    "event_id": "98417",
+    "player_id": 24690,
+    "version": "2026-12-17T21:50:53.820309Z",
+    "heroes": [
+      {
+        "version": "2026-12-16T23:39:48.802157Z",
+        "hero_definition_id": "hero.RobinHood",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:39:48.802157806Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T00:39:48.802157806Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:50:53.818933Z",
+        "hero_definition_id": "hero.Dracula",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:50:53.818933618Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T01:20:53.818933618Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:39:48.802157Z",
+        "hero_definition_id": "hero.Odysseus",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:39:48.802157806Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T00:39:48.802157806Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:50:53.818933Z",
+        "hero_definition_id": "hero.Medusa",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:50:53.818933618Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T01:20:53.818933618Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:50:15.223288Z",
+        "hero_definition_id": "hero.Tutankhamun",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:50:15.223288433Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T00:50:15.223288433Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:50:53.818933Z",
+        "hero_definition_id": "hero.JuliusCaesar",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:50:53.818933618Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T01:20:53.818933618Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:50:15.223288Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:50:15.223288433Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T00:50:15.223288433Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:50:15.223288Z",
+        "hero_definition_id": "hero.RamsesII",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:50:15.223288433Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T00:50:15.223288433Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:39:32.663959Z",
+        "hero_definition_id": "hero.LeonardoDaVinci",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:39:32.663959829Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T00:39:32.663959829Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:50:53.818933Z",
+        "hero_definition_id": "hero.Tansen",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:50:53.818933618Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T01:20:53.818933618Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:39:48.802157Z",
+        "hero_definition_id": "hero.KingMinos",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:39:48.802157806Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T00:39:48.802157806Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:50:15.223288Z",
+        "hero_definition_id": "hero.VanHelsing",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:50:15.223288433Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T00:50:15.223288433Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:50:15.223288Z",
+        "hero_definition_id": "hero.VincentVanGogh",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:50:15.223288433Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T00:50:15.223288433Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:38:58.989521Z",
+        "hero_definition_id": "hero.AnneBonny",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:38:58.989521668Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T01:38:58.989521668Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:38:46.103788Z",
+        "hero_definition_id": "hero.TigerLily",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:38:46.103788198Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T01:38:46.103788198Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:39:32.663959Z",
+        "hero_definition_id": "hero.Spartacus",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:39:32.663959829Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T00:39:32.663959829Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:38:46.103788Z",
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:38:46.103788198Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T01:38:46.103788198Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:38:46.103788Z",
+        "hero_definition_id": "hero.Confucius",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:38:46.103788198Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T01:38:46.103788198Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:39:48.802157Z",
+        "hero_definition_id": "hero.Charlemagne",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:39:48.802157806Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T00:39:48.802157806Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T21:50:53.818933Z",
+        "hero_definition_id": "hero.LudwigVanBeethoven",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T21:50:53.818933618Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T01:20:53.818933618Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:39:15.075438Z",
+        "hero_definition_id": "hero.LudwigII",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:39:15.075438085Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T01:39:15.075438085Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:39:15.075438Z",
+        "hero_definition_id": "hero.LouisXIV",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:39:15.075438085Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T01:39:15.075438085Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:39:32.663959Z",
+        "hero_definition_id": "hero.AttilaTheHun",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:39:32.663959829Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T00:39:32.663959829Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:39:15.075438Z",
+        "hero_definition_id": "hero.Nefertiti",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:39:15.075438085Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T01:39:15.075438085Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-16T23:39:32.663959Z",
+        "hero_definition_id": "hero.JaneAusten",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-16T23:39:32.663959829Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T00:39:32.663959829Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  },
+  {
+    "event_id": "98417",
+    "player_id": 16542,
+    "version": "2026-12-18T01:54:28.278781Z",
+    "heroes": [
+      {
+        "version": "2026-12-17T05:36:58.207712Z",
+        "hero_definition_id": "hero.Tutankhamun",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T05:36:58.207712490Z",
+        "stationed_in_poi": 127,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:01:24.939620221Z"
+      },
+      {
+        "version": "2026-12-17T05:36:58.207712Z",
+        "hero_definition_id": "hero.Blackbeard",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T05:36:58.207712490Z",
+        "stationed_in_poi": 127,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:01:24.939620221Z"
+      },
+      {
+        "version": "2026-12-17T05:36:58.207712Z",
+        "hero_definition_id": "hero.HuaMulan",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T05:36:58.207712490Z",
+        "stationed_in_poi": 127,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:01:24.939620221Z"
+      },
+      {
+        "version": "2026-12-17T05:36:58.207712Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T05:36:58.207712490Z",
+        "stationed_in_poi": 127,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:01:24.939620221Z"
+      },
+      {
+        "version": "2026-12-17T05:36:58.207712Z",
+        "hero_definition_id": "hero.Achilles",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-17T05:36:58.207712490Z",
+        "stationed_in_poi": 127,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:01:24.939620221Z"
+      },
+      {
+        "version": "2026-12-17T17:07:00.707064Z",
+        "hero_definition_id": "hero.Odysseus",
+        "regen_starting_at": "2026-12-17T17:07:00.707064938Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:29:47.214065410Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T17:07:00.707064Z",
+        "hero_definition_id": "hero.NapoleonBonaparte",
+        "regen_starting_at": "2026-12-17T17:07:00.707064938Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:29:47.214065410Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T17:07:00.707064Z",
+        "hero_definition_id": "hero.Mozart",
+        "regen_starting_at": "2026-12-17T17:07:00.707064938Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:29:47.214065410Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T17:07:00.707064Z",
+        "hero_definition_id": "hero.SaintNicholas",
+        "regen_starting_at": "2026-12-17T17:07:00.707064938Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:29:47.214065410Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T01:54:28.263Z",
+        "hero_definition_id": "hero.LeonardoDaVinci",
+        "regen_starting_at": "2026-12-18T01:54:28.263000623Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:29:35.637358681Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T01:54:28.263Z",
+        "hero_definition_id": "hero.QinShiHuang",
+        "regen_starting_at": "2026-12-18T01:54:28.263000623Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:29:35.637358681Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T01:54:28.263Z",
+        "hero_definition_id": "hero.Nitocris",
+        "regen_starting_at": "2026-12-18T01:54:28.263000623Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:29:35.637358681Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T00:51:05.307767Z",
+        "hero_definition_id": "hero.Menelaus",
+        "regen_starting_at": "2026-12-18T00:51:05.307767660Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T07:36:42.414411255Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T17:07:00.707064Z",
+        "hero_definition_id": "hero.CatherineDeMedici",
+        "regen_starting_at": "2026-12-17T17:07:00.707064938Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:29:47.214065410Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T00:51:05.307767Z",
+        "hero_definition_id": "hero.Spartacus",
+        "regen_starting_at": "2026-12-18T00:51:05.307767660Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T07:36:42.414411255Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T00:51:05.307767Z",
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "regen_starting_at": "2026-12-18T00:51:05.307767660Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T07:36:42.414411255Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T23:18:26.220459Z",
+        "hero_definition_id": "hero.BessieColeman",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T23:18:26.220459311Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T02:48:26.220459311Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T01:54:28.263Z",
+        "hero_definition_id": "hero.QueenBoudicca",
+        "regen_starting_at": "2026-12-18T01:54:28.263000623Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:29:35.637358681Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T01:54:28.263Z",
+        "hero_definition_id": "hero.TomoeGozen",
+        "regen_starting_at": "2026-12-18T01:54:28.263000623Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T04:29:35.637358681Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T23:18:26.220459Z",
+        "hero_definition_id": "hero.QueenElizabethI",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T23:18:26.220459311Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T02:48:26.220459311Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T00:51:05.307767Z",
+        "hero_definition_id": "hero.BenjaminFranklin",
+        "regen_starting_at": "2026-12-18T00:51:05.307767660Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T07:36:42.414411255Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T23:18:26.220459Z",
+        "hero_definition_id": "hero.AshokaTheGreat",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T23:18:26.220459311Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T02:48:26.220459311Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T23:18:26.220459Z",
+        "hero_definition_id": "hero.AlbertEinstein",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T23:18:26.220459311Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T02:48:26.220459311Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-17T23:18:26.220459Z",
+        "hero_definition_id": "hero.AnneBonny",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-17T23:18:26.220459311Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T02:48:26.220459311Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T00:51:05.307767Z",
+        "hero_definition_id": "hero.IreneAdler",
+        "regen_starting_at": "2026-12-18T00:51:05.307767660Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T07:36:42.414411255Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  },
+  {
+    "event_id": "98417",
+    "player_id": 8809,
+    "version": "2026-12-18T02:32:21.134802Z",
+    "heroes": [
+      {
+        "version": "2026-12-18T02:08:26.496201Z",
+        "hero_definition_id": "hero.Medusa",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:51:05.307767660Z",
+        "stationed_in_poi": 128,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:12:37.425122586Z"
+      },
+      {
+        "version": "2026-12-18T00:42:08.763085Z",
+        "hero_definition_id": "hero.Tutankhamun",
+        "stored_stat_value": 0.447464,
+        "regen_starting_at": "2026-12-18T00:42:08.763085879Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T04:12:08.763085879Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T00:42:08.763085Z",
+        "hero_definition_id": "hero.YiSunSin",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T00:42:08.763085879Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T04:12:08.763085879Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T00:43:07.575637Z",
+        "hero_definition_id": "hero.Dracula",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:43:07.575637413Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T04:11:29.549166371Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T00:43:08.217388Z",
+        "hero_definition_id": "hero.NapoleonBonaparte",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:43:08.217388459Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T04:11:29.549166371Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T00:42:08.763085Z",
+        "hero_definition_id": "hero.RobinHood",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T00:42:08.763085879Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T04:12:08.763085879Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T00:42:08.763085Z",
+        "hero_definition_id": "hero.AhmadIbnMajid",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T00:42:08.763085879Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T04:12:08.763085879Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T02:08:26.496201Z",
+        "hero_definition_id": "hero.Hector",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:51:05.307767660Z",
+        "stationed_in_poi": 128,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:10:37.895104823Z"
+      },
+      {
+        "version": "2026-12-18T02:08:26.496201Z",
+        "hero_definition_id": "hero.KingMinos",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:51:05.307767660Z",
+        "stationed_in_poi": 128,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:12:58.948474978Z"
+      },
+      {
+        "version": "2026-12-18T00:43:08.942023Z",
+        "hero_definition_id": "hero.QinShiHuang",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:43:08.942023062Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T04:11:29.549166371Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T02:07:19.566107Z",
+        "hero_definition_id": "hero.Scheherazade",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T02:07:19.566107023Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T05:37:19.566107023Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T02:32:21.124149Z",
+        "hero_definition_id": "hero.TigerLily",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:37:21.110261838Z",
+        "stationed_in_poi": 95,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:09:04.904454728Z",
+        "stationed_in_slot": 2
+      },
+      {
+        "version": "2026-12-18T02:08:26.496201Z",
+        "hero_definition_id": "hero.GeorgeWashington",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T02:08:26.496201769Z",
+        "stationed_in_poi": 128,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T01:09:23.275287514Z"
+      },
+      {
+        "version": "2026-12-18T00:43:07.008228Z",
+        "hero_definition_id": "hero.Mozart",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:43:07.008228353Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T04:11:29.549166371Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T02:32:21.124149Z",
+        "hero_definition_id": "hero.WilliamWallace",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:37:21.110261838Z",
+        "stationed_in_poi": 95,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:11:42.256026221Z",
+        "stationed_in_slot": 2
+      },
+      {
+        "version": "2026-12-18T02:07:19.566107Z",
+        "hero_definition_id": "hero.AminaQueenOfZazzau",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T02:07:19.566107023Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T05:37:19.566107023Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T02:07:19.566107Z",
+        "hero_definition_id": "hero.DArtagnan",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T02:07:19.566107023Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T05:37:19.566107023Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T02:32:21.124149Z",
+        "hero_definition_id": "hero.GiacomoCasanova",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:37:21.110261838Z",
+        "stationed_in_poi": 95,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:09:04.904454728Z",
+        "stationed_in_slot": 2
+      },
+      {
+        "version": "2026-12-18T00:43:06.510177Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:43:06.510177668Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T04:11:29.549166371Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T02:08:26.496201Z",
+        "hero_definition_id": "hero.HowardCarter",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:51:05.307767660Z",
+        "stationed_in_poi": 128,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:11:42.256026221Z"
+      },
+      {
+        "version": "2026-12-18T02:07:19.566107Z",
+        "hero_definition_id": "hero.Ishtar",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T02:07:19.566107023Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T05:37:19.566107023Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T02:32:21.124149Z",
+        "hero_definition_id": "hero.JaneAusten",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:37:21.110261838Z",
+        "stationed_in_poi": 95,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:10:37.895104823Z",
+        "stationed_in_slot": 2
+      },
+      {
+        "version": "2026-12-18T00:42:08.763085Z",
+        "hero_definition_id": "hero.MargaretIOfDenmark",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T00:42:08.763085879Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T04:12:08.763085879Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T02:32:21.124149Z",
+        "hero_definition_id": "hero.QueenBoudicca",
+        "stored_stat_value": 1.0,
+        "regen_starting_at": "2026-12-18T00:37:21.110261838Z",
+        "stationed_in_poi": 95,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-17T18:09:04.904454728Z",
+        "stationed_in_slot": 2
+      },
+      {
+        "version": "2026-12-18T02:07:19.566107Z",
+        "hero_definition_id": "hero.SaintLucy",
+        "stored_stat_value": 0.75,
+        "regen_starting_at": "2026-12-18T02:07:19.566107023Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T05:37:19.566107023Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  },
+  {
+    "event_id": "98417",
+    "player_id": 3841,
+    "version": "2026-12-18T17:01:08.914033Z",
+    "heroes": [
+      {
+        "version": "2026-12-18T17:01:08.912454Z",
+        "hero_definition_id": "hero.Achilles",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:01:08.912454528Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:31:08.912454528Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:01:08.912454Z",
+        "hero_definition_id": "hero.RagnarLodbrok",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:01:08.912454528Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:31:08.912454528Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:01:08.912454Z",
+        "hero_definition_id": "hero.Odysseus",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:01:08.912454528Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:31:08.912454528Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:01:08.912454Z",
+        "hero_definition_id": "hero.Tutankhamun",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:01:08.912454528Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:31:08.912454528Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:01:08.912454Z",
+        "hero_definition_id": "hero.RobinHood",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:01:08.912454528Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:31:08.912454528Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:00:17.947157Z",
+        "hero_definition_id": "hero.QueenBoudicca",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:00:17.947157755Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:30:17.947157755Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:59:35.079553Z",
+        "hero_definition_id": "hero.SirLancelot",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:59:35.079553431Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:29:35.079553431Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:00:48.271776Z",
+        "hero_definition_id": "hero.LudwigVanBeethoven",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:00:48.271776251Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:30:48.271776251Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:00:17.947157Z",
+        "hero_definition_id": "hero.AnneBonny",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:00:17.947157755Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:30:17.947157755Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:59:58.296140Z",
+        "hero_definition_id": "hero.Menes",
+        "stored_stat_value": 0.78163147,
+        "regen_starting_at": "2026-12-18T16:59:58.296140399Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:29:58.296140399Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:00:48.271776Z",
+        "hero_definition_id": "hero.DArtagnan",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:00:48.271776251Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:30:48.271776251Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:59:35.079553Z",
+        "hero_definition_id": "hero.LeifErikson",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:59:35.079553431Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:29:35.079553431Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:59:58.296140Z",
+        "hero_definition_id": "hero.KingMinos",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:59:58.296140399Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:29:58.296140399Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:00:17.947157Z",
+        "hero_definition_id": "hero.JaneAusten",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:00:17.947157755Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:30:17.947157755Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:59:58.296140Z",
+        "hero_definition_id": "hero.AbrahamLincoln",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:59:58.296140399Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:29:58.296140399Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:00:48.271776Z",
+        "hero_definition_id": "hero.Hatshepsut",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:00:48.271776251Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:30:48.271776251Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:59:35.079553Z",
+        "hero_definition_id": "hero.TigerLily",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:59:35.079553431Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:29:35.079553431Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:00:48.271776Z",
+        "hero_definition_id": "hero.MargaretIOfDenmark",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:00:48.271776251Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:30:48.271776251Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:59:35.079553Z",
+        "hero_definition_id": "hero.WilliamWallace",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:59:35.079553431Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:29:35.079553431Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:59:35.079553Z",
+        "hero_definition_id": "hero.Nostradamus",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:59:35.079553431Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:29:35.079553431Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:59:58.296140Z",
+        "hero_definition_id": "hero.Sacagawea",
+        "stored_stat_value": 0.7830353,
+        "regen_starting_at": "2026-12-18T16:59:58.296140399Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:29:58.296140399Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:00:48.271776Z",
+        "hero_definition_id": "hero.JoanOfArc",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:00:48.271776251Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:30:48.271776251Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:00:17.947157Z",
+        "hero_definition_id": "hero.Medusa",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:00:17.947157755Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:30:17.947157755Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T16:59:58.296140Z",
+        "hero_definition_id": "hero.LeonardoDaVinci",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T16:59:58.296140399Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:29:58.296140399Z",
+        "stationed_in_slot": -1
+      },
+      {
+        "version": "2026-12-18T17:00:17.947157Z",
+        "hero_definition_id": "hero.CatherineTheGreat",
+        "stored_stat_value": 0.8,
+        "regen_starting_at": "2026-12-18T17:00:17.947157755Z",
+        "stationed_in_poi": -1,
+        "stationed_until": "1970-01-01T00:00:00Z",
+        "returning_to_hq_until": "2026-12-18T20:30:17.947157755Z",
+        "stationed_in_slot": -1
+      }
+    ],
+    "@type": "type.googleapis.com/WoAHeroRosterPush"
+  }
+]

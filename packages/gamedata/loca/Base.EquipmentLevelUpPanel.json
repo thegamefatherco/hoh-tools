@@ -1,0 +1,47 @@
+{
+  "Base.EquipmentLevelUpPanel.AutoLevelUp": [
+    "Auto level up"
+  ],
+  "Base.EquipmentLevelUpPanel.AutoLevelUpButtonLabel": [
+    "Start"
+  ],
+  "Base.EquipmentLevelUpPanel.AutoLevelUpHeader": [
+    "Target Level Selection"
+  ],
+  "Base.EquipmentLevelUpPanel.AutoLevelUpSkipAnim": [
+    "Skip animations"
+  ],
+  "Base.EquipmentLevelUpPanel.AutoLevelUpSkipAttempts": [
+    "{0} Attempts, {1} succeeded"
+  ],
+  "Base.EquipmentLevelUpPanel.AutoLevelUpSkipEmberCosts": [
+    "{0} Ember spent"
+  ],
+  "Base.EquipmentLevelUpPanel.AutoLevelUpSkipStoppedMissingResources": [
+    "(Stopped prematurely due to missing resources!)"
+  ],
+  "Base.EquipmentLevelUpPanel.EquipmentLevelCapHint": [
+    "Can be leveled up to lvl {0}"
+  ],
+  "Base.EquipmentLevelUpPanel.EquipmentLevelUp": [
+    "Equipment level up"
+  ],
+  "Base.EquipmentLevelUpPanel.EquipmentLevelUpFailed": [
+    "Level Up Failed!"
+  ],
+  "Base.EquipmentLevelUpPanel.EquipmentLevelUpSuccessful": [
+    "Level Up Successful!"
+  ],
+  "Base.EquipmentLevelUpPanel.EquippedHint": [
+    "Equipped on {0}"
+  ],
+  "Base.EquipmentLevelUpPanel.LVL": [
+    "LVL"
+  ],
+  "Base.EquipmentLevelUpPanel.LevelUpCostsLabel": [
+    "<sprite=\"InlineIcons\" name=\"{0}_small\"> {1}"
+  ],
+  "Base.EquipmentLevelUpPanel.SuccessRate": [
+    "Success rate: {0}"
+  ]
+}

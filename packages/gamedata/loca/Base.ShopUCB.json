@@ -1,0 +1,44 @@
+{
+  "Base.ShopUCB.InfoPopup.AppleDescription": [
+    "Checkout with Apple In-App Purchases. InnoGames pays Apple a commission on purchases made via this option."
+  ],
+  "Base.ShopUCB.InfoPopup.AppleOption": [
+    "Apple In-App Checkout"
+  ],
+  "Base.ShopUCB.InfoPopup.IAPDescription": [
+    "Checkout with {0} In-App Purchases. InnoGames pays {0} a commission on purchases made via this option."
+  ],
+  "Base.ShopUCB.InfoPopup.IAPOption": [
+    "{0} In-App Checkout"
+  ],
+  "Base.ShopUCB.InfoPopup.IGPaymentDescription": [
+    "Checkout with <b>{0} Pay, Credit Card or PayPal</b> using InnoGames‘ secure checkout page. This will unlock a <b>10% discount</b> for all purchases, (excluding subscriptions)!"
+  ],
+  "Base.ShopUCB.InfoPopup.InnoGamesDescription": [
+    "Checkout with <b>Apple Pay, Credit Card or PayPal</b> using InnoGames’ secure checkout page. This will unlock a <b>10% discount</b> for all purchases, (excluding subscriptions)!"
+  ],
+  "Base.ShopUCB.InfoPopup.InnoGamesOption": [
+    "InnoGames Checkout"
+  ],
+  "Base.ShopUCB.InfoPopup.Title": [
+    "Choose Your Checkout Flow"
+  ],
+  "Base.ShopUCB.OptionsPopup.AppleOption": [
+    "Checkout with In-App Purchase"
+  ],
+  "Base.ShopUCB.OptionsPopup.AppleOptionShort": [
+    "In-App Purchase"
+  ],
+  "Base.ShopUCB.OptionsPopup.InnoGamesOption": [
+    "Pay with <b>Apple Pay, Credit Card, or PayPal</b> on our secure checkout page and <b>save 10%</b>."
+  ],
+  "Base.ShopUCB.OptionsPopup.InnoGamesOptionShort": [
+    "InnoGames Pay"
+  ],
+  "Base.ShopUCB.OptionsPopup.Title": [
+    "InnoGames Checkout"
+  ],
+  "Base.ShopUCB.OptionsPopup.TitleCheckout": [
+    "Checkout"
+  ]
+}

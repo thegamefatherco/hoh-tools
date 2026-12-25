@@ -1,0 +1,14 @@
+{
+  "Base.FriendReferralRewardPopup.DescriptionReceiver": [
+    "{0} has invited you!"
+  ],
+  "Base.FriendReferralRewardPopup.DescriptionSender": [
+    "{0} has joined the game!"
+  ],
+  "Base.FriendReferralRewardPopup.HeadlineReceiver": [
+    "Your invite bonus!"
+  ],
+  "Base.FriendReferralRewardPopup.HeadlineSender": [
+    "Invite accepted!"
+  ]
+}

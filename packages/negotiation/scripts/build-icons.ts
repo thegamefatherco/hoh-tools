@@ -2,11 +2,11 @@
  * Turns the source icon PNGs into small WebP files for the solver UI.
  *
  * Resource icons: the required set is derived from the game data (every gift of every
- * reachable negotiation at every age). Each `input/icons/icon_<name>.png` is trimmed to
+ * reachable negotiation at every age). Each `packages/gamedata/icons/negotiation/resources/icon_<name>.png` is trimmed to
  * its visible pixels, fitted into a transparent 96x96 square and saved as
  * `<out>/icons/<name>.webp`. The build fails, listing the names, if an icon is missing.
  *
- * Feedback icons: `input/feedback-icons/{green,orange,red}.png` fitted into 64x64 and
+ * Feedback icons: `packages/gamedata/icons/negotiation/feedback/{green,orange,red}.png` fitted into 64x64 and
  * saved as `<out>/feedback/<name>.webp`.
  *
  * Usage: bun scripts/build-icons.ts [--out <dir>]
@@ -15,13 +15,14 @@
 import { access, mkdir } from "node:fs/promises";
 import path from "node:path";
 
+import { iconsDir } from "@hoh-tools/gamedata/icons";
 import sharp from "sharp";
 
 import { requiredIconNames } from "../src/data.ts";
 
 const PACKAGE_ROOT = path.join(import.meta.dirname, "..");
-const ICONS_DIR = path.join(PACKAGE_ROOT, "input", "icons");
-const FEEDBACK_DIR = path.join(PACKAGE_ROOT, "input", "feedback-icons");
+const ICONS_DIR = path.join(iconsDir("negotiation"), "resources");
+const FEEDBACK_DIR = path.join(iconsDir("negotiation"), "feedback");
 const DEFAULT_OUT = path.join(
   PACKAGE_ROOT,
   "..",

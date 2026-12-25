@@ -2,7 +2,14 @@ import { useEffect, useMemo, useReducer, useRef } from "react";
 import type { Dispatch } from "react";
 
 import { createSession, describeGame, gameStatus, reduce } from "./session";
-import type { Action, Game, GameStatus, Session, Setup } from "./session";
+import type {
+  Action,
+  Game,
+  GameStatus,
+  LiveGame,
+  Session,
+  Setup,
+} from "./session";
 import { createSolverClient } from "./solver-client";
 import type { SolverClient, SolverWorker } from "./solver-client";
 
@@ -41,9 +48,13 @@ export interface Negotiation {
   status: GameStatus;
 }
 
-/** Session state for the solver page. Client-only: it reads storage and starts a worker. */
+/**
+ * Session state for the solver page. Client-only: it reads storage and starts a worker.
+ * `liveGame`, when given, is the negotiation running in the game: the session follows it.
+ */
 export const useNegotiation = (
-  createWorker: () => SolverWorker
+  createWorker: () => SolverWorker,
+  liveGame: LiveGame | null = null
 ): Negotiation => {
   const [session, dispatch] = useReducer(reduce, undefined, initSession);
   const clientRef = useRef<SolverClient | null>(null);
@@ -70,6 +81,12 @@ export const useNegotiation = (
   useEffect(() => {
     saveSetup(setup);
   }, [setup]);
+
+  useEffect(() => {
+    if (liveGame !== null) {
+      dispatch({ game: liveGame, type: "sync" });
+    }
+  }, [liveGame]);
 
   const game = useMemo(() => describeGame(setup), [setup]);
   return { dispatch, game, session, status: gameStatus(session) };

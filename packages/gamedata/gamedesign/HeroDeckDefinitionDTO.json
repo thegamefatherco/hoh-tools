@@ -1,0 +1,311 @@
+[
+  {
+    "definition_id": "hero_deck.Labyrinth_Preset_4",
+    "deletable": true,
+    "allow_temporary_heroes": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Labyrinth_Preset_3",
+    "deletable": true,
+    "allow_temporary_heroes": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Labyrinth_Preset_2",
+    "deletable": true,
+    "allow_temporary_heroes": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Campaign_Preset_7",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Labyrinth_Preset_1",
+    "deletable": true,
+    "allow_temporary_heroes": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Campaign_Preset_6",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EventBattle",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.WoA_Preset_5",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.WoA_Preset_6",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.WoA_Preset_3",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.WoA_Preset_4",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.WoA_Preset_1",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.WoA_Preset_2",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Labyrinth_Preset_7",
+    "deletable": true,
+    "allow_temporary_heroes": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Pvp_Preset_1",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Labyrinth_Preset_6",
+    "deletable": true,
+    "allow_temporary_heroes": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.PlayerProfileShowcaseFallback",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Pvp_Preset_2",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Labyrinth_Preset_5",
+    "deletable": true,
+    "allow_temporary_heroes": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TeslaStormBlue",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Pvp_Preset_3",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Pvp_Preset_4",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Pvp_Preset_5",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.WoA_Preset_7",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Pvp_Preset_6",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Pvp_Preset_7",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TeslaStormPurple",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TreasureHunt",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TeslaStormGreen",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Pvp",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Stage_1",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.HistoricBattleSiegeOfOrleans",
+    "size_override": 6,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Stage_2",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Stage_3",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.HistoricBattleFallOfTroy",
+    "size_override": 6,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TeslaStormRed",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TreasureHunt_Preset_1",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Offense_Stage_3",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Offense_Stage_2",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TreasureHunt_Preset_3",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TreasureHunt_Preset_2",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TreasureHunt_Preset_5",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TreasureHunt_Preset_4",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TreasureHunt_Preset_7",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Offense_Stage_1",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TreasureHunt_Preset_6",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.LabyrinthBattle",
+    "allow_temporary_heroes": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.HistoricBattleSpartasLastStand",
+    "size_override": 6,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Campaign",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.PlayerProfileShowcase",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.pvp_hero_deck",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.TeslaStormYellow",
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Preset_1",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Preset_3",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Campaign_Preset_5",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Preset_2",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Campaign_Preset_4",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Preset_5",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Campaign_Preset_3",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Preset_4",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Campaign_Preset_2",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Preset_7",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.Campaign_Preset_1",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  },
+  {
+    "definition_id": "hero_deck.EliteArena_Preset_6",
+    "deletable": true,
+    "@type": "type.googleapis.com/HeroDeckDefinitionDTO"
+  }
+]

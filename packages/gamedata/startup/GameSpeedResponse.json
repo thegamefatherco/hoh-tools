@@ -1,0 +1,6 @@
+[
+  {
+    "game_speed": 1,
+    "@type": "type.googleapis.com/GameSpeedResponse"
+  }
+]

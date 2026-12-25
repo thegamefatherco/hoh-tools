@@ -1,0 +1,8 @@
+{
+  "Base.BattleEventPanel.BattleEvent": [
+    "Event Dungeon"
+  ],
+  "Base.BattleEventPanel.InventoryFull": [
+    "You have no space in your equipment inventory left, sell equipment to enter the battle."
+  ]
+}

@@ -1,0 +1,151 @@
+[
+  {
+    "id": "faction.Faction_AgeOfTheFranks_Merovingians",
+    "leaders": [
+      "FactionLeader_Merovingians_KingClovis"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_MinoanEra_Spartans",
+    "leaders": [
+      "FactionLeader_MinoanEra_Leonidas"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_MinoanEra_Minoans",
+    "leaders": [
+      "FactionLeader_MinoanEra_KingMinos"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_ByzantineEra_Toltecs",
+    "leaders": [
+      "FactionLeader_ByzantineEra_QueenXochitl"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_IberianEra_ReinoDeCastilla",
+    "leaders": [
+      "FactionLeader_Castilla_ElCid"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_BronzeAge_SumerianEmpire",
+    "leaders": [
+      "FactionLeader_BronzeAge_Inanna_Hostile",
+      "FactionLeader_BronzeAge_Inanna_Ally",
+      "FactionLeader_BronzeAge_Gilgamesh"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_EarlyRome_MacedonianKingdom",
+    "leaders": [
+      "FactionLeader_EarlyRome_AlexanderTheGreat"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_RomanEmpire_Carthaginians",
+    "leaders": [
+      "FactionLeader_RomanEmpire_Hannibal"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_FeudalAge_DarkKnights",
+    "leaders": [
+      "FactionLeader_DarkKnights_Mordred"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_AgeOfTheFranks_Carolingians",
+    "leaders": [
+      "FactionLeader_Carolingians_Charlemagne"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_StoneAge_SkullSmasherTribe",
+    "leaders": [
+      "FactionLeader_StoneAge_Grok"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_KingdomOfSicily_AbbasidCaliphate",
+    "leaders": [
+      "FactionLeader_AbbasidCaliphate_HarunArRashid"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_MinoanEra_EgyptianAcolytes",
+    "leaders": [
+      "FactionLeader_MinoanEra_KingMenes"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_RomanEmpire_GermanicTribes",
+    "leaders": [
+      "FactionLeader_RomanEmpire_HermannTheCheruscan"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_EarlyRome_Huns",
+    "leaders": [
+      "FactionLeader_EarlyRome_Attila"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_KingdomOfSicily_HouseOfSicily",
+    "leaders": [
+      "FactionLeader_HouseOfSicily_RogerII"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_FeudalAge_KnightsOfRoundtable",
+    "leaders": [
+      "FactionLeader_KnightsOfRoundtable_KingArthur"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_IberianEra_Vikings",
+    "leaders": [
+      "FactionLeader_Vikings_LeifErikson"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_ClassicGreece_PersianEmpire",
+    "leaders": [
+      "FactionLeader_ClassicGreece_Xerxes"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_StoneAge_FeralBeasts",
+    "leaders": [
+      "FactionLeader_StoneAge_Blizzardclaw"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  },
+  {
+    "id": "faction.Faction_ByzantineEra_ByzantineEmpire",
+    "leaders": [
+      "FactionLeader_ByzantineEra_Constantine"
+    ],
+    "@type": "type.googleapis.com/FactionDefinitionDTO"
+  }
+]

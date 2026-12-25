@@ -1,0 +1,14 @@
+{
+  "Base.LabyrinthInfoPopupBosses.unit.Unit_Hound_Boss.description": [
+    "<uppercase>The Hound</uppercase> stomps for <sprite name=unit_stat_areadmg> <style=basestat_dark>Area Damage</style>, <style=basestat_dark>Stuns</style> and pulls in Heroes. <style=basestat_dark>Double damage</style> to Healers."
+  ],
+  "Base.LabyrinthInfoPopupBosses.unit.Unit_Moran_Boss.description": [
+    "<uppercase>Colonel Moran</uppercase> snipes a random Hero, making them <style=basestat_dark>Bleed</style>, and <style=basestat_dark>pushes back</style> nearby Heroes."
+  ],
+  "Base.LabyrinthInfoPopupBosses.unit.Unit_Moriarty_Boss.description": [
+    "<uppercase>Moriarty</uppercase> rolls in with a heavily armored tank that shrugs off <style=basestat_dark>Single Strikes</style> – bring <sprite name=unit_stat_areadmg> <style=basestat_dark>Area Damage</style> Heroes to break it! It <style=basestat_dark>Poisons</style> your whole team and turns your own Heroes against you with <style=basestat_dark>Mind Control</style>."
+  ],
+  "Base.LabyrinthInfoPopupBosses.unit.Unit_ProfessorJamesMoriarty_Boss.description": [
+    "<uppercase>Prof. Moriarty</uppercase> <style=basestat_dark>Poisons</style> and <style=basestat_dark>Mind Controls</style> Heroes. Every <style=basestat_dark>Clue</style> placed Poisons another."
+  ]
+}

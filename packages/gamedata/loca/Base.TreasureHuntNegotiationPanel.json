@@ -1,0 +1,23 @@
+{
+  "Base.TreasureHuntNegotiationPanel.NegotiatorAlreadyGotCorrectGift": [
+    "This pirate already received the correct gift."
+  ],
+  "Base.TreasureHuntNegotiationPanel.NegotiatorDoesNotWantThisGift": [
+    "This pirate does not want this gift."
+  ],
+  "Base.TreasureHuntNegotiationPanel.NoNegotiatorWantsThisGift": [
+    "No remaining pirate wants this gift."
+  ],
+  "Base.TreasureHuntNegotiationPanel.ReactionBubbleCorrect": [
+    "Correct!"
+  ],
+  "Base.TreasureHuntNegotiationPanel.ReactionBubbleNotIncluded": [
+    "Not needed anywhere."
+  ],
+  "Base.TreasureHuntNegotiationPanel.ReactionBubbleOther": [
+    "Needed for another pirate."
+  ],
+  "Base.TreasureHuntNegotiationPanel.WinDescription": [
+    "Your heroes have been healed by <style=ath_heal>{0}</style>."
+  ]
+}

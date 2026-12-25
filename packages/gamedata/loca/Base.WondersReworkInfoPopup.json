@@ -1,0 +1,20 @@
+{
+  "Base.WondersReworkInfoPopup.BonusInformationTab": [
+    "Bonus Information"
+  ],
+  "Base.WondersReworkInfoPopup.Description": [
+    "Description"
+  ],
+  "Base.WondersReworkInfoPopup.Effect": [
+    "Effect"
+  ],
+  "Base.WondersReworkInfoPopup.Header": [
+    "Wonder Info Table"
+  ],
+  "Base.WondersReworkInfoPopup.LevelHeader": [
+    "Level"
+  ],
+  "Base.WondersReworkInfoPopup.LevelOverviewTab": [
+    "Level Overview"
+  ]
+}

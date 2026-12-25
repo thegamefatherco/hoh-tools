@@ -1,0 +1,1472 @@
+[
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 130.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 100.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 140.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 110.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 135.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 105.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 105.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 100.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 110.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 120.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 125.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 115.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 115.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 120.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 150.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 155.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 145.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 145.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 150.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 155.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 125.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 159.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 161.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 157.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 115.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 120.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 125.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 163.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 165.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 157.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 115.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 90.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 120.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 85.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 80.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 125.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 105.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 100.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 75.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 95.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 70.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 161.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 159.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 110.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 75.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 115.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 80.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 125.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 70.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_FeudalAge_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 120.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 25.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 30.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 35.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 130.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 50.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 140.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 45.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 135.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 40.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 75.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 45.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 80.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 40.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 70.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 50.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 165.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 163.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 95.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 90.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 161.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 159.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 161.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 30.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 25.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 157.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 45.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 40.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 85.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 35.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 50.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 55.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 60.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 65.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 159.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 157.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 10.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 110.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 20.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 150.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 15.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 163.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 145.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 165.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 155.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 130.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 135.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 100.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 70.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 140.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 100.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 75.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 110.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 105.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 80.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_AgeOfTheFranks_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 105.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 35.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 30.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 163.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 165.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 25.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 15.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 10.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 20.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 155.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 65.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 55.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 145.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 60.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 150.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 35.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 25.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 30.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 10.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 15.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 20.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 135.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 130.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 140.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HanseaticEra_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_LateGothicEra_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 80.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 70.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_RomanEmpire_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 75.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 140.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 163.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 165.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyGothicEra_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 167.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 10.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 35.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 30.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_MinoanEra_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 25.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 40.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 50.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 45.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 130.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_IberianEra_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 135.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 55.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 60.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 65.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 20.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 15.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Ranged_1",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 85.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Ranged_2",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 90.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Ranged_3",
+    "unit_type_definition_id": "unit_type.Ranged",
+    "amount_per_hour": 95.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Siege_1",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 85.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Siege_2",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 90.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_Siege_3",
+    "unit_type_definition_id": "unit_type.Siege",
+    "amount_per_hour": 95.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 65.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 55.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 60.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 159.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 157.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 45.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 50.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_HighMiddleAges_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 161.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 10.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 20.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_BronzeAge_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 15.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_HeavyInfantry_1",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 85.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_HeavyInfantry_2",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 90.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ByzantineEra_Barracks_HeavyInfantry_3",
+    "unit_type_definition_id": "unit_type.HeavyInfantry",
+    "amount_per_hour": 95.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_Cavalry_2",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 60.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_Cavalry_3",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 65.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_EarlyRome_Barracks_Cavalry_1",
+    "unit_type_definition_id": "unit_type.Cavalry",
+    "amount_per_hour": 55.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_Infantry_3",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 155.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_Infantry_2",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 150.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_KingdomOfSicily_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 145.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  },
+  {
+    "definition_id": "hero_ability_training.Building_ClassicGreece_Barracks_Infantry_1",
+    "unit_type_definition_id": "unit_type.Infantry",
+    "amount_per_hour": 40.0,
+    "base_slots": 1,
+    "@type": "type.googleapis.com/HeroAbilityTrainingComponentDTO"
+  }
+]

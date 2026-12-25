@@ -1,0 +1,29 @@
+{
+  "Base.TreasureHuntStartedPopup.AlreadyInProgress": [
+    "The current treasure hunt is already in progress. You can join the next one in:"
+  ],
+  "Base.TreasureHuntStartedPopup.CannotJoin": [
+    "You can't join the current treasure hunt."
+  ],
+  "Base.TreasureHuntStartedPopup.EndTimer": [
+    "Ends in {0}"
+  ],
+  "Base.TreasureHuntStartedPopup.ExclusiveRewards": [
+    "Exclusive rewards during this event:"
+  ],
+  "Base.TreasureHuntStartedPopup.JoinButton": [
+    "Join Treasure Hunt"
+  ],
+  "Base.TreasureHuntStartedPopup.Message": [
+    "A new Treasure Hunt has begun. Discover hidden treasures and unexplored lands together with your alliance mates."
+  ],
+  "Base.TreasureHuntStartedPopup.NoActiveTreasureHunt": [
+    "There is no active Treasure Hunt at the moment."
+  ],
+  "Base.TreasureHuntStartedPopup.StartTimer": [
+    "Starts in {0}"
+  ],
+  "Base.TreasureHuntStartedPopup.Title": [
+    "Treasure Hunt"
+  ]
+}

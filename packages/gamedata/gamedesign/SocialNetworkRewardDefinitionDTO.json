@@ -1,0 +1,76 @@
+[
+  {
+    "definition_id": "social_network_reward.instagram",
+    "order": 3,
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SocialNetworkReward_Instagram"
+        },
+        "resource": "resource.premium",
+        "amount": "10"
+      }
+    ],
+    "@type": "type.googleapis.com/SocialNetworkRewardDefinitionDTO"
+  },
+  {
+    "definition_id": "social_network_reward.facebook",
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SocialNetworkReward_Facebook"
+        },
+        "resource": "resource.premium",
+        "amount": "10"
+      }
+    ],
+    "@type": "type.googleapis.com/SocialNetworkRewardDefinitionDTO"
+  },
+  {
+    "definition_id": "social_network_reward.youtube",
+    "order": 1,
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SocialNetworkReward_Youtube"
+        },
+        "resource": "resource.premium",
+        "amount": "10"
+      }
+    ],
+    "@type": "type.googleapis.com/SocialNetworkRewardDefinitionDTO"
+  },
+  {
+    "definition_id": "social_network_reward.discord",
+    "order": 2,
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SocialNetworkReward_Discord"
+        },
+        "resource": "resource.premium",
+        "amount": "10"
+      }
+    ],
+    "@type": "type.googleapis.com/SocialNetworkRewardDefinitionDTO"
+  },
+  {
+    "definition_id": "social_network_reward.reddit",
+    "order": 4,
+    "rewards": [
+      {
+        "@type": "type.googleapis.com/ResourceRewardDTO",
+        "base_data": {
+          "id": "SocialNetworkReward_Reddit"
+        },
+        "resource": "resource.premium",
+        "amount": "10"
+      }
+    ],
+    "@type": "type.googleapis.com/SocialNetworkRewardDefinitionDTO"
+  }
+]

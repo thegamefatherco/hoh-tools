@@ -1,0 +1,18 @@
+[
+  {
+    "id": "world_type.event",
+    "@type": "type.googleapis.com/WorldTypeDefinitionDTO"
+  },
+  {
+    "id": "world_type.tesla_storm",
+    "@type": "type.googleapis.com/WorldTypeDefinitionDTO"
+  },
+  {
+    "id": "world_type.campaign",
+    "@type": "type.googleapis.com/WorldTypeDefinitionDTO"
+  },
+  {
+    "id": "world_type.historic_battle",
+    "@type": "type.googleapis.com/WorldTypeDefinitionDTO"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "Base.LockedFeaturePopup.Description": [
+    "Unlock the technology to get access to following features:"
+  ],
+  "Base.LockedFeaturePopup.FeatureDescriptions.Alliance": [
+    "Join an alliance or found your own and team up with other players."
+  ],
+  "Base.LockedFeaturePopup.FeatureDescriptions.Pantheon": [
+    "Fight in Battle for Atlantis to empower your heroes through the Pantheon."
+  ],
+  "Base.LockedFeaturePopup.FeatureDescriptions.PrivateChat": [
+    "Chat with your alliance members and plan your next moves together."
+  ],
+  "Base.LockedFeaturePopup.FeatureDescriptions.TreasureHunt": [
+    "Embark on an epic Treasure Hunt and uncover valuable rewards to strengthen your civilization!"
+  ],
+  "Base.LockedFeaturePopup.FeatureHeadline": [
+    "Features"
+  ],
+  "Base.LockedFeaturePopup.Requirement": [
+    "Unlock {0}"
+  ],
+  "Base.LockedFeaturePopup.Title": [
+    "{0} Requirement"
+  ]
+}

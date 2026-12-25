@@ -1,0 +1,11 @@
+{
+  "Base.SendFeedbackPopup.Message": [
+    "Your message:"
+  ],
+  "Base.SendFeedbackPopup.Placeholder": [
+    "Input here ..."
+  ],
+  "Base.SendFeedbackPopup.Title": [
+    "Share Feedback"
+  ]
+}

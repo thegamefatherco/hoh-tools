@@ -1,0 +1,977 @@
+[
+  {
+    "unlocked": [
+      {
+        "hero_definition_id": "hero.Menes",
+        "level": 62,
+        "ascension_level": 6,
+        "ability_level": 25,
+        "unlocked_at": "2026-09-17T14:26:50.307465Z"
+      },
+      {
+        "hero_definition_id": "hero.Leonidas",
+        "level": 40,
+        "ascension_level": 3,
+        "ability_level": 8,
+        "ability_mastery_points": "205",
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T15:06:39.739071Z"
+      },
+      {
+        "hero_definition_id": "hero.QueenBoudicca",
+        "level": 40,
+        "ascension_level": 4,
+        "ability_level": 12,
+        "ability_mastery_points": "4590",
+        "awakening_level": 2,
+        "unlocked_at": "2026-05-06T13:23:46.340720Z"
+      },
+      {
+        "hero_definition_id": "hero.LudwigVanBeethoven",
+        "level": 50,
+        "ascension_level": 5,
+        "ability_level": 10,
+        "ability_mastery_points": "1310",
+        "awakening_level": 2,
+        "unlocked_at": "2026-09-23T21:41:30.279915Z"
+      },
+      {
+        "hero_definition_id": "hero.JapaneseShogun",
+        "level": 3,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-06T13:12:11.404720Z"
+      },
+      {
+        "hero_definition_id": "hero.HuaMulan",
+        "level": 60,
+        "ascension_level": 6,
+        "ability_level": 19,
+        "ability_mastery_points": "1913",
+        "unlocked_at": "2026-05-09T12:39:37.784141Z"
+      },
+      {
+        "hero_definition_id": "hero.TigerLily",
+        "level": 40,
+        "ascension_level": 4,
+        "ability_level": 20,
+        "ability_mastery_points": "6640",
+        "awakening_level": 5,
+        "unlocked_at": "2026-09-18T20:43:25.589682Z"
+      },
+      {
+        "hero_definition_id": "hero.AttilaTheHun",
+        "level": 40,
+        "ascension_level": 4,
+        "ability_level": 17,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-14T14:59:06.797135Z"
+      },
+      {
+        "hero_definition_id": "hero.JaguarWarrior",
+        "level": 10,
+        "ascension_level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T20:19:24.886714Z"
+      },
+      {
+        "hero_definition_id": "hero.QinShiHuang",
+        "level": 53,
+        "ascension_level": 5,
+        "ability_level": 22,
+        "unlocked_at": "2026-12-04T14:39:20.174524Z"
+      },
+      {
+        "hero_definition_id": "hero.MargaretIOfDenmark",
+        "level": 50,
+        "ascension_level": 5,
+        "ability_level": 16,
+        "awakening_level": 5,
+        "unlocked_at": "2026-06-05T13:13:19.877182Z"
+      },
+      {
+        "hero_definition_id": "hero.KingMinos",
+        "level": 50,
+        "ascension_level": 5,
+        "ability_level": 25,
+        "awakening_level": 2,
+        "unlocked_at": "2026-06-26T16:48:58.852643Z"
+      },
+      {
+        "hero_definition_id": "hero.Plato",
+        "level": 20,
+        "ascension_level": 1,
+        "ability_level": 1,
+        "awakening_level": 3,
+        "unlocked_at": "2026-06-05T10:16:40.519955Z"
+      },
+      {
+        "hero_definition_id": "hero.Hector",
+        "level": 40,
+        "ascension_level": 3,
+        "ability_level": 8,
+        "awakening_level": 1,
+        "unlocked_at": "2026-08-12T15:24:24.128011Z"
+      },
+      {
+        "hero_definition_id": "hero.GreekMathematician",
+        "level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-02T20:26:20.532649Z"
+      },
+      {
+        "hero_definition_id": "hero.Ninja",
+        "level": 30,
+        "ascension_level": 3,
+        "ability_level": 5,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T15:19:37.486966Z"
+      },
+      {
+        "hero_definition_id": "hero.SirLancelot",
+        "level": 50,
+        "ascension_level": 5,
+        "ability_level": 20,
+        "ability_mastery_points": "11080",
+        "unlocked_at": "2026-06-05T13:13:27.031182Z"
+      },
+      {
+        "hero_definition_id": "hero.ThomasAlvaEdison",
+        "level": 70,
+        "ascension_level": 7,
+        "ability_level": 25,
+        "awakening_level": 2,
+        "unlocked_at": "2026-05-30T03:50:50.181985Z"
+      },
+      {
+        "hero_definition_id": "hero.Shaolin",
+        "level": 10,
+        "ascension_level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T20:58:40.581714Z"
+      },
+      {
+        "hero_definition_id": "hero.OracleOfDephi",
+        "level": 22,
+        "ascension_level": 2,
+        "ability_level": 10,
+        "ability_mastery_points": "5519",
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-04T19:16:59.773610Z"
+      },
+      {
+        "hero_definition_id": "hero.AbrahamLincoln",
+        "level": 50,
+        "ascension_level": 5,
+        "ability_level": 12,
+        "unlocked_at": "2026-09-23T21:41:40.920915Z"
+      },
+      {
+        "hero_definition_id": "hero.RomanCenturion",
+        "level": 10,
+        "ascension_level": 1,
+        "ability_level": 5,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-02T20:24:47.607649Z"
+      },
+      {
+        "hero_definition_id": "hero.UlyssesSGrant",
+        "level": 30,
+        "ascension_level": 2,
+        "ability_level": 9,
+        "ability_mastery_points": "703",
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-03T13:45:50.592725Z"
+      },
+      {
+        "hero_definition_id": "hero.JaneAusten",
+        "level": 1,
+        "ability_level": 1,
+        "unlocked_at": "2026-11-19T11:26:46.074776Z"
+      },
+      {
+        "hero_definition_id": "hero.Hoplit",
+        "level": 20,
+        "ascension_level": 2,
+        "ability_level": 5,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-04T18:19:04.647610Z"
+      },
+      {
+        "hero_definition_id": "hero.DArtagnan",
+        "level": 60,
+        "ascension_level": 6,
+        "ability_level": 22,
+        "awakening_level": 4,
+        "unlocked_at": "2026-05-04T08:13:31.919702Z"
+      },
+      {
+        "hero_definition_id": "hero.VikingRaider",
+        "level": 15,
+        "ascension_level": 1,
+        "ability_level": 2,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-05T05:40:25.233365Z"
+      },
+      {
+        "hero_definition_id": "hero.AshokaTheGreat",
+        "level": 60,
+        "ascension_level": 5,
+        "ability_level": 15,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-02T20:58:07.217649Z"
+      },
+      {
+        "hero_definition_id": "hero.PhilipIIOfMacedon",
+        "level": 50,
+        "ascension_level": 5,
+        "ability_level": 13,
+        "ability_mastery_points": "3860",
+        "awakening_level": 1,
+        "unlocked_at": "2026-09-07T14:21:24.719487Z"
+      },
+      {
+        "hero_definition_id": "hero.NapoleonBonaparte",
+        "level": 60,
+        "ascension_level": 5,
+        "ability_level": 16,
+        "unlocked_at": "2026-06-26T16:44:59.466643Z"
+      },
+      {
+        "hero_definition_id": "hero.MiyamotoMusashi",
+        "level": 21,
+        "ascension_level": 2,
+        "ability_level": 5,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-02T05:09:59.089283Z"
+      },
+      {
+        "hero_definition_id": "hero.RomanPraetor",
+        "level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-02T20:26:16.260649Z"
+      },
+      {
+        "hero_definition_id": "hero.KarlMarx",
+        "level": 50,
+        "ascension_level": 4,
+        "ability_level": 11,
+        "ability_mastery_points": "6602",
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-03T19:18:46.144633Z"
+      },
+      {
+        "hero_definition_id": "hero.LouisXIV",
+        "level": 40,
+        "ascension_level": 4,
+        "ability_level": 7,
+        "awakening_level": 2,
+        "unlocked_at": "2026-05-19T20:51:59.253089Z"
+      },
+      {
+        "hero_definition_id": "hero.Tutankhamun",
+        "level": 60,
+        "ascension_level": 6,
+        "ability_level": 21,
+        "ability_mastery_points": "12426",
+        "unlocked_at": "2026-05-07T07:32:16.702495Z"
+      },
+      {
+        "hero_definition_id": "hero.OttoVonBismarck",
+        "level": 60,
+        "ascension_level": 5,
+        "ability_level": 15,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T20:48:01.860714Z"
+      },
+      {
+        "hero_definition_id": "hero.ArtemisiaIOfCaria",
+        "level": 20,
+        "ascension_level": 1,
+        "ability_level": 5,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T20:48:04.295714Z"
+      },
+      {
+        "hero_definition_id": "hero.SiouxShaman",
+        "level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-04T03:59:13.238384Z"
+      },
+      {
+        "hero_definition_id": "hero.BartholomewRoberts",
+        "level": 50,
+        "ascension_level": 5,
+        "ability_level": 15,
+        "unlocked_at": "2026-07-22T13:46:43.221031Z"
+      },
+      {
+        "hero_definition_id": "hero.VanHelsing",
+        "level": 21,
+        "ascension_level": 2,
+        "ability_level": 11,
+        "ability_mastery_points": "4548",
+        "awakening_level": 4,
+        "unlocked_at": "2026-05-04T18:53:25.342610Z"
+      },
+      {
+        "hero_definition_id": "hero.TribalHealer",
+        "level": 40,
+        "ascension_level": 3,
+        "ability_level": 5,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T15:08:04.953071Z"
+      },
+      {
+        "hero_definition_id": "hero.WilliamTell",
+        "level": 20,
+        "ascension_level": 2,
+        "ability_level": 7,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-02T05:19:08.743283Z"
+      },
+      {
+        "hero_definition_id": "hero.Hercules",
+        "level": 40,
+        "ascension_level": 3,
+        "ability_level": 9,
+        "awakening_level": 1,
+        "unlocked_at": "2026-06-09T12:07:21.952855Z"
+      },
+      {
+        "hero_definition_id": "hero.Hatshepsut",
+        "level": 70,
+        "ascension_level": 7,
+        "ability_level": 25,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-06T13:12:14.210720Z"
+      },
+      {
+        "hero_definition_id": "hero.Confucius",
+        "level": 30,
+        "ascension_level": 2,
+        "ability_level": 11,
+        "ability_mastery_points": "4320",
+        "awakening_level": 2,
+        "unlocked_at": "2026-06-06T17:11:16.640718Z"
+      },
+      {
+        "hero_definition_id": "hero.Spartacus",
+        "level": 50,
+        "ascension_level": 5,
+        "ability_level": 17,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-26T12:26:02.012419Z"
+      },
+      {
+        "hero_definition_id": "hero.VikingJarl",
+        "level": 10,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T15:20:02.797966Z"
+      },
+      {
+        "hero_definition_id": "hero.MycroftHolmes",
+        "level": 1,
+        "ability_level": 1,
+        "unlocked_at": "2026-12-11T15:59:10.229968Z"
+      },
+      {
+        "hero_definition_id": "hero.EgyptianVizier",
+        "level": 10,
+        "ascension_level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-02T20:58:09.488649Z"
+      },
+      {
+        "hero_definition_id": "hero.Charlemagne",
+        "level": 21,
+        "ascension_level": 2,
+        "ability_level": 5,
+        "ability_mastery_points": "7",
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-15T11:39:08.546933Z"
+      },
+      {
+        "hero_definition_id": "hero.AlbertEinstein",
+        "level": 1,
+        "ability_level": 1,
+        "unlocked_at": "2026-11-30T17:42:11.006227Z"
+      },
+      {
+        "hero_definition_id": "hero.SaintLucy",
+        "level": 50,
+        "ascension_level": 5,
+        "ability_level": 25,
+        "awakening_level": 1,
+        "unlocked_at": "2026-10-27T07:20:14.419262Z"
+      },
+      {
+        "hero_definition_id": "hero.OttomanGeneral",
+        "level": 2,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-03T13:21:10.744725Z"
+      },
+      {
+        "hero_definition_id": "hero.Achilles",
+        "level": 60,
+        "ascension_level": 6,
+        "ability_level": 16,
+        "ability_mastery_points": "9262",
+        "awakening_level": 1,
+        "unlocked_at": "2026-05-06T16:57:53.424581Z"
+      },
+      {
+        "hero_definition_id": "hero.Geisha",
+        "level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-31T08:06:14.693036Z"
+      },
+      {
+        "hero_definition_id": "hero.MarcoPolo",
+        "level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-05T18:27:43.878095Z"
+      },
+      {
+        "hero_definition_id": "hero.Eurylochus",
+        "level": 40,
+        "ascension_level": 3,
+        "ability_level": 11,
+        "ability_mastery_points": "828",
+        "unlocked_at": "2026-06-03T12:08:05.560445Z"
+      },
+      {
+        "hero_definition_id": "hero.Jester",
+        "level": 30,
+        "ascension_level": 3,
+        "ability_level": 5,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T15:20:00.567966Z"
+      },
+      {
+        "hero_definition_id": "hero.Odysseus",
+        "level": 60,
+        "ascension_level": 6,
+        "ability_level": 23,
+        "ability_mastery_points": "6755",
+        "awakening_level": 2,
+        "unlocked_at": "2026-07-08T20:37:29.350653Z"
+      },
+      {
+        "hero_definition_id": "hero.HermannTheCheruscan",
+        "level": 10,
+        "ascension_level": 1,
+        "ability_level": 5,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-06T16:48:48.476581Z"
+      },
+      {
+        "hero_definition_id": "hero.AnneBonny",
+        "level": 30,
+        "ascension_level": 2,
+        "ability_level": 10,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-07T07:32:22.223495Z"
+      },
+      {
+        "hero_definition_id": "hero.LouisPasteur",
+        "level": 50,
+        "ascension_level": 5,
+        "ability_level": 17,
+        "ability_mastery_points": "10051",
+        "awakening_level": 1,
+        "unlocked_at": "2026-09-16T20:44:28.817989Z"
+      },
+      {
+        "hero_definition_id": "hero.Inanna",
+        "level": 10,
+        "ascension_level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T20:48:07.720714Z"
+      },
+      {
+        "hero_definition_id": "hero.JohnLocke",
+        "level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-03T13:45:48.562725Z"
+      },
+      {
+        "hero_definition_id": "hero.CyrusTheGreat",
+        "level": 10,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-04T08:24:47.266702Z"
+      },
+      {
+        "hero_definition_id": "hero.TomoeGozen",
+        "level": 40,
+        "ascension_level": 4,
+        "ability_level": 7,
+        "awakening_level": 2,
+        "unlocked_at": "2026-05-02T20:26:26.681649Z"
+      },
+      {
+        "hero_definition_id": "hero.Pythagoras",
+        "level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-09T09:16:33.585026Z"
+      },
+      {
+        "hero_definition_id": "hero.QueenSeondeokOfSilla",
+        "level": 2,
+        "ability_level": 1,
+        "unlocked_at": "2026-09-25T07:48:01.795119Z"
+      },
+      {
+        "hero_definition_id": "hero.Tansen",
+        "level": 60,
+        "ascension_level": 6,
+        "ability_level": 25,
+        "awakening_level": 5,
+        "unlocked_at": "2026-06-18T19:12:40.794226Z"
+      },
+      {
+        "hero_definition_id": "hero.BessieColeman",
+        "level": 1,
+        "ability_level": 1,
+        "unlocked_at": "2026-09-08T16:29:02.111343Z"
+      },
+      {
+        "hero_definition_id": "hero.NubianMercenary",
+        "level": 20,
+        "ascension_level": 1,
+        "ability_level": 5,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-04T19:17:03.992610Z"
+      },
+      {
+        "hero_definition_id": "hero.MayanAstronomer",
+        "level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-07T07:32:33.012495Z"
+      },
+      {
+        "hero_definition_id": "hero.Menelaus",
+        "level": 40,
+        "ascension_level": 3,
+        "ability_level": 6,
+        "ability_mastery_points": "539",
+        "unlocked_at": "2026-05-15T21:14:59.120279Z"
+      },
+      {
+        "hero_definition_id": "hero.Ishtar",
+        "level": 50,
+        "ascension_level": 5,
+        "ability_level": 13,
+        "awakening_level": 1,
+        "unlocked_at": "2026-09-25T07:47:59.505119Z"
+      },
+      {
+        "hero_definition_id": "hero.AztecTlacateccatl",
+        "level": 10,
+        "ascension_level": 1,
+        "ability_level": 5,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-04T18:19:08.845610Z"
+      },
+      {
+        "hero_definition_id": "hero.AdaLovelace",
+        "level": 20,
+        "ascension_level": 2,
+        "ability_level": 7,
+        "ability_mastery_points": "168",
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T15:19:39.955966Z"
+      },
+      {
+        "hero_definition_id": "hero.VincentVanGogh",
+        "level": 30,
+        "ascension_level": 2,
+        "ability_level": 7,
+        "awakening_level": 1,
+        "unlocked_at": "2026-05-03T19:18:48.473633Z"
+      },
+      {
+        "hero_definition_id": "hero.InspectorLestrade",
+        "level": 50,
+        "ascension_level": 5,
+        "ability_level": 18,
+        "awakening_level": 1,
+        "unlocked_at": "2026-11-26T18:06:12.372028Z"
+      },
+      {
+        "hero_definition_id": "hero.JoanOfArc",
+        "level": 60,
+        "ascension_level": 6,
+        "ability_level": 24,
+        "unlocked_at": "2026-09-25T03:58:12.044451Z"
+      },
+      {
+        "hero_definition_id": "hero.MansaMusa",
+        "level": 10,
+        "ascension_level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T20:48:06.062714Z"
+      },
+      {
+        "hero_definition_id": "hero.MaoriChief",
+        "level": 10,
+        "ascension_level": 1,
+        "ability_level": 1,
+        "awakening_level": 5,
+        "unlocked_at": "2026-05-01T20:44:25.079714Z"
+      }
+    ],
+    "deck": [
+      {
+        "definition_id": "hero_deck.Campaign",
+        "hero_definition_id": [
+          "hero.KingMinos",
+          "hero.Tutankhamun",
+          "hero.Hatshepsut",
+          "hero.Menes",
+          "hero.ThomasAlvaEdison"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.EliteArena_Offense_Stage_1",
+        "hero_definition_id": [
+          "hero.AshokaTheGreat",
+          "hero.OttoVonBismarck",
+          "hero.SirLancelot",
+          "hero.BartholomewRoberts",
+          "hero.HuaMulan"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.EliteArena_Offense_Stage_2",
+        "hero_definition_id": [
+          "hero.ThomasAlvaEdison",
+          "hero.Tansen",
+          "hero.Odysseus",
+          "hero.AbrahamLincoln",
+          "hero.Tutankhamun"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.EliteArena_Offense_Stage_3",
+        "hero_definition_id": [
+          "hero.Menes",
+          "hero.KingMinos",
+          "hero.Achilles",
+          "hero.Hatshepsut",
+          "hero.NapoleonBonaparte"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.EliteArena_Preset_1",
+        "hero_definition_id": [
+          "hero.ThomasAlvaEdison",
+          "hero.Tansen",
+          "hero.Odysseus",
+          "hero.NapoleonBonaparte",
+          "hero.Tutankhamun"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.EliteArena_Preset_2",
+        "hero_definition_id": [
+          "hero.Hatshepsut",
+          "hero.KingMinos",
+          "hero.Achilles",
+          "hero.BartholomewRoberts",
+          "hero.KarlMarx"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.EliteArena_Preset_3",
+        "hero_definition_id": [
+          "hero.AshokaTheGreat",
+          "hero.OttoVonBismarck",
+          "hero.SirLancelot",
+          "hero.Menes",
+          "hero.HuaMulan"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.EliteArena_Stage_1",
+        "hero_definition_id": [
+          "hero.HuaMulan",
+          "hero.KingMinos",
+          "hero.MargaretIOfDenmark",
+          "hero.SirLancelot",
+          "hero.QueenBoudicca"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.EliteArena_Stage_2",
+        "hero_definition_id": [
+          "hero.Tutankhamun",
+          "hero.Tansen",
+          "hero.NapoleonBonaparte",
+          "hero.Achilles",
+          "hero.Hatshepsut"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.EliteArena_Stage_3",
+        "hero_definition_id": [
+          "hero.ThomasAlvaEdison",
+          "hero.OttoVonBismarck",
+          "hero.AshokaTheGreat",
+          "hero.AttilaTheHun",
+          "hero.Odysseus"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.EventBattle",
+        "hero_definition_id": [
+          "hero.Odysseus",
+          "hero.ThomasAlvaEdison",
+          "hero.Hatshepsut",
+          "hero.AbrahamLincoln",
+          "hero.NapoleonBonaparte"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.HistoricBattleFallOfTroy",
+        "hero_definition_id": [
+          "hero.MargaretIOfDenmark",
+          "hero.Odysseus",
+          "hero.Spartacus",
+          "hero.NapoleonBonaparte",
+          "hero.DArtagnan",
+          "hero.Achilles"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.HistoricBattleSiegeOfOrleans",
+        "hero_definition_id": [
+          "hero.BartholomewRoberts",
+          "hero.JoanOfArc",
+          "hero.QinShiHuang",
+          "hero.ThomasAlvaEdison",
+          "hero.HuaMulan",
+          "hero.Menes"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.HistoricBattleSpartasLastStand",
+        "hero_definition_id": [
+          "hero.KingMinos",
+          "hero.SaintLucy",
+          "hero.AshokaTheGreat",
+          "hero.Tansen",
+          "hero.Tutankhamun",
+          "hero.Hatshepsut"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.PlayerProfileShowcaseFallback",
+        "hero_definition_id": [
+          "hero.Hatshepsut",
+          "hero.ThomasAlvaEdison",
+          "hero.Tutankhamun",
+          "hero.Odysseus",
+          "hero.Achilles"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.Pvp",
+        "hero_definition_id": [
+          "hero.Odysseus",
+          "hero.Tutankhamun",
+          "hero.ThomasAlvaEdison",
+          "hero.Menes",
+          "hero.Hatshepsut"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.pvp_hero_deck",
+        "hero_definition_id": [
+          "hero.Tutankhamun",
+          "hero.Tansen",
+          "hero.NapoleonBonaparte",
+          "hero.ThomasAlvaEdison",
+          "hero.Odysseus"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.TeslaStormBlue",
+        "hero_definition_id": [
+          "hero.Odysseus",
+          "hero.Tansen",
+          "hero.DArtagnan",
+          "hero.NapoleonBonaparte",
+          "hero.PhilipIIOfMacedon"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.TeslaStormGreen",
+        "hero_definition_id": [
+          "hero.Ishtar",
+          "hero.Hatshepsut",
+          "hero.BartholomewRoberts",
+          "hero.AttilaTheHun",
+          "hero.TigerLily"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.TeslaStormPurple",
+        "hero_definition_id": [
+          "hero.ThomasAlvaEdison",
+          "hero.Spartacus",
+          "hero.OttoVonBismarck",
+          "hero.AbrahamLincoln",
+          "hero.LouisPasteur"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.TeslaStormRed",
+        "hero_definition_id": [
+          "hero.HuaMulan",
+          "hero.Menes",
+          "hero.AshokaTheGreat",
+          "hero.Achilles",
+          "hero.SaintLucy"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.TeslaStormYellow",
+        "hero_definition_id": [
+          "hero.Tutankhamun",
+          "hero.JoanOfArc",
+          "hero.SirLancelot",
+          "hero.QinShiHuang",
+          "hero.TomoeGozen"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.TreasureHunt",
+        "hero_definition_id": [
+          "hero.ThomasAlvaEdison",
+          "hero.Tansen",
+          "hero.NapoleonBonaparte",
+          "hero.Odysseus",
+          "hero.Tutankhamun"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.TreasureHunt_Preset_1",
+        "hero_definition_id": [
+          "hero.Ishtar",
+          "hero.PhilipIIOfMacedon",
+          "hero.AshokaTheGreat",
+          "hero.BartholomewRoberts",
+          "hero.HuaMulan"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.TreasureHunt_Preset_2",
+        "hero_definition_id": [
+          "hero.JoanOfArc",
+          "hero.KingMinos",
+          "hero.LouisPasteur",
+          "hero.Menes",
+          "hero.KarlMarx"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.TreasureHunt_Preset_3",
+        "hero_definition_id": [
+          "hero.AttilaTheHun",
+          "hero.Achilles",
+          "hero.Hatshepsut",
+          "hero.AbrahamLincoln",
+          "hero.OttoVonBismarck"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.TreasureHunt_Preset_4",
+        "hero_definition_id": [
+          "hero.LudwigVanBeethoven",
+          "hero.MargaretIOfDenmark",
+          "hero.SirLancelot",
+          "hero.SaintLucy",
+          "hero.TigerLily"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.TreasureHunt_Preset_5",
+        "hero_definition_id": [
+          "hero.ThomasAlvaEdison",
+          "hero.Tansen",
+          "hero.NapoleonBonaparte",
+          "hero.Odysseus",
+          "hero.Tutankhamun"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.WoA_Preset_1",
+        "hero_definition_id": [
+          "hero.BartholomewRoberts",
+          "hero.Tansen",
+          "hero.ThomasAlvaEdison",
+          "hero.Odysseus",
+          "hero.Tutankhamun"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.WoA_Preset_2",
+        "hero_definition_id": [
+          "hero.NapoleonBonaparte",
+          "hero.KingMinos",
+          "hero.Menes",
+          "hero.DArtagnan",
+          "hero.Hatshepsut"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.WoA_Preset_3",
+        "hero_definition_id": [
+          "hero.HuaMulan",
+          "hero.Achilles",
+          "hero.LouisXIV",
+          "hero.AshokaTheGreat",
+          "hero.OttoVonBismarck"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.WoA_Preset_4",
+        "hero_definition_id": [
+          "hero.Hector",
+          "hero.PhilipIIOfMacedon",
+          "hero.QueenBoudicca",
+          "hero.MargaretIOfDenmark",
+          "hero.LouisPasteur"
+        ]
+      },
+      {
+        "definition_id": "hero_deck.WoA_Preset_5",
+        "hero_definition_id": [
+          "hero.Ishtar",
+          "hero.AttilaTheHun",
+          "hero.Menelaus",
+          "hero.TigerLily",
+          "hero.AbrahamLincoln"
+        ]
+      }
+    ],
+    "@type": "type.googleapis.com/HeroPush"
+  }
+]

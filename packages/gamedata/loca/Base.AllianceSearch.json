@@ -1,0 +1,170 @@
+{
+  "Base.AllianceSearch.ActiveAlliancesCheckbox": [
+    "Active alliances"
+  ],
+  "Base.AllianceSearch.Activity": [
+    "Activity"
+  ],
+  "Base.AllianceSearch.Admission": [
+    "Admission"
+  ],
+  "Base.AllianceSearch.AdvancedFilterDescription": [
+    "What alliances ask of their members. Alliances that ask at least this much come first, the rest follow below."
+  ],
+  "Base.AllianceSearch.AdvancedFilterHeading": [
+    "Join Requirements"
+  ],
+  "Base.AllianceSearch.AdvancedFilterLabel": [
+    "Join Requirements"
+  ],
+  "Base.AllianceSearch.AdvancedFilterLabelDetailIsSet": [
+    "({0} set)"
+  ],
+  "Base.AllianceSearch.AdvancedFilterLabelDetailNotSet": [
+    "(none set)"
+  ],
+  "Base.AllianceSearch.AllianceAdmissionOpen": [
+    "Open"
+  ],
+  "Base.AllianceSearch.AllianceLeague": [
+    "Alliance League"
+  ],
+  "Base.AllianceSearch.AllianceLockoutInPlace": [
+    "You recently left this alliance and there is a lock-out period in place. Please wait {0} before attempting to rejoin."
+  ],
+  "Base.AllianceSearch.AlliancePowerLabel": [
+    "Alliance Power"
+  ],
+  "Base.AllianceSearch.ApplicationCancelled": [
+    "The application has been cancelled!"
+  ],
+  "Base.AllianceSearch.ApplicationSent": [
+    "The application has been sent!"
+  ],
+  "Base.AllianceSearch.ApplyAllianceConfirmationDesc": [
+    "Do you want to leave your current Alliance and apply to {0}?"
+  ],
+  "Base.AllianceSearch.ApplyAllianceConfirmationTitle": [
+    "Apply to {0}"
+  ],
+  "Base.AllianceSearch.ApplyToAlliance": [
+    "Apply"
+  ],
+  "Base.AllianceSearch.ApplyWhileInAllianceDesc": [
+    "If this Alliance accepts your application, you will leave {0}, including any event you take part in. Are you sure?"
+  ],
+  "Base.AllianceSearch.AverageTotalPower": [
+    "Ø Total Power"
+  ],
+  "Base.AllianceSearch.ButtonSetLevelLabel": [
+    "Set to my Level"
+  ],
+  "Base.AllianceSearch.CancelApplicationDesc": [
+    "Do you really want to cancel your application to <b>{0}</b>?"
+  ],
+  "Base.AllianceSearch.CancelApplicationTitle": [
+    "Cancel Application"
+  ],
+  "Base.AllianceSearch.ExactMatchHint": [
+    "Your filters do not apply to this result."
+  ],
+  "Base.AllianceSearch.FilterAthLabel": [
+    "Min. Treasure Hunt"
+  ],
+  "Base.AllianceSearch.FilterEraLabel": [
+    "Min. Age"
+  ],
+  "Base.AllianceSearch.FilterLeagueLabel": [
+    "Battle for Atlantis League"
+  ],
+  "Base.AllianceSearch.FilterNotAvailableInSuggestion": [
+    "This filter is only available when using the search feature.\nPlease enter some text into the search-field to use it.\n"
+  ],
+  "Base.AllianceSearch.FilterTotalPowerLabel": [
+    "Min. Total Power"
+  ],
+  "Base.AllianceSearch.HideAlliancesCheckboxActivity": [
+    "Hide alliances with low activity"
+  ],
+  "Base.AllianceSearch.HideAlliancesCheckboxClosed": [
+    "Hide closed alliances"
+  ],
+  "Base.AllianceSearch.HideAlliancesCheckboxFull": [
+    "Hide full alliances"
+  ],
+  "Base.AllianceSearch.JoinAlliance": [
+    "Join Alliance"
+  ],
+  "Base.AllianceSearch.JoinAllianceConfirmationDesc": [
+    "Do you want to leave your current Alliance to join {0}?"
+  ],
+  "Base.AllianceSearch.JoinAllianceConfirmationTitle": [
+    "Join {0}"
+  ],
+  "Base.AllianceSearch.JoinAllianceSwitchConfirmationDesc": [
+    "Joining this Alliance will cause you to leave {0}. Are you sure?"
+  ],
+  "Base.AllianceSearch.LabelUnspecified": [
+    "Unspecified"
+  ],
+  "Base.AllianceSearch.NavBarTitle": [
+    "Alliance Search"
+  ],
+  "Base.AllianceSearch.Open": [
+    "Open"
+  ],
+  "Base.AllianceSearch.OpenSlotsCheckbox": [
+    "Also show full Alliances"
+  ],
+  "Base.AllianceSearch.OutOfReachAgeRequirement": [
+    "You don't meet this Alliance's Age requirement."
+  ],
+  "Base.AllianceSearch.OutOfReachAthRequirement": [
+    "You don't meet this Alliance's Treasure Hunt requirement."
+  ],
+  "Base.AllianceSearch.OutOfReachFull": [
+    "This Alliance is full."
+  ],
+  "Base.AllianceSearch.OutOfReachInviteOnly": [
+    "This Alliance is invite-only."
+  ],
+  "Base.AllianceSearch.OutOfReachPowerRequirement": [
+    "You don't meet this Alliance's Total Power requirement."
+  ],
+  "Base.AllianceSearch.OutOfReachRequirements": [
+    "You don't meet this Alliance's join requirements."
+  ],
+  "Base.AllianceSearch.PlayerStatsAthNone": [
+    "none"
+  ],
+  "Base.AllianceSearch.PlayerStatsLabel": [
+    "You: {0} · {1} power · Treasure Hunt: {2}"
+  ],
+  "Base.AllianceSearch.RequirementsNotMet": [
+    "You do not meet this Alliance's requirements: {0}"
+  ],
+  "Base.AllianceSearch.SearchDividerLabel": [
+    "Lower or no requirements"
+  ],
+  "Base.AllianceSearch.SearchResults": [
+    "Search Results"
+  ],
+  "Base.AllianceSearch.ShowJoinableAlliances": [
+    "Only Alliances I can join"
+  ],
+  "Base.AllianceSearch.SuggestionListTitle": [
+    "Suggested Alliances"
+  ],
+  "Base.AllianceSearch.TotalPowerRange": [
+    "Member Power"
+  ],
+  "Base.AllianceSearch.TotalPowerRangeDetail": [
+    "(Lowest · Typical · Highest)"
+  ],
+  "Base.AllianceSearch.TotalPowerRangeDetailLowestHighest": [
+    "(Lowest · Highest)"
+  ],
+  "Base.AllianceSearch.TransferLeadershipFirst": [
+    "You must transfer leadership before you can join another Alliance."
+  ]
+}

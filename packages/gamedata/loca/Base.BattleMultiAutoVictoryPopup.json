@@ -1,0 +1,11 @@
+{
+  "Base.BattleMultiAutoVictoryPopup.CurrentAutoVictories": [
+    "Score <color=#3375B4>{0}</color> Victories"
+  ],
+  "Base.BattleMultiAutoVictoryPopup.Header": [
+    "Set the number of Auto Victories"
+  ],
+  "Base.BattleMultiAutoVictoryPopup.MaxPossibleVictories": [
+    "{0} Auto Victories possible"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "Base.BuildingTypes.Barrack": [
+    "Barracks"
+  ],
+  "Base.BuildingTypes.Culture": [
+    "Cultural Sites"
+  ],
+  "Base.BuildingTypes.Food": [
+    "Farms"
+  ],
+  "Base.BuildingTypes.Good": [
+    "Workshops"
+  ],
+  "Base.BuildingTypes.Marketplace": [
+    "Marketplace"
+  ],
+  "Base.BuildingTypes.Residence": [
+    "Homes"
+  ],
+  "Base.BuildingTypes.Townhall": [
+    "City Hall"
+  ],
+  "Base.BuildingTypes.aviary_Name": [
+    "Aviary",
+    "Aviaries"
+  ],
+  "Base.BuildingTypes.barracks_Name": [
+    "Barracks",
+    "Barracks"
+  ],
+  "Base.BuildingTypes.beehive_Name": [
+    "Beehive",
+    "Beehives"
+  ],
+  "Base.BuildingTypes.camelFarm_Name": [
+    "Camel Farm",
+    "Camel Farms"
+  ],
+  "Base.BuildingTypes.cityHall_Name": [
+    "City Hall",
+    "City Halls"
+  ],
+  "Base.BuildingTypes.collectable_Name": [
+    "Collectable",
+    "Collectables"
+  ],
+  "Base.BuildingTypes.cultureSite_Name": [
+    "Cultural Site",
+    "Cultural Sites"
+  ],
+  "Base.BuildingTypes.default_Name": [
+    "Building",
+    "Buildings"
+  ],
+  "Base.BuildingTypes.evolving_Name": [
+    "Evolving Building",
+    "Evolving Buildings"
+  ],
+  "Base.BuildingTypes.extractionPoint_Name": [
+    "Extraction Point",
+    "Extraction Points"
+  ],
+  "Base.BuildingTypes.farm_Name": [
+    "Farm",
+    "Farms"
+  ],
+  "Base.BuildingTypes.fishingPier_Name": [
+    "Fishing Pier",
+    "Fishing Piers"
+  ],
+  "Base.BuildingTypes.goldMine_Name": [
+    "Gold Mine",
+    "Gold Mines"
+  ],
+  "Base.BuildingTypes.home_Name": [
+    "Home",
+    "Homes"
+  ],
+  "Base.BuildingTypes.irrigation_Name": [
+    "Irrigation",
+    "Irrigation"
+  ],
+  "Base.BuildingTypes.merchant_Name": [
+    "Merchant",
+    "Merchants"
+  ],
+  "Base.BuildingTypes.papyrusField_Name": [
+    "Papyrus Field",
+    "Papyrus Fields"
+  ],
+  "Base.BuildingTypes.pier_Name": [
+    "Pier",
+    "Piers"
+  ],
+  "Base.BuildingTypes.plantation_Name": [
+    "Plantation",
+    "Plantations"
+  ],
+  "Base.BuildingTypes.presetIrrigation_Name": [
+    "Special Irrigation",
+    "Special Irrigations"
+  ],
+  "Base.BuildingTypes.quarry_Name": [
+    "Quarry",
+    "Quarries"
+  ],
+  "Base.BuildingTypes.riceFarm_Name": [
+    "Rice Farm",
+    "Rice Farms"
+  ],
+  "Base.BuildingTypes.ritualSite_Name": [
+    "Ritual Site",
+    "Ritual Sites"
+  ],
+  "Base.BuildingTypes.special_Name": [
+    "Special",
+    "Special"
+  ],
+  "Base.BuildingTypes.workshop_Name": [
+    "Workshop",
+    "Workshops"
+  ]
+}

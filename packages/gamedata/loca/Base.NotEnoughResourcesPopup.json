@@ -1,0 +1,14 @@
+{
+  "Base.NotEnoughResourcesPopup.ButtonLabelBazaar": [
+    "Find on Bazaar"
+  ],
+  "Base.NotEnoughResourcesPopup.Headline": [
+    "Not enough resources"
+  ],
+  "Base.NotEnoughResourcesPopup.Message": [
+    "Buy the necessary resources with Gems?"
+  ],
+  "Base.NotEnoughResourcesPopup.MessageMultiOptions": [
+    "Stock up on these resources:"
+  ]
+}

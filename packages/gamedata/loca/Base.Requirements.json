@@ -1,0 +1,8 @@
+{
+  "Base.Requirements.QuestsInAgeRequirement_Desc": [
+    "Finish all {0} quests."
+  ],
+  "Base.Requirements.RegionAcquiredRequirement_Desc": [
+    "Conquer {0} to unlock!"
+  ]
+}

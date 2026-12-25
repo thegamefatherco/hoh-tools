@@ -1,0 +1,105 @@
+syntax = "proto3";
+
+import "google/protobuf/any.proto";
+import "google/protobuf/wrappers.proto";
+import "hero_shared.proto";
+
+message HeroUnitDefinitionDTO {
+  string id = 1;
+  string asset_id = 2;
+  string unit_type = 3;
+  string unit_color = 4;
+  repeated google.protobuf.Any components = 6;
+  string unit_icon_override = 7;
+  bool display_as_hero = 8;
+}
+
+message HeroUnitStatDefinitionDTO {
+  enum StatVisibility {
+    AlwaysVisible = 0;
+    NeverVisible = 1;
+    VisibleIfNonZero = 2;
+  }
+  string id = 1;
+  bool hidden = 2;
+  bool tracked_between_waves = 3;
+  int32 order = 4;
+  string group = 5;
+  StatVisibility visibility = 6;
+}
+
+message HeroUnitStatConfigDefinitionDTO {
+  enum UnitStatFormattingType {
+    NUMERIC = 0;
+    PERCENTAGE = 1;
+    CUSTOM = 2;
+  }
+  string definition_id = 1;
+  string unit_stat = 2;
+  string battle_start_unit_stat = 3;
+  string max_unit_stat = 4;
+  google.protobuf.DoubleValue min = 5;
+  string regen_unit_stat = 6;
+  UnitStatFormattingType formatting_type = 7;
+}
+
+message HeroUnitStatValueDefinitionDTO {
+  string id = 1;
+  string stat_definition_id = 2;
+  string formula_definition_id = 4;
+  FixedPointDTO value = 5;
+}
+
+message HeroUnitColorDefinitionDTO {
+  string id = 1;
+  map<string, FixedPointDTO> damage_factors = 3;
+}
+
+message HeroUnitRarityDefinitionDTO {
+  string id = 1;
+}
+
+message HeroUnitTypeDefinitionDTO {
+  string id = 1;
+  repeated HeroUnitStatValueDefinitionDTO fallback_stats = 2;
+  bool filterable = 3;
+  bool excluded_from_battle_end = 4;
+}
+
+message HeroUnitStatFormulaDefinitionDTO {
+  string id = 1;
+  HeroUnitStatFormulaParametersDTO fallback = 2;
+  map<string, HeroUnitStatFormulaParametersDTO> formula_by_rarity = 3;
+}
+
+message HeroUnitStatFormulaParametersDTO {
+  FixedPointDTO level_factor = 3;
+  FixedPointDTO ascension_level_factor = 4;
+}
+
+message HeroUnitStatFormulaTermDTO {
+  string unit_stat_definition_id = 1;
+  FixedPointDTO factor = 3;
+}
+
+message HeroUnitStatUnboostedFormulaTermDTO {
+  string unit_stat_definition_id = 1;
+  FixedPointDTO factor = 3;
+}
+
+message HeroUnitLevelFormulaTermDTO {
+  FixedPointDTO factor = 2;
+}
+
+message HeroUnitRarityFormulaTermDTO {
+  map<string, FixedPointDTO> factors_by_unit_rarity = 3;
+  FixedPointDTO fallback = 4;
+}
+
+message UnitStatLabelsDTO {
+  message UnitStatLabelDTO {
+    string label = 1;
+    double upper_bound = 2;
+  }
+  repeated UnitStatLabelsDTO.UnitStatLabelDTO labels = 1;
+}

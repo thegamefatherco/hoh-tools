@@ -1,0 +1,32 @@
+{
+  "Base.LabyrinthMapHud.FigurineSpeedUpHint": [
+    "Tap again to speed up Sherlock's movement."
+  ],
+  "Base.LabyrinthMapHud.KeyItems": [
+    "{0}/{1} {2}"
+  ],
+  "Base.LabyrinthMapHud.KeyItemsMissing": [
+    "Collect all {0} to unlock this."
+  ],
+  "Base.LabyrinthMapHud.NodeActionPending": [
+    "Waiting on Server response..."
+  ],
+  "Base.LabyrinthMapHud.PathLocked": [
+    "Unlock the path to this location first."
+  ],
+  "Base.LabyrinthMapHud.PoiResolved": [
+    "{0}: you have already been here."
+  ],
+  "Base.LabyrinthMapHud.ResetRunHeader": [
+    "Manual Reset:"
+  ],
+  "Base.LabyrinthMapHud.ResetRunProgress": [
+    "{0}/{1} POIs"
+  ],
+  "Base.LabyrinthMapHud.RunTimeHeader": [
+    "Map Reset in:"
+  ],
+  "Base.LabyrinthMapHud.Team": [
+    "Team"
+  ]
+}

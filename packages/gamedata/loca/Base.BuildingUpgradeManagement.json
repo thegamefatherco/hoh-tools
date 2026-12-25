@@ -1,0 +1,26 @@
+{
+  "Base.BuildingUpgradeManagement.FinishUpgrade": [
+    "Finish upgrade"
+  ],
+  "Base.BuildingUpgradeManagement.Headline": [
+    "Currently upgradable/upgrading buildings:"
+  ],
+  "Base.BuildingUpgradeManagement.NoneUpgradeable": [
+    "No buildings of this category are upgradeable<br><br>Proceed in your research tree to advance!"
+  ],
+  "Base.BuildingUpgradeManagement.ReadyToUpgrade": [
+    "Ready to upgrade"
+  ],
+  "Base.BuildingUpgradeManagement.SubHeadline": [
+    "Tap on an entry to go to the building location"
+  ],
+  "Base.BuildingUpgradeManagement.TapToUpgrade": [
+    "Tap to Upgrade"
+  ],
+  "Base.BuildingUpgradeManagement.UpgradeManagement": [
+    "Upgrade management"
+  ],
+  "Base.BuildingUpgradeManagement.Upgrading": [
+    "Upgrading"
+  ]
+}

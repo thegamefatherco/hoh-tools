@@ -1,0 +1,32 @@
+{
+  "Base.AccountPopupGeneral.CharacterLimit": [
+    "Character Limit: {0}/{1}"
+  ],
+  "Base.AccountPopupGeneral.Email": [
+    "Email"
+  ],
+  "Base.AccountPopupGeneral.EnterHereHint": [
+    "Enter here..."
+  ],
+  "Base.AccountPopupGeneral.IllustrationHeader": [
+    "Play with your account on browser and other platforms!"
+  ],
+  "Base.AccountPopupGeneral.IllustrationHeaderMobileOnly": [
+    "Play with your account on other platforms!"
+  ],
+  "Base.AccountPopupGeneral.LoginTab": [
+    "Login"
+  ],
+  "Base.AccountPopupGeneral.Password": [
+    "Password"
+  ],
+  "Base.AccountPopupGeneral.SafariNotSupportedHint": [
+    "*Apple Safari is not currently supported"
+  ],
+  "Base.AccountPopupGeneral.SignUpTab": [
+    "Sign up"
+  ],
+  "Base.AccountPopupGeneral.Username": [
+    "Username"
+  ]
+}

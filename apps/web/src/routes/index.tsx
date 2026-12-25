@@ -19,6 +19,16 @@ const HomeComponent = () => (
           the exact chance of clearing.
         </span>
       </Link>
+      <Link
+        className="border-border bg-card hover:bg-muted focus-visible:border-ring focus-visible:ring-ring/50 grid gap-1 border p-4 transition-colors outline-none focus-visible:ring-2 motion-reduce:transition-none"
+        to="/city/layout-optimizer"
+      >
+        <span className="text-sm font-medium">City layout optimizer</span>
+        <span className="text-muted-foreground text-xs">
+          Pick your expansions and buildings: it searches for the placement
+          where culture boosts coins, food and goods the most.
+        </span>
+      </Link>
     </div>
   </main>
 );

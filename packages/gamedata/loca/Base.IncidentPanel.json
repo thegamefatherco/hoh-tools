@@ -1,0 +1,11 @@
+{
+  "Base.IncidentPanel.RewardHeader": [
+    "Reward"
+  ],
+  "Base.IncidentPanel.SolveButton": [
+    "Solve"
+  ],
+  "Base.IncidentPanel.TimeToDespawn": [
+    "Disappears in: {0}"
+  ]
+}

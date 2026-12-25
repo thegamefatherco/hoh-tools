@@ -1,0 +1,5256 @@
+[
+  {
+    "definition_id": "rift.Tutorial",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/NotRequirementDTO",
+              "requirement": {
+                "@type": "type.googleapis.com/HaveHeroRequirementDTO",
+                "filter": {
+                  "hero_definition_id": "hero.Ninja"
+                }
+              }
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/HeroRewardDTO",
+              "hero_definition_id": "hero.Ninja",
+              "base_data": {
+                "id": "Rift_Tutorial_Ninja",
+                "rarity": "Rarity_UNCOMMON"
+              },
+              "fallback_essence": "resource.chrono_crystals",
+              "fallback_essence_amount": 100
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "always_active": true,
+    "display_priority": 1000,
+    "hide_rift_definition_id": [
+      "rift.CommonSpecialPool",
+      "rift.CommonPromoOverride",
+      "rift.Common"
+    ],
+    "group": "common",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.RelicsCommon",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_relics_token_legendary",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_relics_token_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        },
+        "priority": 1
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_relics_token_legendary",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_relics_token_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        },
+        "priority": 1
+      }
+    ],
+    "always_active": true,
+    "display_priority": 1000,
+    "group": "common",
+    "display_point": "excavationSite",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.Legendary",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_legendary",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_legendary",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "always_active": true,
+    "display_priority": 999,
+    "group": "legendary",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_05_2024",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_05_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_05_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_05_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_05_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_05_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_05_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_05_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_05_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_05_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_05_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_05_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_5_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_29",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_29",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_29",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_29",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_29",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_29",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_29",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_29",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_29",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_29",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_29",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_29",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_29_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_28",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_28",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_28",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_28",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_28",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_28",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_28",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_28",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_28",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_28",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_28",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_28",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_28_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_25",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_25",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_25",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_25",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_25",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_25",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_25",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_25",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_25",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_25",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_25",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_25",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_25_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_02_2024",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_02_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_02_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_02_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_02_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_02_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_02_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_02_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_02_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_02_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_02_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_02_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_2_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_26",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_26",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_26",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_26",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_26",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_26",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_26",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_26",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_26",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_26",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_26",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_26",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_26_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_32",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_32",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_32",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_32",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_32",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_32",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_32",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_32",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_32",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_32",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_32",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_32",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_32_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_33",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_33",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_33",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_33",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_33",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_33",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_33",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_33",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_33",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_33",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_33",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_33",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_33_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.Mayas",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Mayas_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_mayas_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Mayas_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Mayas_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Mayas_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Mayas_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Mayas_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Mayas_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Mayas_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Mayas_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Mayas_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Mayas_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_mayas_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "story_backdrop_mayas_4",
+    "group": "eventCity",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_30",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_30",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_30",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_30",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_30",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_30",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_30",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_30",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_30",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_30",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_30",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_30",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_30_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_31",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_31",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_31",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_31",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_31",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_31",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_31",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_31",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_31",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_31",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_31",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_31",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_31_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.China",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_China_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_china_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_China_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_China_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_China_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_China_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_China_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_China_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_China_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_China_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_China_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_China_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_china_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "story_backdrop_china_1",
+    "group": "eventCity",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_27_Anniversary_2",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_27_Anniversary_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_27_Anniversary_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_27_Anniversary_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_27_Anniversary_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_27_Anniversary_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_27_Anniversary_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_27_Anniversary_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_27_Anniversary_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_27_Anniversary_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_27_Anniversary_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_27_Anniversary_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "Anniversary_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.RelicsCommonPromoOverride",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/EventActiveRequirementDTO",
+              "id": "event.RelicPromoOverride_BernoulliBird",
+              "ids": [
+                "event.RelicPromoOverride_BernoulliBird",
+                "event.RelicPromoOverride_RhinocerosOfMapungubwe",
+                "event.RelicPromoOverride_TheLycurgusCup",
+                "event.RelicPromoOverride_UncleSamsCigar"
+              ]
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_relics_token_legendary",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/EventActiveRequirementDTO",
+              "id": "event.RelicPromoOverride_BernoulliBird",
+              "ids": [
+                "event.RelicPromoOverride_BernoulliBird",
+                "event.RelicPromoOverride_RhinocerosOfMapungubwe",
+                "event.RelicPromoOverride_TheLycurgusCup",
+                "event.RelicPromoOverride_UncleSamsCigar"
+              ]
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_relics_token_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        },
+        "priority": 1
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/EventActiveRequirementDTO",
+              "id": "event.RelicPromoOverride_BernoulliBird",
+              "ids": [
+                "event.RelicPromoOverride_BernoulliBird",
+                "event.RelicPromoOverride_RhinocerosOfMapungubwe",
+                "event.RelicPromoOverride_TheLycurgusCup",
+                "event.RelicPromoOverride_UncleSamsCigar"
+              ]
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_relics_token_legendary",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/EventActiveRequirementDTO",
+              "id": "event.RelicPromoOverride_BernoulliBird",
+              "ids": [
+                "event.RelicPromoOverride_BernoulliBird",
+                "event.RelicPromoOverride_RhinocerosOfMapungubwe",
+                "event.RelicPromoOverride_TheLycurgusCup",
+                "event.RelicPromoOverride_UncleSamsCigar"
+              ]
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_relics_token_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        },
+        "priority": 1
+      }
+    ],
+    "always_active": true,
+    "display_priority": 1000,
+    "hide_rift_definition_id": [
+      "rift.RelicsCommon"
+    ],
+    "group": "common",
+    "display_point": "excavationSite",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.Egypt",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Egypt_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_egypt_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Egypt_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Egypt_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Egypt_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Egypt_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Egypt_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Egypt_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Egypt_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Egypt_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Egypt_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Egypt_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_egypt_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "story_backdrop_egypt_2",
+    "group": "eventCity",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.CommonPromoOverride",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/EventActiveRequirementDTO",
+              "id": "event.PromoOverrideRateUp_AlexanderTheGreat",
+              "ids": [
+                "event.PromoOverrideRateUp_AlexanderTheGreat",
+                "event.PromoOverrideRateUp_AmeliaEarhart",
+                "event.PromoOverrideRateUp_CatherineDeMedici",
+                "event.PromoOverrideRateUp_CatherineTheGreat",
+                "event.PromoOverrideRateUp_FlorenceNightingale",
+                "event.PromoOverrideRateUp_Gilgamesh",
+                "event.PromoOverrideRateUp_HannibalBarca",
+                "event.PromoOverrideRateUp_HelenOfTroy",
+                "event.PromoOverrideRateUp_Imhotep",
+                "event.PromoOverrideRateUp_IreneAdler",
+                "event.PromoOverrideRateUp_IsabellaI",
+                "event.PromoOverrideRateUp_Kiviuq",
+                "event.PromoOverrideRateUp_Maiherpri",
+                "event.PromoOverrideRateUp_MarieLaveau",
+                "event.PromoOverrideRateUp_Nostradamus",
+                "event.PromoOverrideRateUp_OdaNobunaga",
+                "event.PromoOverrideRateUp_Penelope",
+                "event.PromoOverrideRateUp_QueenVictoria",
+                "event.PromoOverrideRateUp_RamsesII",
+                "event.PromoOverrideRateUp_SaintNicholas",
+                "event.PromoOverrideRateUp_ShakaZulu",
+                "event.PromoOverrideRateUp_ThomasJefferson",
+                "event.PromoOverrideRateUp_VascoDaGama",
+                "event.PromoOverrideRateUp_YiSunSin",
+                "event.PromoOverrideRateUp_ZhengYiSao"
+              ]
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/EventActiveRequirementDTO",
+              "id": "event.PromoOverrideRateUp_AlexanderTheGreat",
+              "ids": [
+                "event.PromoOverrideRateUp_AlexanderTheGreat",
+                "event.PromoOverrideRateUp_AmeliaEarhart",
+                "event.PromoOverrideRateUp_CatherineDeMedici",
+                "event.PromoOverrideRateUp_CatherineTheGreat",
+                "event.PromoOverrideRateUp_FlorenceNightingale",
+                "event.PromoOverrideRateUp_Gilgamesh",
+                "event.PromoOverrideRateUp_HannibalBarca",
+                "event.PromoOverrideRateUp_HelenOfTroy",
+                "event.PromoOverrideRateUp_Imhotep",
+                "event.PromoOverrideRateUp_IreneAdler",
+                "event.PromoOverrideRateUp_IsabellaI",
+                "event.PromoOverrideRateUp_Kiviuq",
+                "event.PromoOverrideRateUp_Maiherpri",
+                "event.PromoOverrideRateUp_MarieLaveau",
+                "event.PromoOverrideRateUp_Nostradamus",
+                "event.PromoOverrideRateUp_OdaNobunaga",
+                "event.PromoOverrideRateUp_Penelope",
+                "event.PromoOverrideRateUp_QueenVictoria",
+                "event.PromoOverrideRateUp_RamsesII",
+                "event.PromoOverrideRateUp_SaintNicholas",
+                "event.PromoOverrideRateUp_ShakaZulu",
+                "event.PromoOverrideRateUp_ThomasJefferson",
+                "event.PromoOverrideRateUp_VascoDaGama",
+                "event.PromoOverrideRateUp_YiSunSin",
+                "event.PromoOverrideRateUp_ZhengYiSao"
+              ]
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonPromoOverride",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "always_active": true,
+    "display_priority": 1000,
+    "hide_rift_definition_id": [
+      "rift.Common"
+    ],
+    "group": "common",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.Common",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "always_active": true,
+    "display_priority": 1000,
+    "group": "common",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_18",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_18",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_18",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_18",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_18",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_18",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_18",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_18",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_18",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_18",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_18",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_18",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_18_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_19",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_19",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_19",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_19",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_19",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_19",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_19",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_19",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_19",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_19",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_19",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_19",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_19_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_16",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_16",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_16",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_16",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_16",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_16",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_16",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_16",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_16",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_16",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_16",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_16",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_16_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_17",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_17",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_17",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_17",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_17",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_17",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_17",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_17",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_17",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_17",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_17",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_17",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_17_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_14",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_14",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_14",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_14",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_14",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_14",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_14",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_14",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_14",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_14",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_14",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_14",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_14_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_15",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_15",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_15",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_15",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_15",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_15",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_15",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_15",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_15",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_15",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_15",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_15",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_15_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.Arabia",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Arabia_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_arabia_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Arabia_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Arabia_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Arabia_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Arabia_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Arabia_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Arabia_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Arabia_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Arabia_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Arabia_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Arabia_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_arabia_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "city_arabia_offer_bg",
+    "group": "eventCity",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.RelicsLegendary",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_relics_token_legendary",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Relics_Legendary",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_relics_token_legendary",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "display_priority": 1001,
+    "group": "seasonal",
+    "display_point": "excavationSite",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_23",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_23",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_23",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_23",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_23",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_23",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_23",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_23",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_23",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_23",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_23",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_23",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_23_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_24",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_24",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_24",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_24",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_24",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_24",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_24",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_24",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_24",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_24",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_24",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_24",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_24_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_21",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_21",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_21",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_21",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_21",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_21",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_21",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_21",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_21",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_21",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_21",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_21",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_21_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_22",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_22",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_22",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_22",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_22",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_22",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_22",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_22",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_22",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_22",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_22",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_22",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_22_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_20",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_20",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_20",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_20",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_20",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_20",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_20",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_20",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_20",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_20",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_20",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_20",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_20_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_03_2024",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_03_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_03_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_03_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_03_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_03_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_03_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_03_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_03_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_03_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_03_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_03_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_3_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.QuantumAnniversary2026_2",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_quantum",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_2",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_quantum",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "group": "specialEventRift",
+    "promotion_style": "quantumFlux",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.QuantumAnniversary2026_1",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_quantum",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Anniversary2026_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_quantum",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "group": "specialEventRift",
+    "promotion_style": "quantumFlux",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.mock_starter_rift",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/NotRequirementDTO",
+              "requirement": {
+                "@type": "type.googleapis.com/HaveHeroRequirementDTO",
+                "filter": {
+                  "unit_rarity_definition_id": "unit_rarity.5"
+                }
+              }
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Common_Star_5",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_common",
+              "amount": "-2",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "display_priority": 1000,
+    "hide_rift_definition_id": [
+      "rift.Common"
+    ],
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.AncientEgyptEvent",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_AncientEgypt_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_ancient_egypt_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_AncientEgypt_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_AncientEgypt_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_AncientEgypt_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_AncientEgypt_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_AncientEgypt_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_AncientEgypt_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_AncientEgypt_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_AncientEgypt_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_AncientEgypt_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_AncientEgypt_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_ancient_egypt_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "bigbeat_ancient_egypt_backdrop",
+    "group": "specialEventRift",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.Vikings",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Vikings_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_vikings_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Vikings_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Vikings_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Vikings_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Vikings_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Vikings_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Vikings_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Vikings_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Vikings_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Vikings_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Vikings_Common",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_vikings_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "story_backdrop_vikings_4",
+    "group": "eventCity",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_09",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_09",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_09",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_09",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_09",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_09",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_09",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_09",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_09",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_09",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_09",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_09",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_9_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_07",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_07",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_07",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_07",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_07",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_07",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_07",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_07",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_07",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_07",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_07",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_07",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_7_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_08",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_08",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_08",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_08",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_08",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_08",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_08",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_08",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_08",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_08",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_08",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_08",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_8_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.QuantumOdyssey",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Odyssey",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_quantum",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Odyssey",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Odyssey",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Odyssey",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Odyssey",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Odyssey",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Odyssey",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Odyssey",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Odyssey",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Odyssey",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_Odyssey",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_quantum",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "group": "specialEventRift",
+    "promotion_style": "quantumFlux",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.CommonSpecialPool",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/NotRequirementDTO",
+              "requirement": {
+                "@type": "type.googleapis.com/HaveResourceRequirementDTO",
+                "resource": "resource.pulled_five_star_token",
+                "amount": "1"
+              }
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonSpecialPool",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "requirements": [
+            {
+              "@type": "type.googleapis.com/NotRequirementDTO",
+              "requirement": {
+                "@type": "type.googleapis.com/HaveResourceRequirementDTO",
+                "resource": "resource.pulled_five_star_token",
+                "amount": "1"
+              }
+            }
+          ],
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonSpecialPool",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonSpecialPool",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonSpecialPool",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonSpecialPool",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonSpecialPool",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonSpecialPool",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonSpecialPool",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonSpecialPool",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonSpecialPool",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_CommonSpecialPool",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "always_active": true,
+    "display_priority": 1000,
+    "hide_rift_definition_id": [
+      "rift.CommonPromoOverride",
+      "rift.Common"
+    ],
+    "group": "common",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_12",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_12",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_12",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_12",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_12",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_12",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_12",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_12",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_12",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_12",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_12",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_12",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_12_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_13",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_13",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_13",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_13",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_13",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_13",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_13",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_13",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_13",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_13",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_13",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_13",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_13_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_10",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_10",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_10",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_10",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_10",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_10",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_10",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_10",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_10",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_10",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_10",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_10",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_10_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_11",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_11",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_11",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_11",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_11",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_11",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_11",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_11",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_11",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_11",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_11",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_11",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_11_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_01_2024",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_04_2024",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_04_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_04_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_04_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_04_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_04_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_04_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_04_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_04_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_04_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_04_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_04_2024",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_4_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SherlockHolmes",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SherlockHolmes_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_sherlockholmes_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SherlockHolmes_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SherlockHolmes_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SherlockHolmes_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SherlockHolmes_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SherlockHolmes_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SherlockHolmes_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SherlockHolmes_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SherlockHolmes_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SherlockHolmes_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SherlockHolmes_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_sherlockholmes_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "hero_backdrop_sherlockholmes_portal",
+    "group": "specialEventRift",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.SeasonPass_01_2025",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2025",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2025",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2025",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2025",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2025",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2025",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2025",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2025",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2025",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2025",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_SeasonPass_01_2025",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_seasonpass_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "season_6_sale_offer_bg",
+    "group": "seasonPass",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.QuantumSherlockHolmes2027_1",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_SherlockHolmes2027_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_quantum",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_SherlockHolmes2027_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_SherlockHolmes2027_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_SherlockHolmes2027_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_SherlockHolmes2027_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_SherlockHolmes2027_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_SherlockHolmes2027_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_SherlockHolmes2027_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_SherlockHolmes2027_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_SherlockHolmes2027_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Quantum_SherlockHolmes2027_1",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_quantum",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "group": "specialEventRift",
+    "promotion_style": "quantumFlux",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  },
+  {
+    "definition_id": "rift.Odyssey",
+    "actions": [
+      {
+        "number_of_pulls": 1,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Odyssey_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_odyssey_common",
+              "amount": "-1",
+              "from_resource_change": true
+            }
+          ]
+        }
+      },
+      {
+        "number_of_pulls": 10,
+        "action": {
+          "rewards": [
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Odyssey_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Odyssey_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Odyssey_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Odyssey_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Odyssey_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Odyssey_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Odyssey_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Odyssey_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Odyssey_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            },
+            {
+              "@type": "type.googleapis.com/GameDesignReference",
+              "id": "reward.Rift_Odyssey_Event",
+              "dto_type_url": "type.googleapis.com/RewardDefinitionDTO"
+            }
+          ],
+          "costs": [
+            {
+              "@type": "type.googleapis.com/ResourceDTO",
+              "definition_id": "resource.rift_token_odyssey_common",
+              "amount": "-10",
+              "from_resource_change": true
+            }
+          ]
+        }
+      }
+    ],
+    "backdrop_asset_id": "hero_backdrop_odysseus",
+    "group": "specialEventRift",
+    "@type": "type.googleapis.com/RiftDefinitionDTO"
+  }
+]

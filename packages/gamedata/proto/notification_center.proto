@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+import "google/protobuf/any.proto";
+import "google/protobuf/timestamp.proto";
+
+message NotificationCenterPush {
+  repeated NotificationCenterMessageDTO notifications = 1;
+}
+
+message NotificationCenterMessageDTO {
+  int64 id = 1;
+  google.protobuf.Any data = 2;
+  google.protobuf.Timestamp timestamp = 3;
+}
+
+message NotificationCenterDeleteRequest {
+  int64 notification_id = 1;
+}

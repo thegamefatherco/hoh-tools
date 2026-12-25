@@ -1,0 +1,3178 @@
+[
+  {
+    "notifications": [
+      {
+        "id": "271596",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerJoinedChatNotificationDTO",
+          "player_id": 31404
+        },
+        "timestamp": "2026-11-29T17:29:18.994268Z"
+      },
+      {
+        "id": "275515",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 12858,
+          "hero_definition_id": "hero.NapoleonBonaparte"
+        },
+        "timestamp": "2026-12-03T21:35:36.439329Z",
+        "celebrated_by": [
+          32159,
+          3841,
+          26820,
+          7028,
+          7642,
+          24690
+        ]
+      },
+      {
+        "id": "281233",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerLeftChatNotificationDTO",
+          "player_id": 5329
+        },
+        "timestamp": "2026-12-07T17:15:16.183486Z"
+      },
+      {
+        "id": "282705",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 295,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-08T19:50:42.607157Z"
+      },
+      {
+        "id": "276371",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 297,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-04T12:19:08.244943Z"
+      },
+      {
+        "id": "276374",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 292,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-04T12:19:29.704238Z"
+      },
+      {
+        "id": "276375",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 293,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-04T12:19:34.643142Z"
+      },
+      {
+        "id": "276372",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 296,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-04T12:19:12.316340Z"
+      },
+      {
+        "id": "276373",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 295,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-04T12:19:19.321602Z"
+      },
+      {
+        "id": "276376",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 294,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-04T12:19:40.268967Z"
+      },
+      {
+        "id": "276377",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 278,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-04T12:19:48.822177Z"
+      },
+      {
+        "id": "276378",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 279,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-04T12:19:52.225824Z"
+      },
+      {
+        "id": "273127",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 361,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T16:39:14.829935Z"
+      },
+      {
+        "id": "273129",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 328,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T16:39:25.847306Z"
+      },
+      {
+        "id": "273130",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 61,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T16:39:35.153981Z"
+      },
+      {
+        "id": "273131",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 50,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T16:39:40.520134Z"
+      },
+      {
+        "id": "273128",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 327,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T16:39:21.012736Z"
+      },
+      {
+        "id": "284609",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerJoinedChatNotificationDTO",
+          "player_id": 7543
+        },
+        "timestamp": "2026-12-12T16:53:36.571255Z"
+      },
+      {
+        "id": "283605",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 8809,
+          "hero_definition_id": "hero.WilliamWallace"
+        },
+        "timestamp": "2026-12-11T00:41:03.368635Z",
+        "celebrated_by": [
+          32159,
+          26820,
+          7028,
+          3841
+        ]
+      },
+      {
+        "id": "284621",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AgeAdvancementChatNotificationDTO",
+          "player_id": 32159,
+          "age_definition_id": "age.ByzantineEra"
+        },
+        "timestamp": "2026-12-12T17:50:49.878293Z",
+        "celebrated_by": [
+          7642,
+          25777,
+          7028,
+          26820
+        ]
+      },
+      {
+        "id": "262103",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 343,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-19T09:00:22.633493Z"
+      },
+      {
+        "id": "262108",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 346,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-19T09:01:29.597634Z"
+      },
+      {
+        "id": "262105",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 373,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-19T09:00:35.335609Z"
+      },
+      {
+        "id": "262106",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 223,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-19T09:00:54.422423Z"
+      },
+      {
+        "id": "262107",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 137,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-19T09:01:21.394786Z"
+      },
+      {
+        "id": "271741",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 16542,
+          "hero_definition_id": "hero.IreneAdler"
+        },
+        "timestamp": "2026-11-30T02:57:36.300004Z",
+        "celebrated_by": [
+          19616,
+          26820,
+          7642,
+          24690,
+          32159,
+          26667,
+          3841,
+          7028
+        ]
+      },
+      {
+        "id": "270655",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerJoinedChatNotificationDTO",
+          "player_id": 16054
+        },
+        "timestamp": "2026-11-25T17:26:25.926991Z"
+      },
+      {
+        "id": "285725",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 334,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T12:03:17.396580Z"
+      },
+      {
+        "id": "285726",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 318,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T12:03:47.282165Z"
+      },
+      {
+        "id": "285729",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 246,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T12:04:02.079556Z"
+      },
+      {
+        "id": "285727",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 367,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T12:03:54.211214Z"
+      },
+      {
+        "id": "285732",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 362,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T12:04:14.564137Z"
+      },
+      {
+        "id": "285730",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 245,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T12:04:07.605681Z"
+      },
+      {
+        "id": "285731",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 363,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T12:04:11.459010Z"
+      },
+      {
+        "id": "274563",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 274,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T12:14:12.865871Z"
+      },
+      {
+        "id": "274564",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 273,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T12:14:16.709935Z"
+      },
+      {
+        "id": "273329",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 374,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T18:34:18.992874Z"
+      },
+      {
+        "id": "273330",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 375,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T18:34:24.871626Z"
+      },
+      {
+        "id": "273331",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 354,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T18:34:29.911632Z"
+      },
+      {
+        "id": "273326",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 59,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T18:33:54.525395Z"
+      },
+      {
+        "id": "273328",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 130,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T18:34:13.339242Z"
+      },
+      {
+        "id": "273327",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 92,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T18:33:59.879245Z"
+      },
+      {
+        "id": "285800",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AllianceSettingsChangedChatNotificationDTO",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T12:22:03.561566Z"
+      },
+      {
+        "id": "270067",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 76,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-24T19:36:58.949424Z"
+      },
+      {
+        "id": "277281",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 8809,
+          "hero_definition_id": "hero.YiSunSin"
+        },
+        "timestamp": "2026-12-05T02:31:17.250149Z",
+        "celebrated_by": [
+          26820,
+          32159,
+          7642,
+          7028
+        ]
+      },
+      {
+        "id": "274584",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AgeAdvancementChatNotificationDTO",
+          "player_id": 25777,
+          "age_definition_id": "age.FeudalAge"
+        },
+        "timestamp": "2026-12-03T12:43:26.024717Z",
+        "celebrated_by": [
+          32159,
+          26820,
+          7642,
+          7028
+        ]
+      },
+      {
+        "id": "270066",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 78,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-24T19:36:53.687259Z"
+      },
+      {
+        "id": "270068",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 77,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-24T19:37:03.762537Z"
+      },
+      {
+        "id": "265516",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 285,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-21T09:36:17.047756Z"
+      },
+      {
+        "id": "265517",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 296,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-21T09:37:49.042159Z"
+      },
+      {
+        "id": "278165",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 293,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-05T16:20:28.090847Z"
+      },
+      {
+        "id": "278166",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 292,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-05T16:21:44.988577Z"
+      },
+      {
+        "id": "272022",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 357,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-30T12:36:19.150516Z"
+      },
+      {
+        "id": "272019",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 317,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-30T12:36:03.192261Z"
+      },
+      {
+        "id": "272020",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 356,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-30T12:36:07.166043Z"
+      },
+      {
+        "id": "272021",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 324,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-30T12:36:14.113095Z"
+      },
+      {
+        "id": "261244",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 370,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-18T20:10:53.274965Z"
+      },
+      {
+        "id": "261235",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 197,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-18T20:10:01.810941Z"
+      },
+      {
+        "id": "261243",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 346,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-18T20:10:48.629683Z"
+      },
+      {
+        "id": "287215",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 95,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T06:56:39.717698Z"
+      },
+      {
+        "id": "287216",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 357,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T06:57:00.918130Z"
+      },
+      {
+        "id": "287219",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 362,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T06:57:52.364651Z"
+      },
+      {
+        "id": "261240",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 134,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-18T20:10:31.227593Z"
+      },
+      {
+        "id": "261237",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 198,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-18T20:10:13.349669Z"
+      },
+      {
+        "id": "287139",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 1,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T06:56:56.034327Z"
+      },
+      {
+        "id": "261241",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 137,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-18T20:10:36.824996Z"
+      },
+      {
+        "id": "287217",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 358,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T06:57:06.241394Z"
+      },
+      {
+        "id": "287218",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 324,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T06:57:10.096947Z"
+      },
+      {
+        "id": "261242",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 368,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-18T20:10:42.666730Z"
+      },
+      {
+        "id": "287220",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 129,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T06:58:08.317850Z"
+      },
+      {
+        "id": "287221",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 128,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T06:58:12.150920Z"
+      },
+      {
+        "id": "287140",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 9,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T07:00:33.169146Z"
+      },
+      {
+        "id": "287141",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 298,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T07:00:36.640919Z"
+      },
+      {
+        "id": "261250",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 224,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-18T20:22:36.624872Z"
+      },
+      {
+        "id": "285956",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 24690,
+          "hero_definition_id": "hero.QueenVictoria"
+        },
+        "timestamp": "2026-12-16T13:12:33.449786Z",
+        "celebrated_by": [
+          32159,
+          24690,
+          7642,
+          3841,
+          26820,
+          25777
+        ]
+      },
+      {
+        "id": "261252",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 343,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-18T20:26:07.706522Z"
+      },
+      {
+        "id": "261253",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 223,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-18T20:26:16.325101Z"
+      },
+      {
+        "id": "270757",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AgeAdvancementChatNotificationDTO",
+          "player_id": 15533,
+          "age_definition_id": "age.HighMiddleAges"
+        },
+        "timestamp": "2026-11-26T03:29:43.837481Z",
+        "celebrated_by": [
+          3841,
+          19616,
+          7642,
+          25777,
+          26820,
+          32159
+        ]
+      },
+      {
+        "id": "270974",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 7028,
+          "hero_definition_id": "hero.RobinHood"
+        },
+        "timestamp": "2026-11-27T13:22:07.042136Z",
+        "celebrated_by": [
+          24690,
+          7642,
+          32159,
+          3841,
+          7028,
+          26820
+        ]
+      },
+      {
+        "id": "279797",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerLeftChatNotificationDTO",
+          "player_id": 24242,
+          "was_kicked": true,
+          "kicked_by_player_id": 7642
+        },
+        "timestamp": "2026-12-06T19:58:55.562321Z"
+      },
+      {
+        "id": "279798",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerLeftChatNotificationDTO",
+          "player_id": 12858,
+          "was_kicked": true,
+          "kicked_by_player_id": 7642
+        },
+        "timestamp": "2026-12-06T19:59:06.378595Z"
+      },
+      {
+        "id": "268284",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 295,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-23T11:30:15.529700Z"
+      },
+      {
+        "id": "270230",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 24242,
+          "hero_definition_id": "hero.Hercules"
+        },
+        "timestamp": "2026-11-24T22:10:39.905438Z",
+        "celebrated_by": [
+          32159,
+          19616,
+          7028,
+          26820,
+          7642,
+          3841
+        ]
+      },
+      {
+        "id": "264162",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 280,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-20T12:51:51.739763Z"
+      },
+      {
+        "id": "289394",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 50,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T11:50:53.105544Z"
+      },
+      {
+        "id": "264160",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 282,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-20T12:51:41.549465Z"
+      },
+      {
+        "id": "264163",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 285,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-20T12:52:02.388020Z"
+      },
+      {
+        "id": "264161",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 281,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-20T12:51:46.921710Z"
+      },
+      {
+        "id": "271979",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 26820,
+          "hero_definition_id": "hero.AlbertEinstein"
+        },
+        "timestamp": "2026-11-30T17:42:11.554608Z",
+        "celebrated_by": [
+          3841,
+          19616,
+          7642,
+          24690,
+          7028
+        ]
+      },
+      {
+        "id": "281804",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 7642,
+          "hero_definition_id": "hero.AbrahamLincoln"
+        },
+        "timestamp": "2026-12-08T07:00:10.834276Z",
+        "celebrated_by": [
+          7642,
+          25777,
+          32159,
+          26820,
+          7028,
+          3841
+        ]
+      },
+      {
+        "id": "266405",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 286,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-21T20:50:19.891175Z"
+      },
+      {
+        "id": "266407",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 287,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-21T20:50:37.036412Z"
+      },
+      {
+        "id": "266408",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 296,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-21T20:50:43.489120Z"
+      },
+      {
+        "id": "266409",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 295,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-21T20:50:48.206514Z"
+      },
+      {
+        "id": "266406",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 297,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-21T20:50:26.798420Z"
+      },
+      {
+        "id": "271100",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerJoinedChatNotificationDTO",
+          "player_id": 5329
+        },
+        "timestamp": "2026-11-28T01:52:17.419387Z"
+      },
+      {
+        "id": "262374",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 370,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-19T11:58:25.319797Z"
+      },
+      {
+        "id": "283949",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 25777,
+          "hero_definition_id": "hero.NapoleonBonaparte"
+        },
+        "timestamp": "2026-12-11T14:08:35.651174Z",
+        "celebrated_by": [
+          26820,
+          7028,
+          3841,
+          25777
+        ]
+      },
+      {
+        "id": "262375",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 368,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-19T11:58:31.313517Z"
+      },
+      {
+        "id": "262376",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 346,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-19T11:58:38.286702Z"
+      },
+      {
+        "id": "283947",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 25777,
+          "hero_definition_id": "hero.JuliusCaesar"
+        },
+        "timestamp": "2026-12-11T14:08:07.334108Z",
+        "celebrated_by": [
+          26820,
+          7028,
+          3841
+        ]
+      },
+      {
+        "id": "263161",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerJoinedChatNotificationDTO",
+          "player_id": 19616
+        },
+        "timestamp": "2026-11-19T20:23:44.398380Z"
+      },
+      {
+        "id": "266970",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 293,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-22T11:15:12.159392Z"
+      },
+      {
+        "id": "266972",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 285,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-22T11:15:26.387551Z"
+      },
+      {
+        "id": "266971",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 286,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-22T11:15:21.889919Z"
+      },
+      {
+        "id": "266973",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 289,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-22T11:15:33.117116Z"
+      },
+      {
+        "id": "266975",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 291,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-22T11:15:42.251060Z"
+      },
+      {
+        "id": "266976",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 292,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-22T11:15:47.233274Z"
+      },
+      {
+        "id": "266974",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 290,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-22T11:15:37.715435Z"
+      },
+      {
+        "id": "266977",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 295,
+          "marker_definition_id": "woa_marker.repair",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-22T11:24:32.176527Z"
+      },
+      {
+        "id": "266978",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 297,
+          "marker_definition_id": "woa_marker.repair",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-22T11:24:50.299477Z"
+      },
+      {
+        "id": "272196",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 7642,
+          "hero_definition_id": "hero.Mozart"
+        },
+        "timestamp": "2026-12-01T14:29:56.397637Z",
+        "celebrated_by": [
+          7642,
+          25777,
+          3841,
+          19616,
+          26820,
+          7028,
+          24690
+        ]
+      },
+      {
+        "id": "273642",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 130,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T22:08:44.488651Z"
+      },
+      {
+        "id": "286237",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 332,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T16:05:09.872235Z"
+      },
+      {
+        "id": "286155",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 366,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T16:05:26.172880Z"
+      },
+      {
+        "id": "286160",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 330,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T16:05:56.662870Z"
+      },
+      {
+        "id": "286156",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 364,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T16:05:31.057667Z"
+      },
+      {
+        "id": "286157",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 365,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T16:05:40.348243Z"
+      },
+      {
+        "id": "286161",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 337,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T16:06:00.163069Z"
+      },
+      {
+        "id": "286158",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 254,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T16:05:48.259689Z"
+      },
+      {
+        "id": "286159",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 255,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-16T16:05:52.180195Z"
+      },
+      {
+        "id": "269560",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 76,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-24T11:24:16.125527Z"
+      },
+      {
+        "id": "269561",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 78,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-24T11:24:21.228326Z"
+      },
+      {
+        "id": "269559",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 287,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-24T11:24:07.928793Z"
+      },
+      {
+        "id": "279254",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 76,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-06T12:31:31.875448Z"
+      },
+      {
+        "id": "279257",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 77,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-06T12:32:07.754869Z"
+      },
+      {
+        "id": "268707",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 296,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-23T15:04:55.066539Z"
+      },
+      {
+        "id": "269567",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerLeftChatNotificationDTO",
+          "player_id": 15945,
+          "was_kicked": true,
+          "kicked_by_player_id": 7642
+        },
+        "timestamp": "2026-11-24T11:42:15.614764Z"
+      },
+      {
+        "id": "279255",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 78,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-06T12:31:38.746753Z"
+      },
+      {
+        "id": "279256",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 79,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-06T12:32:04.267259Z"
+      },
+      {
+        "id": "268705",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 297,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-23T15:02:25.906187Z"
+      },
+      {
+        "id": "268708",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 287,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-23T15:05:02.238247Z"
+      },
+      {
+        "id": "268709",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 78,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-23T15:05:09.980392Z"
+      },
+      {
+        "id": "274842",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 273,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T15:55:55.576230Z"
+      },
+      {
+        "id": "274844",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 328,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T15:57:07.661269Z"
+      },
+      {
+        "id": "274848",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 348,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T15:59:11.755199Z"
+      },
+      {
+        "id": "274849",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 378,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T15:59:17.436Z"
+      },
+      {
+        "id": "274845",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 55,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T15:57:14.066401Z"
+      },
+      {
+        "id": "280717",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 7642,
+          "hero_definition_id": "hero.AlexanderTheGreat"
+        },
+        "timestamp": "2026-12-07T12:07:22.134889Z",
+        "celebrated_by": [
+          32159,
+          7028,
+          24690,
+          3841,
+          25777
+        ]
+      },
+      {
+        "id": "274846",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 131,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T15:57:37.454065Z"
+      },
+      {
+        "id": "280720",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 32159,
+          "hero_definition_id": "hero.Medusa"
+        },
+        "timestamp": "2026-12-07T12:18:13.124832Z",
+        "celebrated_by": [
+          7028,
+          24690,
+          7642,
+          3841,
+          25777
+        ]
+      },
+      {
+        "id": "277758",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 291,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-05T10:38:38.505664Z"
+      },
+      {
+        "id": "272228",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 28605,
+          "hero_definition_id": "hero.RamsesII"
+        },
+        "timestamp": "2026-12-01T04:47:39.658509Z",
+        "celebrated_by": [
+          3841,
+          26820,
+          7642,
+          19616,
+          7028
+        ]
+      },
+      {
+        "id": "288728",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 357,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T22:30:36.054551Z"
+      },
+      {
+        "id": "288729",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 324,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T22:30:40.389947Z"
+      },
+      {
+        "id": "262509",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 24242,
+          "hero_definition_id": "hero.Hercules"
+        },
+        "timestamp": "2026-11-19T12:50:16.508931Z",
+        "celebrated_by": [
+          7028,
+          19616,
+          3841
+        ]
+      },
+      {
+        "id": "277766",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerLeftChatNotificationDTO",
+          "player_id": 19616,
+          "was_kicked": true,
+          "kicked_by_player_id": 7642
+        },
+        "timestamp": "2026-12-05T10:53:44.454507Z"
+      },
+      {
+        "id": "285020",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerLeftChatNotificationDTO",
+          "player_id": 7028
+        },
+        "timestamp": "2026-12-14T11:41:44.665915Z"
+      },
+      {
+        "id": "262482",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerLeftChatNotificationDTO",
+          "player_id": 6622
+        },
+        "timestamp": "2026-11-19T13:02:27.679377Z"
+      },
+      {
+        "id": "262481",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerJoinedChatNotificationDTO",
+          "player_id": 6622
+        },
+        "timestamp": "2026-11-19T13:02:02.947145Z"
+      },
+      {
+        "id": "263603",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 28605,
+          "hero_definition_id": "hero.Dracula"
+        },
+        "timestamp": "2026-11-20T02:18:31.246189Z",
+        "celebrated_by": [
+          26820,
+          7642,
+          32159,
+          19616,
+          3841
+        ]
+      },
+      {
+        "id": "270401",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 78,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-25T06:57:12.566798Z"
+      },
+      {
+        "id": "270402",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 76,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-25T06:57:16.897036Z"
+      },
+      {
+        "id": "270403",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 77,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-25T06:59:39.454925Z"
+      },
+      {
+        "id": "283178",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 358,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-09T11:21:54.751812Z"
+      },
+      {
+        "id": "275884",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 374,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-04T06:50:00.474703Z"
+      },
+      {
+        "id": "289693",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AgeAdvancementChatNotificationDTO",
+          "player_id": 7543,
+          "age_definition_id": "age.FeudalAge"
+        },
+        "timestamp": "2026-12-18T15:04:45.069049Z"
+      },
+      {
+        "id": "265064",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 16542,
+          "hero_definition_id": "hero.Blackbeard"
+        },
+        "timestamp": "2026-11-21T02:00:52.690865Z",
+        "celebrated_by": [
+          26820,
+          7028,
+          19616,
+          7642,
+          32159,
+          25777,
+          3841
+        ]
+      },
+      {
+        "id": "283242",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerLeftChatNotificationDTO",
+          "player_id": 12858,
+          "was_kicked": true,
+          "kicked_by_player_id": 7642
+        },
+        "timestamp": "2026-12-09T12:37:16.765769Z"
+      },
+      {
+        "id": "289749",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 290,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T15:24:40.953166Z"
+      },
+      {
+        "id": "289750",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 292,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T15:24:46.051889Z"
+      },
+      {
+        "id": "289751",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 293,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T15:24:52.577924Z"
+      },
+      {
+        "id": "289755",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 296,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T15:25:07.623618Z"
+      },
+      {
+        "id": "289757",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 289,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T15:25:20.070406Z"
+      },
+      {
+        "id": "287784",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 129,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T13:06:33.447826Z"
+      },
+      {
+        "id": "289753",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 294,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T15:24:56.988318Z"
+      },
+      {
+        "id": "289756",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 297,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T15:25:12.193229Z"
+      },
+      {
+        "id": "289758",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 288,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T15:25:24.318506Z"
+      },
+      {
+        "id": "289754",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 295,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T15:25:02.645342Z"
+      },
+      {
+        "id": "287783",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 357,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T13:06:00.254997Z"
+      },
+      {
+        "id": "269759",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 78,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-24T14:38:58.128285Z"
+      },
+      {
+        "id": "269760",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 286,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-24T14:39:06.950413Z"
+      },
+      {
+        "id": "269763",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 374,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-24T14:39:36.760222Z"
+      },
+      {
+        "id": "265096",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerJoinedChatNotificationDTO",
+          "player_id": 8809
+        },
+        "timestamp": "2026-11-21T04:32:44.286483Z"
+      },
+      {
+        "id": "275144",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 388,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T18:03:04.708321Z"
+      },
+      {
+        "id": "275146",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 375,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T18:03:12.000940Z"
+      },
+      {
+        "id": "275147",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 274,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T18:03:27.422936Z"
+      },
+      {
+        "id": "287896",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 358,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T14:19:18.376651Z"
+      },
+      {
+        "id": "287899",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 357,
+          "marker_definition_id": "woa_marker.repair",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T14:20:14.479443Z"
+      },
+      {
+        "id": "275077",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 130,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T18:07:15.754509Z"
+      },
+      {
+        "id": "275078",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 374,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T18:07:20.342908Z"
+      },
+      {
+        "id": "264393",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 284,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-20T16:19:37.039286Z"
+      },
+      {
+        "id": "287897",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 298,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-17T14:19:36.525930Z"
+      },
+      {
+        "id": "264394",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 283,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-20T16:19:41.203087Z"
+      },
+      {
+        "id": "267162",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 7642,
+          "hero_definition_id": "hero.YiSunSin"
+        },
+        "timestamp": "2026-11-22T13:45:44.903165Z",
+        "celebrated_by": [
+          7642,
+          25777,
+          32159,
+          24690,
+          19616,
+          26820,
+          3841
+        ]
+      },
+      {
+        "id": "272769",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 358,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T12:31:24.456458Z"
+      },
+      {
+        "id": "272770",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 9,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T12:31:31.888533Z"
+      },
+      {
+        "id": "281038",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 357,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-07T14:39:43.433474Z"
+      },
+      {
+        "id": "272771",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 298,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T12:31:36.488730Z"
+      },
+      {
+        "id": "274116",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 130,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T06:51:27.403132Z"
+      },
+      {
+        "id": "274119",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 375,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T06:51:43.823269Z"
+      },
+      {
+        "id": "281041",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 297,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-07T14:40:18.612843Z"
+      },
+      {
+        "id": "274117",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 374,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T06:51:31.710539Z"
+      },
+      {
+        "id": "274118",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 354,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T06:51:38.765270Z"
+      },
+      {
+        "id": "272909",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 32159,
+          "hero_definition_id": "hero.Achilles"
+        },
+        "timestamp": "2026-12-02T13:26:26.166100Z",
+        "celebrated_by": [
+          24690,
+          26820,
+          7642,
+          7028,
+          19616
+        ]
+      },
+      {
+        "id": "263367",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerJoinedChatNotificationDTO",
+          "player_id": 24690
+        },
+        "timestamp": "2026-11-19T23:52:58.247137Z"
+      },
+      {
+        "id": "262685",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 343,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-19T15:29:14.303864Z"
+      },
+      {
+        "id": "283505",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 24690,
+          "hero_definition_id": "hero.MarieCurie"
+        },
+        "timestamp": "2026-12-10T12:25:11.011982Z",
+        "celebrated_by": [
+          32159,
+          7642,
+          26820,
+          7028,
+          3841
+        ]
+      },
+      {
+        "id": "262686",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 368,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-19T15:29:18.387364Z"
+      },
+      {
+        "id": "262687",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 370,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-19T15:29:23.529312Z"
+      },
+      {
+        "id": "262688",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 373,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-19T15:29:32.694892Z"
+      },
+      {
+        "id": "280246",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerLeftChatNotificationDTO",
+          "player_id": 28605
+        },
+        "timestamp": "2026-12-07T05:14:39.180148Z"
+      },
+      {
+        "id": "271643",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 17107,
+          "hero_definition_id": "hero.LeonardoDaVinci"
+        },
+        "timestamp": "2026-11-29T09:00:32.930166Z",
+        "celebrated_by": [
+          26820,
+          7642,
+          7028,
+          19616
+        ]
+      },
+      {
+        "id": "279616",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 296,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-06T16:22:17.939034Z"
+      },
+      {
+        "id": "279617",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 295,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-06T16:22:22.792453Z"
+      },
+      {
+        "id": "263385",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 92,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-20T00:17:34.713346Z"
+      },
+      {
+        "id": "263386",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 389,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-20T00:17:38.471982Z"
+      },
+      {
+        "id": "263387",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 59,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-20T00:19:33.235705Z"
+      },
+      {
+        "id": "281203",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerJoinedChatNotificationDTO",
+          "player_id": 12858
+        },
+        "timestamp": "2026-12-07T16:28:20.807894Z"
+      },
+      {
+        "id": "284376",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/HeroPulledChatNotificationDataDTO",
+          "player_id": 15533,
+          "hero_definition_id": "hero.Achilles"
+        },
+        "timestamp": "2026-12-12T12:04:55.938058Z",
+        "celebrated_by": [
+          32159,
+          25777,
+          7028,
+          26820
+        ]
+      },
+      {
+        "id": "289149",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 360,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T07:00:56.480094Z"
+      },
+      {
+        "id": "289150",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 328,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T07:01:01.081134Z"
+      },
+      {
+        "id": "289151",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 317,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T07:01:45.588563Z"
+      },
+      {
+        "id": "289152",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 356,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T07:01:49.490432Z"
+      },
+      {
+        "id": "289153",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "98417",
+          "division_id": "4023",
+          "poi_index": 359,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-18T07:02:54.966526Z"
+      },
+      {
+        "id": "268895",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 77,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-23T22:19:08.923526Z"
+      },
+      {
+        "id": "268897",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 79,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-23T22:19:22.786523Z"
+      },
+      {
+        "id": "265965",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 296,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-21T16:14:23.724466Z"
+      },
+      {
+        "id": "265964",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 296,
+          "marker_definition_id": "woa_marker.focus",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-21T16:14:07.194316Z"
+      },
+      {
+        "id": "265966",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 284,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-21T16:14:41.139317Z"
+      },
+      {
+        "id": "265967",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 285,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-21T16:14:50.390466Z"
+      },
+      {
+        "id": "265968",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 295,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-21T16:15:10.128319Z"
+      },
+      {
+        "id": "268896",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 78,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-23T22:19:18.183744Z"
+      },
+      {
+        "id": "268898",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "93322",
+          "division_id": "3562",
+          "poi_index": 76,
+          "marker_definition_id": "woa_marker.defend",
+          "player_id": 7642
+        },
+        "timestamp": "2026-11-23T22:19:27.350047Z"
+      },
+      {
+        "id": "273041",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 9,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-02T15:03:49.699747Z"
+      },
+      {
+        "id": "271573",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerLeftChatNotificationDTO",
+          "player_id": 17107,
+          "was_kicked": true,
+          "kicked_by_player_id": 7642
+        },
+        "timestamp": "2026-11-29T14:51:31.346268Z"
+      },
+      {
+        "id": "271574",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerLeftChatNotificationDTO",
+          "player_id": 31372,
+          "was_kicked": true,
+          "kicked_by_player_id": 7642
+        },
+        "timestamp": "2026-11-29T14:51:41.479317Z"
+      },
+      {
+        "id": "271575",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/AlliancePlayerLeftChatNotificationDTO",
+          "player_id": 16054,
+          "was_kicked": true,
+          "kicked_by_player_id": 7642
+        },
+        "timestamp": "2026-11-29T14:51:55.171122Z"
+      },
+      {
+        "id": "275298",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 337,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T20:56:52.232205Z"
+      },
+      {
+        "id": "275297",
+        "alliance_id": "12606",
+        "data": {
+          "@type": "type.googleapis.com/WoAMapMarkerSetChatNotificationDTO",
+          "event_id": "97153",
+          "division_id": "3785",
+          "poi_index": 126,
+          "marker_definition_id": "woa_marker.attack",
+          "player_id": 7642
+        },
+        "timestamp": "2026-12-03T20:56:39.404368Z"
+      }
+    ],
+    "players": [
+      {
+        "id": "26820",
+        "name": "facelessvoid",
+        "portrait_id": 88,
+        "age": "age.ByzantineEra",
+        "locale": "en_DK"
+      },
+      {
+        "id": "8809",
+        "name": "BootyScratchr",
+        "portrait_id": 100,
+        "age": "age.FeudalAge",
+        "locale": "en_DK"
+      },
+      {
+        "id": "31404",
+        "name": "CaperNB",
+        "portrait_id": 147,
+        "age": "age.RomanEmpire",
+        "locale": "en_DK"
+      },
+      {
+        "id": "15533",
+        "name": "Lledroc",
+        "portrait_id": 142,
+        "age": "age.HighMiddleAges",
+        "locale": "en_DK"
+      },
+      {
+        "id": "25777",
+        "name": "WailaWonder",
+        "portrait_id": 142,
+        "age": "age.FeudalAge",
+        "locale": "de_DE"
+      },
+      {
+        "id": "24690",
+        "name": "Justification",
+        "portrait_id": 159,
+        "age": "age.AgeOfTheFranks",
+        "locale": "en_DK"
+      },
+      {
+        "id": "7543",
+        "name": "J.Pint",
+        "portrait_id": 73,
+        "age": "age.FeudalAge",
+        "locale": "en_DK"
+      },
+      {
+        "id": "7642",
+        "name": "krigskattungen",
+        "portrait_id": 110,
+        "age": "age.KingdomOfSicily",
+        "locale": "en_DK"
+      },
+      {
+        "id": "16542",
+        "name": "Morgana",
+        "portrait_id": 151,
+        "age": "age.IberianEra",
+        "locale": "en_DK"
+      },
+      {
+        "id": "32159",
+        "name": "GG GRANNY",
+        "portrait_id": 91,
+        "age": "age.ByzantineEra",
+        "locale": "en_DK"
+      },
+      {
+        "id": "5329",
+        "name": "QDMcgraw",
+        "portrait_id": 63,
+        "age": "age.FeudalAge",
+        "locale": "en_DK"
+      },
+      {
+        "id": "6622",
+        "name": "Targovetul",
+        "portrait_id": 81,
+        "age": "age.AgeOfTheFranks",
+        "locale": "en_DK"
+      },
+      {
+        "id": "7028",
+        "name": "wonder",
+        "portrait_id": 149,
+        "age": "age.KingdomOfSicily",
+        "locale": "en_DK"
+      },
+      {
+        "id": "12858",
+        "name": "Caligula",
+        "portrait_id": 101,
+        "age": "age.FeudalAge",
+        "locale": "en_DK"
+      },
+      {
+        "id": "15945",
+        "name": "Baggins",
+        "portrait_id": 86,
+        "age": "age.ByzantineEra",
+        "locale": "en_DK"
+      },
+      {
+        "id": "16054",
+        "name": "Pandemonius",
+        "portrait_id": 157,
+        "age": "age.AgeOfTheFranks",
+        "locale": "en_DK"
+      },
+      {
+        "id": "17107",
+        "name": "Iskandar",
+        "portrait_id": 30,
+        "age": "age.KingdomOfSicily",
+        "locale": "en_DK"
+      },
+      {
+        "id": "19616",
+        "name": "Csipi",
+        "portrait_id": 81,
+        "age": "age.ByzantineEra",
+        "locale": "en_DK"
+      },
+      {
+        "id": "24242",
+        "name": "BULL",
+        "portrait_id": 63,
+        "age": "age.FeudalAge",
+        "locale": "en_DK"
+      },
+      {
+        "id": "28605",
+        "name": "The Dude",
+        "portrait_id": 8,
+        "age": "age.AgeOfTheFranks",
+        "locale": "en_DK"
+      },
+      {
+        "id": "31372",
+        "name": "Redevil74",
+        "age": "age.ByzantineEra",
+        "locale": "en_DK"
+      }
+    ],
+    "@type": "type.googleapis.com/ChatNotificationPush"
+  }
+]

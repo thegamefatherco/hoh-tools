@@ -1,0 +1,84 @@
+{
+  "Base.WorldWondersDetailPanel.BeingUpgraded": [
+    "Upgrading to level {0}"
+  ],
+  "Base.WorldWondersDetailPanel.BonusesHeadline": [
+    "Bonuses"
+  ],
+  "Base.WorldWondersDetailPanel.Build": [
+    "Build"
+  ],
+  "Base.WorldWondersDetailPanel.BuildProgress": [
+    "Build Progress"
+  ],
+  "Base.WorldWondersDetailPanel.CantFillAnyCrates": [
+    "You do not have enough resources to fill any crates, try producing some first!"
+  ],
+  "Base.WorldWondersDetailPanel.ChangeWonderButton": [
+    "Change Wonder for this Slot"
+  ],
+  "Base.WorldWondersDetailPanel.ContributorsHeader": [
+    "Contributors"
+  ],
+  "Base.WorldWondersDetailPanel.CostsHeader": [
+    "Costs"
+  ],
+  "Base.WorldWondersDetailPanel.Favorite": [
+    "Favorite"
+  ],
+  "Base.WorldWondersDetailPanel.FavoriteTooltip": [
+    "You can only set one wonder as your favorite. Other players will see help requests of your favorite prioritized."
+  ],
+  "Base.WorldWondersDetailPanel.FindBlueprintToUnlockWonder": [
+    "Find a Blueprint for this Wonder to unlock it."
+  ],
+  "Base.WorldWondersDetailPanel.Header": [
+    "World Wonders"
+  ],
+  "Base.WorldWondersDetailPanel.Info": [
+    "Info"
+  ],
+  "Base.WorldWondersDetailPanel.LimitReached": [
+    "You have reached the building limit for Wonders. Tear down a wonder to build this one."
+  ],
+  "Base.WorldWondersDetailPanel.MaxWonderLevelSuffix": [
+    "(Max)"
+  ],
+  "Base.WorldWondersDetailPanel.NoContributors": [
+    "No contributors yet."
+  ],
+  "Base.WorldWondersDetailPanel.Owner": [
+    "Owner"
+  ],
+  "Base.WorldWondersDetailPanel.Ranking": [
+    "Ranking"
+  ],
+  "Base.WorldWondersDetailPanel.RequiresWorkers": [
+    "Requires {0} Worker from {1}",
+    "Requires {0} Workers from {1}"
+  ],
+  "Base.WorldWondersDetailPanel.ResearchSpecificTechnology": [
+    "Research <b>{0}</b>."
+  ],
+  "Base.WorldWondersDetailPanel.Rewards": [
+    "Rewards"
+  ],
+  "Base.WorldWondersDetailPanel.UnpaidResources": [
+    "You have one or more unpaid resources."
+  ],
+  "Base.WorldWondersDetailPanel.Upgrade": [
+    "Upgrade"
+  ],
+  "Base.WorldWondersDetailPanel.UpgradeProgress": [
+    "Upgrade Progress"
+  ],
+  "Base.WorldWondersDetailPanel.WonderHeader": [
+    "World Wonder"
+  ],
+  "Base.WorldWondersDetailPanel.WonderIsActive": [
+    "<sprite name=wonder_active_checkmark> Active"
+  ],
+  "Base.WorldWondersDetailPanel.WonderIsInactive": [
+    "<sprite name=wonder_inactive_checkmark> Inactive"
+  ]
+}

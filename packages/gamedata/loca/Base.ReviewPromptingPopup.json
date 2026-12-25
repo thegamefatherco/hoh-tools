@@ -1,0 +1,14 @@
+{
+  "Base.ReviewPromptingPopup.Bubble": [
+    "Chief, it’s an honor to serve you!"
+  ],
+  "Base.ReviewPromptingPopup.BubbleSub": [
+    "Share your experience."
+  ],
+  "Base.ReviewPromptingPopup.ButtonShare": [
+    "Share"
+  ],
+  "Base.ReviewPromptingPopup.ButtonSuggestion": [
+    "Suggestion"
+  ]
+}

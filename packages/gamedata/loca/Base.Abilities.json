@@ -1,0 +1,680 @@
+{
+  "Base.Abilities.hero_battle_ability.Abacus_Name": [
+    "Abacus"
+  ],
+  "Base.Abilities.hero_battle_ability.AbrahamLincoln_Name": [
+    "President's Protection"
+  ],
+  "Base.Abilities.hero_battle_ability.Achilles_Name": [
+    "Achilles' Last Stand"
+  ],
+  "Base.Abilities.hero_battle_ability.AdaBlackjack_Name": [
+    "Northern Shield"
+  ],
+  "Base.Abilities.hero_battle_ability.AdaLovelaceLegendary_Name": [
+    "Logic Bomb"
+  ],
+  "Base.Abilities.hero_battle_ability.AdaLovelace_Name": [
+    "Logic Bomb"
+  ],
+  "Base.Abilities.hero_battle_ability.AhmadIbnMajid_Name": [
+    "Compass Splitstrike"
+  ],
+  "Base.Abilities.hero_battle_ability.AlbertEinstein_Name": [
+    "Everything is Relative"
+  ],
+  "Base.Abilities.hero_battle_ability.AlexanderTheGreat_Name": [
+    "Imperial Conquest"
+  ],
+  "Base.Abilities.hero_battle_ability.AmeliaEarhart_Name": [
+    "Tactical Evacuation"
+  ],
+  "Base.Abilities.hero_battle_ability.AminaQueenOfZazzau_Name": [
+    "Bleeding Edge"
+  ],
+  "Base.Abilities.hero_battle_ability.AnneBonny_Name": [
+    "Whirlpool Vortex"
+  ],
+  "Base.Abilities.hero_battle_ability.AquilaStandard_Name": [
+    "Aquila Standard"
+  ],
+  "Base.Abilities.hero_battle_ability.ArkOfTheCovenant_Name": [
+    "Ark of the Covenant"
+  ],
+  "Base.Abilities.hero_battle_ability.ArtemisiaIOfCaria_Name": [
+    "Storm of Arrows"
+  ],
+  "Base.Abilities.hero_battle_ability.AshokaTheGreatLegendary_Name": [
+    "Dharma's Divinity"
+  ],
+  "Base.Abilities.hero_battle_ability.AshokaTheGreat_Name": [
+    "Dharma's Divinity"
+  ],
+  "Base.Abilities.hero_battle_ability.AttilaTheHun_Name": [
+    "Horde Leader's Arrow"
+  ],
+  "Base.Abilities.hero_battle_ability.AztecTlacateccatl_Name": [
+    "Sun God's Embrace"
+  ],
+  "Base.Abilities.hero_battle_ability.BartholomewRoberts_Name": [
+    "Sailor's Curse"
+  ],
+  "Base.Abilities.hero_battle_ability.BenjaminFranklin_Name": [
+    "Kite Conductor"
+  ],
+  "Base.Abilities.hero_battle_ability.BernoulliBird_Name": [
+    "Lovelace's Bernoulli Bird"
+  ],
+  "Base.Abilities.hero_battle_ability.BessieColeman_Name": [
+    "Smoke Flares"
+  ],
+  "Base.Abilities.hero_battle_ability.Blackbeard_Name": [
+    "Keg Throw | Trial by Fire"
+  ],
+  "Base.Abilities.hero_battle_ability.CalabashPipe_Name": [
+    "Calabash Pipe"
+  ],
+  "Base.Abilities.hero_battle_ability.CatherineDeMedici_Name": [
+    "Crown of Cinders"
+  ],
+  "Base.Abilities.hero_battle_ability.CatherineTheGreat_Name": [
+    "Royal Allure"
+  ],
+  "Base.Abilities.hero_battle_ability.CecileFatiman_Name": [
+    "Bois Caiman's Blaze"
+  ],
+  "Base.Abilities.hero_battle_ability.Charlemagne_Name": [
+    "Carolingian Valor"
+  ],
+  "Base.Abilities.hero_battle_ability.Circe_Name": [
+    "Circe's Charm"
+  ],
+  "Base.Abilities.hero_battle_ability.Cleopatra_Name": [
+    "Pharaoh's Puppets"
+  ],
+  "Base.Abilities.hero_battle_ability.Confucius_Name": [
+    "Confucian Confusion"
+  ],
+  "Base.Abilities.hero_battle_ability.Cornucopia_Name": [
+    "Cornucopia"
+  ],
+  "Base.Abilities.hero_battle_ability.CyrusTheGreat_Name": [
+    "Achaemenid Edict"
+  ],
+  "Base.Abilities.hero_battle_ability.DArtagnan_Name": [
+    "Musketeer's Vendetta"
+  ],
+  "Base.Abilities.hero_battle_ability.DeerstalkerCap_Name": [
+    "Deerstalker Cap"
+  ],
+  "Base.Abilities.hero_battle_ability.DrJohnWatsonPassive_Name": [
+    "Case Closed"
+  ],
+  "Base.Abilities.hero_battle_ability.DrJohnWatson_Name": [
+    "A Study in Recovery"
+  ],
+  "Base.Abilities.hero_battle_ability.Dracula_Name": [
+    "Vampiric Essence"
+  ],
+  "Base.Abilities.hero_battle_ability.EgyptianVizier_Name": [
+    "Vizier's Veil"
+  ],
+  "Base.Abilities.hero_battle_ability.ElCid_Name": [
+    "Knight’s Requiem"
+  ],
+  "Base.Abilities.hero_battle_ability.EnkiduAreaStrike_Name": [
+    "Wild Sweep"
+  ],
+  "Base.Abilities.hero_battle_ability.Eurylochus_Name": [
+    "Ithacan Serpent Strike"
+  ],
+  "Base.Abilities.hero_battle_ability.Excalibur_Name": [
+    "Excalibur"
+  ],
+  "Base.Abilities.hero_battle_ability.FalconryGlove_Name": [
+    "Falconry Glove"
+  ],
+  "Base.Abilities.hero_battle_ability.FlorenceNightingale_Name": [
+    "Nightingale's Oath"
+  ],
+  "Base.Abilities.hero_battle_ability.Geisha_Name": [
+    "Sakura Strike"
+  ],
+  "Base.Abilities.hero_battle_ability.GeorgeWashington_Name": [
+    "Father of Defenders"
+  ],
+  "Base.Abilities.hero_battle_ability.GiacomoCasanova_Name": [
+    "Wildstrike Waltz"
+  ],
+  "Base.Abilities.hero_battle_ability.Gilgamesh_Name": [
+    "Enkidu, My Friend"
+  ],
+  "Base.Abilities.hero_battle_ability.GreekMathematician_Name": [
+    "Axiomatic Assault"
+  ],
+  "Base.Abilities.hero_battle_ability.HannibalBarcaPassive_Name": [
+    "Carthaginian Resolve"
+  ],
+  "Base.Abilities.hero_battle_ability.HannibalBarca_Name": [
+    "Command of Cannae"
+  ],
+  "Base.Abilities.hero_battle_ability.HarryHoudini_Name": [
+    "Watery Confinement"
+  ],
+  "Base.Abilities.hero_battle_ability.HarunAlRashid_Name": [
+    "Healing Oasis"
+  ],
+  "Base.Abilities.hero_battle_ability.HatshepsutLegendary_Name": [
+    "Thebes' Tranquility"
+  ],
+  "Base.Abilities.hero_battle_ability.Hatshepsut_Name": [
+    "Thebes' Tranquility"
+  ],
+  "Base.Abilities.hero_battle_ability.Hector_Name": [
+    "Fatebound Rush"
+  ],
+  "Base.Abilities.hero_battle_ability.HelenOfTroy_Name": [
+    "Call of the Spear"
+  ],
+  "Base.Abilities.hero_battle_ability.Hercules_Name": [
+    "Titan's Strength"
+  ],
+  "Base.Abilities.hero_battle_ability.HermannTheCheruscan_Name": [
+    "Teutonic Tremor"
+  ],
+  "Base.Abilities.hero_battle_ability.Hoplit_Name": [
+    "Piercing Thrust"
+  ],
+  "Base.Abilities.hero_battle_ability.HowardCarter_Name": [
+    "Raider's Resilience"
+  ],
+  "Base.Abilities.hero_battle_ability.HuaMulan_Name": [
+    "Revenge of the Dragon"
+  ],
+  "Base.Abilities.hero_battle_ability.Imhotep_Name": [
+    "Mummy's Curse"
+  ],
+  "Base.Abilities.hero_battle_ability.Inanna_Name": [
+    "Swift Strike"
+  ],
+  "Base.Abilities.hero_battle_ability.InspectorLestrade_Name": [
+    "Search for Culprits"
+  ],
+  "Base.Abilities.hero_battle_ability.IreneAdler_Name": [
+    "A Scandal in Bohemia"
+  ],
+  "Base.Abilities.hero_battle_ability.IsabellaI_Name": [
+    "Majestic Defiance"
+  ],
+  "Base.Abilities.hero_battle_ability.Ishtar_Name": [
+    "Divine Chakram"
+  ],
+  "Base.Abilities.hero_battle_ability.IvarTheBoneless_Name": [
+    "War King's Command"
+  ],
+  "Base.Abilities.hero_battle_ability.JaguarWarrior_Name": [
+    "Jungle Predator"
+  ],
+  "Base.Abilities.hero_battle_ability.JaneAusten_Name": [
+    "Pride and Prejudice"
+  ],
+  "Base.Abilities.hero_battle_ability.JapaneseNetsuke_Name": [
+    "Japanese Netsuke"
+  ],
+  "Base.Abilities.hero_battle_ability.JapaneseShogun_Name": [
+    "Ikedaya Duskblade"
+  ],
+  "Base.Abilities.hero_battle_ability.Jester_Name": [
+    "Confetti Cannon"
+  ],
+  "Base.Abilities.hero_battle_ability.JoanOfArc_Name": [
+    "Beacon of Hope"
+  ],
+  "Base.Abilities.hero_battle_ability.JohnLocke_Name": [
+    "Empirical Echo"
+  ],
+  "Base.Abilities.hero_battle_ability.JuliusCaesar_Name": [
+    "Veni, Vidi, Vici"
+  ],
+  "Base.Abilities.hero_battle_ability.KarlMarx_Name": [
+    "Manifesto Misdirection"
+  ],
+  "Base.Abilities.hero_battle_ability.KingMinosLegendary_Name": [
+    "Minotaur Guardian"
+  ],
+  "Base.Abilities.hero_battle_ability.KingMinos_Name": [
+    "Minotaur Guardian"
+  ],
+  "Base.Abilities.hero_battle_ability.Kiviuq_Name": [
+    "Winter's Embrace"
+  ],
+  "Base.Abilities.hero_battle_ability.LadyKasuga_Name": [
+    "Moonlight Favor"
+  ],
+  "Base.Abilities.hero_battle_ability.LadySixSky_Name": [
+    "Skywarden Totem"
+  ],
+  "Base.Abilities.hero_battle_ability.Lagertha_Name": [
+    "Thunderstrike"
+  ],
+  "Base.Abilities.hero_battle_ability.LeifErikson_Name": [
+    "Viking Curse"
+  ],
+  "Base.Abilities.hero_battle_ability.LeonardoDaVinci_Name": [
+    "Vitruvian Vortex"
+  ],
+  "Base.Abilities.hero_battle_ability.Leonidas_Name": [
+    "This is Sparta!"
+  ],
+  "Base.Abilities.hero_battle_ability.LouisPasteur_Name": [
+    "Alchemic Aid"
+  ],
+  "Base.Abilities.hero_battle_ability.LouisXIV_Name": [
+    "Roi-Soleil's Favour"
+  ],
+  "Base.Abilities.hero_battle_ability.LudwigII_Name": [
+    "Swan King's Resort"
+  ],
+  "Base.Abilities.hero_battle_ability.LudwigVanBeethoven_Name": [
+    "Ode to Destruction"
+  ],
+  "Base.Abilities.hero_battle_ability.MagnifyingGlass_Name": [
+    "Magnifying Glass"
+  ],
+  "Base.Abilities.hero_battle_ability.Maiherpri_Name": [
+    "Lion's Rend"
+  ],
+  "Base.Abilities.hero_battle_ability.MansaMusa_Name": [
+    "Gold-Coast Gambit"
+  ],
+  "Base.Abilities.hero_battle_ability.MaoriChief_Name": [
+    "Haka Huddle"
+  ],
+  "Base.Abilities.hero_battle_ability.MarcoPolo_Name": [
+    "Burst of discovery"
+  ],
+  "Base.Abilities.hero_battle_ability.MargaretIOfDenmark_Name": [
+    "Nordic Nova"
+  ],
+  "Base.Abilities.hero_battle_ability.MarieCurie_Name": [
+    "Radium Cascade"
+  ],
+  "Base.Abilities.hero_battle_ability.MarieLaveauPassive_Name": [
+    "Broken Blessings"
+  ],
+  "Base.Abilities.hero_battle_ability.MarieLaveau_Name": [
+    "Gris-Gris Curse"
+  ],
+  "Base.Abilities.hero_battle_ability.MaskOfTutankhamun_Name": [
+    "Mask of Tutankhamun"
+  ],
+  "Base.Abilities.hero_battle_ability.MayanAstronomer_Name": [
+    "Cosmic Blast"
+  ],
+  "Base.Abilities.hero_battle_ability.Medusa_Name": [
+    "Petrifying Gaze"
+  ],
+  "Base.Abilities.hero_battle_ability.Menelaus_Name": [
+    "Spartan Pursuit"
+  ],
+  "Base.Abilities.hero_battle_ability.Menes_Name": [
+    "Sandstorm Surge"
+  ],
+  "Base.Abilities.hero_battle_ability.MiyamotoMusashiLegendary_Name": [
+    "Dual Blade Mastery"
+  ],
+  "Base.Abilities.hero_battle_ability.MiyamotoMusashi_Name": [
+    "Dual Blade Mastery"
+  ],
+  "Base.Abilities.hero_battle_ability.Mjolnir_Name": [
+    "Mjolnir"
+  ],
+  "Base.Abilities.hero_battle_ability.MontezumaI_Name": [
+    "Nature's Grasp"
+  ],
+  "Base.Abilities.hero_battle_ability.MoriartyBossCannonShot_Name": [
+    "Tank Shot"
+  ],
+  "Base.Abilities.hero_battle_ability.MoriartyBossGasShell_Name": [
+    "Gas Shell"
+  ],
+  "Base.Abilities.hero_battle_ability.MoriartyBossHeavyArmor_Name": [
+    "Heavy Armor"
+  ],
+  "Base.Abilities.hero_battle_ability.MoriartyBossReactiveArmor_Name": [
+    "Reactive Armor"
+  ],
+  "Base.Abilities.hero_battle_ability.Mozart_Name": [
+    "Symphony No. 999"
+  ],
+  "Base.Abilities.hero_battle_ability.MrsHudson_Name": [
+    "Tea and Sympathy"
+  ],
+  "Base.Abilities.hero_battle_ability.MycroftHolmesLegendaryPassive_Name": [
+    "Mounting Evidence"
+  ],
+  "Base.Abilities.hero_battle_ability.MycroftHolmesLegendary_Name": [
+    "Government Bailout"
+  ],
+  "Base.Abilities.hero_battle_ability.MycroftHolmes_Name": [
+    "Government Bailout"
+  ],
+  "Base.Abilities.hero_battle_ability.NapoleonBonaparte_Name": [
+    "Code of Battle"
+  ],
+  "Base.Abilities.hero_battle_ability.NayaWildwalker_Name": [
+    "Healing Salve"
+  ],
+  "Base.Abilities.hero_battle_ability.Nefertiti_Name": [
+    "Fury of the Sun"
+  ],
+  "Base.Abilities.hero_battle_ability.Ninja_Name": [
+    "Whispering Blade"
+  ],
+  "Base.Abilities.hero_battle_ability.Nitocris_Name": [
+    "Equilibrium of Souls"
+  ],
+  "Base.Abilities.hero_battle_ability.Nostradamus_Name": [
+    "Prophetic Reversal"
+  ],
+  "Base.Abilities.hero_battle_ability.NubianMercenary_Name": [
+    "Desert Viper"
+  ],
+  "Base.Abilities.hero_battle_ability.OdaNobunaga_Name": [
+    "Calm Before The Storm & Heavenly Execution"
+  ],
+  "Base.Abilities.hero_battle_ability.Odysseus_Name": [
+    "Verdict of Zeus"
+  ],
+  "Base.Abilities.hero_battle_ability.OracleOfDephi_Name": [
+    "Oracle's Omen"
+  ],
+  "Base.Abilities.hero_battle_ability.OttoVonBismarck_Name": [
+    "Iron Chancellor"
+  ],
+  "Base.Abilities.hero_battle_ability.OttomanGeneral_Name": [
+    "Ottoman Rampart"
+  ],
+  "Base.Abilities.hero_battle_ability.PakalTheGreat_Name": [
+    "Stoneguard Blessing"
+  ],
+  "Base.Abilities.hero_battle_ability.PenelopePassiveShield_Name": [
+    "Silent Safeguard"
+  ],
+  "Base.Abilities.hero_battle_ability.Penelope_Name": [
+    "Endless Weave"
+  ],
+  "Base.Abilities.hero_battle_ability.PhilipIIOfMacedon_Name": [
+    "Shield of Defiance"
+  ],
+  "Base.Abilities.hero_battle_ability.Planisphere_Name": [
+    "Planisphere"
+  ],
+  "Base.Abilities.hero_battle_ability.Plato_Name": [
+    "Dialogue's Disarray"
+  ],
+  "Base.Abilities.hero_battle_ability.ProfessorJamesMoriartyPassive2_Name": [
+    "The Spider's Web"
+  ],
+  "Base.Abilities.hero_battle_ability.ProfessorJamesMoriartyPassive_Name": [
+    "Napoleon of Crime"
+  ],
+  "Base.Abilities.hero_battle_ability.ProfessorJamesMoriarty_Name": [
+    "Bane of London"
+  ],
+  "Base.Abilities.hero_battle_ability.Pythagoras_Name": [
+    "Pythagorean Theorem"
+  ],
+  "Base.Abilities.hero_battle_ability.QinShiHuang_Name": [
+    "Spirit Sword"
+  ],
+  "Base.Abilities.hero_battle_ability.QueenBoudicca_Name": [
+    "Celtic Vengeance"
+  ],
+  "Base.Abilities.hero_battle_ability.QueenElizabethI_Name": [
+    "Tudor's Triumph"
+  ],
+  "Base.Abilities.hero_battle_ability.QueenSeondeokOfSilla_Name": [
+    "Royal Rally"
+  ],
+  "Base.Abilities.hero_battle_ability.QueenVictoria_Name": [
+    "The Great Clock of Westminster"
+  ],
+  "Base.Abilities.hero_battle_ability.RagnarLodbrok_Name": [
+    "Lion of the North"
+  ],
+  "Base.Abilities.hero_battle_ability.RamsesII_Name": [
+    "Unity of Egypt"
+  ],
+  "Base.Abilities.hero_battle_ability.RhinocerosOfMapungubwe_Name": [
+    "Rhinoceros of Mapungubwe"
+  ],
+  "Base.Abilities.hero_battle_ability.RobinHood_Name": [
+    "Sherwood's Vengeance"
+  ],
+  "Base.Abilities.hero_battle_ability.RomanCenturion_Name": [
+    "Turtle Formation"
+  ],
+  "Base.Abilities.hero_battle_ability.RomanPraetor_Name": [
+    "Legion's Lull"
+  ],
+  "Base.Abilities.hero_battle_ability.Sacagawea_Name": [
+    "Guiding Light"
+  ],
+  "Base.Abilities.hero_battle_ability.SaintLucy_Name": [
+    "Crown of Light"
+  ],
+  "Base.Abilities.hero_battle_ability.SaintNicholas_Name": [
+    "Gifts of the Sleigh"
+  ],
+  "Base.Abilities.hero_battle_ability.Saladin_Name": [
+    "Fortress of Speed"
+  ],
+  "Base.Abilities.hero_battle_ability.SantasBoot_Name": [
+    "Santa's Boot"
+  ],
+  "Base.Abilities.hero_battle_ability.ScarabBeetle_Name": [
+    "Scarab Beetle"
+  ],
+  "Base.Abilities.hero_battle_ability.Scheherazade_Name": [
+    "Tales of Enchantment"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawAreaStrikeMelee_Name": [
+    "Crashing Surge"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawAreaStrikeRanged_Name": [
+    "Ravaging Barrage"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawBleed_Name": [
+    "Flensing Bite"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawBuffAttack_Name": [
+    "Savage Instinct"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawBuffDefense_Name": [
+    "Hardened Hide"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawCritFrenzy_Name": [
+    "Killer Instinct"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawDefenseDebuff_Name": [
+    "Sundering Maw"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawHealAura_Name": [
+    "Surge of Vitality"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawImmunity_Name": [
+    "Unbreakable Will"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSingleStrikeBack_Name": [
+    "Abyssal Lunge"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSingleStrikeFront_Name": [
+    "Snapping Jaws"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnBlue1_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnBlue2_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnBlue3_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnGreen1_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnGreen2_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnGreen3_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnPurple1_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnPurple2_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnPurple3_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnRed1_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnRed2_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnRed3_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnYellow1_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnYellow2_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawSpawnYellow3_Name": [
+    "Call of the Deep"
+  ],
+  "Base.Abilities.hero_battle_ability.ScyllaMawStun_Name": [
+    "Undertow"
+  ],
+  "Base.Abilities.hero_battle_ability.ShakaZulu_Name": [
+    "Piercing Rain"
+  ],
+  "Base.Abilities.hero_battle_ability.Shaolin_Name": [
+    "Dragon Kick"
+  ],
+  "Base.Abilities.hero_battle_ability.SherlockHolmesEpic_Name": [
+    "Elementary Deduction"
+  ],
+  "Base.Abilities.hero_battle_ability.SherlockHolmesLegendary_Name": [
+    "Elementary Deduction"
+  ],
+  "Base.Abilities.hero_battle_ability.SherlockHolmes_Name": [
+    "Elementary Deduction"
+  ],
+  "Base.Abilities.hero_battle_ability.SherlocksViolin_Name": [
+    "Sherlock's Violin"
+  ],
+  "Base.Abilities.hero_battle_ability.SiouxShaman_Name": [
+    "Spirit of Tatanka"
+  ],
+  "Base.Abilities.hero_battle_ability.SirLancelot_Name": [
+    "Camelot's Avenger"
+  ],
+  "Base.Abilities.hero_battle_ability.Spartacus_Name": [
+    "Brutal Gladiator"
+  ],
+  "Base.Abilities.hero_battle_ability.StudyInScarlet_Name": [
+    "A Study in Scarlet"
+  ],
+  "Base.Abilities.hero_battle_ability.SunTzu_Name": [
+    "Art of Defense"
+  ],
+  "Base.Abilities.hero_battle_ability.Tansen_Name": [
+    "Harmony's Embrace"
+  ],
+  "Base.Abilities.hero_battle_ability.Telemachus_Name": [
+    "Ithacan Sweep"
+  ],
+  "Base.Abilities.hero_battle_ability.TheLycurgusCup_Name": [
+    "The Lycurgus Cup"
+  ],
+  "Base.Abilities.hero_battle_ability.ThomasAlvaEdison_Name": [
+    "Warp Shock"
+  ],
+  "Base.Abilities.hero_battle_ability.ThomasJefferson_Name": [
+    "Founders’ Pact"
+  ],
+  "Base.Abilities.hero_battle_ability.TibetanPrayerWheel_Name": [
+    "Tibetan Prayer Wheel"
+  ],
+  "Base.Abilities.hero_battle_ability.TigerLily_Name": [
+    "Tiger Lily's Pacification"
+  ],
+  "Base.Abilities.hero_battle_ability.TomoeGozen_Name": [
+    "Sakura Slash"
+  ],
+  "Base.Abilities.hero_battle_ability.TorchOfPrometheus_Name": [
+    "Torch of Prometheus"
+  ],
+  "Base.Abilities.hero_battle_ability.TribalHealer_Name": [
+    "Healing Salve"
+  ],
+  "Base.Abilities.hero_battle_ability.TutankhamunTransformPassive_Name": [
+    "God King's Transcendence"
+  ],
+  "Base.Abilities.hero_battle_ability.Tutankhamun_Name": [
+    "The Pharaoh's Ascent"
+  ],
+  "Base.Abilities.hero_battle_ability.UlyssesSGrantLegendary_Name": [
+    "Unconditional Surrender"
+  ],
+  "Base.Abilities.hero_battle_ability.UlyssesSGrant_Name": [
+    "Union Rejuvenation"
+  ],
+  "Base.Abilities.hero_battle_ability.UncleSamsCigar_Name": [
+    "Uncle Sam's Cigar"
+  ],
+  "Base.Abilities.hero_battle_ability.VanHelsing_Name": [
+    "Silver Bolts"
+  ],
+  "Base.Abilities.hero_battle_ability.VascoDaGama_Name": [
+    "Cape of Storms"
+  ],
+  "Base.Abilities.hero_battle_ability.VikingJarl_Name": [
+    "Berserker's Boost"
+  ],
+  "Base.Abilities.hero_battle_ability.VikingRaider_Name": [
+    "Axe of Ragnarok"
+  ],
+  "Base.Abilities.hero_battle_ability.VincentVanGogh_Name": [
+    "Starry Night Storm"
+  ],
+  "Base.Abilities.hero_battle_ability.WatsonsMedicalBag_Name": [
+    "Watson's Medical Bag"
+  ],
+  "Base.Abilities.hero_battle_ability.WilliamTellLegendary_Name": [
+    "Apple Splitter"
+  ],
+  "Base.Abilities.hero_battle_ability.WilliamTell_5_Name": [
+    "Apple Splitter"
+  ],
+  "Base.Abilities.hero_battle_ability.WilliamTell_Name": [
+    "Apple Splitter"
+  ],
+  "Base.Abilities.hero_battle_ability.WilliamWallace_Name": [
+    "Brave Heart"
+  ],
+  "Base.Abilities.hero_battle_ability.WuZetian_Name": [
+    "Empress’s Crackdown"
+  ],
+  "Base.Abilities.hero_battle_ability.YiSunSin_Name": [
+    "Turtle Ship Barrage"
+  ],
+  "Base.Abilities.hero_battle_ability.ZhengYiSao_Name": [
+    "Oceanic Protection"
+  ]
+}

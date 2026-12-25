@@ -1,0 +1,8 @@
+{
+  "Base.RiftAutoPullNotificationPopup.Description": [
+    "Your remaining resources were used automatically. You received:"
+  ],
+  "Base.RiftAutoPullNotificationPopup.Headline": [
+    "{0} has closed"
+  ]
+}

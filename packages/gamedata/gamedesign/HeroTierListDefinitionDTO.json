@@ -1,0 +1,1686 @@
+[
+  {
+    "id": "hero_tier_list.default",
+    "battle_mode_definition_id": [
+      "hero_tier_list_battle_mode.Campaign",
+      "hero_tier_list_battle_mode.ATH",
+      "hero_tier_list_battle_mode.PvP",
+      "hero_tier_list_battle_mode.TeslaStorm",
+      "hero_tier_list_battle_mode.SiegeOfOrleans",
+      "hero_tier_list_battle_mode.SpartasLastStand",
+      "hero_tier_list_battle_mode.FallOfTroy",
+      "hero_tier_list_battle_mode.AvA"
+    ],
+    "quality_definition_id": [
+      "hero_tier_list_quality.S",
+      "hero_tier_list_quality.A",
+      "hero_tier_list_quality.B",
+      "hero_tier_list_quality.C",
+      "hero_tier_list_quality.D",
+      "hero_tier_list_quality.F"
+    ],
+    "by_unit_id": {
+      "unit.Unit_RamsesII": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_WilliamTellLegendary": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_LudwigVanBeethoven": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_HuaMulan": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_HelenOfTroy": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_SaintNicholas": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_YiSunSin": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_GreekMathematician": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_InspectorLestrade": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_QueenVictoria": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_Imhotep": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_TigerLily": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Kiviuq": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_AdaLovelaceLegendary": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_Sacagawea": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Plato": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_Circe": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_NubianMercenary": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_Ishtar": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_Nitocris": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_AztecTlacateccatl": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_LudwigII": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_HowardCarter": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_MycroftHolmes": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_SherlockHolmes": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_AshokaTheGreat": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Gilgamesh": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_NayaWildwalker": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_HatshepsutLegendary": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_TomoeGozen": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Confucius": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Jester": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_AlbertEinstein": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_KarlMarx": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_Ninja": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_RomanCenturion": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_Spartacus": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Shaolin": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_ArtemisiaIOfCaria": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_Telemachus": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_LeonardoDaVinci": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_Nefertiti": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_AdaBlackjack": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_RobinHood": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_QueenElizabethI": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_JaneAusten": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Tansen": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_SirLancelot": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_Nostradamus": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_BartholomewRoberts": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_ThomasJefferson": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Menes": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_IvarTheBoneless": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_AmeliaEarhart": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_AnneBonny": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_ElCid": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_Maiherpri": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_SherlockHolmesEpic": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_AbrahamLincoln": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_OdaNobunaga": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Hatshepsut": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_WuZetian": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_MarieCurie": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_Hector": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_NapoleonBonaparte": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_OracleOfDephi": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_IreneAdler": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_Inanna": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_SaintLucy": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Hoplit": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_MarieLaveau": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_UlyssesSGrant": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_Scheherazade": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_MiyamotoMusashiLegendary": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_MayanAstronomer": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_LadyKasuga": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_VikingJarl": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_HermannTheCheruscan": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_Blackbeard": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_Lagertha": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_QueenSeondeokOfSilla": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_OttoVonBismarck": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_RagnarLodbrok": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_MycroftHolmesLegendary": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_MrsHudson": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_HarunAlRashid": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_AdaLovelace": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_QinShiHuang": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_LadySixSky": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_UlyssesSGrantLegendary": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_MaoriChief": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_AhmadIbnMajid": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_EgyptianVizier": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_QueenBoudicca": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_WilliamTell": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_Hercules": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_RomanPraetor": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_Mozart": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_KingMinos": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_JohnLocke": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_Tutankhamun": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_JaguarWarrior": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_AttilaTheHun": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_GiacomoCasanova": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_FlorenceNightingale": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Medusa": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_VascoDaGama": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_Geisha": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_ProfessorJamesMoriarty": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_MarcoPolo": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_SunTzu": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_SiouxShaman": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_MansaMusa": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_WilliamWallace": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_PakalTheGreat": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_JapaneseShogun": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_KingMinosLegendary": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_Odysseus": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_BenjaminFranklin": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_IsabellaI": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_Pythagoras": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_HarryHoudini": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_LouisPasteur": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_AminaQueenOfZazzau": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_SherlockHolmesLegendary": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_AlexanderTheGreat": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_BessieColeman": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_VincentVanGogh": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Dracula": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_Menelaus": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_Leonidas": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_DArtagnan": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_LeifErikson": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_DrJohnWatson": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_OttomanGeneral": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.F"
+        }
+      },
+      "unit.Unit_CatherineDeMedici": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_ThomasAlvaEdison": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_Charlemagne": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_CatherineTheGreat": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_ShakaZulu": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_LouisXIV": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_Penelope": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_Saladin": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_VikingRaider": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_PhilipIIOfMacedon": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_Eurylochus": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_CecileFatiman": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_Cleopatra": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_TribalHealer": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_ZhengYiSao": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_MargaretIOfDenmark": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_JuliusCaesar": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_Achilles": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_HannibalBarca": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_MiyamotoMusashi": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.D"
+        }
+      },
+      "unit.Unit_CyrusTheGreat": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.F",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.C"
+        }
+      },
+      "unit.Unit_GeorgeWashington": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_JoanOfArc": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.S"
+        }
+      },
+      "unit.Unit_MontezumaI": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.FallOfTroy": "hero_tier_list_quality.A",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      },
+      "unit.Unit_VanHelsing": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.C",
+          "hero_tier_list_battle_mode.SiegeOfOrleans": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.D",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.B"
+        }
+      },
+      "unit.Unit_AshokaTheGreatLegendary": {
+        "quality_by_battlemode": {
+          "hero_tier_list_battle_mode.ATH": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.PvP": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.TeslaStorm": "hero_tier_list_quality.B",
+          "hero_tier_list_battle_mode.AvA": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.SpartasLastStand": "hero_tier_list_quality.S",
+          "hero_tier_list_battle_mode.Campaign": "hero_tier_list_quality.A"
+        }
+      }
+    },
+    "@type": "type.googleapis.com/HeroTierListDefinitionDTO"
+  }
+]

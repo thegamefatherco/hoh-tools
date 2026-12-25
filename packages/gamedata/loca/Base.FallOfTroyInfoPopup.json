@@ -1,0 +1,23 @@
+{
+  "Base.FallOfTroyInfoPopup.GateDescr": [
+    "After all Barricades have been defeated, Heroes on both lanes join forces to attack the Main Gate. <br>Basic Attacks deal double damage to the Gate."
+  ],
+  "Base.FallOfTroyInfoPopup.GateHeader": [
+    "Destroy the Gate"
+  ],
+  "Base.FallOfTroyInfoPopup.Header": [
+    "Fall Of Troy"
+  ],
+  "Base.FallOfTroyInfoPopup.LowerLabeInfo": [
+    "<style=basestat_dark>Barricades</style> on this lane will <style=basestat_dark>attack</style> your team, also dealing <style=basestat_dark>Burn Damage</style>. Starting in Stage 10, they will also attack the charge of your Heroes' abilities. <br><br>They have a weakness against <sprite name=status_effect_bleed> <style=basestat_dark>Bleed Damage</style>. <br>Immune to Stun and Mind Control effects."
+  ],
+  "Base.FallOfTroyInfoPopup.TimedBattleDesc": [
+    "Defeat all Barricades and the Main Gate in time. You lose if time runs out, or if one of your teams is defeated."
+  ],
+  "Base.FallOfTroyInfoPopup.TimedBattleHeader": [
+    "Timed Battle"
+  ],
+  "Base.FallOfTroyInfoPopup.UpperLaneInfo": [
+    "<style=basestat_dark>Barricades</style> on this lane will <style=basestat_dark>heal</style> their own HP, turn overflowing heals into <style=basestat_dark>Shield Points</style> and cleanse <sprite name=status_effect_poison> <style=basestat_dark>Poison</style>.  <br><br>They have a weakness against <sprite name=status_effect_poison> <style=basestat_dark>Poison Damage</style> and <style=basestat_dark>Single Strikes</style> deal 75% extra damage to them. <br>Immune to Stun, Mind Control effects and Bleed Damage."
+  ]
+}

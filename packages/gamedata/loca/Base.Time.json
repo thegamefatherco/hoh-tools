@@ -1,0 +1,14 @@
+{
+  "Base.Time.ElapsedTimeBelowAMinute": [
+    "Just now"
+  ],
+  "Base.Time.ElapsedTimeDaysHours": [
+    "{0:d\\d\\ h\\h} ago"
+  ],
+  "Base.Time.ElapsedTimeHoursMinutes": [
+    "{0:h\\h\\ m\\m} ago"
+  ],
+  "Base.Time.ElapsedTimeMinutes": [
+    "{0:m\\m} ago"
+  ]
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "power_level_penalty_adjuster.MindControl",
+    "accepted_diff_percentage": {
+      "raw_value": "16384"
+    },
+    "accepted_diff_flat": {},
+    "penalty": {
+      "raw_value": "39977"
+    },
+    "min_cap_percentage": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+  },
+  {
+    "id": "power_level_penalty_adjuster.HoudiniEnemyTrap",
+    "accepted_diff_percentage": {
+      "raw_value": "16384"
+    },
+    "accepted_diff_flat": {},
+    "penalty": {
+      "raw_value": "39977"
+    },
+    "min_cap_percentage": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+  },
+  {
+    "id": "power_level_penalty_adjuster.Taunt",
+    "accepted_diff_percentage": {
+      "raw_value": "16384"
+    },
+    "accepted_diff_flat": {},
+    "penalty": {
+      "raw_value": "39977"
+    },
+    "min_cap_percentage": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+  },
+  {
+    "id": "power_level_penalty_adjuster.Stun",
+    "accepted_diff_percentage": {
+      "raw_value": "16384"
+    },
+    "accepted_diff_flat": {},
+    "penalty": {
+      "raw_value": "39977"
+    },
+    "min_cap_percentage": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+  },
+  {
+    "id": "power_level_penalty_adjuster.ReduceAccuracy",
+    "accepted_diff_percentage": {
+      "raw_value": "16384"
+    },
+    "accepted_diff_flat": {},
+    "penalty": {
+      "raw_value": "39977"
+    },
+    "min_cap_percentage": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+  },
+  {
+    "id": "power_level_penalty_adjuster.AbilityBlock",
+    "accepted_diff_percentage": {
+      "raw_value": "16384"
+    },
+    "accepted_diff_flat": {},
+    "penalty": {
+      "raw_value": "39977"
+    },
+    "min_cap_percentage": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+  },
+  {
+    "id": "power_level_penalty_adjuster.HealTakenDebuff",
+    "accepted_diff_percentage": {
+      "raw_value": "16384"
+    },
+    "accepted_diff_flat": {},
+    "penalty": {
+      "raw_value": "39977"
+    },
+    "min_cap_percentage": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+  },
+  {
+    "id": "power_level_penalty_adjuster.Charm",
+    "accepted_diff_percentage": {
+      "raw_value": "16384"
+    },
+    "accepted_diff_flat": {},
+    "penalty": {
+      "raw_value": "39977"
+    },
+    "min_cap_percentage": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+  },
+  {
+    "id": "power_level_penalty_adjuster.IsabellaTaunt",
+    "accepted_diff_percentage": {
+      "raw_value": "16384"
+    },
+    "accepted_diff_flat": {},
+    "penalty": {
+      "raw_value": "39977"
+    },
+    "min_cap_percentage": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+  },
+  {
+    "id": "power_level_penalty_adjuster.Freeze",
+    "accepted_diff_percentage": {
+      "raw_value": "16384"
+    },
+    "accepted_diff_flat": {},
+    "penalty": {
+      "raw_value": "39977"
+    },
+    "min_cap_percentage": {
+      "raw_value": "6554"
+    },
+    "@type": "type.googleapis.com/PowerLevelPenaltyAdjusterDTO"
+  }
+]

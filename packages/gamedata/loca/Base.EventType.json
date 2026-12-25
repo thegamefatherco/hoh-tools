@@ -1,0 +1,35 @@
+{
+  "Base.EventType.ChestEvent_Description": [
+    "Acquire event tokens to participate in this event and earn amazing rewards!"
+  ],
+  "Base.EventType.EventDungeon_Description": [
+    "Face off against powerful enemies and conquer brutal challenges to claim epic rewards."
+  ],
+  "Base.EventType.LabyrinthEvent_Description": [
+    "Work your way through the map solving riddles and battles to defeat the boss waiting at the end and earn epic rewards."
+  ],
+  "Base.EventType.LeaderboardEvent_Description": [
+    "Complete specific game actions to rise in the leaderboard and receive some special rewards at the end of the event."
+  ],
+  "Base.EventType.MilestoneEvent_Description": [
+    "Complete specific game actions and earn valuable rewards on each milestone."
+  ],
+  "Base.EventType.PvpEvent_Description": [
+    "Battle against other players, climb the Arena Ranking and win valuable rewards."
+  ],
+  "Base.EventType.RiftEvent_Description": [
+    "Gather new heroes by summoning them through using a time limited portal."
+  ],
+  "Base.EventType.RiftPromotionEvent_Description": [
+    "During this phase, your chances of summoning specific heroes are increased on a certain portal."
+  ],
+  "Base.EventType.RiftPromotionEvent_Relic_Description": [
+    "During this phase, your chances of pulling specific relics are increased on a certain excavation site."
+  ],
+  "Base.EventType.SeasonPassEvent_Description": [
+    "Complete daily or weekly tasks to earn additional rewards."
+  ],
+  "Base.EventType.TreasureHuntEvent_Description": [
+    "Discover hidden treasures and unexplored lands together with your alliance mates."
+  ]
+}

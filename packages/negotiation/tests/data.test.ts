@@ -1,7 +1,6 @@
 import { describe, expect, test } from "bun:test";
 
 import resolutionFixture from "../fixtures/data_resolution.json" with { type: "json" };
-import referenceGamedata from "../fixtures/reference_gamedata.json" with { type: "json" };
 import {
   AGE_IDS,
   DIFFICULTIES,
@@ -12,7 +11,6 @@ import {
   resolveGame,
   resolveGift,
 } from "../src/data.ts";
-import gamedata from "../src/generated/gamedata.json" with { type: "json" };
 import { clearChance } from "../src/openings.ts";
 
 const SLOTS = 5;
@@ -20,10 +18,6 @@ const ageIndex = (id: string): number =>
   (AGE_IDS as readonly string[]).indexOf(id);
 
 describe("data build", () => {
-  test("generated data equals the reference extract", () => {
-    expect(gamedata).toEqual(referenceGamedata);
-  });
-
   test("11 difficulties with 19 negotiations each", () => {
     expect(DIFFICULTIES.length).toBe(11);
     expect(

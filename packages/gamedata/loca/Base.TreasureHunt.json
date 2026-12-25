@@ -1,0 +1,35 @@
+{
+  "Base.TreasureHunt.BattleEncounterTitle": [
+    "Pirate camp"
+  ],
+  "Base.TreasureHunt.ChestEncounterTitle": [
+    "Treasure chest"
+  ],
+  "Base.TreasureHunt.EncounterLocked": [
+    "Win all previous battles to unlock this encounter"
+  ],
+  "Base.TreasureHunt.EncounterNotReached": [
+    "Encounter not reached"
+  ],
+  "Base.TreasureHunt.EncounterPoints": [
+    "Encounter Points"
+  ],
+  "Base.TreasureHunt.EncounterPointsAmount": [
+    "{0} Encounter Points"
+  ],
+  "Base.TreasureHunt.EncounterPointsTooltip": [
+    "Encounter Points are gained from progressing on the Treasure Island map. They also count toward the Alliance Milestones."
+  ],
+  "Base.TreasureHunt.EndTimer": [
+    "Ends in"
+  ],
+  "Base.TreasureHunt.Header": [
+    "Treasure Hunt"
+  ],
+  "Base.TreasureHunt.NegotiationEncounterTitle": [
+    "Healing shrine"
+  ],
+  "Base.TreasureHunt.TreasureHuntShop": [
+    "Treasure Hunt Shop"
+  ]
+}

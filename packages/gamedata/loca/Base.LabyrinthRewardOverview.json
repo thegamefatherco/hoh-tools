@@ -1,0 +1,20 @@
+{
+  "Base.LabyrinthRewardOverview.AmountRange": [
+    "{0}–{1}"
+  ],
+  "Base.LabyrinthRewardOverview.EventHeroBonusAmount": [
+    "{0}*"
+  ],
+  "Base.LabyrinthRewardOverview.EventHeroBonusInfo": [
+    "* <b>Sherlock Fragments</b> are only earned if <b>Sherlock Holmes</b> fought in the battle. Collect them to eternalize him up to 5<sprite name=icon_hero_star>. Not available in your first case."
+  ],
+  "Base.LabyrinthRewardOverview.HealingAmount": [
+    "+{0}%"
+  ],
+  "Base.LabyrinthRewardOverview.Hint": [
+    "What each location grants"
+  ],
+  "Base.LabyrinthRewardOverview.Title": [
+    "Case Rewards"
+  ]
+}

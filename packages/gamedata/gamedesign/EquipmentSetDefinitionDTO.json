@@ -1,0 +1,938 @@
+[
+  {
+    "definition_id": "equipment_set.Bedouin",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.CritChance",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "1638"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Centurion",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.BasicAttackDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Magician",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.AoeDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Voyager",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.SingleTargetDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.AttackSpeed",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "9830"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Maori",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.AttackSpeed",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Assassin",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.SingleTargetDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Bard",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "1638"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Countess",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.BurnDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      },
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Worker",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "983040"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Hunter",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "983040"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Statesman",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.BaseDamage",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Khon",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.DotDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Reveler",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.AoeDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      },
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.InitialFocusInSecondsBonus",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "65536"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Ronin",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.SingleTargetDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      },
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.CritChance",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Warchief",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.HealGivenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Noble",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.InitialFocusInSecondsBonus",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "65536"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Squire",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "1638"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Berserker",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.AoeDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      },
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.CritDamage",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Adventurer",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.Evasion",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Shaman",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "1638"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Occultist",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.DotDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Gladiator",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.CritDamage",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Mangudai",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.CritDamage",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Samurai",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Warrior",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "1638"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Hussar",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.ShieldTakenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Lancer",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.BasicAttackDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Druid",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.HealGivenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Musketeer",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Ninja",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.SingleTargetDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      },
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Dharma",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.HealGivenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Pirate",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.CritChance",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.HornedKing",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.BasicAttackDamageTakenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "-4915"
+        }
+      },
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Warden",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      },
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.Evasion",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Mystic",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.AttackSpeed",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "9830"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Archer",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.SingleTargetDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.King",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.BasicAttackDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.AttackSpeed",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "9830"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Enchantress",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.InitialFocusInSecondsBonus",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "65536"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Knight",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.Attack",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      },
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.Defense",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Flapper",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.InitialFocusInSecondsBonus",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "32768"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Monk",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.General",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.ShieldTakenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.RoyalEgyptian",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.HealGivenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      },
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Pharaoh",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.HealGivenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      },
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.Evasion",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Jackal",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "6554"
+        }
+      },
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.HealTakenAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Scientist",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Armament",
+    "set_bonus_boosts": [
+      {
+        "order": 1,
+        "calculation": "MULTIPLY",
+        "unit_stat_definition_id": "unit_stat.MaxHitPoints",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Pilot",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.Evasion",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "3277"
+        }
+      }
+    ],
+    "tier": 1,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Jester",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.AoeDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      }
+    ],
+    "tier": 2,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  },
+  {
+    "definition_id": "equipment_set.Quack",
+    "equipment_slot_group_definition_id": "equipment_slot_group.Adornment",
+    "set_bonus_boosts": [
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.DotDamageAmp",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "4915"
+        }
+      },
+      {
+        "order": 100,
+        "unit_stat_definition_id": "unit_stat.CritDamage",
+        "source": "UNIT_STAT_BOOST_SOURCE_EQUIPMENT_SET",
+        "value": {
+          "raw_value": "6554"
+        }
+      }
+    ],
+    "tier": 3,
+    "@type": "type.googleapis.com/EquipmentSetDefinitionDTO"
+  }
+]

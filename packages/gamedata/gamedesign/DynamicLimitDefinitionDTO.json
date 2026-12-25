@@ -1,0 +1,12 @@
+[
+  {
+    "definition_id": "dynamic_limit.LimitTradingTokens",
+    "max": "40000",
+    "@type": "type.googleapis.com/DynamicLimitDefinitionDTO"
+  },
+  {
+    "definition_id": "dynamic_limit.LimitTradingGoods",
+    "max": "400",
+    "@type": "type.googleapis.com/DynamicLimitDefinitionDTO"
+  }
+]

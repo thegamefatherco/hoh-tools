@@ -1,0 +1,38 @@
+{
+  "Base.WorkerManagementPopup.CityWorkers": [
+    "city workers"
+  ],
+  "Base.WorkerManagementPopup.Constructing": [
+    "Constructing"
+  ],
+  "Base.WorkerManagementPopup.Headline": [
+    "Your {0} are currently busy with:"
+  ],
+  "Base.WorkerManagementPopup.HeadlineHint": [
+    "Tap on entry to go to location"
+  ],
+  "Base.WorkerManagementPopup.HoldingRitual": [
+    "Holding ritual"
+  ],
+  "Base.WorkerManagementPopup.Incident": [
+    "Incident"
+  ],
+  "Base.WorkerManagementPopup.NoneBusy": [
+    "All {0} are available!<br><br>Assign your {0} various tasks to advance!"
+  ],
+  "Base.WorkerManagementPopup.Producing": [
+    "Producing"
+  ],
+  "Base.WorkerManagementPopup.ProducingScheduled": [
+    "{0} more scheduled"
+  ],
+  "Base.WorkerManagementPopup.Solving": [
+    "Solving"
+  ],
+  "Base.WorkerManagementPopup.Upgrading": [
+    "Upgrading"
+  ],
+  "Base.WorkerManagementPopup.Workers": [
+    "workers"
+  ]
+}

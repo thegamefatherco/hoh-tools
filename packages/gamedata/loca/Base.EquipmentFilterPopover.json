@@ -1,0 +1,65 @@
+{
+  "Base.EquipmentFilterPopover.EquipmentFilterFullMatch": [
+    "Full match"
+  ],
+  "Base.EquipmentFilterPopover.EquipmentFilterNoMatch": [
+    "No match"
+  ],
+  "Base.EquipmentFilterPopover.EquipmentFilterPartialMatch": [
+    "Partial match"
+  ],
+  "Base.EquipmentFilterPopover.EquipmentLevelFilterRange": [
+    "Lvl {0}—{1}"
+  ],
+  "Base.EquipmentFilterPopover.EquipmentSetFilterOptionsDescription": [
+    "You can choose multiple from the following gear sets for the parts selected."
+  ],
+  "Base.EquipmentFilterPopover.EquipmentSetFilterOptionsTitle": [
+    "{0}-Piece set"
+  ],
+  "Base.EquipmentFilterPopover.EquipmentSetFilterOptionsTitleAll": [
+    "All sets"
+  ],
+  "Base.EquipmentFilterPopover.HideEquipped": [
+    "Hide equipped"
+  ],
+  "Base.EquipmentFilterPopover.MainAttribute": [
+    "Main Attribute"
+  ],
+  "Base.EquipmentFilterPopover.MainAttributeFilterOptionsDescription": [
+    "You can choose multiple from the following primary attributes for the parts selected."
+  ],
+  "Base.EquipmentFilterPopover.NotEnhanced": [
+    "Lvl 1"
+  ],
+  "Base.EquipmentFilterPopover.Potential": [
+    "Potential"
+  ],
+  "Base.EquipmentFilterPopover.RarityAndEnhancementLevel": [
+    "Rarity and level"
+  ],
+  "Base.EquipmentFilterPopover.SelectAll": [
+    "Select all"
+  ],
+  "Base.EquipmentFilterPopover.SelectEquipmentSet": [
+    "Select equipment set"
+  ],
+  "Base.EquipmentFilterPopover.SelectMainAttributes": [
+    "Select main attributes"
+  ],
+  "Base.EquipmentFilterPopover.SelectPart": [
+    "Select part"
+  ],
+  "Base.EquipmentFilterPopover.SelectSubAttributes": [
+    "Select sub attributes"
+  ],
+  "Base.EquipmentFilterPopover.SubAttribute": [
+    "Sub Attribute"
+  ],
+  "Base.EquipmentFilterPopover.SubAttributeFilterOptionsDescription": [
+    "You can choose multiple from the following sub attributes for the parts selected."
+  ],
+  "Base.EquipmentFilterPopover.SubAttributeFilterOptionsHelperText": [
+    "The numbers represent priority. Gear will be ranked according to the selected Secondary Attributes."
+  ]
+}

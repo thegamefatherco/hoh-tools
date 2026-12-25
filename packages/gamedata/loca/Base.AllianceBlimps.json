@@ -1,0 +1,17 @@
+{
+  "Base.AllianceBlimps.Build": [
+    "Build"
+  ],
+  "Base.AllianceBlimps.Building": [
+    "Building"
+  ],
+  "Base.AllianceBlimps.Contribute": [
+    "Contribute"
+  ],
+  "Base.AllianceBlimps.Upgraded": [
+    "Upgraded"
+  ],
+  "Base.AllianceBlimps.Upgrading": [
+    "Upgrading"
+  ]
+}

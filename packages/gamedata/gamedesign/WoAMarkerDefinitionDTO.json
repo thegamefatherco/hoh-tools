@@ -1,0 +1,30 @@
+[
+  {
+    "id": "woa_marker.peace",
+    "@type": "type.googleapis.com/WoAMarkerDefinitionDTO"
+  },
+  {
+    "id": "woa_marker.focus",
+    "@type": "type.googleapis.com/WoAMarkerDefinitionDTO"
+  },
+  {
+    "id": "woa_marker.avoid",
+    "@type": "type.googleapis.com/WoAMarkerDefinitionDTO"
+  },
+  {
+    "id": "woa_marker.repair",
+    "@type": "type.googleapis.com/WoAMarkerDefinitionDTO"
+  },
+  {
+    "id": "woa_marker.attack",
+    "@type": "type.googleapis.com/WoAMarkerDefinitionDTO"
+  },
+  {
+    "id": "woa_marker.heal",
+    "@type": "type.googleapis.com/WoAMarkerDefinitionDTO"
+  },
+  {
+    "id": "woa_marker.defend",
+    "@type": "type.googleapis.com/WoAMarkerDefinitionDTO"
+  }
+]
