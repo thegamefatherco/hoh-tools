@@ -1,22 +1,9 @@
+import { toBase64 } from "../base64.ts";
 import { ProxyEventSource } from "../enums.ts";
 import type { ProxyEvent } from "../enums.ts";
 import { onProxyData, setProxyFilter } from "../index.ts";
+import { serverOf } from "../session.ts";
 import type { ExtractedData, ProxyMessage, WatchRules } from "../types.ts";
-
-const CHUNK = 0x80_00;
-
-/** Base64 of a binary body, in chunks so large responses don't overflow the call stack. */
-export const toBase64 = (buffer: ArrayBuffer): string => {
-  const bytes = new Uint8Array(buffer);
-  const parts: string[] = [];
-  for (let start = 0; start < bytes.length; start += CHUNK) {
-    parts.push(String.fromCodePoint(...bytes.subarray(start, start + CHUNK)));
-  }
-  return btoa(parts.join(""));
-};
-
-const serverOf = (url: URL): string =>
-  url.hostname.split(".")[0]?.toLowerCase() ?? "";
 
 /** The event a pathname is forwarded as, or `undefined` when it isn't watched. */
 export const findWatchedEvent = (

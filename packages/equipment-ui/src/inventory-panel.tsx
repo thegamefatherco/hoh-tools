@@ -22,9 +22,11 @@ import type { ItemFilters, Ownership, Verdict } from "./filters.ts";
 import { formatFit } from "./format.ts";
 import { Embers, SlotIcon } from "./icons.tsx";
 import { ItemCard, rarityClass } from "./item-card.tsx";
+import { LockButton } from "./lock-button.tsx";
 import { MultiToggle } from "./multi-toggle.tsx";
 import type { MultiToggleOption } from "./multi-toggle.tsx";
 import { SetPicker } from "./set-picker.tsx";
+import type { LockToggles } from "./use-lock-toggles.ts";
 
 const PAGE_SIZE = 100;
 const SLOT_ICON_SIZE = 18;
@@ -140,9 +142,12 @@ const InventoryFooter = ({ review }: { review: ItemReview }) => (
 
 /** Every item, filterable and sortable, with the hero it suits best. */
 export const InventoryPanel = ({
+  locks,
   mode,
   reviews,
 }: {
+  /** Lock buttons on the items, when the game can be told. */
+  locks: LockToggles | null;
   mode: StatMode;
   reviews: readonly ItemReview[];
 }) => {
@@ -240,7 +245,16 @@ export const InventoryPanel = ({
         <ul className="grid gap-2 @xl:grid-cols-2 @5xl:grid-cols-3 @7xl:grid-cols-4">
           {visible.slice(0, shown).map((review) => (
             <li className="flex" key={review.item.id}>
-              <ItemCard className="flex-1" item={review.item} mode={mode}>
+              <ItemCard
+                className="flex-1"
+                headerAction={
+                  locks === null ? undefined : (
+                    <LockButton item={review.item} locks={locks} />
+                  )
+                }
+                item={review.item}
+                mode={mode}
+              >
                 <InventoryFooter review={review} />
               </ItemCard>
             </li>

@@ -22,7 +22,9 @@ export type KeepReason =
   /** Among a hero's top-K for its slot, levelled to max. */
   | "topSlot"
   /** Worn by a hero. */
-  | "equipped";
+  | "equipped"
+  /** Locked in the game. */
+  | "locked";
 
 export interface LevellingAdvice {
   /** The current piece's fit, as it is now (0 when the slot is empty). */
@@ -62,6 +64,8 @@ export interface InventoryReview {
 }
 
 export interface ReviewOptions extends BuildOptions {
+  /** Ids of the items locked in the game. */
+  locked?: readonly string[];
   /** Items per hero and slot kept as "topSlot" (levelled to max). */
   slotK?: number;
 }
@@ -159,12 +163,12 @@ const levellingAdvice = (
 
 /**
  * Reviews every item against every unlocked hero: keepers are in a hero's top builds, in a
- * hero's top-K for their slot levelled to max, or worn; everything else is a sell candidate.
+ * hero's top-K for their slot levelled to max, worn, or locked; everything else is a sell candidate.
  */
 export const reviewInventory = (
   items: readonly OwnedItem[],
   heroes: readonly OwnedHero[],
-  { slotK = DEFAULT_TOP_K, ...buildOptions }: ReviewOptions = {}
+  { locked = [], slotK = DEFAULT_TOP_K, ...buildOptions }: ReviewOptions = {}
 ): InventoryReview => {
   const reasons = new Map<string, Set<KeepReason>>();
   const contexts = heroContexts(heroes, items);
@@ -181,6 +185,9 @@ export const reviewInventory = (
   }
 
   const best = rankByPotential(contexts, items, slotK, reasons);
+  for (const id of locked) {
+    addReason(reasons, id, "locked");
+  }
 
   const reviews = items.map((item): ItemReview => {
     if (item.heroId !== null) {

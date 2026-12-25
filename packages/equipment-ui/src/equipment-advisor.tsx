@@ -11,9 +11,14 @@ import { useMemo, useState } from "react";
 
 import { latestServer, MODES, NoData, Segmented } from "./controls.tsx";
 import { timeAgo } from "./format.ts";
+import type { GameActions } from "./game-actions.ts";
+import { GameNotice } from "./game-notice.tsx";
 import { HeroesPanel } from "./heroes-panel.tsx";
 import { InventoryPanel } from "./inventory-panel.tsx";
 import { ReviewPanel } from "./review-panel.tsx";
+import type { Selling } from "./review-panel.tsx";
+import { sellBlocker } from "./sell-model.ts";
+import { useLockToggles } from "./use-lock-toggles.ts";
 
 type View = "heroes" | "inventory" | "review";
 
@@ -23,11 +28,16 @@ const VIEWS: readonly { id: View; label: string }[] = [
   { id: "review", label: "Review" },
 ];
 
-/** `footer` holds host-specific extras (the extension's call recorder). */
+/**
+ * `footer` holds host-specific extras (the extension's call recorder). Without `actions`, items
+ * can be looked at but not sold or locked.
+ */
 export const EquipmentAdvisor = ({
+  actions,
   footer,
   snapshots,
 }: {
+  actions?: GameActions;
   footer?: ReactNode;
   snapshots: Readonly<Record<string, EquipmentSnapshot>>;
 }) => {
@@ -35,6 +45,9 @@ export const EquipmentAdvisor = ({
   const [view, setView] = useState<View>("heroes");
   const [mode, setMode] = useState<StatMode>("current");
   const [heroId, setHeroId] = useState<string | null>(null);
+
+  /** The server whose game tab is behind after an action from here. */
+  const [changedServer, setChangedServer] = useState<string | null>(null);
 
   const servers = Object.keys(snapshots).toSorted();
   const server =
@@ -51,9 +64,30 @@ export const EquipmentAdvisor = ({
     [snapshot]
   );
   const review = useMemo(
-    () => reviewInventory(items, heroes, { mode }),
-    [heroes, items, mode]
+    () => reviewInventory(items, heroes, { locked: snapshot?.locked, mode }),
+    [heroes, items, mode, snapshot?.locked]
   );
+  const locks = useLockToggles({
+    actions,
+    locked: snapshot?.locked,
+    onChanged: () => {
+      setChangedServer(server);
+    },
+    server,
+  });
+  const selling: Selling | null =
+    actions === undefined || server === null
+      ? null
+      : {
+          blocker: sellBlocker(review, snapshot?.locked),
+          onSell: async (reviews) => {
+            await actions.sell(
+              server,
+              reviews.map(({ item }) => item.id)
+            );
+            setChangedServer(server);
+          },
+        };
 
   return (
     <div className="@container mx-auto flex w-full max-w-[96rem] flex-col gap-3 p-3 text-xs">
@@ -103,6 +137,21 @@ export const EquipmentAdvisor = ({
               value={mode}
             />
           </div>
+          {actions !== undefined &&
+            server !== null &&
+            changedServer === server && (
+              <GameNotice
+                onReload={() => {
+                  setChangedServer(null);
+                  void actions.reloadGame(server);
+                }}
+              />
+            )}
+          {locks !== null && locks.error !== null && (
+            <p className="text-destructive" role="alert">
+              {locks.error}
+            </p>
+          )}
           {view === "heroes" && (
             <HeroesPanel
               builds={review.builds}
@@ -114,9 +163,17 @@ export const EquipmentAdvisor = ({
             />
           )}
           {view === "inventory" && (
-            <InventoryPanel mode={mode} reviews={review.items} />
+            <InventoryPanel locks={locks} mode={mode} reviews={review.items} />
           )}
-          {view === "review" && <ReviewPanel mode={mode} review={review} />}
+          {view === "review" && (
+            <ReviewPanel
+              key={server}
+              locks={locks}
+              mode={mode}
+              review={review}
+              selling={selling}
+            />
+          )}
         </>
       )}
       {footer}

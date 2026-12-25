@@ -1,6 +1,21 @@
 /** Tags the page messages the injected script posts, so the content script ignores others. */
 export enum ProxyEventSource {
   HOH_TOOLS = "hoh-tools",
+  /** A game action the content script asks the injected script to send. */
+  HOH_TOOLS_ACTION = "hoh-tools:action",
+  /** What became of an action. */
+  HOH_TOOLS_ACTION_RESULT = "hoh-tools:action-result",
+}
+
+/** What became of a game action. */
+export enum ActionStatus {
+  /** The game refused it, or it could not be sent. */
+  FAILED = "failed",
+  /** Nothing was sent: this page isn't playing on that server. */
+  NO_SESSION = "no-session",
+  OK = "ok",
+  /** Sent, but nothing came back in time: it may or may not have happened. */
+  TIMEOUT = "timeout",
 }
 
 /** What a watched response is. */

@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     "./equipment-advisor": "./src/equipment-advisor.tsx",
+    "./game-actions": "./src/game-actions.ts",
     "./hunt-planner": "./src/hunt-planner.tsx",
     "./team-optimizer": "./src/team-optimizer.tsx"
   },

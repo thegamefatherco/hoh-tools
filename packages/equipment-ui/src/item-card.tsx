@@ -101,16 +101,18 @@ const subText = (sub: OwnedSub, mode: StatMode): string | null =>
     ? attributeValue(sub.attr, subValue(sub, mode))
     : null;
 
-/** `children` is the footer. */
+/** `children` is the footer; `headerAction` sits after the level. */
 export const ItemCard = ({
   children,
   className,
+  headerAction,
   item,
   mode,
   showOwner = true,
 }: {
   children?: ReactNode;
   className?: string;
+  headerAction?: ReactNode;
   item: OwnedItem;
   mode: StatMode;
   showOwner?: boolean;
@@ -137,6 +139,9 @@ export const ItemCard = ({
           <span className="text-muted-foreground ml-auto shrink-0 tabular-nums">
             Lv {item.level}
           </span>
+          {headerAction !== undefined && (
+            <span className="-my-1 shrink-0 self-center">{headerAction}</span>
+          )}
         </div>
         <span className="text-muted-foreground flex min-w-0 items-center gap-1">
           <SetIcon set={item.set} size={SET_ICON_SIZE} />

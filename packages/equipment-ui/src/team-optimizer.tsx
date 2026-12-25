@@ -16,7 +16,10 @@ import { useId, useMemo, useState } from "react";
 import { BattlePicker } from "./battle-picker.tsx";
 import { latestServer, MODES, NoData, Segmented } from "./controls.tsx";
 import { EncounterSummary } from "./encounter-summary.tsx";
+import { EquipStatus } from "./equip-controls.tsx";
 import { timeAgo } from "./format.ts";
+import type { GameActions } from "./game-actions.ts";
+import { GameNotice } from "./game-notice.tsx";
 import { LaneSlots } from "./lane-slots.tsx";
 import { TeamFinder } from "./team-finder.tsx";
 import {
@@ -30,6 +33,7 @@ import {
 } from "./team-model.ts";
 import type { SlotPick, TeamSetup } from "./team-model.ts";
 import { TeamResults } from "./team-results.tsx";
+import { useEquipRun } from "./use-equip-run.ts";
 import { handedOverServer, useTeamSetup } from "./use-team-setup.ts";
 
 const FACTOR_HINTS: Readonly<Record<FactorId, string>> = {
@@ -97,9 +101,12 @@ const OptionsBar = ({
   );
 };
 
+/** Without `actions`, the recommended gear can be looked at but not equipped. */
 export const TeamOptimizer = ({
+  actions,
   snapshots,
 }: {
+  actions?: GameActions;
   snapshots: Readonly<Record<string, EquipmentSnapshot>>;
 }) => {
   const [chosenServer, setChosenServer] = useState(handedOverServer);
@@ -110,6 +117,14 @@ export const TeamOptimizer = ({
       : latestServer(snapshots);
   const snapshot = server === null ? undefined : snapshots[server];
   const [setup, update] = useTeamSetup(server);
+  /** The server whose game tab is behind after equipping from here. */
+  const [changedServer, setChangedServer] = useState<string | null>(null);
+  const equipRun = useEquipRun({
+    actions,
+    onChanged: setChangedServer,
+    server,
+  });
+  const isEquipping = equipRun.state.status === "running";
 
   const { heroes, items } = useMemo(
     (): { heroes: OwnedHero[]; items: OwnedItem[] } => ({
@@ -157,6 +172,7 @@ export const TeamOptimizer = ({
         {servers.length > 1 && server !== null && (
           <NativeSelect
             aria-label="Server"
+            disabled={isEquipping}
             onChange={(event) => {
               setChosenServer(event.target.value);
             }}
@@ -249,6 +265,24 @@ export const TeamOptimizer = ({
               Clear team
             </Button>
           </div>
+          {actions !== undefined && server !== null && (
+            <>
+              <EquipStatus
+                onStop={() => {
+                  equipRun.stop();
+                }}
+                state={equipRun.state}
+              />
+              {changedServer === server && !isEquipping && (
+                <GameNotice
+                  onReload={() => {
+                    setChangedServer(null);
+                    void actions.reloadGame(server);
+                  }}
+                />
+              )}
+            </>
+          )}
           {plan === null ? (
             <p className="text-muted-foreground">
               Place at least one hero to see the team&apos;s best gear.
@@ -256,6 +290,11 @@ export const TeamOptimizer = ({
           ) : (
             <TeamResults
               disabled={new Set(setup.disabled)}
+              equipping={
+                actions === undefined
+                  ? null
+                  : { isBusy: isEquipping, onEquip: equipRun.start }
+              }
               items={items}
               members={members}
               mode={setup.mode}

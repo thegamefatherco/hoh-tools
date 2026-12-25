@@ -12,6 +12,8 @@ export interface EquipmentSnapshot {
   capturedAt: number;
   heroes: Record<string, OwnedHero>;
   items: Record<string, OwnedItem>;
+  /** Ids of the items locked in the game, sorted; absent until the game has listed them. */
+  locked?: string[];
   /** When anything last changed. */
   updatedAt: number;
 }
@@ -25,7 +27,9 @@ export type EquipmentEventLike =
     }
   | { items: readonly EquipmentDtoLike[]; kind: "items" }
   | { ids: readonly string[]; kind: "removed" }
-  | { hero: HeroDtoLike; kind: "hero" };
+  | { hero: HeroDtoLike; kind: "hero" }
+  | { ids: readonly string[]; kind: "locks" }
+  | { id: string; kind: "lock"; locked: boolean };
 
 const byId = <T extends { id: string }>(
   values: readonly T[]
@@ -34,6 +38,17 @@ const byId = <T extends { id: string }>(
 
 const sameJson = (a: unknown, b: unknown): boolean =>
   JSON.stringify(a) === JSON.stringify(b);
+
+const withLocked = (
+  snapshot: EquipmentSnapshot,
+  ids: Iterable<string>,
+  now: number
+): EquipmentSnapshot => {
+  const locked = [...new Set(ids)].toSorted();
+  return sameJson(snapshot.locked, locked)
+    ? snapshot
+    : { ...snapshot, locked, updatedAt: now };
+};
 
 const applyOne = (
   snapshot: EquipmentSnapshot,
@@ -46,6 +61,7 @@ const applyOne = (
         capturedAt: now,
         heroes: byId(event.heroes.map(heroFromDto)),
         items: byId(event.items.map(itemFromDto)),
+        locked: snapshot.locked,
         updatedAt: now,
       };
     }
@@ -83,6 +99,21 @@ const applyOne = (
         heroes: { ...snapshot.heroes, [hero.id]: hero },
         updatedAt: now,
       };
+    }
+    case "locks": {
+      return withLocked(snapshot, event.ids, now);
+    }
+    case "lock": {
+      // Without the full list, one lock would pass for the only one.
+      if (snapshot.locked === undefined) {
+        return snapshot;
+      }
+      const others = snapshot.locked.filter((id) => id !== event.id);
+      return withLocked(
+        snapshot,
+        event.locked ? [...others, event.id] : others,
+        now
+      );
     }
     default: {
       return snapshot;

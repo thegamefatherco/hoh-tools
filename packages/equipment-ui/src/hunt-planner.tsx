@@ -9,12 +9,14 @@ import {
 } from "@hoh-tools/ui/components/native-select";
 import { Progress } from "@hoh-tools/ui/components/progress";
 import { Square, Wand2 } from "lucide-react";
-import { useId, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 
 import { latestServer, NoData } from "./controls.tsx";
 import { timeAgo } from "./format.ts";
 import { huntBattles, isStarted, runningHunt, startAt } from "./hunt-model.ts";
 import type { HuntBattle, StoredHunt } from "./hunt-model.ts";
+import { battleName } from "./hunt-options.ts";
+import { StartPicker, TierPicker } from "./hunt-pickers.tsx";
 import { HuntResults } from "./hunt-results.tsx";
 import type { PlannedBattle } from "./hunt-search.ts";
 import { DEFAULT_PRIORITY, pickableHeroes } from "./team-model.ts";
@@ -24,8 +26,6 @@ import { handOverTeam } from "./use-team-setup.ts";
 
 const STORAGE_PREFIX = "hoh-tools.hunt-tier.";
 const PERCENT = 100;
-/** The start option that follows the game. */
-const FOLLOW = "follow";
 const NO_HUNTS: readonly StoredHunt[] = [];
 
 const loadTier = (server: string): HuntTier | undefined => {
@@ -68,9 +68,6 @@ const useTier = (
   ];
 };
 
-const battleName = (battle: HuntBattle): string =>
-  `Stage ${battle.stage + 1} · ${battle.encounter}`;
-
 /** What starting where the game is means for the tier shown. */
 const followText = (
   isFollowing: boolean,
@@ -81,66 +78,6 @@ const followText = (
   }
   return next === undefined ? "Cleared" : `Where you are: ${battleName(next)}`;
 };
-
-const exhaustionText = (tier: HuntTier): string =>
-  `Exhaustion ${tier.exhaustion}`;
-
-const Field = ({
-  children,
-  label,
-}: {
-  children: (id: string) => React.ReactNode;
-  label: string;
-}) => {
-  const id = useId();
-  return (
-    <div className="flex min-w-0 flex-col gap-1">
-      <label className="text-muted-foreground" htmlFor={id}>
-        {label}
-      </label>
-      {children(id)}
-    </div>
-  );
-};
-
-/** Follow the game, or start at a battle of the tier. */
-const StartPicker = ({
-  battles,
-  from,
-  isFollowing,
-  next,
-  onChange,
-}: {
-  battles: readonly HuntBattle[];
-  from: number | null;
-  /** Whether the tier shown is the one being played. */
-  isFollowing: boolean;
-  next: HuntBattle | undefined;
-  onChange: (from: number | null) => void;
-}) => (
-  <Field label="Start at">
-    {(id) => (
-      <NativeSelect
-        id={id}
-        onChange={(event) => {
-          const { value } = event.target;
-          onChange(value === FOLLOW ? null : Number(value));
-        }}
-        size="sm"
-        value={from ?? FOLLOW}
-      >
-        <NativeSelectOption value={FOLLOW}>
-          {followText(isFollowing, next)}
-        </NativeSelectOption>
-        {battles.map((battle) => (
-          <NativeSelectOption key={battle.index} value={battle.index}>
-            {battleName(battle)}
-          </NativeSelectOption>
-        ))}
-      </NativeSelect>
-    )}
-  </Field>
-);
 
 const Status = ({ state }: { state: PlannerState }) => {
   if (state.status === "failed") {
@@ -238,30 +175,19 @@ const Planner = ({
         className="border-border flex flex-col gap-2 border p-3"
       >
         <div className="flex flex-wrap items-end gap-3">
-          <Field label="Tier">
-            {(id) => (
-              <NativeSelect
-                id={id}
-                onChange={(event) => {
-                  pickTier(Number(event.target.value));
-                  setFrom(null);
-                }}
-                size="sm"
-                value={shown.tier}
-              >
-                {HUNT_TIERS.map((entry) => (
-                  <NativeSelectOption key={entry.tier} value={entry.tier}>
-                    {entry.name} · {exhaustionText(entry)}
-                  </NativeSelectOption>
-                ))}
-              </NativeSelect>
-            )}
-          </Field>
+          <TierPicker
+            onChange={(tier) => {
+              pickTier(tier);
+              setFrom(null);
+            }}
+            played={progress?.tier ?? null}
+            value={shown}
+          />
           <StartPicker
             battles={battles}
+            current={isFollowing ? current : null}
+            followLabel={followText(isFollowing, battles[current])}
             from={from}
-            isFollowing={isFollowing}
-            next={battles[current]}
             onChange={setFrom}
           />
           <Button

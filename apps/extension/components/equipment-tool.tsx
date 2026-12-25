@@ -13,6 +13,7 @@ import { useId } from "react";
 import { useCaptureLog } from "@/hooks/use-capture-log";
 import { useGameEquipment } from "@/hooks/use-game-equipment";
 import type { CaptureLogEntry } from "@/lib/capture-log";
+import { gameActions } from "@/lib/game-actions";
 
 const RECENT_COUNT = 20;
 const BASE64_BYTES = 0.75;
@@ -116,5 +117,11 @@ const DebugSection = () => (
 
 export const EquipmentTool = () => {
   const snapshots = useGameEquipment();
-  return <EquipmentAdvisor footer={<DebugSection />} snapshots={snapshots} />;
+  return (
+    <EquipmentAdvisor
+      actions={gameActions}
+      footer={<DebugSection />}
+      snapshots={snapshots}
+    />
+  );
 };
