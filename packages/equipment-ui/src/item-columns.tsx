@@ -1,10 +1,16 @@
-import { attributeName, heroName, itemName } from "@hoh-tools/equipment/data";
+import {
+  attributeName,
+  heroName,
+  itemName,
+  setName,
+} from "@hoh-tools/equipment/data";
 import type { OwnedItem } from "@hoh-tools/equipment/model";
 import type { ItemReview, KeepReason } from "@hoh-tools/equipment/review";
 import type { StatMode } from "@hoh-tools/equipment/stats";
 import { Checkbox } from "@hoh-tools/ui/components/checkbox";
 import type { SortPreset } from "@hoh-tools/ui/components/data-table/data-table-list-toolbar";
 import { DataTableExpandButton } from "@hoh-tools/ui/components/data-table/data-table-virtual";
+import { ONLY_WHEN_CHOSEN } from "@hoh-tools/ui/lib/column-choices";
 import type { DataTableFeatures } from "@hoh-tools/ui/lib/data-table-features";
 import type { ColumnDef } from "@tanstack/react-table";
 import { ThumbsUp } from "lucide-react";
@@ -20,7 +26,7 @@ import {
 import type { FilterOptions } from "./filter-options.tsx";
 import { formatFit } from "./format.ts";
 import { plannedHeroName } from "./hero-plans.ts";
-import { AttributeIcon, Embers, ItemIcon } from "./icons.tsx";
+import { AttributeIcon, Embers, ItemIcon, SetIcon } from "./icons.tsx";
 import { ItemName } from "./item-card.tsx";
 import {
   fitAtMax,
@@ -35,11 +41,15 @@ import {
 } from "./item-rows.ts";
 import { levelText, mainText, subText } from "./item-text.ts";
 import { LockButton } from "./lock-button.tsx";
+import { optionColumn } from "./option-column.tsx";
 import type { LockToggles } from "./use-lock-toggles.ts";
 
 const ITEM_ICON_SIZE = 24;
 const PERCENT = 100;
 const LEVEL_PREFIX = "Lv ";
+
+/** How wide the list must be for its less important columns, in pixels. */
+const SHOW_FROM = { lg: 768, md: 672, sm: 448, xl: 896, xxl: 1024 } as const;
 
 /** Picking items to sell. */
 export interface ItemSelection {
@@ -74,7 +84,7 @@ const ItemCell = ({
     <span className="flex min-w-0 flex-col">
       <ItemName className="truncate" item={item} />
       {notes.map((note) => (
-        <span className="text-muted-foreground truncate @2xl:hidden" key={note}>
+        <span className="text-muted-foreground truncate" key={note}>
           {note}
         </span>
       ))}
@@ -177,29 +187,40 @@ const EXPAND: ItemColumn = {
       label={`Stats of ${itemName(original.item.set, original.item.slot)}`}
     />
   ),
+  enableHiding: false,
   enableSorting: false,
   header: () => <span className="sr-only">Stats</span>,
   id: "expand",
-  meta: { className: "w-8 px-1" },
+  meta: { className: "w-(--column-size) px-1" },
+  size: 32,
 };
 
-/** `notesOf` names the item's heroes, shown while the column for them is hidden. */
+/** `notesOf` names the item's heroes, shown while the column for them, `heroColumnId`, is hidden. */
 const itemColumn = (
+  heroColumnId: string,
   notesOf: (review: ItemReview) => readonly string[]
 ): ItemColumn => ({
   accessorFn: ({ item }) => itemName(item.set, item.slot),
-  cell: ({ row: { original } }) => (
-    <ItemCell item={original.item} notes={notesOf(original)} />
+  cell: ({ row: { original }, table }) => (
+    <ItemCell
+      item={original.item}
+      notes={
+        table.getColumn(heroColumnId)?.getIsVisible() ? [] : notesOf(original)
+      }
+    />
   ),
+  enableHiding: false,
   header: TextHeader,
   id: "item",
   meta: { label: "Item" },
+  // What it keeps in a table too wide for its panel; else it takes the room that is left.
+  size: 176,
 });
 
 const bestHeroText = ({ bestHeroId, bestHeroPlan }: ItemReview): string =>
   bestHeroId === null ? "" : plannedHeroName(bestHeroId, bestHeroPlan);
 
-const ITEM = itemColumn((review) =>
+const ITEM = itemColumn("bestHero", (review) =>
   review.bestHeroId === null ? [] : [bestHeroText(review)]
 );
 
@@ -209,10 +230,11 @@ const LEVEL: ItemColumn = {
   header: ({ column }) => <NumberHeader column={column} label="Lv" />,
   id: "level",
   meta: {
-    className: "w-16 text-right tabular-nums",
+    className: "w-(--column-size) text-right tabular-nums",
     label: "Level",
     variant: "number",
   },
+  size: 64,
 };
 
 const MAIN: ItemColumn = {
@@ -221,11 +243,13 @@ const MAIN: ItemColumn = {
   header: TextHeader,
   id: "main",
   meta: {
-    className: "hidden w-52 @4xl:table-cell",
+    className: "w-(--column-size)",
     label: "Main stat",
     options: ATTRIBUTE_OPTIONS,
+    showFrom: SHOW_FROM.xl,
     variant: "select",
   },
+  size: 208,
   sortFn: (left, right) =>
     attributeName(left.original.item.main).localeCompare(
       attributeName(right.original.item.main)
@@ -240,11 +264,13 @@ const SUBS: ItemColumn = {
   header: "Sub stats",
   id: "subs",
   meta: {
-    className: "hidden w-28 @5xl:table-cell",
+    className: "w-(--column-size)",
     label: "Sub stats",
     options: ATTRIBUTE_OPTIONS,
+    showFrom: SHOW_FROM.xxl,
     variant: "select",
   },
+  size: 112,
 };
 
 const BEST_HERO: ItemColumn = {
@@ -253,11 +279,13 @@ const BEST_HERO: ItemColumn = {
   header: TextHeader,
   id: "bestHero",
   meta: {
-    className: "hidden w-44 truncate @2xl:table-cell",
+    className: "w-(--column-size) truncate",
     label: "Best for",
     options: HERO_OPTIONS,
+    showFrom: SHOW_FROM.md,
     variant: "select",
   },
+  size: 176,
   sortFn: (left, right) =>
     heroName(left.original.bestHeroId ?? "").localeCompare(
       heroName(right.original.bestHeroId ?? "")
@@ -270,101 +298,100 @@ const FIT: ItemColumn = {
   header: ({ column }) => <NumberHeader column={column} label="Fit" />,
   id: "fit",
   meta: {
-    className: "w-14 text-right tabular-nums @md:w-18",
+    className: "w-(--column-size) text-right tabular-nums @max-md:w-14",
     label: "Fit at max",
     max: PERCENT,
     min: 0,
     unit: "%",
     variant: "number",
   },
+  size: 72,
 };
 
 /** Room for the lock. */
 const ACTIONS: ItemColumn = {
   cell: ({ row: { original } }) => <ActionsCell {...original} />,
+  enableHiding: false,
   enableSorting: false,
   header: () => <span className="sr-only">Actions</span>,
   id: "actions",
-  meta: { className: "w-10" },
+  meta: { className: "w-(--column-size)" },
+  size: 40,
 };
 /** Room for the lock and the checkbox. */
-const SELL_ACTIONS: ItemColumn = { ...ACTIONS, meta: { className: "w-16" } };
+const SELL_ACTIONS: ItemColumn = { ...ACTIONS, size: 64 };
 
-/** Only filtered by: every column here is hidden. */
-const FILTER_ONLY: ItemColumn[] = [
-  {
-    accessorFn: itemSearchText,
-    enableColumnFilter: true,
-    filterFn: matchesText,
-    id: "search",
-  },
-  {
-    accessorFn: ITEM_VALUES.slot,
-    id: "slot",
-    meta: { label: "Slot", options: SLOT_OPTIONS, variant: "select" },
-  },
-  {
-    accessorFn: ({ item }) => item.set,
-    id: "set",
-    meta: { label: "Set", variant: "select" },
-  },
-  {
-    accessorFn: ({ item }) => item.rarity,
-    id: "rarity",
-    meta: { label: "Rarity", options: RARITY_OPTIONS, variant: "select" },
-  },
-  {
-    accessorFn: ITEM_VALUES.owner,
-    id: "owner",
-    meta: {
-      label: "Worn or free",
-      options: [
-        { label: "Worn", value: "worn" },
-        { label: "Free", value: "free" },
-      ],
-      variant: "select",
-    },
-  },
-];
+/** Only there to filter by. */
+const SEARCH: ItemColumn = {
+  accessorFn: itemSearchText,
+  enableColumnFilter: true,
+  enableHiding: false,
+  filterFn: matchesText,
+  id: "search",
+  meta: { showFrom: ONLY_WHEN_CHOSEN },
+};
 
-const hide = (columns: readonly ItemColumn[]): Record<string, boolean> =>
-  Object.fromEntries(columns.map(({ id }) => [id ?? "", false]));
+const SLOT = optionColumn<ItemReview>({
+  accessorFn: ITEM_VALUES.slot,
+  id: "slot",
+  label: "Slot",
+  options: SLOT_OPTIONS,
+  size: 112,
+});
+
+const SET: ItemColumn = {
+  accessorFn: ({ item }) => item.set,
+  cell: ({ row: { original } }) => (
+    <span className="flex min-w-0 items-center gap-1.5">
+      <SetIcon set={original.item.set} />
+      <span className="truncate">{setName(original.item.set)}</span>
+    </span>
+  ),
+  header: TextHeader,
+  id: "set",
+  meta: {
+    className: "w-(--column-size)",
+    label: "Set",
+    showFrom: ONLY_WHEN_CHOSEN,
+    variant: "select",
+  },
+  size: 144,
+  sortFn: (left, right) =>
+    setName(left.original.item.set).localeCompare(
+      setName(right.original.item.set)
+    ),
+};
+
+const RARITY = optionColumn<ItemReview>({
+  accessorFn: ITEM_VALUES.rarity,
+  id: "rarity",
+  label: "Rarity",
+  options: RARITY_OPTIONS,
+  size: 112,
+  sortFn: (left, right) =>
+    left.original.item.rarity - right.original.item.rarity,
+});
+
+const OWNER = optionColumn<ItemReview>({
+  accessorFn: ITEM_VALUES.owner,
+  id: "owner",
+  label: "Worn or free",
+  options: [
+    { label: "Worn", value: "worn" },
+    { label: "Free", value: "free" },
+  ],
+  size: 128,
+});
 
 /** One item list: its columns, filters and orders. */
 export interface ItemTableSetup {
   columns: ItemColumn[];
-  hiddenColumns: Record<string, boolean>;
   mainFilters: readonly string[];
   moreFilters: readonly string[];
+  /** The player's choice of columns is kept under it. */
+  name: string;
   sorts: readonly SortPreset[];
 }
-
-const INVENTORY_FILTER_ONLY: ItemColumn[] = [
-  ...FILTER_ONLY,
-  {
-    accessorFn: ITEM_VALUES.locked,
-    id: "locked",
-    meta: { label: "Locked", options: YES_NO, variant: "select" },
-  },
-  {
-    accessorFn: ITEM_VALUES.goodFit,
-    id: "goodFit",
-    meta: { label: "Good fit", options: YES_NO, variant: "select" },
-  },
-  {
-    accessorFn: ITEM_VALUES.reasons,
-    filterFn: hasAny,
-    id: "reasons",
-    meta: {
-      label: "Why kept",
-      options: Object.entries(REASON_LABELS).map(([value, label]) => ({
-        label,
-        value,
-      })),
-      variant: "select",
-    },
-  },
-];
 
 /** The rows come best fit first. */
 export const INVENTORY_TABLE: ItemTableSetup = {
@@ -382,14 +409,48 @@ export const INVENTORY_TABLE: ItemTableSetup = {
       header: NumberHeader,
       id: "embers",
       meta: {
-        className: "hidden w-32 text-right @md:table-cell",
+        className: "w-(--column-size) text-right",
         label: "Keep or sell",
+        showFrom: SHOW_FROM.sm,
       },
+      size: 128,
     },
+    SLOT,
+    SET,
+    RARITY,
+    OWNER,
+    optionColumn<ItemReview>({
+      accessorFn: ITEM_VALUES.locked,
+      id: "locked",
+      label: "Locked",
+      options: YES_NO,
+      size: 96,
+    }),
+    optionColumn<ItemReview>({
+      accessorFn: ITEM_VALUES.goodFit,
+      id: "goodFit",
+      label: "Good fit",
+      options: YES_NO,
+      size: 104,
+    }),
+    optionColumn<ItemReview>({
+      accessorFn: ITEM_VALUES.reasons,
+      enableSorting: false,
+      filterFn: hasAny,
+      id: "reasons",
+      label: "Why kept",
+      options: Object.entries(REASON_LABELS).map(([value, label]) => ({
+        label,
+        value,
+      })),
+      size: 192,
+    }),
     ACTIONS,
-    ...INVENTORY_FILTER_ONLY,
+    SEARCH,
     {
       accessorFn: ITEM_VALUES.verdict,
+      // The column with the embers says it too.
+      enableHiding: false,
       id: "verdict",
       meta: {
         label: "Keep or sell",
@@ -397,11 +458,11 @@ export const INVENTORY_TABLE: ItemTableSetup = {
           { label: "Keepers", value: "keeper" },
           { label: "Sell candidates", value: "sell" },
         ],
+        showFrom: ONLY_WHEN_CHOSEN,
         variant: "select",
       },
     },
   ],
-  hiddenColumns: { ...hide(INVENTORY_FILTER_ONLY), verdict: false },
   mainFilters: ["slot", "rarity", "verdict"],
   moreFilters: [
     "main",
@@ -414,6 +475,7 @@ export const INVENTORY_TABLE: ItemTableSetup = {
     "goodFit",
     "reasons",
   ],
+  name: "inventory",
   sorts: [
     { label: "Best fit first", sorting: [] },
     {
@@ -427,23 +489,6 @@ export const INVENTORY_TABLE: ItemTableSetup = {
     { label: "Most embers", sorting: [{ desc: true, id: "embers" }] },
   ],
 };
-
-const SELL_FILTER_ONLY: ItemColumn[] = [
-  ...FILTER_ONLY,
-  {
-    accessorFn: ITEM_VALUES.levelRange,
-    id: "levelRange",
-    meta: {
-      label: "Level",
-      multiple: false,
-      options: [
-        { label: "Level 1 only", value: "first" },
-        { label: "Above level 1", value: "levelled" },
-      ],
-      variant: "select",
-    },
-  },
-];
 
 /** The rows come least useful first. */
 export const SELL_TABLE: ItemTableSetup = {
@@ -460,10 +505,12 @@ export const SELL_TABLE: ItemTableSetup = {
       header: NumberHeader,
       id: "betterOwned",
       meta: {
-        className: "hidden w-32 text-right tabular-nums @3xl:table-cell",
+        className: "w-(--column-size) text-right tabular-nums",
         label: "Better owned",
+        showFrom: SHOW_FROM.lg,
         variant: "number",
       },
+      size: 128,
     },
     {
       accessorFn: ({ sellEmbers }) => sellEmbers,
@@ -471,17 +518,38 @@ export const SELL_TABLE: ItemTableSetup = {
       header: NumberHeader,
       id: "embers",
       meta: {
-        className: "hidden w-24 text-right @md:table-cell",
+        className: "w-(--column-size) text-right",
         label: "Embers",
+        showFrom: SHOW_FROM.sm,
         variant: "number",
       },
+      size: 96,
     },
+    SLOT,
+    SET,
+    RARITY,
     SELL_ACTIONS,
-    ...SELL_FILTER_ONLY,
+    SEARCH,
+    {
+      accessorFn: ITEM_VALUES.levelRange,
+      // There is a column with the level itself.
+      enableHiding: false,
+      id: "levelRange",
+      meta: {
+        label: "Level",
+        multiple: false,
+        options: [
+          { label: "Level 1 only", value: "first" },
+          { label: "Above level 1", value: "levelled" },
+        ],
+        showFrom: ONLY_WHEN_CHOSEN,
+        variant: "select",
+      },
+    },
   ],
-  hiddenColumns: hide(SELL_FILTER_ONLY),
   mainFilters: ["slot", "rarity", "levelRange"],
   moreFilters: ["main", "subs", "fit", "bestHero", "embers", "betterOwned"],
+  name: "sell",
   sorts: [
     { label: "Least useful first", sorting: [] },
     { label: "Worst fit first", sorting: [{ desc: false, id: "fit" }] },
@@ -495,13 +563,15 @@ export const SELL_TABLE: ItemTableSetup = {
 export const LEVELLING_TABLE: ItemTableSetup = {
   columns: [
     EXPAND,
-    itemColumn(({ worthLevelling }) =>
+    itemColumn("for", ({ worthLevelling }) =>
       worthLevelling.map(({ heroId, plan }) => plannedHeroName(heroId, plan))
     ),
     LEVEL,
     MAIN,
     SUBS,
     {
+      accessorFn: ({ worthLevelling }) =>
+        worthLevelling.map(({ heroId }) => heroId),
       cell: ({ row: { original } }) =>
         original.worthLevelling.map(({ heroId, plan }) => (
           <span className="block truncate" key={heroId}>
@@ -511,7 +581,12 @@ export const LEVELLING_TABLE: ItemTableSetup = {
       enableSorting: false,
       header: "Level for",
       id: "for",
-      meta: { className: "hidden w-44 @2xl:table-cell", label: "Level for" },
+      meta: {
+        className: "w-(--column-size)",
+        label: "Level for",
+        showFrom: SHOW_FROM.md,
+      },
+      size: 176,
     },
     {
       accessorFn: fitAtMax,
@@ -524,13 +599,14 @@ export const LEVELLING_TABLE: ItemTableSetup = {
       header: NumberHeader,
       id: "fit",
       meta: {
-        className: "w-24 text-right tabular-nums @md:w-28",
+        className: "w-(--column-size) text-right tabular-nums @max-md:w-24",
         label: "Fit at max",
         max: PERCENT,
         min: 0,
         unit: "%",
         variant: "number",
       },
+      size: 112,
     },
     {
       accessorFn: gainAtMax,
@@ -542,30 +618,38 @@ export const LEVELLING_TABLE: ItemTableSetup = {
       header: NumberHeader,
       id: "gain",
       meta: {
-        className: "hidden w-24 text-right tabular-nums @3xl:table-cell",
+        className: "w-(--column-size) text-right tabular-nums",
         label: "Gain",
         max: PERCENT,
         min: 0,
+        showFrom: SHOW_FROM.lg,
         unit: "pts",
         variant: "number",
       },
+      size: 96,
     },
     {
       accessorFn: levelsToMax,
       header: NumberHeader,
       id: "levelsToMax",
       meta: {
-        className: "hidden w-32 text-right tabular-nums @5xl:table-cell",
+        className: "w-(--column-size) text-right tabular-nums",
         label: "Levels to max",
+        showFrom: SHOW_FROM.xxl,
         variant: "number",
       },
+      size: 128,
     },
+    SLOT,
+    SET,
+    RARITY,
+    OWNER,
     ACTIONS,
-    ...FILTER_ONLY,
+    SEARCH,
   ],
-  hiddenColumns: hide(FILTER_ONLY),
   mainFilters: ["slot", "rarity"],
   moreFilters: ["main", "subs", "level", "levelsToMax", "gain", "fit", "owner"],
+  name: "levelling",
   sorts: [
     { label: "Biggest gain first", sorting: [] },
     {

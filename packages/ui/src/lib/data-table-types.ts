@@ -32,8 +32,10 @@ export interface DataTableColumnMeta extends ColumnNumberOptions {
   variant?: FilterVariant;
   options?: ColumnSelectOption[];
   multiple?: boolean;
-  /** Classes of the column's header and cells, for example to hide it in a narrow container. */
+  /** Classes of the column's header and cells. `w-(--column-size)` makes it as wide as its `size`. */
   className?: string;
+  /** How wide the table must be, in pixels, for `automaticColumns` to show the column. */
+  showFrom?: number;
 }
 
 export interface DataTableColumnConfig {

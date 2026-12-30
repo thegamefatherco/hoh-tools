@@ -33,6 +33,7 @@ import {
 import { functionalUpdate, useTable } from "@tanstack/react-table";
 import type {
   ColumnFiltersState,
+  ColumnVisibilityState,
   PaginationState,
   RowData,
   SortingState,
@@ -84,6 +85,8 @@ type DataTableBaseProps<TData extends RowData> = Omit<
   ManagedTableOption
 > & {
   data: readonly TData[] | undefined;
+  /** Controls which columns show, together with `onColumnVisibilityChange`. */
+  columnVisibility?: ColumnVisibilityState;
 };
 
 interface LocalQueryProps {
@@ -165,6 +168,7 @@ function useDataTable<
   error,
   onRetry,
   columns,
+  columnVisibility,
   initialState,
   enableGlobalFilter = false,
   pageSizeOptions = DEFAULT_PAGE_SIZE_OPTIONS,
@@ -486,6 +490,9 @@ function useDataTable<
     };
   }
 
+  const controlledOptions =
+    resolved && query ? getControlledOptions(query, resolved) : undefined;
+
   const table = useTable(
     {
       ...props,
@@ -501,9 +508,10 @@ function useDataTable<
       isFetching: isRequesting,
       error: hasError ? error : undefined,
       onRetry,
-      ...(resolved && query
-        ? getControlledOptions(query, resolved)
-        : undefined),
+      ...controlledOptions,
+      ...(columnVisibility && {
+        state: { ...controlledOptions?.state, columnVisibility },
+      }),
       pageCount: isManual
         ? getUnknownTotalPageCount(
             data?.length ?? 0,
@@ -771,6 +779,7 @@ function getGlobalFilterValue(value: unknown) {
 function selectTableState(state: TableState<DataTableFeatures>) {
   return {
     columnFilters: state.columnFilters,
+    columnVisibility: state.columnVisibility,
     globalFilter: state.globalFilter,
     joinOperator: state.joinOperator,
     pagination: state.pagination,

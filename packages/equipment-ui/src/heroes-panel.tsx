@@ -14,25 +14,26 @@ import { useMemo } from "react";
 import type { Equipping } from "./equip-controls.tsx";
 import {
   HERO_COLUMNS,
-  HERO_HIDDEN_COLUMNS,
   HERO_MAIN_FILTERS,
   HERO_MORE_FILTERS,
   HERO_SORTS,
+  HeroTableRow,
   SelectHeroContext,
 } from "./hero-columns.tsx";
 import { HeroCombobox } from "./hero-combobox.tsx";
 import { HeroDetail } from "./hero-detail.tsx";
 import { HERO_VALUES, heroRows } from "./hero-rows.ts";
 import type { HeroRow } from "./hero-rows.ts";
+import { useColumnChoices } from "./use-column-choices.ts";
 
 /** About the height of a table row, before it is measured. */
 const ROW_HEIGHT = 35;
-const INITIAL_STATE = { columnVisibility: HERO_HIDDEN_COLUMNS };
+/** Pinned when the table scrolls sideways. */
+const INITIAL_STATE = {
+  columnPinning: { end: [], start: ["icon", "hero"] },
+};
 
 const heroIdOf = ({ hero }: HeroRow): string => hero.id;
-
-/** Positioned, so that the hero's button covers the whole row. */
-const rowClassName = (): string => "relative";
 
 /** Unlocked heroes, most to gain first; selecting one shows its gear and best builds. */
 export const HeroesPanel = ({
@@ -71,13 +72,17 @@ export const HeroesPanel = ({
     () => withPresentOptions(HERO_COLUMNS, facets),
     [facets]
   );
+  const { isWidened, ref, tableOptions } = useColumnChoices(
+    "heroes",
+    HERO_COLUMNS
+  );
   const { table } = useDataTable({
     columns,
     data: rows,
-    enableHiding: false,
     facets,
     getRowId: heroIdOf,
     initialState: INITIAL_STATE,
+    ...tableOptions,
   });
   const search = table.getColumn("hero");
   const query = search?.getFilterValue();
@@ -106,7 +111,7 @@ export const HeroesPanel = ({
   }
 
   return (
-    <div className="flex flex-col gap-2">
+    <div className="flex flex-col gap-2" ref={ref}>
       <DataTableListToolbar
         mainFilters={HERO_MAIN_FILTERS}
         moreFilters={HERO_MORE_FILTERS}
@@ -143,7 +148,8 @@ export const HeroesPanel = ({
           <DataTableVirtual
             aria-label="Heroes"
             estimateRowHeight={ROW_HEIGHT}
-            rowClassName={rowClassName}
+            isWidened={isWidened}
+            rowComponent={HeroTableRow}
             table={table}
           />
         </SelectHeroContext.Provider>

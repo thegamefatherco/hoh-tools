@@ -154,8 +154,8 @@ export const SellPanel = ({
   const [reviewed, setReviewed] = useState<ReadonlySet<string> | null>(null);
 
   const candidates = useMemo(() => sellCandidates(review), [review]);
-  const table = useItemTable(SELL_TABLE, candidates);
-  const { rows } = table.getFilteredRowModel();
+  const { list, ref } = useItemTable(SELL_TABLE, candidates);
+  const { rows } = list.table.getFilteredRowModel();
   const visible = useMemo(() => rows.map(({ original }) => original), [rows]);
   const selected = useMemo(
     () => stillSellable(chosen, candidates),
@@ -187,12 +187,13 @@ export const SellPanel = ({
       <section
         aria-label="Sell candidates"
         className="flex min-w-0 flex-col gap-2"
+        ref={ref}
       >
         <ItemsHeader
           description={`Not worn, not locked, and not in the top builds or best pieces of any hero in use or for later, even levelled to max. Selling all returns ${formatEmbers(summarizeSale(candidates).embers)} embers.`}
           title="Sell candidates"
         />
-        <ItemToolbar setup={SELL_TABLE} table={table} />
+        <ItemToolbar list={list} />
         {selling !== null && selling.blocker !== null && (
           <p className="text-amber-700 dark:text-amber-400">
             {selling.blocker}
@@ -219,10 +220,10 @@ export const SellPanel = ({
           footer={(item) => <SellFooter review={item} />}
           headerTop={barHeight}
           label="Sell candidates"
+          list={list}
           locks={locks}
           mode={mode}
           selection={selection}
-          table={table}
           total={candidates.length}
         />
       </section>

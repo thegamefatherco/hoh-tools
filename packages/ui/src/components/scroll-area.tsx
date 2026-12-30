@@ -81,4 +81,47 @@ function ScrollArea({
   );
 }
 
-export { ScrollArea, ScrollBar };
+/**
+ * Scrolls sideways only, so what sticks to the scroll area around it still does. Its scrollbar stays
+ * in view at the bottom of that one. Firefox and Safari may still take it for a scroll area of its
+ * own: turn `isEnabled` off while the content fits.
+ */
+function SidewaysScrollArea({
+  children,
+  isEnabled,
+  startInset = 0,
+}: {
+  children: React.ReactNode;
+  isEnabled: boolean;
+  /** Width of what sticks at the start, so that focused controls scroll clear of it. */
+  startInset?: number;
+}) {
+  return (
+    <ScrollAreaPrimitive.Root
+      data-slot="sideways-scroll-area"
+      className="relative flex min-w-0 flex-col"
+    >
+      <ScrollAreaPrimitive.Viewport
+        data-slot="sideways-scroll-area-viewport"
+        // Positioned, so that hidden labels inside scroll with it instead of overflowing the page.
+        className="focus-visible:ring-ring/50 relative w-full outline-none focus-visible:ring-[3px] focus-visible:ring-inset"
+        style={{
+          overflow: isEnabled ? "auto clip" : "visible",
+          scrollPaddingInlineStart: startInset,
+        }}
+      >
+        <ScrollAreaPrimitive.Content style={{ minWidth: 0 }}>
+          {children}
+        </ScrollAreaPrimitive.Content>
+      </ScrollAreaPrimitive.Viewport>
+      {isEnabled && (
+        <ScrollBar
+          orientation="horizontal"
+          style={{ bottom: 0, position: "sticky" }}
+        />
+      )}
+    </ScrollAreaPrimitive.Root>
+  );
+}
+
+export { ScrollArea, ScrollBar, SidewaysScrollArea };

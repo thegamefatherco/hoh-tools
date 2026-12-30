@@ -23,13 +23,25 @@ import { ItemTableContext } from "./item-columns.tsx";
 import type { ItemSelection, ItemTableSetup } from "./item-columns.tsx";
 import { ITEM_VALUES } from "./item-rows.ts";
 import { SetPicker } from "./set-picker.tsx";
+import { useColumnChoices } from "./use-column-choices.ts";
+import type { ColumnView } from "./use-column-choices.ts";
 import type { LockToggles } from "./use-lock-toggles.ts";
 
 /** About the height of a row, before it is measured. */
 const ROW_HEIGHT = 41;
 const NO_MATCH = "No item matches these filters.";
 
+/** Pinned when the table scrolls sideways. */
+const INITIAL_STATE = {
+  columnPinning: { end: [], start: ["expand", "item"] },
+};
+
 export type ItemTableInstance = DataTableInstance<ItemReview>;
+
+export interface ItemList extends Pick<ColumnView, "isWidened"> {
+  setup: ItemTableSetup;
+  table: ItemTableInstance;
+}
 
 export interface SelectOption<T extends string> {
   label: string;
@@ -84,11 +96,16 @@ export const ItemsHeader = ({
 
 const itemIdOf = ({ item }: ItemReview): string => item.id;
 
-/** The table behind an item list. Memoize `reviews`; they keep their order until one is picked. */
+/**
+ * The table behind an item list; its `ref` goes on the element around the toolbar and the table.
+ * Memoize `reviews`; they keep their order until one is picked.
+ */
 export const useItemTable = (
-  { columns, hiddenColumns }: ItemTableSetup,
+  setup: ItemTableSetup,
   reviews: readonly ItemReview[]
-): ItemTableInstance => {
+): { list: ItemList; ref: ColumnView["ref"] } => {
+  const { columns, name } = setup;
+  const { isWidened, ref, tableOptions } = useColumnChoices(name, columns);
   const facets = useMemo(() => facetCounts(reviews, ITEM_VALUES), [reviews]);
   const { table } = useDataTable({
     columns: useMemo(
@@ -96,27 +113,25 @@ export const useItemTable = (
       [columns, facets]
     ),
     data: reviews,
-    enableHiding: false,
     facets,
     getRowId: itemIdOf,
-    initialState: { columnVisibility: hiddenColumns },
+    initialState: INITIAL_STATE,
+    ...tableOptions,
   });
-  return table;
+  return { list: { isWidened, setup, table }, ref };
 };
 
-/** Search, filters and order of an item list; `children` are filters that work outside the table. */
+/** Search, filters, order and columns of an item list; `children` are filters that work outside the table. */
 export const ItemToolbar = ({
   children,
   hasOtherFilters,
+  list: { setup, table },
   onReset,
-  setup,
-  table,
 }: {
   children?: ReactNode;
   hasOtherFilters?: boolean;
+  list: ItemList;
   onReset?: () => void;
-  setup: ItemTableSetup;
-  table: ItemTableInstance;
 }) => {
   const set = table.getColumn("set");
   const sets = set?.getFilterValue();
@@ -156,10 +171,10 @@ export const ItemTable = ({
   footer,
   headerTop,
   label,
+  list: { isWidened, table },
   locks,
   mode,
   selection = null,
-  table,
   total,
 }: {
   /** Shown when there is nothing to filter in the first place. */
@@ -169,11 +184,11 @@ export const ItemTable = ({
   /** Height of what sticks above the table, in pixels. */
   headerTop?: number;
   label: string;
+  list: ItemList;
   /** Lock buttons on the items, when the game can be told. */
   locks: LockToggles | null;
   mode: StatMode;
   selection?: ItemSelection | null;
-  table: ItemTableInstance;
   /** Items before the filters. */
   total: number;
 }) => {
@@ -197,6 +212,7 @@ export const ItemTable = ({
             aria-label={label}
             estimateRowHeight={ROW_HEIGHT}
             headerTop={headerTop}
+            isWidened={isWidened}
             renderDetail={(review) => (
               <ItemCard className="max-w-md" item={review.item} mode={mode}>
                 {footer(review)}

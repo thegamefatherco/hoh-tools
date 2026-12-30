@@ -13,7 +13,7 @@ export default defineConfig({
     // Generated protobuf-ts types.
     "packages/gamedata/src/proto/generated/**",
     // Vendored from Dice UI's data table (`shadcn add @diceui/data-table`), kept close to upstream.
-    "packages/ui/src/components/data-table/data-table-{column-filter,column-header,faceted-filter,slider-filter}.tsx",
+    "packages/ui/src/components/data-table/data-table-{column-filter,column-header,faceted-filter,slider-filter,view-options}.tsx",
     "packages/ui/src/components/{direction,faceted,slider}.tsx",
     "packages/ui/src/hooks/use-data-table.ts",
     "packages/ui/src/lib/{column-label,format,hide-column}.ts",

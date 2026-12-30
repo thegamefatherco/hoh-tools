@@ -1,6 +1,7 @@
 "use client";
 
 import { Button } from "@hoh-tools/ui/components/button";
+import { SidewaysScrollArea } from "@hoh-tools/ui/components/scroll-area";
 import {
   TableBody,
   TableCell,
@@ -14,7 +15,7 @@ import type { DataTableFeatures } from "@hoh-tools/ui/lib/data-table-features";
 import { getAriaSort } from "@hoh-tools/ui/lib/data-table-utils";
 import { tableLines } from "@hoh-tools/ui/lib/virtual-rows";
 import { FlexRender } from "@tanstack/react-table";
-import type { Row, RowData } from "@tanstack/react-table";
+import type { Column, Row, RowData } from "@tanstack/react-table";
 import { cn } from "cn";
 import { ChevronRight } from "lucide-react";
 import {
@@ -23,7 +24,6 @@ import {
   useCallback,
   useContext,
   useId,
-  useLayoutEffect,
   useMemo,
   useState,
 } from "react";
@@ -75,6 +75,38 @@ export const DataTableExpandButton = ({ label }: { label: string }) => {
   );
 };
 
+/** Over the cells that scroll under it, so with the row's background, hovered or not. */
+const PINNED_CLASS = [
+  "bg-background sticky z-1 transition-colors",
+  "group-hover/row:bg-[color-mix(in_srgb,var(--muted)_50%,var(--background))]",
+  "group-has-aria-expanded/row:bg-[color-mix(in_srgb,var(--muted)_50%,var(--background))]",
+].join(" ");
+
+/** On the pinned header cells too: their background covers the header's own. */
+const HEADER_LINE = "shadow-[inset_0_-1px_0_var(--border)]";
+
+const isPinned = <TData extends RowData>(
+  column: Column<DataTableFeatures, TData>
+): boolean => column.getIsPinned() === "start";
+
+const cellClassName = <TData extends RowData>(
+  column: Column<DataTableFeatures, TData>
+): string =>
+  cn(
+    "overflow-hidden",
+    column.columnDef.meta?.className,
+    isPinned(column) && PINNED_CLASS,
+    isPinned(column) &&
+      column.getIsLastColumn("start") &&
+      "in-data-widened:border-r"
+  );
+
+/** Where a pinned column stays; the columns before it are as wide as their `size`. */
+const pinnedStyle = <TData extends RowData>(
+  column: Column<DataTableFeatures, TData>
+): CSSProperties | undefined =>
+  isPinned(column) ? { insetInlineStart: column.getStart("start") } : undefined;
+
 export const DataTableCells = <TData extends RowData>({
   row,
 }: {
@@ -82,8 +114,9 @@ export const DataTableCells = <TData extends RowData>({
 }) =>
   row.getVisibleCells().map((cell) => (
     <TableCell
-      className={cn("overflow-hidden", cell.column.columnDef.meta?.className)}
+      className={cellClassName(cell.column)}
       key={cell.id}
+      style={pinnedStyle(cell.column)}
     >
       <FlexRender cell={cell} />
     </TableCell>
@@ -101,16 +134,19 @@ export interface DataTableRowProps<TData extends RowData> extends Pick<
 }
 
 const PlainRow = <TData extends RowData>({
+  className,
   row,
   ...props
 }: DataTableRowProps<TData>) => (
-  <TableRow {...props}>
+  <TableRow {...props} className={cn("group/row", className)}>
     <DataTableCells row={row} />
   </TableRow>
 );
 
 interface LineProps<TData extends RowData> {
   className: string | undefined;
+  /** The columns shown: a row is the same object whichever they are. */
+  columnsKey: string;
   detailId: string;
   index: number;
   isExpandable: boolean;
@@ -161,32 +197,17 @@ const RowLineBase = <TData extends RowData>({
 // Scrolling renders the table on every new row: the ones already there stay as they are.
 const RowLine = memo(RowLineBase) as typeof RowLineBase;
 
-/**
- * How many columns the container's width leaves in view. A cell that spans more than those would
- * add empty columns to the table.
- */
-const useShownColumnCount = (
-  headerRow: HTMLTableRowElement | null,
-  total: number
-): number => {
-  const [count, setCount] = useState(total);
-  useLayoutEffect(() => {
-    if (headerRow === null) {
-      return;
-    }
-    const update = (): void => {
-      setCount(
-        [...headerRow.cells].filter((cell) => cell.offsetParent !== null).length
-      );
-    };
-    update();
-    const observer = new ResizeObserver(update);
-    observer.observe(headerRow);
-    return () => {
-      observer.disconnect();
-    };
-  }, [headerRow]);
-  return count;
+const headStyle = <TData extends RowData>(
+  column: Column<DataTableFeatures, TData>,
+  isWidened: boolean
+): CSSProperties => {
+  // The last pinned column has no width, so that it takes the room the others leave.
+  const isFixed = isWidened && !column.getIsLastColumn("start");
+  return {
+    ...pinnedStyle(column),
+    "--column-size": `${column.getSize()}px`,
+    width: isFixed ? column.getSize() : undefined,
+  } as CSSProperties;
 };
 
 const TABLE_CLASS = [
@@ -206,6 +227,7 @@ export const DataTableVirtual = <TData extends RowData>({
   estimateRowHeight,
   headerClassName,
   headerTop = 0,
+  isWidened = false,
   keepKey,
   renderDetail,
   rowClassName,
@@ -219,6 +241,11 @@ export const DataTableVirtual = <TData extends RowData>({
   headerClassName?: string;
   /** Height of what sticks above the header, in pixels. */
   headerTop?: number;
+  /**
+   * Gives every column its `size` whatever its classes say, and scrolls sideways when they don't
+   * fit. The columns pinned at the start stay; the last of them takes the room that is left.
+   */
+  isWidened?: boolean;
   /** A row to keep rendered while it is out of view, such as one being dragged. */
   keepKey?: string | null;
   /** Shown under a row once its `DataTableExpandButton` is pressed. */
@@ -256,90 +283,102 @@ export const DataTableVirtual = <TData extends RowData>({
     getKey: useCallback((index: number) => lines[index]?.key ?? "", [lines]),
     keepKey,
   });
-  const [headerRow, setHeaderRow] = useState<HTMLTableRowElement | null>(null);
-  const columnCount = useShownColumnCount(
-    headerRow,
-    table.getVisibleLeafColumns().length
-  );
+  const columns = table.getVisibleLeafColumns();
+  const columnsKey = columns.map(({ id }) => id).join(" ");
   const headerStyle: CSSProperties = { top: headerTop };
 
   return (
-    <table
-      aria-label={ariaLabel}
-      aria-rowcount={lines.length + 1}
-      className={TABLE_CLASS}
-      data-slot="table"
+    <SidewaysScrollArea
+      isEnabled={isWidened}
+      startInset={table.getStartTotalSize()}
     >
-      <TableHeader
-        className={cn(
-          "bg-background sticky z-10 shadow-[inset_0_-1px_0_var(--border)] [&_tr]:border-b-0",
-          headerClassName
-        )}
-        style={headerStyle}
+      <table
+        aria-label={ariaLabel}
+        aria-rowcount={lines.length + 1}
+        className={TABLE_CLASS}
+        data-slot="table"
+        data-widened={isWidened || undefined}
+        style={isWidened ? { minWidth: table.getTotalSize() } : undefined}
       >
-        {table.getHeaderGroups().map((group) => (
-          <TableRow aria-rowindex={1} key={group.id} ref={setHeaderRow}>
-            {group.headers.map((header) => (
-              <TableHead
-                aria-sort={getAriaSort(table.state.sorting, header.column.id)}
-                className={cn(
-                  "overflow-hidden",
-                  header.column.columnDef.meta?.className
-                )}
-                key={header.id}
+        <TableHeader
+          className={cn(
+            "bg-background sticky z-10 [&_tr]:border-b-0",
+            HEADER_LINE,
+            headerClassName
+          )}
+          style={headerStyle}
+        >
+          {table.getHeaderGroups().map((group) => (
+            <TableRow aria-rowindex={1} key={group.id}>
+              {group.headers.map((header) => (
+                <TableHead
+                  aria-sort={getAriaSort(table.state.sorting, header.column.id)}
+                  className={cn(
+                    cellClassName(header.column),
+                    isPinned(header.column) && [HEADER_LINE, headerClassName]
+                  )}
+                  key={header.id}
+                  style={headStyle(header.column, isWidened)}
+                >
+                  <FlexRender header={header} />
+                </TableHead>
+              ))}
+            </TableRow>
+          ))}
+        </TableHeader>
+        <TableBody {...listProps}>
+          {entries.map((entry) => {
+            if (entry.kind === "spacer") {
+              return (
+                <tr aria-hidden key={entry.key}>
+                  {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label -- a blank row */}
+                  <td
+                    colSpan={columns.length}
+                    style={{ height: entry.height }}
+                  />
+                </tr>
+              );
+            }
+            const line = lines[entry.index];
+            const row = rows[line?.row ?? -1];
+            if (line === undefined || row === undefined) {
+              return null;
+            }
+            const { ref } = itemProps(entry.index);
+            const detailId = `${tableId}-${row.id}`;
+            return line.kind === "row" ? (
+              <RowLine
+                className={rowClassName?.(row.original)}
+                columnsKey={columnsKey}
+                detailId={detailId}
+                index={entry.index}
+                isExpandable={renderDetail !== undefined}
+                isExpanded={expanded.has(row.id)}
+                key={line.key}
+                measureRef={ref}
+                onToggle={toggle}
+                row={row}
+                rowComponent={rowComponent}
+              />
+            ) : (
+              <tr
+                aria-rowindex={entry.index + 2}
+                data-index={entry.index}
+                data-item-index={entry.index}
+                id={detailId}
+                key={line.key}
+                ref={ref}
               >
-                <FlexRender header={header} />
-              </TableHead>
-            ))}
-          </TableRow>
-        ))}
-      </TableHeader>
-      <TableBody {...listProps}>
-        {entries.map((entry) => {
-          if (entry.kind === "spacer") {
-            return (
-              <tr aria-hidden key={entry.key}>
-                {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label -- a blank row */}
-                <td colSpan={columnCount} style={{ height: entry.height }} />
+                <td className="bg-muted/30 p-2" colSpan={columns.length}>
+                  <div className="sticky start-2 w-fit max-w-[calc(100cqi-(--spacing(4)))]">
+                    {renderDetail?.(row.original)}
+                  </div>
+                </td>
               </tr>
             );
-          }
-          const line = lines[entry.index];
-          const row = rows[line?.row ?? -1];
-          if (line === undefined || row === undefined) {
-            return null;
-          }
-          const { ref } = itemProps(entry.index);
-          const detailId = `${tableId}-${row.id}`;
-          return line.kind === "row" ? (
-            <RowLine
-              className={rowClassName?.(row.original)}
-              detailId={detailId}
-              index={entry.index}
-              isExpandable={renderDetail !== undefined}
-              isExpanded={expanded.has(row.id)}
-              key={line.key}
-              measureRef={ref}
-              onToggle={toggle}
-              row={row}
-              rowComponent={rowComponent}
-            />
-          ) : (
-            <tr
-              aria-rowindex={entry.index + 2}
-              data-index={entry.index}
-              data-item-index={entry.index}
-              id={detailId}
-              key={line.key}
-              ref={ref}
-            >
-              <td className="bg-muted/30 p-2" colSpan={columnCount}>
-                {renderDetail?.(row.original)}
-              </td>
-            </tr>
-          );
-        })}
-      </TableBody>
-    </table>
+          })}
+        </TableBody>
+      </table>
+    </SidewaysScrollArea>
   );
 };

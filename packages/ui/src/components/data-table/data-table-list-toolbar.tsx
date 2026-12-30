@@ -7,6 +7,7 @@ import {
   CollapsibleTrigger,
 } from "@hoh-tools/ui/components/collapsible";
 import { DataTableColumnFilter } from "@hoh-tools/ui/components/data-table/data-table-column-filter";
+import { DataTableViewOptions } from "@hoh-tools/ui/components/data-table/data-table-view-options";
 import type { DataTableInstance } from "@hoh-tools/ui/components/data-table/data-table-virtual";
 import { Input } from "@hoh-tools/ui/components/input";
 import {
@@ -105,7 +106,7 @@ const ColumnFilters = <TData extends RowData>({
     );
   });
 
-/** Search, filters and order of a list: the main filters in view, the others folded away. */
+/** Search, filters, order and columns of a list: the main filters in view, the others folded away. */
 export const DataTableListToolbar = <TData extends RowData>({
   children,
   hasOtherFilters = false,
@@ -168,9 +169,10 @@ export const DataTableListToolbar = <TData extends RowData>({
             Reset filters
           </Button>
         )}
-        <span className="ml-auto">
+        <div className="flex items-center gap-1.5">
           <SortSelect presets={sorts} table={table} />
-        </span>
+          <DataTableViewOptions table={table} />
+        </div>
       </div>
       {moreFilters.length > 0 && (
         <CollapsibleContent className="flex flex-wrap items-center gap-1.5">

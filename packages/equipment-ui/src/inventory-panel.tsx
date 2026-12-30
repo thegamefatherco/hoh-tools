@@ -57,17 +57,21 @@ export const InventoryPanel = ({
     () => reviews.toSorted((left, right) => right.fit - left.fit),
     [reviews]
   );
-  const table = useItemTable(INVENTORY_TABLE, items);
+  const { list, ref } = useItemTable(INVENTORY_TABLE, items);
 
   return (
-    <section aria-label="Items" className="flex min-w-0 flex-col gap-2">
-      <ItemToolbar setup={INVENTORY_TABLE} table={table} />
+    <section
+      aria-label="Items"
+      className="flex min-w-0 flex-col gap-2"
+      ref={ref}
+    >
+      <ItemToolbar list={list} />
       <ItemTable
         footer={(review) => <InventoryFooter review={review} />}
         label="Items"
+        list={list}
         locks={locks}
         mode={mode}
-        table={table}
         total={items.length}
       />
     </section>

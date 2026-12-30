@@ -57,7 +57,7 @@ export const LevellingPanel = ({
     () => filterLevelling(items, filters).toSorted(byGain),
     [filters, items]
   );
-  const table = useItemTable(LEVELLING_TABLE, advised);
+  const { list, ref } = useItemTable(LEVELLING_TABLE, advised);
 
   const update = (patch: Partial<LevellingFilters>): void => {
     setFilters((previous) => ({ ...previous, ...patch }));
@@ -67,6 +67,7 @@ export const LevellingPanel = ({
     <section
       aria-label="Worth levelling"
       className="flex min-w-0 flex-col gap-2"
+      ref={ref}
     >
       <ItemsHeader
         description="Levelled to max, these would beat what a hero wears now. Heroes in use come first; Later marks strong heroes without gear yet."
@@ -74,11 +75,10 @@ export const LevellingPanel = ({
       />
       <ItemToolbar
         hasOtherFilters={filters.heroId !== null || filters.plan !== "all"}
+        list={list}
         onReset={() => {
           setFilters(NO_LEVELLING_FILTERS);
         }}
-        setup={LEVELLING_TABLE}
-        table={table}
       >
         <HeroCombobox
           className="w-full @xl:w-56"
@@ -103,9 +103,9 @@ export const LevellingPanel = ({
         emptyText="Nothing to level: your heroes already wear their best pieces."
         footer={(item) => <LevellingFooter review={item} />}
         label="Worth levelling"
+        list={list}
         locks={locks}
         mode="potential"
-        table={table}
         total={items.length}
       />
     </section>
