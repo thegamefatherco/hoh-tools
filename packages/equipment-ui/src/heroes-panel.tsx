@@ -10,6 +10,7 @@ import {
   heroWeights,
 } from "@hoh-tools/equipment/data";
 import type { OwnedHero, OwnedItem } from "@hoh-tools/equipment/model";
+import type { HeroPlan, PlanOverrides } from "@hoh-tools/equipment/relevance";
 import { buildFit, buildScore } from "@hoh-tools/equipment/score";
 import type { StatMode } from "@hoh-tools/equipment/stats";
 import {
@@ -30,6 +31,7 @@ import type { HeroFilters } from "./filters.ts";
 import { formatFit, formatGain } from "./format.ts";
 import { HeroCombobox } from "./hero-combobox.tsx";
 import { HeroDetail } from "./hero-detail.tsx";
+import { PLAN_LABELS } from "./hero-plans.ts";
 import { ClassIcon, ElementIcon } from "./icons.tsx";
 import { MultiToggle } from "./multi-toggle.tsx";
 import type { MultiToggleOption } from "./multi-toggle.tsx";
@@ -71,6 +73,8 @@ interface HeroRow {
   color: string;
   currentFit: number;
   hero: OwnedHero;
+  /** Undefined for heroes the game has no recommendation for. */
+  plan: HeroPlan | undefined;
   rated: boolean;
   /** Pieces the hero wears now. */
   worn: number;
@@ -216,6 +220,11 @@ const HeroTable = ({
                   >
                     {heroName(row.hero.id)}
                   </button>
+                  {row.plan !== undefined && row.plan !== "inUse" && (
+                    <span className="text-muted-foreground hidden shrink-0 @md:inline">
+                      {PLAN_LABELS[row.plan]}
+                    </span>
+                  )}
                 </span>
               </TableCell>
               <TableCell className="text-muted-foreground hidden truncate @md:table-cell">
@@ -245,7 +254,10 @@ export const HeroesPanel = ({
   heroes,
   items,
   mode,
+  onPlansChange,
   onSelect,
+  overrides,
+  plans,
   selectedId,
   server,
 }: {
@@ -254,7 +266,12 @@ export const HeroesPanel = ({
   heroes: readonly OwnedHero[];
   items: readonly OwnedItem[];
   mode: StatMode;
+  onPlansChange: (change: (plans: PlanOverrides) => PlanOverrides) => void;
   onSelect: (heroId: string | null) => void;
+  /** The player's own plans for heroes. */
+  overrides: PlanOverrides;
+  /** Every hero's plan, the player's own included. */
+  plans: Readonly<Record<string, HeroPlan>>;
   selectedId: string | null;
   server: string | null;
 }) => {
@@ -272,6 +289,7 @@ export const HeroesPanel = ({
         color: def?.color ?? "",
         currentFit: buildFit(score, weights),
         hero,
+        plan: plans[hero.id],
         rated: Object.keys(weights).length > 0,
         worn: worn.length,
       };
@@ -284,7 +302,7 @@ export const HeroesPanel = ({
         (right.best?.gain ?? 0) - (left.best?.gain ?? 0) ||
         heroName(left.hero.id).localeCompare(heroName(right.hero.id))
     );
-  }, [builds, heroes, items, mode]);
+  }, [builds, heroes, items, mode, plans]);
 
   const visible = useMemo(
     () => rows.filter((row) => matchesHero(row.hero.id, filters)),
@@ -309,6 +327,8 @@ export const HeroesPanel = ({
         onBack={() => {
           onSelect(null);
         }}
+        onPlansChange={onPlansChange}
+        overrides={overrides}
         server={server}
       />
     );

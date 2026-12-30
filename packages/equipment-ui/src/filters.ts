@@ -5,7 +5,8 @@ import {
   heroName,
 } from "@hoh-tools/equipment/data";
 import type { OwnedItem } from "@hoh-tools/equipment/model";
-import type { ItemReview } from "@hoh-tools/equipment/review";
+import type { HeroPlan } from "@hoh-tools/equipment/relevance";
+import type { ItemReview, LevellingAdvice } from "@hoh-tools/equipment/review";
 
 import { matchesSearch } from "./team-model.ts";
 
@@ -72,6 +73,8 @@ export interface LevellingFilters extends BasicItemFilters {
   /** The hero to level items for, or null for any. */
   heroId: string | null;
   ownership: Ownership;
+  /** Items for heroes in use, for later, or both. */
+  plan: "all" | HeroPlan;
 }
 
 const NO_BASIC_FILTERS: BasicItemFilters = {
@@ -95,6 +98,7 @@ export const NO_LEVELLING_FILTERS: LevellingFilters = {
   ...NO_BASIC_FILTERS,
   heroId: null,
   ownership: "all",
+  plan: "all",
 };
 
 const matchesBasics = (item: OwnedItem, filters: BasicItemFilters): boolean =>
@@ -121,10 +125,25 @@ export const matchesSell = (
   filters: SellFilters
 ): boolean => matchesBasics(item, filters) && matchesLevel(item, filters.level);
 
-export const matchesLevelling = (
-  { item, worthLevelling }: ItemReview,
+const matchesAdvice = (
+  { heroId, plan }: LevellingAdvice,
   filters: LevellingFilters
 ): boolean =>
-  matchesBasics(item, filters) &&
-  matchesOwnership(item, filters.ownership) &&
-  (filters.heroId === null || worthLevelling?.heroId === filters.heroId);
+  (filters.heroId === null || heroId === filters.heroId) &&
+  (filters.plan === "all" || plan === filters.plan);
+
+/** The items to level for the heroes the filters let through, with only those heroes' advice. */
+export const filterLevelling = (
+  reviews: readonly ItemReview[],
+  filters: LevellingFilters
+): ItemReview[] =>
+  reviews.flatMap((review) => {
+    const worthLevelling = review.worthLevelling.filter((advice) =>
+      matchesAdvice(advice, filters)
+    );
+    return worthLevelling.length > 0 &&
+      matchesBasics(review.item, filters) &&
+      matchesOwnership(review.item, filters.ownership)
+      ? [{ ...review, worthLevelling }]
+      : [];
+  });

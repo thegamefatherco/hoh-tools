@@ -14,7 +14,7 @@ export const sellBlocker = (
     : null;
 };
 
-/** Free, unlocked sell candidates, worst fit first. */
+/** Free, unlocked sell candidates, least useful first. */
 export const sellCandidates = (review: InventoryReview): ItemReview[] =>
   review.items
     .filter(
@@ -23,7 +23,7 @@ export const sellCandidates = (review: InventoryReview): ItemReview[] =>
         item.heroId === null &&
         !reasons.includes("locked")
     )
-    .toSorted((left, right) => left.fit - right.fit);
+    .toSorted((left, right) => left.value - right.value);
 
 /** The chosen items that are still candidates. */
 export const stillSellable = (
@@ -47,9 +47,9 @@ export const countHidden = (
   return selected.filter(({ item }) => !shown.has(item.id)).length;
 };
 
-export type SellSort = "embers" | "fit" | "level" | "rarity";
+export type SellSort = "embers" | "fit" | "level" | "rarity" | "value";
 
-/** Ties keep the order of the candidates: worst fit first. */
+/** Ties keep the order of the candidates: least useful first. */
 export const SELL_SORTERS: Readonly<
   Record<SellSort, (left: ItemReview, right: ItemReview) => number>
 > = {
@@ -57,6 +57,7 @@ export const SELL_SORTERS: Readonly<
   fit: (left, right) => left.fit - right.fit,
   level: (left, right) => left.item.level - right.item.level,
   rarity: (left, right) => left.item.rarity - right.item.rarity,
+  value: (left, right) => left.value - right.value,
 };
 
 export interface SaleSummary {

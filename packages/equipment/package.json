@@ -8,6 +8,7 @@
     "./data": "./src/data.ts",
     "./icons": "./src/icons.ts",
     "./model": "./src/model.ts",
+    "./relevance": "./src/relevance.ts",
     "./review": "./src/review.ts",
     "./score": "./src/score.ts",
     "./snapshot": "./src/snapshot.ts",

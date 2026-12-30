@@ -19,6 +19,8 @@ const entry = (
   patch: Partial<ItemReview> = {}
 ): ItemReview => ({
   bestHeroId: null,
+  bestHeroPlan: null,
+  betterOwned: 0,
   fit: 0,
   item: {
     heroId: null,
@@ -34,8 +36,9 @@ const entry = (
   reasons: [],
   sellEmbers: 30,
   thumbsUp: false,
+  value: 0,
   verdict: "sell",
-  worthLevelling: null,
+  worthLevelling: [],
   ...patch,
 });
 
@@ -45,6 +48,7 @@ const reviewOf = (items: ItemReview[]): InventoryReview => ({
   count: items.length,
   items,
   overCap: 0,
+  plans: { Menes: "inUse" },
   sellCount: 0,
   sellEmbers: 0,
 });
@@ -59,11 +63,11 @@ describe("sellBlocker", () => {
 });
 
 describe("sellCandidates", () => {
-  test("only free, unlocked sell verdicts, worst fit first", () => {
+  test("only free, unlocked sell verdicts, least useful first", () => {
     const candidates = sellCandidates(
       reviewOf([
-        entry("good", {}, { fit: 0.5 }),
-        entry("bad", {}, { fit: 0.1 }),
+        entry("good", {}, { fit: 0.4, value: 0.4 }),
+        entry("bad", {}, { fit: 0.5, value: 0.1 }),
         entry("kept", {}, { verdict: "keeper" }),
         entry("worn", { heroId: "Menes" }),
         entry("locked", {}, { reasons: ["locked"] }),
@@ -108,17 +112,22 @@ describe("selecting with filters on", () => {
 });
 
 describe("SELL_SORTERS", () => {
-  const plain = entry("plain", { level: 3, rarity: 2 }, { fit: 0.4 });
+  const plain = entry(
+    "plain",
+    { level: 3, rarity: 2 },
+    { fit: 0.4, value: 0.1 }
+  );
   const rich = entry(
     "rich",
     { level: 1, rarity: 5 },
-    { fit: 0.2, sellEmbers: 500 }
+    { fit: 0.2, sellEmbers: 500, value: 0.2 }
   );
   const order = (sort: keyof typeof SELL_SORTERS): string[] =>
     [plain, rich].toSorted(SELL_SORTERS[sort]).map(({ item }) => item.id);
 
   test("each puts the easiest to let go, or the most embers, first", () => {
     expect(order("fit")).toEqual(["rich", "plain"]);
+    expect(order("value")).toEqual(["plain", "rich"]);
     expect(order("embers")).toEqual(["rich", "plain"]);
     expect(order("rarity")).toEqual(["plain", "rich"]);
     expect(order("level")).toEqual(["rich", "plain"]);

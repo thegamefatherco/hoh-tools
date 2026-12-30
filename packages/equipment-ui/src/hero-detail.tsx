@@ -7,6 +7,8 @@ import {
   heroName,
 } from "@hoh-tools/equipment/data";
 import type { OwnedHero, OwnedItem } from "@hoh-tools/equipment/model";
+import { automaticPlan } from "@hoh-tools/equipment/relevance";
+import type { PlanOverrides } from "@hoh-tools/equipment/relevance";
 import {
   bestBuildScore,
   buildFit,
@@ -14,6 +16,7 @@ import {
 } from "@hoh-tools/equipment/score";
 import type { StatMode } from "@hoh-tools/equipment/stats";
 import { activeSets } from "@hoh-tools/equipment/stats";
+import { FALLBACK_MODE, heroTier } from "@hoh-tools/equipment/strength";
 import { Button } from "@hoh-tools/ui/components/button";
 import { cn } from "@hoh-tools/ui/lib/utils";
 import { ArrowLeft, Eraser } from "lucide-react";
@@ -30,6 +33,8 @@ import { planEquip } from "./equip-plan.ts";
 import { formatFit, formatGain, formatScore } from "./format.ts";
 import { optimizeHero } from "./hero-optimizer-model.ts";
 import type { HeroEncounter, HeroSetup } from "./hero-optimizer-model.ts";
+import { PLAN_LABELS, planChoice, setPlanChoice } from "./hero-plans.ts";
+import type { PlanChoice } from "./hero-plans.ts";
 import { ClassIcon, ElementIcon } from "./icons.tsx";
 import { TakingOption, TuningToggles } from "./optimizer-options.tsx";
 import { StatPriorityEditor } from "./stat-priority-editor.tsx";
@@ -121,7 +126,62 @@ const HeroHeading = ({
       <h3 className="text-sm font-semibold">{heroName(hero.id)}</h3>
       <span className="text-muted-foreground flex items-center gap-1">
         <ClassIcon classId={def?.class ?? ""} size={ICON_SIZE} />
-        {className(def?.class ?? "")} · Lv {hero.level}
+        <span title="The tier is from the game's hero list for the campaign">
+          {className(def?.class ?? "")} · Lv {hero.level} · Tier{" "}
+          {heroTier(hero, FALLBACK_MODE)}
+        </span>
+      </span>
+    </div>
+  );
+};
+
+/** Whether items are kept for the hero, instead of offered for sale. */
+const PlanPicker = ({
+  hero,
+  onChange,
+  overrides,
+  wearsGear,
+}: {
+  hero: OwnedHero;
+  onChange: (change: (plans: PlanOverrides) => PlanOverrides) => void;
+  overrides: PlanOverrides;
+  wearsGear: boolean;
+}) => {
+  const automatic = PLAN_LABELS[automaticPlan(hero, wearsGear)];
+  const options: readonly {
+    description: string;
+    id: PlanChoice;
+    label: string;
+  }[] = [
+    {
+      description: "In use with gear on, else by the hero's campaign tier",
+      id: "auto",
+      label: `Automatic (${automatic})`,
+    },
+    {
+      description: "Keep the best items for this hero",
+      id: "later",
+      label: PLAN_LABELS.later,
+    },
+    {
+      description: "Keep no spare items for this hero",
+      id: "unlikely",
+      label: PLAN_LABELS.unlikely,
+    },
+  ];
+  return (
+    <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+      <span className="text-muted-foreground font-medium">Plan</span>
+      <Segmented
+        label="Plan"
+        onChange={(choice) => {
+          onChange((plans) => setPlanChoice(plans, hero.id, choice));
+        }}
+        options={options}
+        value={planChoice(overrides, hero.id)}
+      />
+      <span className="text-muted-foreground">
+        Decides whether spare items are kept for this hero or offered for sale.
       </span>
     </div>
   );
@@ -186,6 +246,8 @@ export const HeroDetail = ({
   items,
   mode,
   onBack,
+  onPlansChange,
+  overrides,
   server,
 }: {
   equipping: Equipping | null;
@@ -193,6 +255,9 @@ export const HeroDetail = ({
   items: readonly OwnedItem[];
   mode: StatMode;
   onBack: () => void;
+  onPlansChange: (change: (plans: PlanOverrides) => PlanOverrides) => void;
+  /** The player's own plans for heroes. */
+  overrides: PlanOverrides;
   server: string | null;
 }) => {
   const [setup, update] = useHeroSetup(server);
@@ -209,6 +274,12 @@ export const HeroDetail = ({
   return (
     <div className="flex flex-col gap-4">
       <HeroHeading hero={hero} onBack={onBack} />
+      <PlanPicker
+        hero={hero}
+        onChange={onPlansChange}
+        overrides={overrides}
+        wearsGear={current.length > 0}
+      />
       <section aria-label="Optimize" className="flex flex-col gap-3">
         <div className="flex flex-wrap items-end gap-2">
           <div className="min-w-64 flex-1">

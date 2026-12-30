@@ -22,6 +22,7 @@ import { SellPanel } from "./sell-panel.tsx";
 import type { Selling } from "./sell-panel.tsx";
 import { useEquipRun } from "./use-equip-run.ts";
 import type { EquipRun } from "./use-equip-run.ts";
+import { useHeroPlans } from "./use-hero-plans.ts";
 import { useLockToggles } from "./use-lock-toggles.ts";
 
 type View = "heroes" | "inventory" | "levelling" | "sell";
@@ -140,9 +141,15 @@ export const EquipmentAdvisor = ({
     }),
     [snapshot]
   );
+  const [overrides, updateOverrides] = useHeroPlans(server);
   const review = useMemo(
-    () => reviewInventory(items, heroes, { locked: snapshot?.locked, mode }),
-    [heroes, items, mode, snapshot?.locked]
+    () =>
+      reviewInventory(items, heroes, {
+        locked: snapshot?.locked,
+        mode,
+        plans: overrides,
+      }),
+    [heroes, items, mode, overrides, snapshot?.locked]
   );
   const locks = useLockToggles({
     actions,
@@ -233,7 +240,10 @@ export const EquipmentAdvisor = ({
               heroes={heroes}
               items={items}
               mode={mode}
+              onPlansChange={updateOverrides}
               onSelect={setHeroId}
+              overrides={overrides}
+              plans={review.plans}
               selectedId={heroId}
               server={server}
             />

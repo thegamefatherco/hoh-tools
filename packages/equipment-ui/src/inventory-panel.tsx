@@ -1,4 +1,3 @@
-import { heroName } from "@hoh-tools/equipment/data";
 import type { ItemReview } from "@hoh-tools/equipment/review";
 import type { StatMode } from "@hoh-tools/equipment/stats";
 import { cn } from "@hoh-tools/ui/lib/utils";
@@ -8,6 +7,7 @@ import { useMemo, useState } from "react";
 import { matchesItem, NO_ITEM_FILTERS } from "./filters.ts";
 import type { ItemFilters, Verdict } from "./filters.ts";
 import { formatFit } from "./format.ts";
+import { plannedHeroName } from "./hero-plans.ts";
 import { Embers } from "./icons.tsx";
 import {
   BasicFilters,
@@ -49,7 +49,8 @@ const InventoryFooter = ({ review }: { review: ItemReview }) => (
   <>
     {review.bestHeroId !== null && (
       <span className="min-w-0 truncate">
-        Best for {heroName(review.bestHeroId)} · {formatFit(review.fit)}
+        Best for {plannedHeroName(review.bestHeroId, review.bestHeroPlan)} ·{" "}
+        {formatFit(review.fit)}
       </span>
     )}
     {review.thumbsUp && (

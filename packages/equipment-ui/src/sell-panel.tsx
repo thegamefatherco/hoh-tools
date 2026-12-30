@@ -1,4 +1,4 @@
-import { heroName, itemName } from "@hoh-tools/equipment/data";
+import { itemName } from "@hoh-tools/equipment/data";
 import type { InventoryReview, ItemReview } from "@hoh-tools/equipment/review";
 import type { StatMode } from "@hoh-tools/equipment/stats";
 import { Button } from "@hoh-tools/ui/components/button";
@@ -9,6 +9,7 @@ import { useMemo, useState } from "react";
 import { matchesSell, NO_SELL_FILTERS } from "./filters.ts";
 import type { LevelRange, SellFilters } from "./filters.ts";
 import { formatEmbers, formatFit } from "./format.ts";
+import { plannedHeroName } from "./hero-plans.ts";
 import { Embers } from "./icons.tsx";
 import {
   BasicFilters,
@@ -39,6 +40,7 @@ const LEVEL_OPTIONS: readonly SelectOption<LevelRange>[] = [
   { label: "Above level 1", value: "levelled" },
 ];
 const SORT_OPTIONS: readonly SelectOption<SellSort>[] = [
+  { label: "Least useful first", value: "value" },
   { label: "Worst fit first", value: "fit" },
   { label: "Most embers", value: "embers" },
   { label: "Lowest rarity", value: "rarity" },
@@ -73,9 +75,18 @@ const SellFooter = ({ review }: { review: ItemReview }) => (
   <>
     <Embers embers={review.sellEmbers} />
     {review.bestHeroId !== null && (
-      <span className="min-w-0 truncate">
-        At best {formatFit(review.fit)} for {heroName(review.bestHeroId)}
-      </span>
+      <>
+        <span className="min-w-0 truncate">
+          {plannedHeroName(review.bestHeroId, review.bestHeroPlan)}:{" "}
+          {formatFit(review.fit)} at max
+        </span>
+        <span
+          className="tabular-nums"
+          title="Items you own for the same slot that suit this hero better, all levelled to max"
+        >
+          {review.betterOwned} better owned
+        </span>
+      </>
     )}
   </>
 );
@@ -152,7 +163,7 @@ export const SellPanel = ({
   selling: Selling | null;
 }) => {
   const [filters, setFilters] = useState<SellFilters>(NO_SELL_FILTERS);
-  const [sort, setSort] = useState<SellSort>("fit");
+  const [sort, setSort] = useState<SellSort>("value");
   /** Kept when a filter hides an item, so a selection can be put together from several filters. */
   const [chosen, setChosen] = useState(NOTHING);
   /** The items under review in the dialog; null while it is closed. */
@@ -213,7 +224,7 @@ export const SellPanel = ({
         label="Sell candidates"
       >
         <ItemsHeader
-          description={`Not in any hero's top builds or best pieces for their slot, even levelled to max, and not locked. Selling all returns ${formatEmbers(summarizeSale(candidates).embers)} embers.`}
+          description={`Not worn, not locked, and not in the top builds or best pieces of any hero in use or for later, even levelled to max. Selling all returns ${formatEmbers(summarizeSale(candidates).embers)} embers.`}
           title="Sell candidates"
         />
         {selling !== null && selling.blocker !== null && (

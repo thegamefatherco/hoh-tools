@@ -1,12 +1,12 @@
-import { heroName } from "@hoh-tools/equipment/data";
 import type { OwnedHero } from "@hoh-tools/equipment/model";
 import type { InventoryReview, ItemReview } from "@hoh-tools/equipment/review";
 import { useMemo, useState } from "react";
 
-import { matchesLevelling, NO_LEVELLING_FILTERS } from "./filters.ts";
+import { filterLevelling, NO_LEVELLING_FILTERS } from "./filters.ts";
 import type { LevellingFilters } from "./filters.ts";
 import { formatFit } from "./format.ts";
 import { HeroCombobox } from "./hero-combobox.tsx";
+import { PLAN_LABELS, plannedHeroName } from "./hero-plans.ts";
 import {
   BasicFilters,
   Field,
@@ -27,6 +27,11 @@ import { LockButton } from "./lock-button.tsx";
 import { pickableHeroes } from "./team-model.ts";
 import type { LockToggles } from "./use-lock-toggles.ts";
 
+const PLAN_OPTIONS: readonly SelectOption<LevellingFilters["plan"]>[] = [
+  { label: "In use or later", value: "all" },
+  { label: PLAN_LABELS.inUse, value: "inUse" },
+  { label: PLAN_LABELS.later, value: "later" },
+];
 const SORT_OPTIONS: readonly SelectOption<LevellingSort>[] = [
   { label: "Biggest gain first", value: "gain" },
   { label: "Fewest levels to max", value: "levels" },
@@ -35,13 +40,12 @@ const SORT_OPTIONS: readonly SelectOption<LevellingSort>[] = [
 ];
 
 const LevellingFooter = ({ review }: { review: ItemReview }) =>
-  review.worthLevelling === null ? null : (
-    <span className="min-w-0 truncate">
-      {heroName(review.worthLevelling.heroId)}:{" "}
-      {formatFit(review.worthLevelling.currentFit)} now →{" "}
-      {formatFit(review.worthLevelling.potentialFit)} at max
+  review.worthLevelling.map(({ currentFit, heroId, plan, potentialFit }) => (
+    <span className="min-w-0 basis-full truncate" key={heroId}>
+      {plannedHeroName(heroId, plan)}: {formatFit(currentFit)} now →{" "}
+      {formatFit(potentialFit)} at max
     </span>
-  );
+  ));
 
 /** Items that would beat what a hero wears now, once levelled to max. */
 export const LevellingPanel = ({
@@ -63,10 +67,7 @@ export const LevellingPanel = ({
     return pickableHeroes(heroes).filter((hero) => ids.has(hero.id));
   }, [heroes, items]);
   const visible = useMemo(
-    () =>
-      items
-        .filter((item) => matchesLevelling(item, filters))
-        .toSorted(LEVELLING_SORTERS[sort]),
+    () => filterLevelling(items, filters).toSorted(LEVELLING_SORTERS[sort]),
     [filters, items, sort]
   );
 
@@ -97,6 +98,14 @@ export const LevellingPanel = ({
           onChange={update}
         >
           <SelectFilter
+            label="Heroes in use or for later"
+            onChange={(plan) => {
+              update({ plan });
+            }}
+            options={PLAN_OPTIONS}
+            value={filters.plan}
+          />
+          <SelectFilter
             label="Worn or free"
             onChange={(ownership) => {
               update({ ownership });
@@ -115,7 +124,7 @@ export const LevellingPanel = ({
       label="Worth levelling"
     >
       <ItemsHeader
-        description="Levelled to max, these would beat what their best hero wears now."
+        description="Levelled to max, these would beat what a hero wears now. Heroes in use come first; Later marks strong heroes without gear yet."
         title="Worth levelling"
       />
       <ItemResults

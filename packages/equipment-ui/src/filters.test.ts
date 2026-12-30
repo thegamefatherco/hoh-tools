@@ -5,9 +5,9 @@ import type { OwnedItem } from "@hoh-tools/equipment/model";
 import type { ItemReview } from "@hoh-tools/equipment/review";
 
 import {
+  filterLevelling,
   matchesHero,
   matchesItem,
-  matchesLevelling,
   matchesSell,
   NO_HERO_FILTERS,
   NO_ITEM_FILTERS,
@@ -15,6 +15,7 @@ import {
   NO_SELL_FILTERS,
   toggle,
 } from "./filters.ts";
+import type { LevellingFilters } from "./filters.ts";
 
 const item = (patch: Partial<OwnedItem>): OwnedItem => ({
   heroId: null,
@@ -33,13 +34,16 @@ const review = (
   verdict: ItemReview["verdict"] = "keeper"
 ): ItemReview => ({
   bestHeroId: null,
+  bestHeroPlan: null,
+  betterOwned: 0,
   fit: 0,
   item: item(patch),
   reasons: [],
   sellEmbers: 0,
   thumbsUp: false,
+  value: 0,
   verdict,
-  worthLevelling: null,
+  worthLevelling: [],
 });
 
 describe("toggle", () => {
@@ -157,23 +161,43 @@ describe("matchesSell", () => {
   });
 });
 
-describe("matchesLevelling", () => {
-  test("filters by the hero to level for, not the one wearing the item", () => {
-    const entry: ItemReview = {
-      ...review({ heroId: "Leonidas" }),
-      worthLevelling: {
+describe("filterLevelling", () => {
+  const entry: ItemReview = {
+    ...review({}),
+    worthLevelling: [
+      {
         currentFit: 0.1,
         heroId: "WilliamTell",
+        plan: "inUse",
         potentialFit: 0.5,
       },
-    };
-    const forHero = (heroId: string): boolean =>
-      matchesLevelling(entry, { ...NO_LEVELLING_FILTERS, heroId });
-    expect(matchesLevelling(entry, NO_LEVELLING_FILTERS)).toBe(true);
-    expect(forHero("WilliamTell")).toBe(true);
-    expect(forHero("Leonidas")).toBe(false);
-    expect(
-      matchesLevelling(entry, { ...NO_LEVELLING_FILTERS, ownership: "free" })
-    ).toBe(false);
+      {
+        currentFit: 0,
+        heroId: "JaneAusten",
+        plan: "later",
+        potentialFit: 0.6,
+      },
+    ],
+  };
+  const heroesLeft = (patch: Partial<LevellingFilters>): string[] =>
+    filterLevelling([entry], { ...NO_LEVELLING_FILTERS, ...patch }).flatMap(
+      ({ worthLevelling }) => worthLevelling.map(({ heroId }) => heroId)
+    );
+
+  test("without filters, every hero's advice stays", () => {
+    expect(heroesLeft({})).toEqual(["WilliamTell", "JaneAusten"]);
+  });
+
+  test("by hero and by plan, only the advice asked for is left", () => {
+    expect(heroesLeft({ heroId: "JaneAusten" })).toEqual(["JaneAusten"]);
+    expect(heroesLeft({ plan: "inUse" })).toEqual(["WilliamTell"]);
+    expect(heroesLeft({ plan: "later" })).toEqual(["JaneAusten"]);
+    expect(heroesLeft({ heroId: "WilliamTell", plan: "later" })).toEqual([]);
+    expect(heroesLeft({ heroId: "Leonidas" })).toEqual([]);
+  });
+
+  test("by the item itself", () => {
+    expect(heroesLeft({ ownership: "equipped" })).toEqual([]);
+    expect(heroesLeft({ slots: ["Ring"] })).toEqual([]);
   });
 });
