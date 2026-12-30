@@ -1,51 +1,32 @@
-import { itemName } from "@hoh-tools/equipment/data";
 import type { InventoryReview, ItemReview } from "@hoh-tools/equipment/review";
 import type { StatMode } from "@hoh-tools/equipment/stats";
 import { Button } from "@hoh-tools/ui/components/button";
-import { Checkbox } from "@hoh-tools/ui/components/checkbox";
 import { Progress } from "@hoh-tools/ui/components/progress";
-import { useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
+import type { Ref } from "react";
 
-import { matchesSell, NO_SELL_FILTERS } from "./filters.ts";
-import type { LevelRange, SellFilters } from "./filters.ts";
 import { formatEmbers, formatFit } from "./format.ts";
 import { plannedHeroName } from "./hero-plans.ts";
 import { Embers } from "./icons.tsx";
+import { SELL_TABLE } from "./item-columns.tsx";
 import {
-  BasicFilters,
-  FilterLayout,
-  ItemResults,
   ItemsHeader,
-  SelectFilter,
-} from "./item-filters.tsx";
-import type { SelectOption } from "./item-filters.tsx";
-import { LockButton } from "./lock-button.tsx";
+  ItemTable,
+  ItemToolbar,
+  useItemTable,
+} from "./item-table.tsx";
 import { SellDialog } from "./sell-dialog.tsx";
 import {
   countHidden,
-  SELL_SORTERS,
   sellCandidates,
   stillSellable,
   summarizeSale,
   withChosen,
 } from "./sell-model.ts";
-import type { SellSort } from "./sell-model.ts";
+import { useHeight } from "./use-height.ts";
 import type { LockToggles } from "./use-lock-toggles.ts";
 
 const PERCENT = 100;
-
-const LEVEL_OPTIONS: readonly SelectOption<LevelRange>[] = [
-  { label: "Any level", value: "all" },
-  { label: "Level 1 only", value: "first" },
-  { label: "Above level 1", value: "levelled" },
-];
-const SORT_OPTIONS: readonly SelectOption<SellSort>[] = [
-  { label: "Least useful first", value: "value" },
-  { label: "Worst fit first", value: "fit" },
-  { label: "Most embers", value: "embers" },
-  { label: "Lowest rarity", value: "rarity" },
-  { label: "Lowest level", value: "level" },
-];
 
 /** Selling items, when the game can be told. */
 export interface Selling {
@@ -95,18 +76,23 @@ const SellBar = ({
   onClear,
   onReview,
   onSelectShown,
+  ref,
   selected,
   visible,
 }: {
   onClear: () => void;
   onReview: () => void;
   onSelectShown: () => void;
+  ref: Ref<HTMLDivElement>;
   selected: readonly ItemReview[];
   visible: readonly ItemReview[];
 }) => {
   const hidden = countHidden(selected, visible);
   return (
-    <div className="bg-background/95 border-border sticky top-0 z-10 flex flex-wrap items-center gap-2 border p-2 backdrop-blur">
+    <div
+      className="bg-background border-border sticky top-0 z-20 flex flex-wrap items-center gap-2 border p-2"
+      ref={ref}
+    >
       <span
         className="flex flex-wrap items-center gap-x-2 tabular-nums"
         role="status"
@@ -162,21 +148,15 @@ export const SellPanel = ({
   review: InventoryReview;
   selling: Selling | null;
 }) => {
-  const [filters, setFilters] = useState<SellFilters>(NO_SELL_FILTERS);
-  const [sort, setSort] = useState<SellSort>("value");
   /** Kept when a filter hides an item, so a selection can be put together from several filters. */
   const [chosen, setChosen] = useState(NOTHING);
   /** The items under review in the dialog; null while it is closed. */
   const [reviewed, setReviewed] = useState<ReadonlySet<string> | null>(null);
 
   const candidates = useMemo(() => sellCandidates(review), [review]);
-  const visible = useMemo(
-    () =>
-      candidates
-        .filter((item) => matchesSell(item, filters))
-        .toSorted(SELL_SORTERS[sort]),
-    [candidates, filters, sort]
-  );
+  const table = useItemTable(SELL_TABLE, candidates);
+  const { rows } = table.getFilteredRowModel();
+  const visible = useMemo(() => rows.map(({ original }) => original), [rows]);
   const selected = useMemo(
     () => stillSellable(chosen, candidates),
     [candidates, chosen]
@@ -184,10 +164,7 @@ export const SellPanel = ({
   const canSell =
     selling !== null && selling.blocker === null && candidates.length > 0;
 
-  const update = (patch: Partial<SellFilters>): void => {
-    setFilters((previous) => ({ ...previous, ...patch }));
-  };
-  const choose = (itemId: string, isChosen: boolean): void => {
+  const choose = useCallback((itemId: string, isChosen: boolean): void => {
     setChosen((current) => {
       const next = new Set(current);
       if (isChosen) {
@@ -197,36 +174,25 @@ export const SellPanel = ({
       }
       return next;
     });
-  };
+  }, []);
+  const selection = useMemo(
+    () => (canSell ? { chosen, onChoose: choose } : null),
+    [canSell, choose, chosen]
+  );
+  const { height: barHeight, ref: barRef } = useHeight();
 
   return (
     <div className="flex flex-col gap-4">
       <InventorySpace review={review} />
-      <FilterLayout
-        filters={
-          <BasicFilters filters={filters} onChange={update}>
-            <SelectFilter
-              label="Level"
-              onChange={(level) => {
-                update({ level });
-              }}
-              options={LEVEL_OPTIONS}
-              value={filters.level}
-            />
-            <SelectFilter
-              label="Sort"
-              onChange={setSort}
-              options={SORT_OPTIONS}
-              value={sort}
-            />
-          </BasicFilters>
-        }
-        label="Sell candidates"
+      <section
+        aria-label="Sell candidates"
+        className="flex min-w-0 flex-col gap-2"
       >
         <ItemsHeader
           description={`Not worn, not locked, and not in the top builds or best pieces of any hero in use or for later, even levelled to max. Selling all returns ${formatEmbers(summarizeSale(candidates).embers)} embers.`}
           title="Sell candidates"
         />
+        <ItemToolbar setup={SELL_TABLE} table={table} />
         {selling !== null && selling.blocker !== null && (
           <p className="text-amber-700 dark:text-amber-400">
             {selling.blocker}
@@ -243,36 +209,23 @@ export const SellPanel = ({
             onSelectShown={() => {
               setChosen((current) => withChosen(current, visible));
             }}
+            ref={barRef}
             selected={selected}
             visible={visible}
           />
         )}
-        <ItemResults
+        <ItemTable
           emptyText="Nothing to sell: every item is worth keeping."
           footer={(item) => <SellFooter review={item} />}
-          headerAction={
-            locks === null && !canSell
-              ? undefined
-              : ({ item }) => (
-                  <span className="flex items-center gap-1.5">
-                    {locks !== null && <LockButton item={item} locks={locks} />}
-                    {canSell && (
-                      <Checkbox
-                        aria-label={`Select ${itemName(item.set, item.slot)} to sell`}
-                        checked={chosen.has(item.id)}
-                        onCheckedChange={(checked) => {
-                          choose(item.id, checked);
-                        }}
-                      />
-                    )}
-                  </span>
-                )
-          }
+          headerTop={barHeight}
+          label="Sell candidates"
+          locks={locks}
           mode={mode}
-          reviews={visible}
+          selection={selection}
+          table={table}
           total={candidates.length}
         />
-      </FilterLayout>
+      </section>
       {canSell && reviewed !== null && (
         <SellDialog
           candidates={candidates}

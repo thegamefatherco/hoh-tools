@@ -6,6 +6,7 @@ import {
   mergeIndexes,
   optionRowsOf,
   rowCountOf,
+  tableLines,
 } from "./virtual-rows";
 import type { GridEntry, VirtualRow } from "./virtual-rows";
 
@@ -110,4 +111,15 @@ test("activeLabelRow is the last label at or above the top row", () => {
   expect(activeLabelRow([0, 3, 9], 0)).toBe(0);
   expect(activeLabelRow([0, 3, 9], 8)).toBe(3);
   expect(activeLabelRow([2], 1)).toBeNull();
+});
+
+describe("tableLines", () => {
+  test("an expanded row is followed by its details, with a key of their own", () => {
+    expect(tableLines(["a", "b", "c"], new Set(["b", "gone"]))).toEqual([
+      { key: "a", kind: "row", row: 0 },
+      { key: "b", kind: "row", row: 1 },
+      { key: "b:detail", kind: "detail", row: 1 },
+      { key: "c", kind: "row", row: 2 },
+    ]);
+  });
 });

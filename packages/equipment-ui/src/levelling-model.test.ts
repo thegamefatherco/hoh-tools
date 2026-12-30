@@ -1,6 +1,5 @@
 import { describe, expect, test } from "bun:test";
 
-import { maxLevel } from "@hoh-tools/equipment/data";
 import { reviewInventory } from "@hoh-tools/equipment/review";
 
 import {
@@ -8,7 +7,6 @@ import {
   FIXTURE_ITEMS,
 } from "../../equipment/tests/fixture.ts";
 import {
-  LEVELLING_SORTERS,
   levellingGain,
   levellingHeroIds,
   levellingItems,
@@ -43,24 +41,5 @@ describe("levellingItems", () => {
         worthLevelling.every(({ heroId }) => ids.has(heroId))
       )
     ).toBe(true);
-  });
-});
-
-describe("LEVELLING_SORTERS", () => {
-  test("fewest levels to max, best fit and highest rarity come first", () => {
-    const levels = ITEMS.toSorted(LEVELLING_SORTERS.levels);
-    expect(
-      isSorted(levels.map(({ item }) => maxLevel(item.rarity) - item.level))
-    ).toBe(true);
-    const fits = ITEMS.toSorted(LEVELLING_SORTERS.fit);
-    expect(
-      isSorted(
-        fits.map(
-          ({ worthLevelling }) => -(worthLevelling[0]?.potentialFit ?? 0)
-        )
-      )
-    ).toBe(true);
-    const rarities = ITEMS.toSorted(LEVELLING_SORTERS.rarity);
-    expect(isSorted(rarities.map(({ item }) => -item.rarity))).toBe(true);
   });
 });

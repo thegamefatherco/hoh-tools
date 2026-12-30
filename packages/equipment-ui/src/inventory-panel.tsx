@@ -2,48 +2,14 @@ import type { ItemReview } from "@hoh-tools/equipment/review";
 import type { StatMode } from "@hoh-tools/equipment/stats";
 import { cn } from "@hoh-tools/ui/lib/utils";
 import { ThumbsUp } from "lucide-react";
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
 
-import { matchesItem, NO_ITEM_FILTERS } from "./filters.ts";
-import type { ItemFilters, Verdict } from "./filters.ts";
 import { formatFit } from "./format.ts";
 import { plannedHeroName } from "./hero-plans.ts";
 import { Embers } from "./icons.tsx";
-import {
-  BasicFilters,
-  FilterLayout,
-  ItemResults,
-  OWNERSHIP_OPTIONS,
-  SelectFilter,
-} from "./item-filters.tsx";
-import type { SelectOption } from "./item-filters.tsx";
-import { LockButton } from "./lock-button.tsx";
+import { INVENTORY_TABLE } from "./item-columns.tsx";
+import { ItemTable, ItemToolbar, useItemTable } from "./item-table.tsx";
 import type { LockToggles } from "./use-lock-toggles.ts";
-
-type SortKey = "fit" | "level" | "rarity" | "sell";
-
-const SORTERS: Record<
-  SortKey,
-  (left: ItemReview, right: ItemReview) => number
-> = {
-  fit: (left, right) => right.fit - left.fit,
-  level: (left, right) => right.item.level - left.item.level,
-  rarity: (left, right) =>
-    right.item.rarity - left.item.rarity || right.item.level - left.item.level,
-  sell: (left, right) => right.sellEmbers - left.sellEmbers,
-};
-
-const VERDICT_OPTIONS: readonly SelectOption<Verdict>[] = [
-  { label: "Keep or sell", value: "all" },
-  { label: "Keepers", value: "keeper" },
-  { label: "Sell candidates", value: "sell" },
-];
-const SORT_OPTIONS: readonly SelectOption<SortKey>[] = [
-  { label: "Best fit first", value: "fit" },
-  { label: "Highest rarity", value: "rarity" },
-  { label: "Highest level", value: "level" },
-  { label: "Most embers", value: "sell" },
-];
 
 const InventoryFooter = ({ review }: { review: ItemReview }) => (
   <>
@@ -87,62 +53,23 @@ export const InventoryPanel = ({
   mode: StatMode;
   reviews: readonly ItemReview[];
 }) => {
-  const [filters, setFilters] = useState<ItemFilters>(NO_ITEM_FILTERS);
-  const [sort, setSort] = useState<SortKey>("fit");
-
-  const visible = useMemo(
-    () =>
-      reviews
-        .filter((review) => matchesItem(review, filters))
-        .toSorted(SORTERS[sort]),
-    [filters, reviews, sort]
+  const items = useMemo(
+    () => reviews.toSorted((left, right) => right.fit - left.fit),
+    [reviews]
   );
-
-  const update = (patch: Partial<ItemFilters>): void => {
-    setFilters((previous) => ({ ...previous, ...patch }));
-  };
+  const table = useItemTable(INVENTORY_TABLE, items);
 
   return (
-    <FilterLayout
-      filters={
-        <BasicFilters filters={filters} onChange={update}>
-          <SelectFilter
-            label="Worn or free"
-            onChange={(ownership) => {
-              update({ ownership });
-            }}
-            options={OWNERSHIP_OPTIONS}
-            value={filters.ownership}
-          />
-          <SelectFilter
-            label="Verdict"
-            onChange={(verdict) => {
-              update({ verdict });
-            }}
-            options={VERDICT_OPTIONS}
-            value={filters.verdict}
-          />
-          <SelectFilter
-            label="Sort"
-            onChange={setSort}
-            options={SORT_OPTIONS}
-            value={sort}
-          />
-        </BasicFilters>
-      }
-      label="Items"
-    >
-      <ItemResults
+    <section aria-label="Items" className="flex min-w-0 flex-col gap-2">
+      <ItemToolbar setup={INVENTORY_TABLE} table={table} />
+      <ItemTable
         footer={(review) => <InventoryFooter review={review} />}
-        headerAction={
-          locks === null
-            ? undefined
-            : ({ item }) => <LockButton item={item} locks={locks} />
-        }
+        label="Items"
+        locks={locks}
         mode={mode}
-        reviews={visible}
-        total={reviews.length}
+        table={table}
+        total={items.length}
       />
-    </FilterLayout>
+    </section>
   );
 };

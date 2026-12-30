@@ -19,6 +19,7 @@
     "@dnd-kit/utilities": "^3.2.2",
     "@hoh-tools/city-layout": "workspace:*",
     "@hoh-tools/ui": "workspace:*",
+    "@tanstack/react-table": "^9.3.8",
     "lucide-react": "^1.56.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"

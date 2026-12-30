@@ -125,3 +125,25 @@ export const activeLabelRow = (
   labelRows: readonly number[],
   firstVisible: number
 ): number | null => labelRows.findLast((row) => row <= firstVisible) ?? null;
+
+/** A line of a table: a row, or the details shown under an expanded one. */
+export interface TableLine {
+  key: string;
+  kind: "detail" | "row";
+  /** Which row it belongs to. */
+  row: number;
+}
+
+/** The lines of a table, with a detail line after each expanded row. */
+export const tableLines = (
+  rowIds: readonly string[],
+  expanded: ReadonlySet<string>
+): TableLine[] =>
+  rowIds.flatMap((id, row): TableLine[] =>
+    expanded.has(id)
+      ? [
+          { key: id, kind: "row", row },
+          { key: `${id}:detail`, kind: "detail", row },
+        ]
+      : [{ key: id, kind: "row", row }]
+  );

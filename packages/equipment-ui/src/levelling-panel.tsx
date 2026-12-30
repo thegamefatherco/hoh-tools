@@ -7,23 +7,16 @@ import type { LevellingFilters } from "./filters.ts";
 import { formatFit } from "./format.ts";
 import { HeroCombobox } from "./hero-combobox.tsx";
 import { PLAN_LABELS, plannedHeroName } from "./hero-plans.ts";
+import { LEVELLING_TABLE } from "./item-columns.tsx";
 import {
-  BasicFilters,
-  Field,
-  FilterLayout,
-  ItemResults,
   ItemsHeader,
-  OWNERSHIP_OPTIONS,
+  ItemTable,
+  ItemToolbar,
   SelectFilter,
-} from "./item-filters.tsx";
-import type { SelectOption } from "./item-filters.tsx";
-import {
-  LEVELLING_SORTERS,
-  levellingHeroIds,
-  levellingItems,
-} from "./levelling-model.ts";
-import type { LevellingSort } from "./levelling-model.ts";
-import { LockButton } from "./lock-button.tsx";
+  useItemTable,
+} from "./item-table.tsx";
+import type { SelectOption } from "./item-table.tsx";
+import { byGain, levellingHeroIds, levellingItems } from "./levelling-model.ts";
 import { pickableHeroes } from "./team-model.ts";
 import type { LockToggles } from "./use-lock-toggles.ts";
 
@@ -31,12 +24,6 @@ const PLAN_OPTIONS: readonly SelectOption<LevellingFilters["plan"]>[] = [
   { label: "In use or later", value: "all" },
   { label: PLAN_LABELS.inUse, value: "inUse" },
   { label: PLAN_LABELS.later, value: "later" },
-];
-const SORT_OPTIONS: readonly SelectOption<LevellingSort>[] = [
-  { label: "Biggest gain first", value: "gain" },
-  { label: "Fewest levels to max", value: "levels" },
-  { label: "Best fit at max", value: "fit" },
-  { label: "Highest rarity", value: "rarity" },
 ];
 
 const LevellingFooter = ({ review }: { review: ItemReview }) =>
@@ -57,88 +44,70 @@ export const LevellingPanel = ({
   locks: LockToggles | null;
   review: InventoryReview;
 }) => {
+  /** Outside the table: the hero and the plan must be of the same advice. */
   const [filters, setFilters] =
     useState<LevellingFilters>(NO_LEVELLING_FILTERS);
-  const [sort, setSort] = useState<LevellingSort>("gain");
 
   const items = useMemo(() => levellingItems(review), [review]);
   const pickable = useMemo(() => {
     const ids = levellingHeroIds(items);
     return pickableHeroes(heroes).filter((hero) => ids.has(hero.id));
   }, [heroes, items]);
-  const visible = useMemo(
-    () => filterLevelling(items, filters).toSorted(LEVELLING_SORTERS[sort]),
-    [filters, items, sort]
+  const advised = useMemo(
+    () => filterLevelling(items, filters).toSorted(byGain),
+    [filters, items]
   );
+  const table = useItemTable(LEVELLING_TABLE, advised);
 
   const update = (patch: Partial<LevellingFilters>): void => {
     setFilters((previous) => ({ ...previous, ...patch }));
   };
 
   return (
-    <FilterLayout
-      filters={
-        <BasicFilters
-          extra={
-            <Field label="Hero">
-              <HeroCombobox
-                heroes={pickable}
-                label="Hero to level for"
-                onChange={(hero) => {
-                  update({ heroId: hero?.id ?? null });
-                }}
-                placeholder="All heroes"
-                value={
-                  heroes.find((hero) => hero.id === filters.heroId) ?? null
-                }
-              />
-            </Field>
-          }
-          filters={filters}
-          onChange={update}
-        >
-          <SelectFilter
-            label="Heroes in use or for later"
-            onChange={(plan) => {
-              update({ plan });
-            }}
-            options={PLAN_OPTIONS}
-            value={filters.plan}
-          />
-          <SelectFilter
-            label="Worn or free"
-            onChange={(ownership) => {
-              update({ ownership });
-            }}
-            options={OWNERSHIP_OPTIONS}
-            value={filters.ownership}
-          />
-          <SelectFilter
-            label="Sort"
-            onChange={setSort}
-            options={SORT_OPTIONS}
-            value={sort}
-          />
-        </BasicFilters>
-      }
-      label="Worth levelling"
+    <section
+      aria-label="Worth levelling"
+      className="flex min-w-0 flex-col gap-2"
     >
       <ItemsHeader
         description="Levelled to max, these would beat what a hero wears now. Heroes in use come first; Later marks strong heroes without gear yet."
         title="Worth levelling"
       />
-      <ItemResults
+      <ItemToolbar
+        hasOtherFilters={filters.heroId !== null || filters.plan !== "all"}
+        onReset={() => {
+          setFilters(NO_LEVELLING_FILTERS);
+        }}
+        setup={LEVELLING_TABLE}
+        table={table}
+      >
+        <HeroCombobox
+          className="w-full @xl:w-56"
+          heroes={pickable}
+          label="Hero to level for"
+          onChange={(hero) => {
+            update({ heroId: hero?.id ?? null });
+          }}
+          placeholder="All heroes"
+          value={heroes.find((hero) => hero.id === filters.heroId) ?? null}
+        />
+        <SelectFilter
+          label="Heroes in use or for later"
+          onChange={(plan) => {
+            update({ plan });
+          }}
+          options={PLAN_OPTIONS}
+          value={filters.plan}
+        />
+      </ItemToolbar>
+      <ItemTable
         emptyText="Nothing to level: your heroes already wear their best pieces."
         footer={(item) => <LevellingFooter review={item} />}
-        headerAction={
-          locks === null
-            ? undefined
-            : ({ item }) => <LockButton item={item} locks={locks} />
-        }
+        label="Worth levelling"
+        locks={locks}
         mode="potential"
-        reviews={visible}
+        table={table}
         total={items.length}
       />
-    </FilterLayout>
+    </section>
   );
 };

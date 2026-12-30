@@ -176,7 +176,10 @@ const TOOLS: readonly Tool[] = [
       "equipment/worth-levelling",
     ],
     shoot: async (page, save) => {
-      const rows = page.getByRole("table").getByRole("button");
+      const rows = page
+        .getByRole("table", { name: "Heroes" })
+        .locator("tbody")
+        .getByRole("button");
       await rows.first().waitFor();
       await save("equipment/heroes");
 
@@ -199,6 +202,9 @@ const TOOLS: readonly Tool[] = [
       await save("equipment/stat-priorities", priorities.locator(".."));
 
       await button(page, "Inventory").click();
+      await button(page, /^Stats of/u)
+        .first()
+        .click();
       await page.getByRole("article").first().waitFor();
       await save("equipment/inventory");
 
@@ -213,7 +219,7 @@ const TOOLS: readonly Tool[] = [
       await button(page, "Cancel").click();
 
       await button(page, "Worth levelling").click();
-      await page.getByRole("article").first().waitFor();
+      await page.getByRole("table", { name: "Worth levelling" }).waitFor();
       await save("equipment/worth-levelling");
     },
     tool: "equipment",
