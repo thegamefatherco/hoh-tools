@@ -10,6 +10,7 @@ import type { CitySetup } from "@hoh-tools/city-layout/setup";
 import { Button } from "@hoh-tools/ui/components/button";
 import {
   Dialog,
+  DialogBody,
   DialogContent,
   DialogDescription,
   DialogFooter,
@@ -225,7 +226,7 @@ export const PresetsDialog = ({
       <DialogTrigger render={<Button size="sm" variant="outline" />}>
         Presets
       </DialogTrigger>
-      <DialogContent className="max-h-[85svh] overflow-y-auto sm:max-w-lg">
+      <DialogContent className="max-h-[85svh] grid-rows-[auto_minmax(0,1fr)_auto] sm:max-w-lg">
         <DialogHeader>
           <DialogTitle>Presets</DialogTitle>
           <DialogDescription>
@@ -234,55 +235,57 @@ export const PresetsDialog = ({
             it; others can import it here.
           </DialogDescription>
         </DialogHeader>
-        <form className="flex items-end gap-2" onSubmit={save}>
-          <div className="grid flex-1 gap-1.5">
-            <label className="text-muted-foreground text-xs" htmlFor={nameId}>
-              Save {cityLabel(city)} as
-            </label>
-            <Input
-              id={nameId}
-              maxLength={PRESET_NAME_MAX}
-              onChange={(event) => {
-                setName(event.target.value);
-              }}
-              placeholder="Preset name"
-              value={name}
+        <DialogBody contentClassName="grid gap-4">
+          <form className="flex items-end gap-2" onSubmit={save}>
+            <div className="grid flex-1 gap-1.5">
+              <label className="text-muted-foreground text-xs" htmlFor={nameId}>
+                Save {cityLabel(city)} as
+              </label>
+              <Input
+                id={nameId}
+                maxLength={PRESET_NAME_MAX}
+                onChange={(event) => {
+                  setName(event.target.value);
+                }}
+                placeholder="Preset name"
+                value={name}
+              />
+            </div>
+            <Button type="submit">Save</Button>
+          </form>
+          {message ? (
+            <p
+              aria-live="polite"
+              className={message.error ? "text-destructive text-xs" : "text-xs"}
+            >
+              {message.text}
+            </p>
+          ) : null}
+          {isEmpty ? (
+            <p className="text-muted-foreground text-xs">
+              No presets yet. Save the current city or import a file.
+            </p>
+          ) : null}
+          {here.length > 0 ? (
+            <PresetGroup
+              onDelete={remove}
+              onLoad={load}
+              presets={here.toSorted(byNewest)}
+              title={cityLabel(city)}
             />
-          </div>
-          <Button type="submit">Save</Button>
-        </form>
-        {message ? (
-          <p
-            aria-live="polite"
-            className={message.error ? "text-destructive text-xs" : "text-xs"}
-          >
-            {message.text}
-          </p>
-        ) : null}
-        {isEmpty ? (
-          <p className="text-muted-foreground text-xs">
-            No presets yet. Save the current city or import a file.
-          </p>
-        ) : null}
-        {here.length > 0 ? (
-          <PresetGroup
-            onDelete={remove}
-            onLoad={load}
-            presets={here.toSorted(byNewest)}
-            title={cityLabel(city)}
-          />
-        ) : null}
-        {cities.map((other) => (
-          <PresetGroup
-            key={other}
-            onDelete={remove}
-            onLoad={load}
-            presets={elsewhere
-              .filter((preset) => preset.city === other)
-              .toSorted(byNewest)}
-            title={cityLabel(other)}
-          />
-        ))}
+          ) : null}
+          {cities.map((other) => (
+            <PresetGroup
+              key={other}
+              onDelete={remove}
+              onLoad={load}
+              presets={elsewhere
+                .filter((preset) => preset.city === other)
+                .toSorted(byNewest)}
+              title={cityLabel(other)}
+            />
+          ))}
+        </DialogBody>
         <DialogFooter>
           <input
             accept=".json,application/json"

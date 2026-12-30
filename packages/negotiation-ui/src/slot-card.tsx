@@ -7,6 +7,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@hoh-tools/ui/components/select";
+import { Skeleton } from "@hoh-tools/ui/components/skeleton";
 import { cn } from "@hoh-tools/ui/lib/utils";
 import { Lock } from "lucide-react";
 import type { Dispatch } from "react";
@@ -81,7 +82,8 @@ const ItemTile = ({
         item={itemIndex}
       />
     </span>
-    <span className="text-foreground text-xs font-medium wrap-break-word">
+    {/* Always two lines high: names differ in length from turn to turn. */}
+    <span className="text-foreground flex min-h-8 items-center text-xs font-medium wrap-break-word">
       {breakable(item.label)}
     </span>
     <span className="text-muted-foreground font-mono text-xs tabular-nums">
@@ -107,11 +109,30 @@ const ItemOption = ({
   </span>
 );
 
+const CARD_CLASS =
+  "border-border bg-card grid grid-cols-[8rem_minmax(0,1fr)] items-center gap-2.5 border p-3 @3xl:grid-cols-1 @3xl:content-start @3xl:items-stretch";
+
+/** A slot before its first recommendation, as high as a `SlotCard`. */
+export const SlotSkeleton = ({ slot }: { slot: number }) => (
+  <div aria-hidden className={CARD_CLASS}>
+    <div className="text-muted-foreground col-span-full text-xs font-medium">
+      Slot {slot + 1}
+    </div>
+    <Skeleton className="h-[7.875rem]" />
+    <div className="grid grid-cols-3 gap-1.5">
+      {FEEDBACK.map(({ color }) => (
+        <Skeleton className="h-[3.625rem]" key={color} />
+      ))}
+    </div>
+  </div>
+);
+
 export const SlotCard = ({
   color,
   dispatch,
   isChanged,
   isLocked,
+  isPending,
   itemIndex,
   pool,
   slot,
@@ -121,6 +142,8 @@ export const SlotCard = ({
   /** The player picked an item other than the recommendation. */
   isChanged: boolean;
   isLocked: boolean;
+  /** The slot is of the turn before, until the next recommendation arrives. */
+  isPending: boolean;
   itemIndex: number;
   pool: readonly PoolItem[];
   slot: number;
@@ -130,8 +153,9 @@ export const SlotCard = ({
   return (
     <div
       className={cn(
-        "border-border bg-card grid grid-cols-[8rem_minmax(0,1fr)] items-center gap-2.5 border p-3 transition-opacity motion-reduce:transition-none @3xl:grid-cols-1 @3xl:content-start @3xl:items-stretch",
-        isLocked && "opacity-50"
+        CARD_CLASS,
+        "transition-opacity motion-reduce:transition-none",
+        (isLocked || isPending) && "opacity-50"
       )}
     >
       <div className="text-muted-foreground col-span-full flex items-center justify-between text-xs font-medium">
@@ -140,7 +164,7 @@ export const SlotCard = ({
       </div>
 
       <Select
-        disabled={isLocked}
+        disabled={isLocked || isPending}
         onValueChange={(item) => {
           if (item !== null) {
             dispatch({ item, slot, type: "pick" });
@@ -181,7 +205,7 @@ export const SlotCard = ({
                 "border-border bg-background hover:bg-muted focus-visible:border-ring focus-visible:ring-ring/50 grid min-h-14 place-items-center gap-1 border px-1 py-1.5 text-xs transition-colors outline-none focus-visible:ring-2 disabled:pointer-events-none disabled:opacity-40 motion-reduce:transition-none",
                 isSelected && `font-medium ${feedback.selected}`
               )}
-              disabled={isLocked && feedback.color !== "G"}
+              disabled={isPending || (isLocked && feedback.color !== "G")}
               key={feedback.color}
               onClick={() => {
                 dispatch({ color: feedback.color, slot, type: "color" });

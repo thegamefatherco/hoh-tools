@@ -26,6 +26,7 @@ import {
 import type { CitySetup, ViewOptions } from "@hoh-tools/city-layout/setup";
 import { Alert, AlertDescription } from "@hoh-tools/ui/components/alert";
 import { Button } from "@hoh-tools/ui/components/button";
+import { ScrollArea } from "@hoh-tools/ui/components/scroll-area";
 import { Toggle } from "@hoh-tools/ui/components/toggle";
 import { cn } from "@hoh-tools/ui/lib/utils";
 import { Lock, Undo2 } from "lucide-react";
@@ -73,6 +74,8 @@ interface Hover {
   index: number;
   x: number;
   y: number;
+  /** The edge of the map `y` is measured from: the nearer one, so the tooltip stays inside. */
+  yEdge: "bottom" | "top";
 }
 
 /** What the pointer can do with a building, for its tooltip. */
@@ -486,13 +489,15 @@ const MapMessages = ({
               still don't fit, unlock more expansions, allow rotation, or remove
               buildings.
             </p>
-            <ul className="grid gap-x-4 gap-y-0.5 sm:grid-cols-2">
-              {unplaced.map(({ count, name }) => (
-                <li key={name}>
-                  <span className="tabular-nums">{count}</span> × {name}
-                </li>
-              ))}
-            </ul>
+            <ScrollArea viewportClassName="max-h-24">
+              <ul className="grid gap-x-4 gap-y-0.5 pr-3 sm:grid-cols-2">
+                {unplaced.map(({ count, name }) => (
+                  <li key={name}>
+                    <span className="tabular-nums">{count}</span> × {name}
+                  </li>
+                ))}
+              </ul>
+            </ScrollArea>
           </AlertDescription>
         </Alert>
       ) : null}
@@ -788,7 +793,14 @@ export const LayoutMap = ({
       event.clientX - bounds.left + TOOLTIP_OFFSET,
       Math.max(0, bounds.width - TOOLTIP_WIDTH)
     );
-    setHover({ index, x, y: event.clientY - bounds.top + TOOLTIP_OFFSET });
+    const top = event.clientY - bounds.top;
+    const isLowerHalf = top > bounds.height / 2;
+    setHover({
+      index,
+      x,
+      y: (isLowerHalf ? bounds.height - top : top) + TOOLTIP_OFFSET,
+      yEdge: isLowerHalf ? "bottom" : "top",
+    });
   };
 
   const hovered = hover && layout?.placed[hover.index] ? hover.index : -1;
@@ -846,7 +858,7 @@ export const LayoutMap = ({
     editing || !ready ? [] : groupUnplaced(input, ready.report.unplaced);
 
   return (
-    <div className="grid gap-3">
+    <div className="flex flex-col gap-3 @4xl:flex-1">
       <MapToolbar
         canEdit={!running}
         categories={categories}
@@ -861,11 +873,11 @@ export const LayoutMap = ({
       {editing && layout ? (
         <InventoryTray editor={editor} input={input} layout={layout} />
       ) : null}
-      <div className="relative" ref={wrapperRef}>
+      <div className="relative @4xl:min-h-64 @4xl:flex-1" ref={wrapperRef}>
         <svg
           aria-label={editing ? "City layout map, editing" : "City layout map"}
           className={cn(
-            "mx-auto block h-auto max-h-[calc(100svh-6rem)] w-full",
+            "mx-auto block h-auto max-h-[calc(100svh-6rem)] w-full @4xl:absolute @4xl:inset-0 @4xl:h-full @4xl:max-h-none",
             editing && "touch-none select-none"
           )}
           onPointerDown={(event) => {
@@ -909,7 +921,7 @@ export const LayoutMap = ({
                       setHover(null);
                     }}
                     onFocus={() => {
-                      setHover({ index, x: 0, y: 0 });
+                      setHover({ index, x: 0, y: 0, yEdge: "top" });
                     }}
                     onActivate={() => {
                       if (editing) {
@@ -961,7 +973,11 @@ export const LayoutMap = ({
           <div
             className="bg-popover text-popover-foreground ring-foreground/10 pointer-events-none absolute z-10 grid gap-0.5 px-3 py-2 text-xs shadow-md ring-1"
             role="tooltip"
-            style={{ left: hover.x, top: hover.y, width: TOOLTIP_WIDTH }}
+            style={{
+              left: hover.x,
+              width: TOOLTIP_WIDTH,
+              [hover.yEdge]: hover.y,
+            }}
           >
             <ItemDetails
               editing={editing}

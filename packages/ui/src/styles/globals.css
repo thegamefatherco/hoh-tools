@@ -208,4 +208,9 @@
   html {
     @apply font-sans;
   }
+  /* A textarea scrolls itself, so it can't sit in a ScrollArea. */
+  textarea {
+    scrollbar-color: var(--border) transparent;
+    scrollbar-width: thin;
+  }
 }

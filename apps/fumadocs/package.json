@@ -11,7 +11,9 @@
     "types:check": "astro sync && tsc --noEmit",
     "astro": "astro",
     "lint": "oxlint",
-    "check-types": "astro sync && tsc --noEmit"
+    "check-types": "astro sync && tsc --noEmit",
+    "check-links": "bun scripts/check-links.ts",
+    "screenshots": "bun scripts/screenshots/capture.ts"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.4",
@@ -26,10 +28,12 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
+    "@types/bun": "latest",
     "@types/mdx": "^2.0.14",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "oxlint": "^1.92.0",
+    "playwright": "1.66.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   }

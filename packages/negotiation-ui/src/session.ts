@@ -30,6 +30,12 @@ export interface Turn {
   guess: number[];
 }
 
+/** The slots of a turn: what is placed, and the colours marked so far. */
+export interface Slots {
+  colors: (Color | null)[];
+  placement: number[];
+}
+
 export type SolverOutcome = SolveResult | { error: string; status: "error" };
 
 export interface SolveRequest {
@@ -72,6 +78,8 @@ export interface Session {
   history: Turn[];
   /** The negotiation running in the game, when it can be read: the session follows it. */
   liveGame: LiveGame | null;
+  /** The slots last shown, kept on screen until the next recommendation replaces them. */
+  pending: Slots | null;
   /** What the player placed this turn; null until a recommendation arrives. */
   placement: number[] | null;
   /** The latest solver request. Its generation identifies the only valid response. */
@@ -187,24 +195,26 @@ const buildRequest = (
   };
 };
 
-/**
- * Starts a fresh game for a setup. The previous result is dropped right away: it may
- * reference items that do not exist in the new pool.
- */
 type Following = Pick<Session, "liveGame" | "syncedGameId">;
 
 const NOT_FOLLOWING: Following = { liveGame: null, syncedGameId: null };
 
+/**
+ * Starts a fresh game for a setup. The previous result is dropped right away: it may
+ * reference items that do not exist in the new pool.
+ */
 const restart = (
   setup: Setup,
   previousGeneration: number,
-  { liveGame, syncedGameId }: Following
+  { liveGame, syncedGameId }: Following,
+  pending: Slots | null = null
 ): Session => ({
   busy: true,
   colors: [],
   filledFromGame: false,
   history: [],
   liveGame,
+  pending,
   placement: null,
   request: buildRequest(setup, [], previousGeneration + 1),
   result: null,
@@ -216,6 +226,10 @@ const restart = (
 export const createSession = (stored?: Partial<Setup>): Session =>
   restart(normalizeSetup(stored), 0, NOT_FOLLOWING);
 
+/** The slots on screen now, or the ones already waiting to be replaced. */
+const slotsToKeep = ({ colors, pending, placement }: Session): Slots | null =>
+  placement === null ? pending : { colors, placement };
+
 /** Recomputes for a changed history, keeping the last analysis on screen meanwhile. */
 const replay = (session: Session, history: Turn[]): Session => ({
   ...session,
@@ -223,6 +237,7 @@ const replay = (session: Session, history: Turn[]): Session => ({
   colors: [],
   filledFromGame: false,
   history,
+  pending: slotsToKeep(session),
   placement: null,
   request: buildRequest(session.setup, history, session.request.generation + 1),
   syncNotice: null,
@@ -351,7 +366,7 @@ const receive = (
   if (generation !== session.request.generation) {
     return session;
   }
-  const settled = { ...session, busy: false, result };
+  const settled = { ...session, busy: false, pending: null, result };
   if (result.status !== "ok" || gameStatus(session) !== "playing") {
     return { ...settled, colors: [], placement: null };
   }
@@ -424,7 +439,9 @@ const editTurn = (session: Session, action: Action): Session => {
 export const reduce = (session: Session, action: Action): Session => {
   const setup = changeSetup(session, action);
   if (setup !== null) {
-    return restart(setup, session.request.generation, session);
+    // The same setup has the same item pool, so the slots can stay until the new ones arrive.
+    const kept = setup === session.setup ? slotsToKeep(session) : null;
+    return restart(setup, session.request.generation, session, kept);
   }
   switch (action.type) {
     case "solved": {

@@ -1,18 +1,20 @@
+import { ScrollArea } from "@hoh-tools/ui/components/scroll-area";
 import { cn } from "cn";
 import * as React from "react";
 
 function Table({ className, ...props }: React.ComponentProps<"table">) {
   return (
-    <div
+    <ScrollArea
       data-slot="table-container"
-      className="relative w-full overflow-x-auto"
+      className="w-full"
+      orientation="horizontal"
     >
       <table
         data-slot="table"
         className={cn("w-full caption-bottom text-xs", className)}
         {...props}
       />
-    </div>
+    </ScrollArea>
   );
 }
 

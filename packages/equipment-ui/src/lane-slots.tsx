@@ -1,9 +1,9 @@
 import type { Battle, HeroSlot } from "@hoh-tools/battles/data";
 import { className as classLabel, heroById } from "@hoh-tools/equipment/data";
 import type { OwnedHero } from "@hoh-tools/equipment/model";
-import { cn } from "@hoh-tools/ui/lib/utils";
 
 import { Segmented } from "./controls.tsx";
+import { Matchup } from "./encounter-tuning.tsx";
 import { HeroCombobox } from "./hero-combobox.tsx";
 import { ClassIcon, ElementIcon } from "./icons.tsx";
 import type { StatPriorities } from "./stat-priorities.ts";
@@ -12,42 +12,6 @@ import { allowedIn, PRIORITIES } from "./team-model.ts";
 import type { SlotPick, TunedMember } from "./team-model.ts";
 
 const ICON_SIZE = 18;
-const PERCENT = 100;
-/** Matchups this close to even are not worth flagging. */
-const EVEN = 0.02;
-
-const matchupText = (value: number): string =>
-  `${Math.round(value * PERCENT)}%`;
-
-const Matchup = ({ member }: { member: TunedMember | undefined }) => {
-  const matchup = member?.matchup;
-  if (matchup === null || matchup === undefined) {
-    return null;
-  }
-  const { dealt, taken } = matchup;
-  return (
-    <span className="flex gap-2 tabular-nums">
-      <span
-        className={cn(
-          dealt > 1 + EVEN && "text-emerald-700 dark:text-emerald-400",
-          dealt < 1 - EVEN && "text-red-700 dark:text-red-400"
-        )}
-        title="Damage dealt to these enemies, from colours"
-      >
-        Deals {matchupText(dealt)}
-      </span>
-      <span
-        className={cn(
-          taken < 1 - EVEN && "text-emerald-700 dark:text-emerald-400",
-          taken > 1 + EVEN && "text-red-700 dark:text-red-400"
-        )}
-        title="Damage taken from these enemies, from colours"
-      >
-        Takes {matchupText(taken)}
-      </span>
-    </span>
-  );
-};
 
 type StatPrioritiesChange = (
   update: (priorities: StatPriorities) => StatPriorities
@@ -117,7 +81,7 @@ const SlotRow = ({
       </div>
       {pick !== undefined && (
         <div className="flex flex-wrap items-center justify-between gap-2 pl-12">
-          <Matchup member={member} />
+          <Matchup matchup={member?.matchup ?? null} />
           <span className="flex flex-wrap items-center gap-x-1">
             <span className="text-muted-foreground">Item priority:</span>
             <Segmented
@@ -141,6 +105,7 @@ const SlotRow = ({
           key={picked.id}
           onChange={onStatPrioritiesChange}
           priorities={statPriorities}
+          triggerClassName="ml-12"
         />
       )}
     </li>

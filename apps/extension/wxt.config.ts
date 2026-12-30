@@ -55,4 +55,8 @@ export default defineConfig({
       "https://un0.heroesofhistorygame.com",
     ],
   },
+  // hoh-tools-0.1.0-chrome.zip, the name the release workflow looks for.
+  zip: {
+    name: "hoh-tools",
+  },
 });

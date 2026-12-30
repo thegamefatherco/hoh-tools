@@ -18,6 +18,12 @@ import type { EquipRunState } from "./use-equip-run.ts";
 
 const PERCENT = 100;
 
+/** Equipping recommended builds, when the game can be told. */
+export interface Equipping {
+  isBusy: boolean;
+  onEquip: (moves: readonly EquipMove[]) => void;
+}
+
 /** Equips builds in the game, after saying what changes. Disabled when they are worn already. */
 export const EquipButton = ({
   isBusy,

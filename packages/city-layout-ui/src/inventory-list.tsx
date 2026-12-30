@@ -2,6 +2,7 @@ import {
   closestCenter,
   DndContext,
   KeyboardSensor,
+  MeasuringStrategy,
   PointerSensor,
   useSensor,
   useSensors,
@@ -40,10 +41,13 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@hoh-tools/ui/components/select";
+import { VirtualSpacer } from "@hoh-tools/ui/components/virtual-list";
+import { useVirtualGrid } from "@hoh-tools/ui/hooks/use-virtual-grid";
+import type { VirtualItemProps } from "@hoh-tools/ui/hooks/use-virtual-grid";
 import { cn } from "@hoh-tools/ui/lib/utils";
 import { GripVertical, Lock, X } from "lucide-react";
-import { useDeferredValue, useId, useMemo, useState } from "react";
-import type { Dispatch } from "react";
+import { useCallback, useDeferredValue, useId, useMemo, useState } from "react";
+import type { ComponentProps, Dispatch } from "react";
 
 import { footprintText } from "./building-picker";
 import { effectText } from "./describe";
@@ -61,6 +65,8 @@ import type { Action } from "./state";
 
 /** Pointer travel before a drag starts, so clicks on the handle stay clicks. */
 const DRAG_DISTANCE = 4;
+/** About the height of a row, before it is measured. */
+const ROW_HEIGHT = 90;
 
 const numberFrom = (text: string): number => {
   const value = Number(text);
@@ -69,6 +75,11 @@ const numberFrom = (text: string): number => {
 
 const pinnedCount = (row: InventoryRow): number =>
   (row.locks ?? []).slice(0, row.qty).filter(Boolean).length;
+
+/** Rows render as the list scrolls, also during a drag: measure the new ones too. */
+const MEASURING = {
+  droppable: { strategy: MeasuringStrategy.Always },
+} as const;
 
 const levelLabel = (building: RawBuilding): string => {
   const level = building.lv === null ? baseName(building) : `Lv ${building.lv}`;
@@ -184,6 +195,7 @@ const InventoryEntry = ({
   cityId,
   dispatch,
   index,
+  itemProps,
   onNotice,
   row,
   setup,
@@ -192,6 +204,7 @@ const InventoryEntry = ({
   cityId: string;
   dispatch: Dispatch<Action>;
   index: number;
+  itemProps: ComponentProps<"li"> & VirtualItemProps;
   onNotice: (message: string) => void;
   row: InventoryRow;
   setup: CitySetup;
@@ -205,6 +218,14 @@ const InventoryEntry = ({
     transform,
     transition,
   } = useSortable({ disabled: !canReorder, id: row.id });
+  const { ref: measureRef } = itemProps;
+  const attach = useCallback(
+    (element: HTMLLIElement | null) => {
+      setNodeRef(element);
+      measureRef?.(element);
+    },
+    [measureRef, setNodeRef]
+  );
   const building = buildingById(row.id);
   if (!building) {
     return null;
@@ -217,11 +238,12 @@ const InventoryEntry = ({
 
   return (
     <li
+      {...itemProps}
       className={cn(
         "border-border bg-card grid grid-cols-[auto_1fr_auto_auto] items-start gap-2 border-b py-2 last:border-b-0",
         isDragging && "relative z-10 opacity-80 shadow-md"
       )}
-      ref={setNodeRef}
+      ref={attach}
       style={{ transform: CSS.Translate.toString(transform), transition }}
     >
       <button
@@ -337,6 +359,7 @@ export const InventoryList = ({
 }) => {
   const filterId = useId();
   const [filter, setFilter] = useState("");
+  const [draggedId, setDraggedId] = useState<string | null>(null);
   const deferredFilter = useDeferredValue(filter);
   const query = useMemo(() => parseQuery(deferredFilter), [deferredFilter]);
   const isFiltered = !isEmptyQuery(query);
@@ -361,7 +384,15 @@ export const InventoryList = ({
     })
   );
 
+  const { entries, itemProps, listProps } = useVirtualGrid({
+    count: shown.length,
+    estimateRowHeight: ROW_HEIGHT,
+    getKey: useCallback((index: number) => shown[index]?.row.id ?? "", [shown]),
+    keepKey: draggedId,
+  });
+
   const handleDragEnd = ({ active, over }: DragEndEvent): void => {
+    setDraggedId(null);
     if (over && active.id !== over.id) {
       dispatch({
         type: "update-city",
@@ -401,26 +432,44 @@ export const InventoryList = ({
       ) : null}
       <DndContext
         collisionDetection={closestCenter}
+        measuring={MEASURING}
+        onDragCancel={() => {
+          setDraggedId(null);
+        }}
         onDragEnd={handleDragEnd}
+        onDragStart={({ active }) => {
+          setDraggedId(String(active.id));
+        }}
         sensors={sensors}
       >
         <SortableContext
           items={shown.map(({ row }) => row.id)}
           strategy={verticalListSortingStrategy}
         >
-          <ul className="grid">
-            {shown.map(({ index, row }) => (
-              <InventoryEntry
-                canReorder={!isFiltered}
-                cityId={city.id}
-                dispatch={dispatch}
-                index={index}
-                key={row.id}
-                onNotice={onNotice}
-                row={row}
-                setup={setup}
-              />
-            ))}
+          <ul className="grid" {...listProps}>
+            {entries.map((entry) => {
+              if (entry.kind === "spacer") {
+                return <VirtualSpacer height={entry.height} key={entry.key} />;
+              }
+              const { index, row } = shown[entry.index];
+              return (
+                <InventoryEntry
+                  canReorder={!isFiltered}
+                  cityId={city.id}
+                  dispatch={dispatch}
+                  index={index}
+                  itemProps={{
+                    "aria-posinset": entry.index + 1,
+                    "aria-setsize": shown.length,
+                    ...itemProps(entry.index),
+                  }}
+                  key={row.id}
+                  onNotice={onNotice}
+                  row={row}
+                  setup={setup}
+                />
+              );
+            })}
           </ul>
         </SortableContext>
       </DndContext>

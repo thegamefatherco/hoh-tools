@@ -1,6 +1,7 @@
 import { compareCategories } from "@hoh-tools/city-layout/data";
 import { weightOf } from "@hoh-tools/city-layout/input";
 import { Alert, AlertDescription } from "@hoh-tools/ui/components/alert";
+import { ScrollArea } from "@hoh-tools/ui/components/scroll-area";
 import { TooltipProvider } from "@hoh-tools/ui/components/tooltip";
 import { useId } from "react";
 
@@ -80,8 +81,9 @@ export const CityLayoutOptimizer = ({
 
   return (
     <TooltipProvider>
-      <div className="@container mx-auto w-full max-w-[96rem] px-4 py-4">
-        <div className="grid gap-4">
+      <div className="@container mx-auto w-full max-w-[96rem] px-4">
+        {/* With two columns it fills the page exactly (100cqh), and each column scrolls on its own. */}
+        <div className="flex flex-col gap-4 py-4 @4xl:h-[100cqh]">
           <header className="grid gap-3">
             <div className="grid gap-1">
               <h1 className="text-lg font-semibold">City layout optimizer</h1>
@@ -161,8 +163,11 @@ export const CityLayoutOptimizer = ({
             </Alert>
           ) : null}
 
-          <div className="grid gap-4 @4xl:grid-cols-[minmax(18rem,26rem)_minmax(0,1fr)] @4xl:items-start">
-            <aside className="grid content-start gap-3 @4xl:sticky @4xl:top-4 @4xl:max-h-[calc(100svh-2rem)] @4xl:overflow-y-auto">
+          <div className="grid gap-4 @4xl:min-h-0 @4xl:flex-1 @4xl:grid-cols-[minmax(18rem,26rem)_minmax(0,1fr)] @4xl:grid-rows-[minmax(0,1fr)]">
+            <ScrollArea
+              contentClassName="grid content-start gap-3 data-has-overflow-y:pr-3"
+              render={<aside />}
+            >
               <ExpansionsPanel
                 city={city}
                 dispatch={dispatch}
@@ -191,8 +196,12 @@ export const CityLayoutOptimizer = ({
                 run={run}
                 setup={setup}
               />
-            </aside>
-            <section aria-label="Layout" className="min-w-0">
+            </ScrollArea>
+            <ScrollArea
+              aria-label="Layout"
+              contentClassName="flex flex-col data-has-overflow-y:pr-3 @4xl:min-h-full"
+              render={<section />}
+            >
               <LayoutMap
                 categories={legendCategories}
                 city={city}
@@ -207,7 +216,7 @@ export const CityLayoutOptimizer = ({
                 setup={setup}
                 view={state.view}
               />
-            </section>
+            </ScrollArea>
           </div>
         </div>
       </div>

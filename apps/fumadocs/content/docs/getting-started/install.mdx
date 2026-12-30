@@ -1,0 +1,47 @@
+---
+title: Install the extension
+description: Add HoH Tools to Chrome, Edge or Firefox, and keep it up to date.
+---
+
+HoH Tools isn't in the browser stores yet. You download it from GitHub and add it to your browser by hand.
+
+## Chrome, Edge and other Chromium browsers
+
+1. Open the [latest release](https://github.com/thegamefatherco/hoh-tools/releases/latest) and download the file under **Assets** that ends in `-chrome.zip`.
+2. Unzip it into a folder you'll keep. The browser runs the extension from that folder, so don't delete or move it later.
+3. Open `chrome://extensions` (in Edge, `edge://extensions`) and turn on **Developer mode**.
+4. Click **Load unpacked** and pick the unzipped folder.
+5. Open the browser's extensions menu (the puzzle piece) and pin **HoH Tools**, so its button is always in reach.
+6. Open the game. If it was already open, **reload it**.
+
+Now click the HoH Tools button on the game's tab: the [side panel](/docs/getting-started/extension) opens.
+
+## Firefox
+
+Firefox only keeps extensions that Mozilla has signed, and these downloads aren't signed yet. You can load one as a **temporary add-on**, which Firefox removes when it restarts.
+
+1. Open the [latest release](https://github.com/thegamefatherco/hoh-tools/releases/latest) and download the file under **Assets** that ends in `-firefox.zip`. Don't unzip it.
+2. Open `about:debugging#/runtime/this-firefox`.
+3. Click **Load Temporary Add-on…** and pick the zip.
+4. Open the game, or **reload it** if it was already open.
+5. Open the tools from the menu bar: **View → Sidebar → HoH Tools**.
+
+After a restart, repeat steps 2 to 5. The tools then start without their saved data, so keep a copy of a city you worked on with [Save / load](/docs/city/layout-optimizer#save-and-load).
+
+## Update
+
+The extension doesn't update itself.
+
+- **Chrome and Edge:** download the new zip, replace what is in your folder with its contents, then press the reload button on the HoH Tools card in `chrome://extensions`. Your saved setups stay, as long as the folder is the same. Reload the game afterwards.
+- **Firefox:** load the new zip the same way as the first time.
+
+The release page lists what changed in each version.
+
+## It says there is no data yet
+
+The tools read your heroes, equipment, city and events when the game loads. If a tool stays empty:
+
+1. **Reload the game.** A tab that was open before you installed or updated the extension isn't being read.
+2. Check that the game is open **in the same browser** and the same browser profile as the extension. The mobile app can't be read.
+3. In Chrome, open the panel from the game's tab. The button is off on every other site.
+4. Playing on several servers? Load the game on the one you want to see, then pick it in the tool.

@@ -3,6 +3,7 @@ import type { SavedState } from "@hoh-tools/city-layout/setup";
 import { Button } from "@hoh-tools/ui/components/button";
 import {
   Dialog,
+  DialogBody,
   DialogClose,
   DialogContent,
   DialogDescription,
@@ -28,66 +29,68 @@ export const ModelNotesDialog = () => (
     >
       Model notes
     </DialogTrigger>
-    <DialogContent className="max-h-[85svh] overflow-y-auto sm:max-w-lg">
+    <DialogContent className="max-h-[85svh] grid-rows-[auto_minmax(0,1fr)] sm:max-w-lg">
       <DialogHeader>
         <DialogTitle>How the numbers are calculated</DialogTitle>
         <DialogDescription>
           These are assumptions; the game files don't confirm all of them.
         </DialogDescription>
       </DialogHeader>
-      <ul className="grid list-disc gap-2 pl-4 text-xs/relaxed">
-        <li>
-          <strong>Culture reach:</strong> a site with range <em>r</em> covers
-          its footprint plus a ring <em>r</em> tiles wide, diagonals included. A
-          building gets the site's full points if <em>any</em> of its tiles is
-          in that zone. Points from different sites add up; each site counts
-          once per building.
-        </li>
-        <li>
-          <strong>Bonus size:</strong> homes, farms and other resource buildings
-          have a rate per happiness point. Across 446 buildings, rate × max
-          happiness × cycle hours ≈ 100% of base output, so it's read as{" "}
-          <em>extra output per hour per point</em>: a fully happy building
-          roughly doubles.
-        </li>
-        <li>
-          <strong>Tiers:</strong> by default the bonus pays out in steps at ⅓, ⅔
-          and full max happiness. One point short of a step pays nothing for
-          that step. Switch to "Linear" if that's wrong.
-        </li>
-        <li>
-          <strong>Workshops</strong> have a single effect; effect × max
-          happiness ≈ 30, treated as +30% output at full happiness.{" "}
-          <strong>Barracks</strong> effect × max grows with level (10 → 167) and
-          the files don't say what it multiplies, so barracks are weighted 0 by
-          default.
-        </li>
-        <li>
-          <strong>Limits:</strong> one City Hall and one barracks of each type
-          per city. These limits aren't in the definition files, so they're
-          applied as stated rules.
-        </li>
-        <li>
-          <strong>City culture areas</strong> (Arabia, Egypt event) give their
-          points to buildings on them; touching vs fully inside is a setting
-          because the files don't say.
-        </li>
-        <li>
-          <strong>Evolving buildings</strong> have culture values that aren't in
-          the files: enter them on the building's row.
-        </li>
-        <li>
-          <strong>Map orientation:</strong> the first expansion sits at the
-          top-right; each expansion square is expansion size × expansion size
-          tiles (4×4 in the Capital).
-        </li>
-        <li>
-          <strong>The search is heuristic</strong> (simulated annealing with
-          ruin-and-rebuild moves, several workers in parallel). Results vary by
-          a few percent between runs; use "Continue" or more time for the last
-          few percent.
-        </li>
-      </ul>
+      <DialogBody>
+        <ul className="grid list-disc gap-2 pl-4 text-xs/relaxed">
+          <li>
+            <strong>Culture reach:</strong> a site with range <em>r</em> covers
+            its footprint plus a ring <em>r</em> tiles wide, diagonals included.
+            A building gets the site's full points if <em>any</em> of its tiles
+            is in that zone. Points from different sites add up; each site
+            counts once per building.
+          </li>
+          <li>
+            <strong>Bonus size:</strong> homes, farms and other resource
+            buildings have a rate per happiness point. Across 446 buildings,
+            rate × max happiness × cycle hours ≈ 100% of base output, so it's
+            read as <em>extra output per hour per point</em>: a fully happy
+            building roughly doubles.
+          </li>
+          <li>
+            <strong>Tiers:</strong> by default the bonus pays out in steps at ⅓,
+            ⅔ and full max happiness. One point short of a step pays nothing for
+            that step. Switch to "Linear" if that's wrong.
+          </li>
+          <li>
+            <strong>Workshops</strong> have a single effect; effect × max
+            happiness ≈ 30, treated as +30% output at full happiness.{" "}
+            <strong>Barracks</strong> effect × max grows with level (10 → 167)
+            and the files don't say what it multiplies, so barracks are weighted
+            0 by default.
+          </li>
+          <li>
+            <strong>Limits:</strong> one City Hall and one barracks of each type
+            per city. These limits aren't in the definition files, so they're
+            applied as stated rules.
+          </li>
+          <li>
+            <strong>City culture areas</strong> (Arabia, Egypt event) give their
+            points to buildings on them; touching vs fully inside is a setting
+            because the files don't say.
+          </li>
+          <li>
+            <strong>Evolving buildings</strong> have culture values that aren't
+            in the files: enter them on the building's row.
+          </li>
+          <li>
+            <strong>Map orientation:</strong> the first expansion sits at the
+            top-right; each expansion square is expansion size × expansion size
+            tiles (4×4 in the Capital).
+          </li>
+          <li>
+            <strong>The search is heuristic</strong> (simulated annealing with
+            ruin-and-rebuild moves, several workers in parallel). Results vary
+            by a few percent between runs; use "Continue" or more time for the
+            last few percent.
+          </li>
+        </ul>
+      </DialogBody>
     </DialogContent>
   </Dialog>
 );

@@ -45,32 +45,40 @@ export interface SlotPick {
   priority: number;
 }
 
-export interface TeamSetup {
-  allowTaking: boolean;
-  /** The team finder asks for a Defender and a Healer or Supporter. */
-  balanced: boolean;
+/** A battle, and how gear is tuned for it. */
+export interface BattleChoice {
   difficulty: Difficulty;
   /** Tuning factors switched off. */
   disabled: FactorId[];
+  stageId: string | null;
+}
+
+export const NO_BATTLE: BattleChoice = {
+  difficulty: "Normal",
+  disabled: [],
+  stageId: null,
+};
+
+export interface TeamSetup extends BattleChoice {
+  allowTaking: boolean;
+  /** The team finder asks for a Defender and a Healer or Supporter. */
+  balanced: boolean;
   /** The team finder keeps the heroes already placed and only fills the other slots. */
   keepPlaced: boolean;
   mode: StatMode;
   /** Heroes by slot id (as a string: JSON keys). */
   slots: Record<string, SlotPick>;
-  stageId: string | null;
   /** The player's stat levels by hero, kept whatever the battle or slot. */
   statPriorities: StatPriorities;
 }
 
 export const EMPTY_SETUP: TeamSetup = {
+  ...NO_BATTLE,
   allowTaking: true,
   balanced: true,
-  difficulty: "Normal",
-  disabled: [],
   keepPlaced: false,
   mode: "current",
   slots: {},
-  stageId: null,
   statPriorities: {},
 };
 
@@ -94,32 +102,41 @@ const parseSlots = (value: unknown): Record<string, SlotPick> => {
   return slots;
 };
 
-const parseFlag = (value: unknown, fallback: boolean): boolean =>
+export const parseFlag = (value: unknown, fallback: boolean): boolean =>
   typeof value === "boolean" ? value : fallback;
 
-/** A saved setup, with anything unknown or malformed replaced by the defaults. */
-export const parseSetup = (value: unknown): TeamSetup => {
-  if (!isRecord(value)) {
-    return EMPTY_SETUP;
-  }
+/** A saved battle choice, without the stages and factors that are unknown. */
+export const parseBattleChoice = (
+  value: Readonly<Record<string, unknown>>
+): BattleChoice => {
   const factorIds: readonly string[] = FACTOR_IDS;
   return {
-    allowTaking: parseFlag(value.allowTaking, EMPTY_SETUP.allowTaking),
-    balanced: parseFlag(value.balanced, EMPTY_SETUP.balanced),
     difficulty: value.difficulty === "Hard" ? "Hard" : "Normal",
     disabled: Array.isArray(value.disabled)
       ? (value.disabled.filter(
           (id) => typeof id === "string" && factorIds.includes(id)
         ) as FactorId[])
       : [],
-    keepPlaced: parseFlag(value.keepPlaced, EMPTY_SETUP.keepPlaced),
-    mode: value.mode === "potential" ? "potential" : "current",
-    slots: parseSlots(value.slots),
     stageId:
       typeof value.stageId === "string" &&
       stageById(value.stageId) !== undefined
         ? value.stageId
         : null,
+  };
+};
+
+/** A saved setup, with anything unknown or malformed replaced by the defaults. */
+export const parseSetup = (value: unknown): TeamSetup => {
+  if (!isRecord(value)) {
+    return EMPTY_SETUP;
+  }
+  return {
+    ...parseBattleChoice(value),
+    allowTaking: parseFlag(value.allowTaking, EMPTY_SETUP.allowTaking),
+    balanced: parseFlag(value.balanced, EMPTY_SETUP.balanced),
+    keepPlaced: parseFlag(value.keepPlaced, EMPTY_SETUP.keepPlaced),
+    mode: value.mode === "potential" ? "potential" : "current",
+    slots: parseSlots(value.slots),
     statPriorities: parseStatPriorities(value.statPriorities),
   };
 };
@@ -141,10 +158,13 @@ export const setSlot = (
 };
 
 /** The battle the setup points at, at its difficulty. */
-export const setupBattle = (setup: TeamSetup): Battle | undefined => {
+export const setupBattle = ({
+  difficulty,
+  stageId,
+}: Pick<BattleChoice, "difficulty" | "stageId">): Battle | undefined => {
   const stage: Stage | undefined =
-    setup.stageId === null ? undefined : stageById(setup.stageId);
-  return stage === undefined ? undefined : stageBattle(stage, setup.difficulty);
+    stageId === null ? undefined : stageById(stageId);
+  return stage === undefined ? undefined : stageBattle(stage, difficulty);
 };
 
 /** Whether a rule allows a value: an empty rule allows any. */

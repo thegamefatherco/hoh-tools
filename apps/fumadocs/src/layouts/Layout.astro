@@ -1,5 +1,6 @@
 ---
 import { ClientRouter } from 'astro:transitions';
+import { withBase } from '@/lib/base';
 import '@/styles/global.css';
 
 interface Props {
@@ -9,16 +10,18 @@ interface Props {
 }
 
 const { title, description, image } = Astro.props;
+// Link previews need an absolute URL, which only a build with a `site` can give.
+const imageUrl = image && new URL(image, Astro.site ?? Astro.url).href;
 ---
 
 <html lang="en" transition:animate="none">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href={withBase('/favicon.png')} />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
-    {image && <meta property="og:image" content={image} />}
+    {imageUrl && <meta property="og:image" content={imageUrl} />}
     <ClientRouter />
   </head>
   <body class="flex flex-col min-h-screen">

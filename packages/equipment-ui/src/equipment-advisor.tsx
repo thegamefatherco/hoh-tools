@@ -10,27 +10,104 @@ import type { ReactNode } from "react";
 import { useMemo, useState } from "react";
 
 import { latestServer, MODES, NoData, Segmented } from "./controls.tsx";
+import { EquipStatus } from "./equip-controls.tsx";
 import { timeAgo } from "./format.ts";
 import type { GameActions } from "./game-actions.ts";
 import { GameNotice } from "./game-notice.tsx";
 import { HeroesPanel } from "./heroes-panel.tsx";
 import { InventoryPanel } from "./inventory-panel.tsx";
-import { ReviewPanel } from "./review-panel.tsx";
-import type { Selling } from "./review-panel.tsx";
+import { LevellingPanel } from "./levelling-panel.tsx";
 import { sellBlocker } from "./sell-model.ts";
+import { SellPanel } from "./sell-panel.tsx";
+import type { Selling } from "./sell-panel.tsx";
+import { useEquipRun } from "./use-equip-run.ts";
+import type { EquipRun } from "./use-equip-run.ts";
 import { useLockToggles } from "./use-lock-toggles.ts";
 
-type View = "heroes" | "inventory" | "review";
+type View = "heroes" | "inventory" | "levelling" | "sell";
 
 const VIEWS: readonly { id: View; label: string }[] = [
   { id: "heroes", label: "Heroes" },
   { id: "inventory", label: "Inventory" },
-  { id: "review", label: "Review" },
+  { id: "sell", label: "Sell candidates" },
+  { id: "levelling", label: "Worth levelling" },
 ];
+
+/** Which server is shown, what was read from it and when. */
+const ServerBar = ({
+  disabled,
+  heroCount,
+  itemCount,
+  onChange,
+  server,
+  servers,
+  updatedAt,
+}: {
+  disabled: boolean;
+  heroCount: number;
+  itemCount: number;
+  onChange: (server: string) => void;
+  server: string | null;
+  servers: readonly string[];
+  updatedAt: number;
+}) => (
+  <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+    {servers.length > 1 && server !== null && (
+      <NativeSelect
+        aria-label="Server"
+        disabled={disabled}
+        onChange={(event) => {
+          onChange(event.target.value);
+        }}
+        size="sm"
+        value={server}
+      >
+        {servers.map((name) => (
+          <NativeSelectOption key={name} value={name}>
+            {name}
+          </NativeSelectOption>
+        ))}
+      </NativeSelect>
+    )}
+    <span className="tabular-nums">
+      {itemCount} items · {heroCount} heroes
+    </span>
+    <span className="text-muted-foreground">Updated {timeAgo(updatedAt)}</span>
+  </div>
+);
+
+/** What came of the actions sent to the game. */
+const ActionStatus = ({
+  equipRun,
+  lockError,
+  onReload,
+}: {
+  equipRun: EquipRun;
+  lockError: string | null;
+  /** Null while the game tab shows everything done from here. */
+  onReload: (() => void) | null;
+}) => (
+  <>
+    <EquipStatus
+      onStop={() => {
+        equipRun.stop();
+      }}
+      state={equipRun.state}
+    />
+    {onReload !== null && equipRun.state.status !== "running" && (
+      <GameNotice onReload={onReload} />
+    )}
+    {lockError !== null && (
+      <p className="text-destructive" role="alert">
+        {lockError}
+      </p>
+    )}
+  </>
+);
 
 /**
  * `footer` holds host-specific extras (the extension's call recorder). Without `actions`, items
- * can be looked at but not sold or locked.
+ * can be looked at but not sold, locked or equipped.
  */
 export const EquipmentAdvisor = ({
   actions,
@@ -75,6 +152,13 @@ export const EquipmentAdvisor = ({
     },
     server,
   });
+  // Kept here, so that looking at another hero or tab doesn't end the run.
+  const equipRun = useEquipRun({
+    actions,
+    onChanged: setChangedServer,
+    server,
+  });
+  const isEquipping = equipRun.state.status === "running";
   const selling: Selling | null =
     actions === undefined || server === null
       ? null
@@ -95,31 +179,18 @@ export const EquipmentAdvisor = ({
         <NoData />
       ) : (
         <>
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-            {servers.length > 1 && server !== null && (
-              <NativeSelect
-                aria-label="Server"
-                onChange={(event) => {
-                  setChosenServer(event.target.value);
-                  setHeroId(null);
-                }}
-                size="sm"
-                value={server}
-              >
-                {servers.map((name) => (
-                  <NativeSelectOption key={name} value={name}>
-                    {name}
-                  </NativeSelectOption>
-                ))}
-              </NativeSelect>
-            )}
-            <span className="tabular-nums">
-              {items.length} items · {heroes.length} heroes
-            </span>
-            <span className="text-muted-foreground">
-              Updated {timeAgo(snapshot.updatedAt)}
-            </span>
-          </div>
+          <ServerBar
+            disabled={isEquipping}
+            heroCount={heroes.length}
+            itemCount={items.length}
+            onChange={(next) => {
+              setChosenServer(next);
+              setHeroId(null);
+            }}
+            server={server}
+            servers={servers}
+            updatedAt={snapshot.updatedAt}
+          />
           <div className="flex flex-wrap items-center justify-between gap-2">
             <Segmented
               label="View"
@@ -137,41 +208,54 @@ export const EquipmentAdvisor = ({
               value={mode}
             />
           </div>
-          {actions !== undefined &&
-            server !== null &&
-            changedServer === server && (
-              <GameNotice
-                onReload={() => {
-                  setChangedServer(null);
-                  void actions.reloadGame(server);
-                }}
-              />
-            )}
-          {locks !== null && locks.error !== null && (
-            <p className="text-destructive" role="alert">
-              {locks.error}
-            </p>
-          )}
+          <ActionStatus
+            equipRun={equipRun}
+            lockError={locks?.error ?? null}
+            onReload={
+              actions === undefined ||
+              server === null ||
+              changedServer !== server
+                ? null
+                : () => {
+                    setChangedServer(null);
+                    void actions.reloadGame(server);
+                  }
+            }
+          />
           {view === "heroes" && (
             <HeroesPanel
               builds={review.builds}
+              equipping={
+                actions === undefined
+                  ? null
+                  : { isBusy: isEquipping, onEquip: equipRun.start }
+              }
               heroes={heroes}
               items={items}
               mode={mode}
               onSelect={setHeroId}
               selectedId={heroId}
+              server={server}
             />
           )}
           {view === "inventory" && (
             <InventoryPanel locks={locks} mode={mode} reviews={review.items} />
           )}
-          {view === "review" && (
-            <ReviewPanel
+          {view === "sell" && (
+            <SellPanel
               key={server}
               locks={locks}
               mode={mode}
               review={review}
               selling={selling}
+            />
+          )}
+          {view === "levelling" && (
+            <LevellingPanel
+              heroes={heroes}
+              key={server}
+              locks={locks}
+              review={review}
             />
           )}
         </>

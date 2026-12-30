@@ -106,6 +106,45 @@ describe("setup", () => {
   });
 });
 
+describe("slots kept while solving", () => {
+  const marked = (): Session =>
+    apply(
+      start(),
+      ...[0, 1, 2, 3, 4].map((slot): Action => ({
+        color: slot === 0 ? "O" : "R",
+        slot,
+        type: "color",
+      }))
+    );
+
+  test("submit and undo keep the slots on screen until the answer arrives", () => {
+    const session = marked();
+    const { colors, placement } = session;
+    const submitted = reduce(session, { type: "submit" });
+    expect(submitted.placement).toBeNull();
+    expect(submitted.pending).toEqual({ colors, placement: placement ?? [] });
+
+    const undone = reduce(submitted, { type: "undo" });
+    expect(undone.pending).toEqual(submitted.pending);
+
+    const settled = settle(submitted);
+    expect(settled.pending).toBeNull();
+    expect(settled.placement).not.toBeNull();
+  });
+
+  test("a new game with the same setup keeps them, another setup does not", () => {
+    const session = marked();
+    expect(reduce(session, { type: "new-game" }).pending?.placement).toEqual(
+      session.placement ?? []
+    );
+    expect(
+      reduce(session, { key: encounterWithItems(0, 3), type: "encounter" })
+        .pending
+    ).toBeNull();
+    expect(createSession().pending).toBeNull();
+  });
+});
+
 describe("stale results", () => {
   test("a setup change drops the previous result before the new one arrives", () => {
     const large = encounterWithItems(2, 6);

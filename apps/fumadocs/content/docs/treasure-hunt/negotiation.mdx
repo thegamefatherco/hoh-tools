@@ -1,11 +1,11 @@
 ---
-title: Negotiation helper
+title: Negotiation solver
 description: Play Treasure Hunt negotiations with the best placement for every turn.
 ---
 
-The negotiation helper solves the Treasure Hunt negotiation mini-game. For every turn it tells you which item to put in each slot, and how likely you are to clear the negotiation from there.
+The negotiation solver plays the Treasure Hunt negotiation mini-game with you. For every turn it tells you which item to put in each slot, and how likely you are to clear the negotiation from there.
 
-Open it on the web at `/treasure-hunt/negotiation`, or in the [browser extension](/docs/treasure-hunt/extension) next to the game.
+Open it from the [extension's](/docs/getting-started/extension) tool menu, next to the game.
 
 ## The mini-game
 
@@ -29,14 +29,22 @@ Pick three things at the top:
 2. **Your age**: your current age. The pool contains goods of your own age and amounts depend on it, so the helper needs it to show the right items.
 3. **Negotiation**: the encounter, grouped by stage.
 
+![The setup: difficulty, age and negotiation, with the items of the pool below](../../../src/assets/guides/treasure-hunt/negotiation-setup.webp)
+
+Under the setup you see the item pool, and how many negotiations of the difficulty you can expect to clear with best play. The difficulty and age lists show that number for every option. **New game** starts the same negotiation again.
+
 The helper remembers your setup, so next time it opens on the same negotiation.
 
 ## Play a turn
+
+![The first turn: the three chances, and an item to place in each of the five slots](../../../src/assets/guides/treasure-hunt/negotiation-turn.webp)
 
 1. The helper recommends a placement. Each slot card shows the item to place.
 2. Place those items in the game. You can change the item of any slot if you placed something else; the helper works from what you actually placed.
 3. Mark the colour the game showed on every slot: Green, Orange or Red.
 4. Press **Submit result**. The helper works out the next recommendation.
+
+![The same turn with the game's colours marked: orange, orange, green, red, red](../../../src/assets/guides/treasure-hunt/negotiation-colours.webp)
 
 Shortcuts:
 
@@ -47,9 +55,9 @@ The panel title shows where you are: _Turn N of 3_, _Solved_, or _Out of turns_.
 
 Slots that came back green are kept: the helper recommends the same item there again, marked _(keep)_ in the list of moves.
 
-## In the extension
+## It follows the game
 
-In the [browser extension](/docs/treasure-hunt/extension), the helper follows the negotiation you play in the game:
+While you play a negotiation in the game, the helper keeps up with it:
 
 - When a negotiation starts, the helper switches to its difficulty and encounter and starts a new game. Set **Your age** yourself.
 - After each turn you play, the helper fills every slot with the item you offered and the colour the game gave. Check it and press **Submit result**.

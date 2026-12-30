@@ -7,8 +7,12 @@ import type { ItemReview } from "@hoh-tools/equipment/review";
 import {
   matchesHero,
   matchesItem,
+  matchesLevelling,
+  matchesSell,
   NO_HERO_FILTERS,
   NO_ITEM_FILTERS,
+  NO_LEVELLING_FILTERS,
+  NO_SELL_FILTERS,
   toggle,
 } from "./filters.ts";
 
@@ -130,5 +134,46 @@ describe("matchesItem", () => {
     expect(matchesItem(worn, { ...NO_ITEM_FILTERS, verdict: "keeper" })).toBe(
       false
     );
+  });
+});
+
+describe("matchesSell", () => {
+  test("filters by level next to the slot, rarity and set", () => {
+    const first = review({ level: 1 }, "sell");
+    const levelled = review({ level: 5 }, "sell");
+    expect(matchesSell(first, NO_SELL_FILTERS)).toBe(true);
+    expect(matchesSell(first, { ...NO_SELL_FILTERS, level: "first" })).toBe(
+      true
+    );
+    expect(matchesSell(levelled, { ...NO_SELL_FILTERS, level: "first" })).toBe(
+      false
+    );
+    expect(
+      matchesSell(levelled, { ...NO_SELL_FILTERS, level: "levelled" })
+    ).toBe(true);
+    expect(matchesSell(first, { ...NO_SELL_FILTERS, slots: ["Ring"] })).toBe(
+      false
+    );
+  });
+});
+
+describe("matchesLevelling", () => {
+  test("filters by the hero to level for, not the one wearing the item", () => {
+    const entry: ItemReview = {
+      ...review({ heroId: "Leonidas" }),
+      worthLevelling: {
+        currentFit: 0.1,
+        heroId: "WilliamTell",
+        potentialFit: 0.5,
+      },
+    };
+    const forHero = (heroId: string): boolean =>
+      matchesLevelling(entry, { ...NO_LEVELLING_FILTERS, heroId });
+    expect(matchesLevelling(entry, NO_LEVELLING_FILTERS)).toBe(true);
+    expect(forHero("WilliamTell")).toBe(true);
+    expect(forHero("Leonidas")).toBe(false);
+    expect(
+      matchesLevelling(entry, { ...NO_LEVELLING_FILTERS, ownership: "free" })
+    ).toBe(false);
   });
 });

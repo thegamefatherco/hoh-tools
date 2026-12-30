@@ -6,13 +6,16 @@ import {
 } from "@hoh-tools/equipment/data";
 import type { OwnedHero } from "@hoh-tools/equipment/model";
 import {
-  Combobox,
   ComboboxContent,
   ComboboxEmpty,
   ComboboxInput,
   ComboboxItem,
-  ComboboxList,
 } from "@hoh-tools/ui/components/combobox";
+import {
+  VirtualCombobox,
+  VirtualComboboxList,
+} from "@hoh-tools/ui/components/virtual-combobox";
+import type { VirtualOptionProps } from "@hoh-tools/ui/components/virtual-combobox";
 import { cn } from "@hoh-tools/ui/lib/utils";
 import { useDeferredValue, useMemo, useState } from "react";
 
@@ -22,12 +25,16 @@ import { ClassIcon, ElementIcon } from "./icons.tsx";
 import { matchesSearch } from "./team-model.ts";
 
 const ICON_SIZE = 18;
+/** About the height of an option, before it is measured. */
+const OPTION_HEIGHT = 48;
 const NO_IDS: ReadonlySet<string> = new Set();
 
 const searchText = (hero: OwnedHero): string => heroSearchText(hero.id);
 
 const isSameHero = (item: OwnedHero, value: OwnedHero): boolean =>
   item.id === value.id;
+
+const heroIdOf = (hero: OwnedHero): string => hero.id;
 
 const heroLabel = (hero: OwnedHero): string => heroName(hero.id);
 
@@ -42,16 +49,23 @@ export const HeroOption = ({
   disabled,
   hero,
   note,
+  optionProps,
 }: {
   disabled?: boolean;
   hero: OwnedHero;
   note?: string;
+  optionProps: VirtualOptionProps;
 }) => {
   const def = heroById(hero.id);
   const classId = def?.class ?? "";
   const color = def?.color ?? "";
   return (
-    <ComboboxItem className="items-center" disabled={disabled} value={hero}>
+    <ComboboxItem
+      className="items-center"
+      disabled={disabled}
+      value={hero}
+      {...optionProps}
+    >
       <span className="flex shrink-0 items-center gap-0.5">
         <ElementIcon color={color} size={ICON_SIZE} />
         <ClassIcon classId={classId} size={ICON_SIZE} />
@@ -110,7 +124,7 @@ export const HeroCombobox = ({
   );
 
   return (
-    <Combobox<OwnedHero>
+    <VirtualCombobox<OwnedHero>
       autoHighlight
       filter={null}
       inputValue={search}
@@ -137,20 +151,22 @@ export const HeroCombobox = ({
       />
       <ComboboxContent className="min-w-80">
         <ComboboxEmpty>No hero matches.</ComboboxEmpty>
-        <ComboboxList>
-          {(hero: OwnedHero) => {
+        <VirtualComboboxList
+          estimateItemHeight={OPTION_HEIGHT}
+          getKey={heroIdOf}
+          renderItem={(hero: OwnedHero, optionProps) => {
             const disabled = disabledIds.has(hero.id);
             return (
               <HeroOption
                 disabled={disabled}
                 hero={hero}
-                key={hero.id}
                 note={disabled ? disabledNote : undefined}
+                optionProps={optionProps}
               />
             );
           }}
-        </ComboboxList>
+        />
       </ComboboxContent>
-    </Combobox>
+    </VirtualCombobox>
   );
 };

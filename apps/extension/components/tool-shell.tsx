@@ -8,6 +8,7 @@ import {
   DropdownMenuRadioItem,
   DropdownMenuTrigger,
 } from "@hoh-tools/ui/components/dropdown-menu";
+import { ScrollArea } from "@hoh-tools/ui/components/scroll-area";
 import { ChevronDown, ExternalLink, LoaderCircle } from "lucide-react";
 import { Suspense, useEffect, useState } from "react";
 
@@ -84,8 +85,8 @@ export const ToolShell = ({ mode }: { mode: ShellMode }) => {
   }, [mode]);
 
   return (
-    <>
-      <header className="bg-background/95 border-border sticky top-0 z-30 flex items-center gap-2 border-b px-2 py-1.5 backdrop-blur">
+    <div className="grid h-dvh grid-rows-[auto_minmax(0,1fr)]">
+      <header className="border-border flex items-center gap-2 border-b px-2 py-1.5">
         <DropdownMenu>
           <DropdownMenuTrigger
             render={
@@ -134,13 +135,16 @@ export const ToolShell = ({ mode }: { mode: ShellMode }) => {
           </Button>
         ) : null}
       </header>
-      <main>
-        <ToolNavigation value={setToolId}>
-          <Suspense fallback={<Loading />}>
-            <Tool />
-          </Suspense>
-        </ToolNavigation>
-      </main>
-    </>
+      {/* Keyed, so every tool opens at its top. A size container: a tool can fill it with 100cqh. */}
+      <ScrollArea key={tool.id} viewportClassName="[container-type:size]">
+        <main>
+          <ToolNavigation value={setToolId}>
+            <Suspense fallback={<Loading />}>
+              <Tool />
+            </Suspense>
+          </ToolNavigation>
+        </main>
+      </ScrollArea>
+    </div>
   );
 };

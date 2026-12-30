@@ -4,6 +4,7 @@ import {
   heroById,
   heroName,
 } from "@hoh-tools/equipment/data";
+import type { OwnedItem } from "@hoh-tools/equipment/model";
 import type { ItemReview } from "@hoh-tools/equipment/review";
 
 import { matchesSearch } from "./team-model.ts";
@@ -48,42 +49,82 @@ export const matchesHero = (heroId: string, filters: HeroFilters): boolean => {
 
 export type Ownership = "all" | "equipped" | "free";
 export type Verdict = "all" | "keeper" | "sell";
+export type LevelRange = "all" | "first" | "levelled";
 
-export interface ItemFilters {
-  ownership: Ownership;
+/** What every list of items can be filtered by. */
+export interface BasicItemFilters {
   rarities: readonly number[];
   sets: readonly string[];
   slots: readonly string[];
+}
+
+/** The inventory's filters. */
+export interface ItemFilters extends BasicItemFilters {
+  ownership: Ownership;
   verdict: Verdict;
 }
 
-export const NO_ITEM_FILTERS: ItemFilters = {
-  ownership: "all",
+export interface SellFilters extends BasicItemFilters {
+  level: LevelRange;
+}
+
+export interface LevellingFilters extends BasicItemFilters {
+  /** The hero to level items for, or null for any. */
+  heroId: string | null;
+  ownership: Ownership;
+}
+
+const NO_BASIC_FILTERS: BasicItemFilters = {
   rarities: [],
   sets: [],
   slots: [],
+};
+
+export const NO_ITEM_FILTERS: ItemFilters = {
+  ...NO_BASIC_FILTERS,
+  ownership: "all",
   verdict: "all",
 };
 
-export const matchesItem = (
-  review: ItemReview,
-  filters: ItemFilters
-): boolean => {
-  const { item } = review;
-  if (
-    !(
-      allows(filters.slots, item.slot) &&
-      allows(filters.sets, item.set) &&
-      allows(filters.rarities, item.rarity)
-    )
-  ) {
-    return false;
-  }
-  if (filters.ownership === "equipped" && item.heroId === null) {
-    return false;
-  }
-  if (filters.ownership === "free" && item.heroId !== null) {
-    return false;
-  }
-  return filters.verdict === "all" || review.verdict === filters.verdict;
+export const NO_SELL_FILTERS: SellFilters = {
+  ...NO_BASIC_FILTERS,
+  level: "all",
 };
+
+export const NO_LEVELLING_FILTERS: LevellingFilters = {
+  ...NO_BASIC_FILTERS,
+  heroId: null,
+  ownership: "all",
+};
+
+const matchesBasics = (item: OwnedItem, filters: BasicItemFilters): boolean =>
+  allows(filters.slots, item.slot) &&
+  allows(filters.sets, item.set) &&
+  allows(filters.rarities, item.rarity);
+
+const matchesOwnership = (item: OwnedItem, ownership: Ownership): boolean =>
+  ownership === "all" || (ownership === "equipped") === (item.heroId !== null);
+
+const matchesLevel = (item: OwnedItem, level: LevelRange): boolean =>
+  level === "all" || (level === "levelled") === item.level > 1;
+
+export const matchesItem = (
+  { item, verdict }: ItemReview,
+  filters: ItemFilters
+): boolean =>
+  matchesBasics(item, filters) &&
+  matchesOwnership(item, filters.ownership) &&
+  (filters.verdict === "all" || verdict === filters.verdict);
+
+export const matchesSell = (
+  { item }: ItemReview,
+  filters: SellFilters
+): boolean => matchesBasics(item, filters) && matchesLevel(item, filters.level);
+
+export const matchesLevelling = (
+  { item, worthLevelling }: ItemReview,
+  filters: LevellingFilters
+): boolean =>
+  matchesBasics(item, filters) &&
+  matchesOwnership(item, filters.ownership) &&
+  (filters.heroId === null || worthLevelling?.heroId === filters.heroId);

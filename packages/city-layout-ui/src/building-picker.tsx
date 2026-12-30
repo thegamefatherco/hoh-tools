@@ -10,24 +10,25 @@ import { matchesQuery, parseQuery } from "@hoh-tools/city-layout/query";
 import type { InventoryRow } from "@hoh-tools/city-layout/setup";
 import { Button } from "@hoh-tools/ui/components/button";
 import {
-  Combobox,
-  ComboboxCollection,
   ComboboxContent,
   ComboboxEmpty,
-  ComboboxGroup,
   ComboboxInput,
   ComboboxItem,
-  ComboboxLabel,
-  ComboboxList,
 } from "@hoh-tools/ui/components/combobox";
 import { Input } from "@hoh-tools/ui/components/input";
+import {
+  VirtualCombobox,
+  VirtualComboboxList,
+} from "@hoh-tools/ui/components/virtual-combobox";
+import type { VirtualOptionProps } from "@hoh-tools/ui/components/virtual-combobox";
 import { useDeferredValue, useId, useMemo, useState } from "react";
 
 import { effectText, limitText } from "./describe";
 import { Field } from "./panel-section";
 import { QueryHint } from "./query-hint";
 
-const MAX_LISTED = 300;
+/** About the height of an option, before it is measured. */
+const OPTION_HEIGHT = 48;
 /** Input changes that come from typing, not from picking an item. */
 const TYPED_REASONS = new Set(["input-change", "input-clear", "clear-press"]);
 
@@ -46,10 +47,12 @@ const numberFrom = (text: string): number => {
   return Number.isFinite(value) ? value : 0;
 };
 
-/** Matches grouped by type label, capped at MAX_LISTED buildings in total. */
+const buildingIdOf = (building: RawBuilding): string => building.id;
+
+/** Matches grouped by type label. */
 const groupBuildings = (buildings: readonly RawBuilding[]): BuildingGroup[] => {
   const groups = new Map<string, RawBuilding[]>();
-  for (const building of buildings.slice(0, MAX_LISTED)) {
+  for (const building of buildings) {
     const label = typeLabel(building.t);
     const group = groups.get(label);
     if (group) {
@@ -68,13 +71,15 @@ export const footprintText = (building: RawBuilding): string =>
 const BuildingOption = ({
   building,
   count,
+  optionProps,
 }: {
   building: RawBuilding;
   count: number;
+  optionProps: VirtualOptionProps;
 }) => {
   const age = building.a ? ageLabel(building.a) : "";
   return (
-    <ComboboxItem className="items-baseline" value={building}>
+    <ComboboxItem className="items-baseline" value={building} {...optionProps}>
       <span className="grid min-w-0 flex-1">
         <span className="truncate font-medium">{baseName(building)}</span>
         {age ? (
@@ -133,7 +138,7 @@ export const BuildingPicker = ({
   return (
     <>
       <Field id={`${baseId}-search`} label="Add a building">
-        <Combobox<RawBuilding>
+        <VirtualCombobox<RawBuilding>
           autoHighlight
           filter={null}
           inputValue={search}
@@ -158,35 +163,21 @@ export const BuildingPicker = ({
           />
           <ComboboxContent>
             <ComboboxEmpty>No buildings match.</ComboboxEmpty>
-            <ComboboxList>
-              {(group: BuildingGroup) => (
-                <ComboboxGroup items={group.items} key={group.value}>
-                  <ComboboxLabel className="bg-popover sticky top-0 z-10 font-medium">
-                    {group.value}
-                  </ComboboxLabel>
-                  <ComboboxCollection>
-                    {(building: RawBuilding) => (
-                      <BuildingOption
-                        building={building}
-                        count={counts.get(building.id) ?? 0}
-                        key={building.id}
-                      />
-                    )}
-                  </ComboboxCollection>
-                </ComboboxGroup>
+            <VirtualComboboxList
+              estimateItemHeight={OPTION_HEIGHT}
+              getKey={buildingIdOf}
+              renderItem={(building: RawBuilding, optionProps) => (
+                <BuildingOption
+                  building={building}
+                  count={counts.get(building.id) ?? 0}
+                  optionProps={optionProps}
+                />
               )}
-            </ComboboxList>
+            />
           </ComboboxContent>
-        </Combobox>
+        </VirtualCombobox>
       </Field>
-      <QueryHint
-        errors={query.errors}
-        summary={
-          matches.length > MAX_LISTED
-            ? `Showing ${MAX_LISTED} of ${matches.length} matches: refine the query`
-            : `${matches.length} matches`
-        }
-      />
+      <QueryHint errors={query.errors} summary={`${matches.length} matches`} />
       {chosen ? (
         <div className="grid gap-1 text-xs">
           <span className="font-medium">{displayName(chosen)}</span>

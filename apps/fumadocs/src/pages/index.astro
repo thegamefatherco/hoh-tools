@@ -1,20 +1,37 @@
 ---
 import Layout from '@/layouts/Layout.astro';
 import { Home } from '@/components/home';
-import { docsRoute } from '@/lib/shared';
+import { TOOLS } from '@/lib/tools';
+import { withBase } from '@/lib/base';
+import { appDescription, appName, docsRoute, repositoryUrl } from '@/lib/shared';
+import { Card, Cards } from 'fumadocs-ui/components/card';
 ---
 
-<Layout title="Fumadocs on Astro" description="The truly flexible docs framework on React.js.">
+<Layout title={appName} description={appDescription}>
   <Home client:load pathname={Astro.url.pathname} params={Astro.params}>
-    <div class="p-4 flex flex-col items-center justify-center text-center flex-1">
-      <h1 class="text-xl font-bold mb-2">Fumadocs on Astro.</h1>
-      <p class="text-fd-muted-foreground mb-4">The truly flexible docs framework on React.js.</p>
-      <a
-        class="text-sm bg-fd-primary text-fd-primary-foreground rounded-full font-medium px-4 py-2.5"
-        href={docsRoute}
-      >
-        Open Docs
-      </a>
+    <div class="mx-auto flex w-full max-w-4xl flex-1 flex-col gap-10 px-4 py-16">
+      <div class="flex flex-col items-center gap-4 text-center">
+        <h1 class="text-3xl font-bold">{appName}</h1>
+        <p class="max-w-xl text-fd-muted-foreground">
+          Helpers for Heroes of History, in a side panel next to the game: play negotiations, gear your heroes, plan
+          Treasure Hunts and lay out your city.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a
+            class="rounded-full bg-fd-primary px-4 py-2.5 text-sm font-medium text-fd-primary-foreground"
+            href={`${docsRoute}/getting-started/install`}
+          >
+            Install the extension
+          </a>
+          <a class="rounded-full border px-4 py-2.5 text-sm font-medium" href={docsRoute}>Read the guides</a>
+        </div>
+      </div>
+      <Cards>
+        {TOOLS.map((tool) => <Card title={tool.name} description={tool.description} href={withBase(tool.guide)} />)}
+      </Cards>
+      <p class="text-center text-sm text-fd-muted-foreground">
+        Free and open source. <a class="underline" href={repositoryUrl}>See the code on GitHub</a>.
+      </p>
     </div>
   </Home>
 </Layout>

@@ -1,0 +1,81 @@
+---
+title: Equipment advisor
+description: See how well every hero is geared, and find their best builds from the items you own.
+---
+
+The Equipment advisor compares every item you own with every hero you have. It tells you who could be geared better, which build to give them, and which items to keep, [sell or level](/docs/equipment/sell-and-level).
+
+Open it from the [extension's](/docs/getting-started/extension) tool menu, after the game has loaded.
+
+## Fit and gain
+
+Two numbers come back everywhere:
+
+- **Fit** is how close gear is to the best possible gear for a hero, from the stats the game recommends for them. 100% would be a perfect item in every slot, so real builds are far below that. Use it to compare, not as a grade.
+- **Gain** is how much better the best build you can make now is than what the hero wears.
+
+## Find who to gear next
+
+The **Heroes** tab lists your heroes. The ones wearing gear come first, with the biggest gain at the top.
+
+![The Heroes tab: a table of heroes with class, level, current fit and possible gain](../../../src/assets/guides/equipment/heroes.webp)
+
+Search by name, class or colour, or narrow the list with the class and colour buttons. Click a hero to open their page.
+
+## Read a hero's builds
+
+![A hero's page: what they wear now, then the two best builds with the changed pieces marked](../../../src/assets/guides/equipment/hero-builds.webp)
+
+1. **Worn now** shows the hero's current pieces and active sets.
+2. Below are up to five **builds**, best first, each with its fit and its gain **vs now**.
+3. Pieces marked **New** differ from what the hero wears. **From …** names the hero who wears the piece today.
+4. **Equip** puts a build on in the game. It shows what changes first: see [Acting in the game](/docs/equipment/in-game-actions#equip-a-build).
+
+Turn off **Take items worn by other heroes** to build only from free items and what the hero already has.
+
+## Optimize for one battle
+
+By default, builds are for general use. To prepare for a battle, search for it in **Optimize for**, for example `troy 3` or `tesla red 10`.
+
+![A hero's page optimized for a Fall of Troy stage, with the encounter and what it changes](../../../src/assets/guides/equipment/hero-battle.webp)
+
+You see the battle's objective, enemies and weaknesses, and how the colours work out: **Deals** and **Takes** are this hero's damage to and from those enemies. In a battle with two lanes, pick the hero's lane.
+
+The battle changes how much each stat counts. **Encounter tuning** lists what changed and why, and the **Tuning** buttons switch each reason on or off:
+
+| Tuning | What it does |
+| --- | --- |
+| **Number of targets** | Many enemies favour area damage; bosses and lone enemies favour single-target damage. |
+| **Colour matchup** | More offence when you hit harder, more survival when you get hit harder. |
+| **Waves** | Health carries over between waves, so survival counts more. Starting focus helps only once. |
+| **Enemy weaknesses** | A weakness to Burn, Poison or Bleed favours damage over time. |
+| **Battle objective** | Timed battles favour offence. Battles you lose when a gate or an ally falls count survival less. |
+
+**General purpose** goes back to builds for any battle.
+
+## Change what counts for a hero
+
+If you don't agree with the game's recommendation, open **Stat priorities** and set each stat to **Ignore**, **Low**, **Normal**, **High** or **Top**. The builds update right away.
+
+![The stat priorities of a hero, each with five levels from Ignore to Top](../../../src/assets/guides/equipment/stat-priorities.webp)
+
+The number next to a stat is the game's own points for it. Only the differences between stats matter: setting every stat to High changes nothing. A hero has one set of priorities, shared with the [Team optimizer](/docs/equipment/team-optimizer).
+
+## Look through your inventory
+
+The **Inventory** tab shows every item with the hero it suits best, its fit for them, and whether to keep or sell it.
+
+![The Inventory tab with filters on the left and item cards on the right](../../../src/assets/guides/equipment/inventory.webp)
+
+- Filter by slot, rarity, set, worn or free, and verdict. Sort by fit, rarity, level or embers.
+- **Good fit** marks items the game itself would give a thumbs up.
+- The lock on a card [locks or unlocks](/docs/equipment/in-game-actions#lock-items) the item in the game.
+
+An item is a keeper when it is worn, locked, in one of a hero's top builds, or among the best five for a hero's slot once levelled. Everything else is a [sell candidate](/docs/equipment/sell-and-level#sell-what-nobody-needs).
+
+## As is or Levelled
+
+The **As is / Levelled** switch, at the top right, picks how items are scored:
+
+- **As is** counts items as they are today. Use it to gear up for a battle now.
+- **Levelled** counts items with their main stat at the highest level. Use it to plan who to invest in. Stats that are still locked use the game's estimate, because the real roll is only known once unlocked.

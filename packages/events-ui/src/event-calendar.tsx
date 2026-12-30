@@ -151,7 +151,7 @@ export const EventCalendar = ({
     return <NoEvents />;
   }
   return (
-    <div className="@container flex h-[calc(100dvh-2.75rem)] flex-col gap-2 p-3 text-xs">
+    <div className="@container flex h-[100cqh] flex-col gap-2 p-3 text-xs">
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
         {servers.length > 1 && (
           <NativeSelect

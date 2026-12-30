@@ -1,17 +1,12 @@
-import { FACTOR_IDS, FACTOR_NAMES } from "@hoh-tools/battles/tuning";
-import type { FactorId } from "@hoh-tools/battles/tuning";
 import type { OwnedHero, OwnedItem } from "@hoh-tools/equipment/model";
 import type { EquipmentSnapshot } from "@hoh-tools/equipment/snapshot";
 import { Button } from "@hoh-tools/ui/components/button";
-import { Checkbox } from "@hoh-tools/ui/components/checkbox";
-import { Label } from "@hoh-tools/ui/components/label";
 import {
   NativeSelect,
   NativeSelectOption,
 } from "@hoh-tools/ui/components/native-select";
-import { Toggle } from "@hoh-tools/ui/components/toggle";
 import { Eraser } from "lucide-react";
-import { useId, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 
 import { BattlePicker } from "./battle-picker.tsx";
 import { latestServer, MODES, NoData, Segmented } from "./controls.tsx";
@@ -21,6 +16,7 @@ import { timeAgo } from "./format.ts";
 import type { GameActions } from "./game-actions.ts";
 import { GameNotice } from "./game-notice.tsx";
 import { LaneSlots } from "./lane-slots.tsx";
+import { TakingOption, TuningToggles } from "./optimizer-options.tsx";
 import { TeamFinder } from "./team-finder.tsx";
 import {
   pickableHeroes,
@@ -31,75 +27,10 @@ import {
   validPicks,
   withSuggested,
 } from "./team-model.ts";
-import type { SlotPick, TeamSetup } from "./team-model.ts";
+import type { SlotPick } from "./team-model.ts";
 import { TeamResults } from "./team-results.tsx";
 import { useEquipRun } from "./use-equip-run.ts";
 import { handedOverServer, useTeamSetup } from "./use-team-setup.ts";
-
-const FACTOR_HINTS: Readonly<Record<FactorId, string>> = {
-  color:
-    "Colour advantage: more offence when you hit harder, more survival when you get hit harder",
-  objective:
-    "Timed battles favour offence; battles lost by a gate or ally favour survival less",
-  targets:
-    "Many enemies favour AoE damage, bosses and lone enemies favour single-target damage",
-  waves: "Health carries over between waves; starting focus only helps once",
-  weakness: "Enemy weaknesses to Burn, Poison or Bleed favour damage-over-time",
-};
-
-const OptionsBar = ({
-  onChange,
-  setup,
-}: {
-  onChange: (update: (setup: TeamSetup) => TeamSetup) => void;
-  setup: TeamSetup;
-}) => {
-  const takingId = useId();
-  const disabled = new Set(setup.disabled);
-  return (
-    <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-      <span className="flex items-center gap-2">
-        <Checkbox
-          checked={setup.allowTaking}
-          id={takingId}
-          onCheckedChange={(checked) => {
-            onChange((current) => ({ ...current, allowTaking: checked }));
-          }}
-        />
-        <Label htmlFor={takingId}>
-          Take items worn by heroes outside the team
-        </Label>
-      </span>
-      <div
-        aria-label="Encounter tuning"
-        className="flex flex-wrap items-center gap-1"
-        role="group"
-      >
-        <span className="text-muted-foreground">Tuning:</span>
-        {FACTOR_IDS.map((id) => (
-          <Toggle
-            className="data-pressed:border-primary data-pressed:bg-primary/15"
-            key={id}
-            onPressedChange={(pressed) => {
-              onChange((current) => ({
-                ...current,
-                disabled: pressed
-                  ? current.disabled.filter((entry) => entry !== id)
-                  : [...current.disabled, id],
-              }));
-            }}
-            pressed={!disabled.has(id)}
-            size="sm"
-            title={FACTOR_HINTS[id]}
-            variant="outline"
-          >
-            {FACTOR_NAMES[id]}
-          </Toggle>
-        ))}
-      </div>
-    </div>
-  );
-};
 
 /** Without `actions`, the recommended gear can be looked at but not equipped. */
 export const TeamOptimizer = ({
@@ -222,9 +153,11 @@ export const TeamOptimizer = ({
         <>
           <EncounterSummary
             battle={battle}
-            canSuggest={canSuggest}
-            onUseSuggested={() => {
-              update((current) => ({ ...current, slots: suggested }));
+            suggesting={{
+              canSuggest,
+              onUse: () => {
+                update((current) => ({ ...current, slots: suggested }));
+              },
             }}
           />
           <TeamFinder
@@ -252,7 +185,21 @@ export const TeamOptimizer = ({
             statPriorities={setup.statPriorities}
           />
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <OptionsBar onChange={update} setup={setup} />
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <TakingOption
+                checked={setup.allowTaking}
+                label="Take items worn by heroes outside the team"
+                onChange={(allowTaking) => {
+                  update((current) => ({ ...current, allowTaking }));
+                }}
+              />
+              <TuningToggles
+                disabled={setup.disabled}
+                onChange={(disabled) => {
+                  update((current) => ({ ...current, disabled }));
+                }}
+              />
+            </div>
             <Button
               disabled={picks.size === 0}
               onClick={() => {

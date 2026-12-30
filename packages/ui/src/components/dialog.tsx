@@ -2,6 +2,7 @@
 
 import { Dialog as DialogPrimitive } from "@base-ui/react/dialog";
 import { Button } from "@hoh-tools/ui/components/button";
+import { ScrollArea } from "@hoh-tools/ui/components/scroll-area";
 import { cn } from "@hoh-tools/ui/lib/utils";
 import { XIcon } from "lucide-react";
 import * as React from "react";
@@ -88,6 +89,23 @@ function DialogHeader({ className, ...props }: React.ComponentProps<"div">) {
   );
 }
 
+/** The part that scrolls when the dialog is taller than its `max-h`. */
+function DialogBody({
+  className,
+  contentClassName,
+  ...props
+}: React.ComponentProps<typeof ScrollArea>) {
+  return (
+    <ScrollArea
+      data-slot="dialog-body"
+      // As wide as the dialog, so the scrollbar sits at its edge.
+      className={cn("-mx-4", className)}
+      contentClassName={cn("px-4", contentClassName)}
+      {...props}
+    />
+  );
+}
+
 function DialogFooter({
   className,
   showCloseButton = false,
@@ -143,6 +161,7 @@ function DialogDescription({
 
 export {
   Dialog,
+  DialogBody,
   DialogClose,
   DialogContent,
   DialogDescription,

@@ -1,0 +1,52 @@
+---
+title: Acting in the game
+description: Equip builds, lock items and sell from the panel, safely.
+---
+
+The Equipment advisor and the Team optimizer can act in the game for you. They only do so when you click, and only to equip, lock and sell.
+
+## Before you start
+
+Keep the game open in the same browser, on the server the tool shows. The extension sends these actions from the game's page, the way the game does.
+
+## Equip a build
+
+1. Click **Equip** on a [hero's build](/docs/equipment/advisor#read-a-heros-builds) or in the [Team optimizer](/docs/equipment/team-optimizer#4-gear-the-team), or **Equip whole team** there.
+2. Check the window. It says how many pieces change, and which heroes lose one.
+3. Confirm with **Equip … pieces**.
+
+![The window before equipping: five pieces change, and four heroes lose a piece](../../../src/assets/guides/equipment/equip-dialog.webp)
+
+Pieces that are in the way are taken off first, which is free, and go back to your inventory. Pieces go on one by one: **Stop** ends it after the current piece, and so does leaving the tool.
+
+## Lock items
+
+Click the lock on an item in **Inventory**, **Sell candidates** or **Worth levelling** to lock or unlock it in the game. Locked items can't be sold.
+
+If there are no locks to click, the tool doesn't know your locked items yet. Reload the game once.
+
+## Sell items
+
+Tick items in **Sell candidates**, click **Sell…** and hold the button. The steps are in [Sell and level](/docs/equipment/sell-and-level#sell-what-nobody-needs). Items that are worn or locked can't be sold. Selling can't be undone.
+
+## Reload the game afterwards
+
+The open game tab doesn't notice these changes by itself. Click **Reload game** in the notice that appears, before you change equipment there.
+
+## If something goes wrong
+
+| Message | What to do |
+| --- | --- |
+| Open or reload the game on … in this browser | No game tab is playing on that server. Open or reload it, then try again. |
+| No answer from the game | The action may have gone through. Reload the game and check before you try again. |
+| The connection failed | Reload the game and check before you try again. |
+| The game refused this | The game said no, often because something changed since it loaded. Reload it. |
+
+## Record game calls (debug)
+
+At the bottom of the Equipment advisor, **Debug: game call recorder** keeps a copy of what the game sends and receives, for reporting a problem. It is off until you tick **Record game calls**. **Export** saves the calls as a file, and **Clear** deletes them.
+
+<Callout type="warn" title="Before you share an export">
+  A recording holds your game account's data. Only send it to someone you trust,
+  and clear it when you're done.
+</Callout>

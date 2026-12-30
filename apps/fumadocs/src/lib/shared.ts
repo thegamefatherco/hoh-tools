@@ -1,15 +1,25 @@
 import { createGetUrl } from "fumadocs-core/source";
 
-export const appName = "HoH Tools";
-export const docsRoute = "/docs";
-export const docsImageRoute = "/og/docs";
+import { withBase } from "./base";
 
-// fill this with your actual GitHub info, for example:
-export const gitConfig = {
-  user: "fuma-nama",
-  repo: "fumadocs",
+export const appName = "HoH Tools";
+export const appDescription = "Helpers for Heroes of History.";
+export const docsRoute = withBase("/docs");
+export const docsImageRoute = withBase("/og/docs");
+
+const gitConfig = {
   branch: "main",
-};
+  /** The docs content, from the root of the repository. */
+  contentPath: "apps/fumadocs/content/docs",
+  repo: "hoh-tools",
+  user: "thegamefatherco",
+} as const;
+
+export const repositoryUrl = `https://github.com/${gitConfig.user}/${gitConfig.repo}`;
+
+/** A docs page's source on GitHub. */
+export const getPageSourceUrl = (path: string): string =>
+  `${repositoryUrl}/blob/${gitConfig.branch}/${gitConfig.contentPath}/${encodeURI(path)}`;
 
 const getDocsUrl = createGetUrl(docsRoute);
 

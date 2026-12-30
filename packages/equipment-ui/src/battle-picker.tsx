@@ -8,16 +8,16 @@ import {
 import type { Difficulty, Stage } from "@hoh-tools/battles/data";
 import { colorName } from "@hoh-tools/equipment/data";
 import {
-  Combobox,
-  ComboboxCollection,
   ComboboxContent,
   ComboboxEmpty,
-  ComboboxGroup,
   ComboboxInput,
   ComboboxItem,
-  ComboboxLabel,
-  ComboboxList,
 } from "@hoh-tools/ui/components/combobox";
+import {
+  VirtualCombobox,
+  VirtualComboboxList,
+} from "@hoh-tools/ui/components/virtual-combobox";
+import type { VirtualOptionProps } from "@hoh-tools/ui/components/virtual-combobox";
 import { useDeferredValue, useId, useMemo, useState } from "react";
 
 import { OBJECTIVE_SHORT, stagePreview } from "./battle-preview.ts";
@@ -25,7 +25,8 @@ import { Segmented, TYPED_REASONS } from "./controls.tsx";
 import { ElementIcon } from "./icons.tsx";
 import { matchesSearch } from "./team-model.ts";
 
-const MAX_LISTED = 300;
+/** About the height of an option, before it is measured. */
+const OPTION_HEIGHT = 48;
 const COLOR_ICON_SIZE = 14;
 
 const KIND_LABELS = new Map(BATTLE_KINDS.map((kind) => [kind.id, kind.label]));
@@ -39,24 +40,21 @@ interface StageGroup {
 const searchText = (stage: Stage): string =>
   `${KIND_LABELS.get(stage.kind) ?? ""} ${stageLabel(stage)} ${stage.id}`;
 
-/** Matches grouped by heading, capped at MAX_LISTED stages in total. */
-const groupStages = (
-  query: string
-): { groups: StageGroup[]; total: number } => {
+const stageIdOf = (stage: Stage): string => stage.id;
+
+/** Matches grouped by heading. */
+const groupStages = (query: string): StageGroup[] => {
   const matches = STAGES.filter((stage) =>
     matchesSearch(searchText(stage), query)
   );
   const groups = new Map<string, Stage[]>();
-  for (const stage of matches.slice(0, MAX_LISTED)) {
+  for (const stage of matches) {
     const heading = stage.group;
     const list = groups.get(heading) ?? [];
     list.push(stage);
     groups.set(heading, list);
   }
-  return {
-    groups: [...groups].map(([value, items]) => ({ items, value })),
-    total: matches.length,
-  };
+  return [...groups].map(([value, items]) => ({ items, value }));
 };
 
 const plural = (count: number, word: string): string =>
@@ -83,10 +81,16 @@ const previewText = (stage: Stage): string => {
   return parts.join(" · ");
 };
 
-const StageOption = ({ stage }: { stage: Stage }) => {
+const StageOption = ({
+  optionProps,
+  stage,
+}: {
+  optionProps: VirtualOptionProps;
+  stage: Stage;
+}) => {
   const preview = stagePreview(stage);
   return (
-    <ComboboxItem className="items-center" value={stage}>
+    <ComboboxItem className="items-center" value={stage} {...optionProps}>
       <span className="grid min-w-0 flex-1">
         <span className="truncate font-medium">{stage.label}</span>
         <span className="text-muted-foreground truncate tabular-nums">
@@ -127,22 +131,24 @@ const DIFFICULTY_OPTIONS = DIFFICULTIES.map((difficulty) => ({
 /** Pick a stage by searching its name; campaign stages also get Normal / Hard. */
 export const BattlePicker = ({
   difficulty,
+  label = "Battle",
   onDifficultyChange,
   onStageChange,
+  placeholder = "Search: panganea 7-6, troy 3, tesla red 10, rookie stage 2…",
   stageId,
 }: {
   difficulty: Difficulty;
+  label?: string;
   onDifficultyChange: (difficulty: Difficulty) => void;
   onStageChange: (stageId: string | null) => void;
+  /** Shown while no battle is picked. */
+  placeholder?: string;
   stageId: string | null;
 }) => {
   const inputId = useId();
   const [search, setSearch] = useState("");
   const deferredSearch = useDeferredValue(search);
-  const { groups, total } = useMemo(
-    () => groupStages(deferredSearch),
-    [deferredSearch]
-  );
+  const groups = useMemo(() => groupStages(deferredSearch), [deferredSearch]);
   const stage = stageId === null ? undefined : stageById(stageId);
   const hasHard =
     stage?.battles.Hard !== undefined &&
@@ -154,9 +160,9 @@ export const BattlePicker = ({
     <div className="flex flex-wrap items-end gap-2">
       <div className="flex min-w-64 flex-1 flex-col gap-1">
         <label className="text-muted-foreground" htmlFor={inputId}>
-          Battle
+          {label}
         </label>
-        <Combobox<Stage>
+        <VirtualCombobox<Stage>
           autoHighlight
           filter={null}
           inputValue={search}
@@ -177,36 +183,20 @@ export const BattlePicker = ({
           <ComboboxInput
             className="w-full"
             id={inputId}
-            placeholder={
-              stage === undefined
-                ? "Search: panganea 7-6, troy 3, tesla red 10, rookie stage 2…"
-                : stageLabel(stage)
-            }
+            placeholder={stage === undefined ? placeholder : stageLabel(stage)}
             showClear={search !== ""}
           />
           <ComboboxContent className="min-w-96">
             <ComboboxEmpty>No battles match.</ComboboxEmpty>
-            <ComboboxList>
-              {(group: StageGroup) => (
-                <ComboboxGroup items={group.items} key={group.value}>
-                  <ComboboxLabel className="bg-popover sticky top-0 z-10 font-medium">
-                    {group.value}
-                  </ComboboxLabel>
-                  <ComboboxCollection>
-                    {(entry: Stage) => (
-                      <StageOption key={entry.id} stage={entry} />
-                    )}
-                  </ComboboxCollection>
-                </ComboboxGroup>
+            <VirtualComboboxList
+              estimateItemHeight={OPTION_HEIGHT}
+              getKey={stageIdOf}
+              renderItem={(entry: Stage, optionProps) => (
+                <StageOption optionProps={optionProps} stage={entry} />
               )}
-            </ComboboxList>
-            {total > MAX_LISTED && (
-              <p className="text-muted-foreground border-border border-t px-2 py-1.5">
-                Showing {MAX_LISTED} of {total}: type more to narrow it down.
-              </p>
-            )}
+            />
           </ComboboxContent>
-        </Combobox>
+        </VirtualCombobox>
       </div>
       {hasDifficulties && (
         <Segmented

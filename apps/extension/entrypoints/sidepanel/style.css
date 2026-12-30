@@ -2,4 +2,6 @@
 
 body {
   min-width: 0;
+  /* The page scrolls inside ToolShell. */
+  overflow: hidden;
 }

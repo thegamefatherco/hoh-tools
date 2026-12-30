@@ -31,6 +31,34 @@ export const stillSellable = (
   candidates: readonly ItemReview[]
 ): ItemReview[] => candidates.filter(({ item }) => chosen.has(item.id));
 
+/** The selection with more items added; what was chosen before stays chosen. */
+export const withChosen = (
+  chosen: ReadonlySet<string>,
+  added: readonly ItemReview[]
+): ReadonlySet<string> =>
+  new Set([...chosen, ...added.map(({ item }) => item.id)]);
+
+/** How many of the selected items the filters leave out of the list. */
+export const countHidden = (
+  selected: readonly ItemReview[],
+  visible: readonly ItemReview[]
+): number => {
+  const shown = new Set(visible.map(({ item }) => item.id));
+  return selected.filter(({ item }) => !shown.has(item.id)).length;
+};
+
+export type SellSort = "embers" | "fit" | "level" | "rarity";
+
+/** Ties keep the order of the candidates: worst fit first. */
+export const SELL_SORTERS: Readonly<
+  Record<SellSort, (left: ItemReview, right: ItemReview) => number>
+> = {
+  embers: (left, right) => right.sellEmbers - left.sellEmbers,
+  fit: (left, right) => left.fit - right.fit,
+  level: (left, right) => left.item.level - right.item.level,
+  rarity: (left, right) => left.item.rarity - right.item.rarity,
+};
+
 export interface SaleSummary {
   embers: number;
   legendary: number;

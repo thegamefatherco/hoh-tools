@@ -1,4 +1,5 @@
 import { Button } from "@hoh-tools/ui/components/button";
+import { ScrollArea } from "@hoh-tools/ui/components/scroll-area";
 import { cn } from "@hoh-tools/ui/lib/utils";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useLayoutEffect, useMemo, useRef } from "react";
@@ -28,6 +29,12 @@ const HATCH =
   "repeating-linear-gradient(-45deg, transparent 0 5px, color-mix(in oklab, var(--lane) 24%, transparent) 5px 10px)";
 const GRID =
   "repeating-linear-gradient(to right, var(--border) 0 1px, transparent 1px var(--day))";
+
+/** The viewport is focusable while it overflows, so the arrow keys can scroll it. */
+const TIMELINE_REGION = {
+  "aria-label": "Event timeline",
+  role: "region",
+} as const;
 
 const days = (count: number): string => `calc(var(--day) * ${count})`;
 
@@ -321,14 +328,13 @@ export const EventTimeline = ({
           Not started yet
         </span>
       </div>
-      {/* Focusable, so the arrow keys can scroll it. */}
-      <div
-        aria-label="Event timeline"
-        className="border-border focus-visible:ring-ring/50 @container min-h-0 flex-1 overflow-auto overscroll-contain border outline-none focus-visible:ring-2 dark:[color-scheme:dark]"
-        ref={scrollerRef}
-        role="region"
-        // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex
-        tabIndex={0}
+      <ScrollArea
+        className="border-border flex-1 border"
+        contentClassName="grid min-h-full"
+        orientation="both"
+        viewportClassName="@container overscroll-contain"
+        viewportProps={TIMELINE_REGION}
+        viewportRef={scrollerRef}
       >
         <div
           className="relative isolate min-h-full"
@@ -362,7 +368,7 @@ export const EventTimeline = ({
             style={{ left: days(nowPosition) }}
           />
         </div>
-      </div>
+      </ScrollArea>
     </div>
   );
 };

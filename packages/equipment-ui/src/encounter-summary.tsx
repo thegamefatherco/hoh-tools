@@ -115,12 +115,11 @@ const LaneWaves = ({
 /** What the battle throws at the team, and what it rewards. */
 export const EncounterSummary = ({
   battle,
-  canSuggest,
-  onUseSuggested,
+  suggesting = null,
 }: {
   battle: Battle;
-  canSuggest: boolean;
-  onUseSuggested: () => void;
+  /** Placing the game's suggested heroes, where there is a team to put them in. */
+  suggesting?: { canSuggest: boolean; onUse: () => void } | null;
 }) => {
   const boosts = boostsByHero(battle);
   const twoLanes = battle.lanes.length > 1;
@@ -195,16 +194,18 @@ export const EncounterSummary = ({
           </ul>
         </div>
       )}
-      {battle.suggested.length > 0 && (
+      {suggesting !== null && battle.suggested.length > 0 && (
         <div className="flex flex-wrap items-center gap-2">
           <span className="text-muted-foreground">Suggested:</span>
           <span>{battle.suggested.map(heroName).join(", ")}</span>
           <Button
-            disabled={!canSuggest}
-            onClick={onUseSuggested}
+            disabled={!suggesting.canSuggest}
+            onClick={() => {
+              suggesting.onUse();
+            }}
             size="sm"
             title={
-              canSuggest
+              suggesting.canSuggest
                 ? "Put the suggested heroes you own into free slots"
                 : "You own none of them, or no slot is free"
             }

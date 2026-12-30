@@ -8,11 +8,15 @@ import {
   InputGroupButton,
   InputGroupInput,
 } from "@hoh-tools/ui/components/input-group";
+import { ScrollArea } from "@hoh-tools/ui/components/scroll-area";
 import { cn } from "cn";
 import { ChevronDownIcon, XIcon, CheckIcon } from "lucide-react";
 import * as React from "react";
 
 const Combobox = ComboboxPrimitive.Root;
+
+/** The input keeps the focus: Tab must not stop at the popup's scroller. */
+const POPUP_VIEWPORT = { tabIndex: -1 } as const;
 
 function ComboboxValue({ ...props }: ComboboxPrimitive.Value.Props) {
   return <ComboboxPrimitive.Value data-slot="combobox-value" {...props} />;
@@ -120,16 +124,26 @@ function ComboboxContent({
   );
 }
 
-function ComboboxList({ className, ...props }: ComboboxPrimitive.List.Props) {
+/** The scroller around the options; the popup's height limit is on it. */
+function ComboboxListArea(props: React.ComponentProps<typeof ScrollArea>) {
   return (
-    <ComboboxPrimitive.List
-      data-slot="combobox-list"
-      className={cn(
-        "no-scrollbar max-h-[min(calc(--spacing(72)---spacing(9)),calc(var(--available-height)---spacing(9)))] scroll-py-1 overflow-y-auto overscroll-contain data-empty:p-0",
-        className
-      )}
+    <ScrollArea
+      viewportClassName="max-h-[min(calc(--spacing(72)---spacing(9)),calc(var(--available-height)---spacing(9)))] scroll-py-1 overscroll-contain"
+      viewportProps={POPUP_VIEWPORT}
       {...props}
     />
+  );
+}
+
+function ComboboxList({ className, ...props }: ComboboxPrimitive.List.Props) {
+  return (
+    <ComboboxListArea>
+      <ComboboxPrimitive.List
+        data-slot="combobox-list"
+        className={cn("outline-none data-empty:p-0", className)}
+        {...props}
+      />
+    </ComboboxListArea>
   );
 }
 
@@ -284,6 +298,7 @@ export {
   ComboboxInput,
   ComboboxContent,
   ComboboxList,
+  ComboboxListArea,
   ComboboxItem,
   ComboboxGroup,
   ComboboxLabel,

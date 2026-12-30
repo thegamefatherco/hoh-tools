@@ -6,7 +6,13 @@ import { GROUPS, SETS, SLOT_IDS, heroWeights, setById } from "./data.ts";
 import type { Weights } from "./data.ts";
 import { MaxHeap } from "./heap.ts";
 import type { OwnedHero, OwnedItem } from "./model.ts";
-import { buildFit, buildScore, itemScore, setBonusScore } from "./score.ts";
+import {
+  bestBuildScore,
+  buildFit,
+  buildScore,
+  itemScore,
+  setBonusScore,
+} from "./score.ts";
 import { activeSets } from "./stats.ts";
 import type { StatMode } from "./stats.ts";
 
@@ -20,6 +26,8 @@ export interface SearchOptions {
 export interface BuildOptions extends SearchOptions {
   /** Builds returned. */
   top?: number;
+  /** The weights to score with: the hero's own unless given (encounter-tuned ones). */
+  weights?: Weights;
 }
 
 export const DEFAULT_TOP_K = 5;
@@ -361,7 +369,10 @@ export const describeBuild = (
   };
 };
 
-/** The hero's best full builds, best first. Empty when some slot has no item at all. */
+/**
+ * The hero's best full builds, best first. Empty when some slot has no item at all, or when no
+ * stat counts.
+ */
 export const recommendBuilds = (
   hero: OwnedHero,
   items: readonly OwnedItem[],
@@ -369,9 +380,12 @@ export const recommendBuilds = (
     k = DEFAULT_TOP_K,
     mode = "current",
     top = DEFAULT_TOP_BUILDS,
+    weights = heroWeights(hero),
   }: BuildOptions = {}
 ): Build[] => {
-  const weights = heroWeights(hero);
+  if (bestBuildScore(weights) <= 0) {
+    return [];
+  }
   const groupKeep = Math.max(k, top);
   const perGroup = [...GROUPS.keys()].map((group) =>
     topGroupCombos(items, weights, group, { k: groupKeep, mode })
@@ -393,5 +407,5 @@ export const recommendBuilds = (
   }
   return builds
     .filter((build) => build.items.length === SLOT_IDS.length)
-    .map((build) => describeBuild(hero, build.items, items, mode));
+    .map((build) => describeBuild(hero, build.items, items, mode, weights));
 };

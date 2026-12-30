@@ -18,8 +18,9 @@ import { Loader2 } from "lucide-react";
 import type { Dispatch } from "react";
 
 import { ItemIcon } from "./item-art";
+import { CHARACTERS } from "./session";
 import type { Action, Game, GameStatus, Session, Turn } from "./session";
-import { SlotCard } from "./slot-card";
+import { SlotCard, SlotSkeleton } from "./slot-card";
 import { TurnBanner } from "./turn-banner";
 
 const HISTORY_ICON_SIZE = 20;
@@ -78,6 +79,13 @@ const titleSuffix = (
   return `Turn ${session.history.length + 1} of ${game.turns}`;
 };
 
+const hintOf = (session: Session, isReady: boolean): string => {
+  if (session.filledFromGame) {
+    return "Filled from the game: check it, then submit.";
+  }
+  return isReady ? "" : "Mark a colour on every slot to submit.";
+};
+
 const StatTile = ({ label, value }: { label: string; value: string }) => (
   <div className="border-border bg-muted/40 grid gap-1 border p-2.5">
     <dd className="font-mono text-xl font-semibold tabular-nums">{value}</dd>
@@ -122,6 +130,53 @@ const HistoryRow = ({
   );
 };
 
+const SLOT_NUMBERS = Array.from({ length: CHARACTERS }, (_, slot) => slot);
+
+/**
+ * The turn's slots. While the solver works they stay as they were, and before the first
+ * recommendation placeholders take their place, so the page doesn't move.
+ */
+const TurnSlots = ({
+  dispatch,
+  game,
+  session,
+}: {
+  dispatch: Dispatch<Action>;
+  game: Game;
+  session: Session;
+}) => {
+  const { busy, colors, pending, placement, result } = session;
+  const shown = placement === null ? pending : { colors, placement };
+  if (shown === null && !busy) {
+    return null;
+  }
+  const recommended = result?.status === "ok" ? result.guess : [];
+  const locked = result !== null && "locked" in result ? result.locked : [];
+  return (
+    <div className="@container">
+      <div className="grid gap-2 @3xl:grid-cols-5">
+        {shown === null
+          ? SLOT_NUMBERS.map((slot) => <SlotSkeleton key={slot} slot={slot} />)
+          : shown.placement.map((item, slot) => (
+              <SlotCard
+                color={shown.colors[slot] ?? null}
+                dispatch={dispatch}
+                isChanged={placement !== null && recommended[slot] !== item}
+                isLocked={(locked[slot] ?? OPEN_SLOT) !== OPEN_SLOT}
+                isPending={placement === null}
+                itemIndex={item}
+                // Slots have no id: their position is what they are.
+                // oxlint-disable-next-line react/no-array-index-key
+                key={slot}
+                pool={game.pool}
+                slot={slot}
+              />
+            ))}
+      </div>
+    </div>
+  );
+};
+
 export const TurnPanel = ({
   dispatch,
   game,
@@ -133,11 +188,8 @@ export const TurnPanel = ({
   session: Session;
   status: GameStatus;
 }) => {
-  const { busy, colors, filledFromGame, history, placement, result } = session;
+  const { busy, colors, history, placement } = session;
   const stats = statsOf(session, status);
-  const recommended = result?.status === "ok" ? result.guess : [];
-  const locked = result !== null && "locked" in result ? result.locked : [];
-  const slots = (placement ?? []).map((item, slot) => ({ item, slot }));
   const turns = history.map((turn, index) => ({ number: index + 1, turn }));
   const isFinished = status !== "playing" || placement === null;
   const isReady = !isFinished && colors.every((color) => color !== null);
@@ -145,7 +197,7 @@ export const TurnPanel = ({
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="flex flex-wrap items-center justify-between gap-2">
+        <CardTitle className="flex items-center justify-between gap-2">
           <h2>
             Stage {game.encounter.stage + 1} · Encounter{" "}
             {game.encounter.encounterId + 1} ·{" "}
@@ -153,12 +205,13 @@ export const TurnPanel = ({
           </h2>
           <output
             aria-live="polite"
-            className="text-muted-foreground flex items-center gap-1.5 text-xs font-normal"
+            className="text-muted-foreground flex min-w-3.5 shrink-0 items-center gap-1.5 text-xs font-normal"
           >
+            {/* The spinner alone when narrow: the text would wrap the title. */}
             {busy ? (
               <>
                 <Loader2 className="size-3.5 animate-spin motion-reduce:animate-none" />
-                Calculating…
+                <span className="sr-only sm:not-sr-only">Calculating…</span>
               </>
             ) : null}
           </output>
@@ -178,63 +231,43 @@ export const TurnPanel = ({
         </dl>
 
         <TurnBanner session={session} status={status} />
-
-        {slots.length > 0 && status === "playing" ? (
-          <div className="@container">
-            <div className="grid gap-2 @3xl:grid-cols-5">
-              {slots.map(({ item, slot }) => (
-                <SlotCard
-                  color={colors[slot] ?? null}
-                  dispatch={dispatch}
-                  isChanged={recommended[slot] !== item}
-                  isLocked={(locked[slot] ?? OPEN_SLOT) !== OPEN_SLOT}
-                  itemIndex={item}
-                  key={slot}
-                  pool={game.pool}
-                  slot={slot}
-                />
-              ))}
-            </div>
-          </div>
+        {status === "playing" ? (
+          <TurnSlots dispatch={dispatch} game={game} session={session} />
         ) : null}
 
-        <div className="flex flex-wrap items-center gap-2">
-          <Button
-            disabled={busy || !isReady}
-            onClick={() => {
-              dispatch({ type: "submit" });
-            }}
-          >
-            Submit result
-          </Button>
-          <Button
-            disabled={busy || isFinished}
-            onClick={() => {
-              dispatch({ type: "all-green" });
-            }}
-            variant="outline"
-          >
-            All green
-          </Button>
-          <Button
-            disabled={history.length === 0}
-            onClick={() => {
-              dispatch({ type: "undo" });
-            }}
-            variant="outline"
-          >
-            Undo last turn
-          </Button>
-          {isFinished || isReady ? null : (
-            <span className="text-muted-foreground text-xs">
-              Mark a colour on every slot to submit.
-            </span>
-          )}
-          {filledFromGame && !isFinished ? (
-            <span className="text-muted-foreground text-xs">
-              Filled from the game: check it, then submit.
-            </span>
-          ) : null}
+        <div className="grid gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <Button
+              disabled={busy || !isReady}
+              onClick={() => {
+                dispatch({ type: "submit" });
+              }}
+            >
+              Submit result
+            </Button>
+            <Button
+              disabled={busy || isFinished}
+              onClick={() => {
+                dispatch({ type: "all-green" });
+              }}
+              variant="outline"
+            >
+              All green
+            </Button>
+            <Button
+              disabled={history.length === 0}
+              onClick={() => {
+                dispatch({ type: "undo" });
+              }}
+              variant="outline"
+            >
+              Undo last turn
+            </Button>
+          </div>
+          {/* Always there, so that nothing below moves when it changes. */}
+          <p className="text-muted-foreground min-h-4 text-xs">
+            {isFinished ? "" : hintOf(session, isReady)}
+          </p>
         </div>
         {session.syncNotice === null ? null : (
           <p className="text-destructive text-xs" role="status">

@@ -18,6 +18,7 @@ import type { ReactNode } from "react";
 
 import { DeductionList } from "./deduction-list";
 import { ItemIcon } from "./item-art";
+import { moveNote } from "./move-note";
 import { ProbabilityTable } from "./probability-table";
 import type { SolverOutcome } from "./session";
 
@@ -130,6 +131,8 @@ export const AnalysisPanel = ({
   result: SolverOutcome | null;
 }) => {
   const analysis = result !== null && "marg" in result ? result : null;
+  const note =
+    analysis?.status === "ok" && isPlaying ? moveNote(analysis) : null;
   const isCurrent = analysis?.marg[0]?.length === pool.length;
 
   return (
@@ -142,6 +145,11 @@ export const AnalysisPanel = ({
       <CardContent className="grid gap-4">
         {analysis !== null && deductions !== null && isCurrent ? (
           <>
+            {note === null ? null : (
+              <Section title="About this move">
+                <p className="text-xs/relaxed">{note}</p>
+              </Section>
+            )}
             <Section title="Deductions">
               <DeductionList lines={deductions.lines} pool={pool} />
             </Section>

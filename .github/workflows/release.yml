@@ -1,4 +1,6 @@
-# Releases every app affected since the previous `vX.Y.Z` tag.
+# Creates a GitHub Release with the Chrome and Firefox extension for every `vX.Y.Z` tag, and
+# deploys the other apps affected since the previous one. The docs have their own workflow
+# (docs.yml), which publishes them from main.
 #
 # 1. Bump "version" in the root package.json, commit.
 # 2. Tag the commit `vX.Y.Z` (must match that version) and push the tag.
@@ -6,7 +8,7 @@
 # Affected apps are computed with Turborepo's dependency graph, so a change in a shared
 # package (e.g. packages/negotiation) releases every app that depends on it. The first tag
 # (no previous `v*` tag) releases everything. Run the workflow manually from a tag ref with
-# `force_all` to re-release every app.
+# `force_all` to re-release every app; that also replaces the release's extension files.
 name: Release
 
 on:
@@ -15,7 +17,7 @@ on:
   workflow_dispatch:
     inputs:
       force_all:
-        description: Release every app, regardless of what changed.
+        description: Deploy every app, regardless of what changed.
         type: boolean
         default: false
 
@@ -46,9 +48,7 @@ jobs:
     timeout-minutes: 10
     outputs:
       version: ${{ steps.version.outputs.version }}
-      extension: ${{ steps.affected.outputs.extension }}
       web: ${{ steps.affected.outputs.web }}
-      docs: ${{ steps.affected.outputs.docs }}
       native: ${{ steps.affected.outputs.native }}
     steps:
       - name: Checkout
@@ -86,7 +86,7 @@ jobs:
 
           if [ "$FORCE_ALL" = "true" ] || [ -z "$PREVIOUS_TAG" ]; then
             echo "Releasing every app (force_all=$FORCE_ALL, previous tag='${PREVIOUS_TAG}')."
-            AFFECTED='["extension","web","fumadocs","native"]'
+            AFFECTED='["web","native"]'
           else
             echo "Comparing $PREVIOUS_TAG...$TAG"
             AFFECTED="$(bunx turbo ls --filter="...[$PREVIOUS_TAG...$TAG]" --output=json | jq -c '[.packages.items[].name]')"
@@ -95,29 +95,13 @@ jobs:
 
           has() { echo "$AFFECTED" | jq -e --arg p "$1" 'index($p) != null' > /dev/null && echo true || echo false; }
           {
-            echo "extension=$(has extension)"
             echo "web=$(has web)"
-            echo "docs=$(has fumadocs)"
             echo "native=$(has native)"
           } | tee -a "$GITHUB_OUTPUT"
 
-  github-release:
-    name: GitHub Release
-    needs: [ci, changes]
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: write
-    steps:
-      - name: Create release
-        uses: softprops/action-gh-release@v2
-        with:
-          generate_release_notes: true
-
   extension:
-    name: Extension (zips)
-    needs: [changes, github-release]
-    if: needs.changes.outputs.extension == 'true'
+    name: Extension (GitHub Release)
+    needs: [ci, changes]
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -142,15 +126,47 @@ jobs:
         env:
           NODE_ENV: production
         run: |
+          rm -f .output/*.zip
           bun run zip
           bun run zip:firefox
-          ls -la .output/*.zip
 
-      - name: Attach zips to the release
+      # Fails when a zip is missing, so no release is ever published without them.
+      - name: Write checksums
+        working-directory: apps/extension/.output
+        env:
+          VERSION: ${{ needs.changes.outputs.version }}
+        run: |
+          sha256sum "hoh-tools-$VERSION-chrome.zip" "hoh-tools-$VERSION-firefox.zip" > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Write install notes
+        env:
+          VERSION: ${{ needs.changes.outputs.version }}
+          GUIDE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/docs/getting-started/install
+        run: |
+          cat > "$RUNNER_TEMP/notes.md" <<EOF
+          ## Install
+
+          | Browser | Download | Then |
+          | --- | --- | --- |
+          | Chrome, Edge | \`hoh-tools-$VERSION-chrome.zip\` | Unzip it, open \`chrome://extensions\`, turn on Developer mode, click *Load unpacked* and pick the folder. |
+          | Firefox | \`hoh-tools-$VERSION-firefox.zip\` | Open \`about:debugging#/runtime/this-firefox\`, click *Load Temporary Add-on…* and pick the zip. Firefox removes it when it restarts. |
+
+          Reload the game afterwards. The [install guide]($GUIDE_URL) has the details, and how to update.
+          EOF
+
+      - name: Create the release
         uses: softprops/action-gh-release@v2
         with:
-          files: apps/extension/.output/*.zip
+          body_path: ${{ runner.temp }}/notes.md
+          generate_release_notes: true
+          fail_on_unmatched_files: true
+          files: |
+            apps/extension/.output/hoh-tools-*-chrome.zip
+            apps/extension/.output/hoh-tools-*-firefox.zip
+            apps/extension/.output/SHA256SUMS.txt
 
+      # With the sources zip, which Firefox Add-ons asks for.
       - name: Keep zips for store submission
         uses: actions/upload-artifact@v4
         with:
@@ -217,32 +233,6 @@ jobs:
 
       - name: Deploy static assets
         working-directory: apps/web
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: bunx wrangler deploy
-
-  docs:
-    name: Docs (Cloudflare)
-    needs: [ci, changes]
-    if: needs.changes.outputs.docs == 'true'
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    environment: production
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup
-        uses: ./.github/actions/setup
-
-      - name: Build
-        env:
-          NODE_ENV: production
-        run: bun run build --filter=fumadocs
-
-      - name: Deploy static assets
-        working-directory: apps/fumadocs
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

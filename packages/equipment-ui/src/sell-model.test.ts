@@ -4,10 +4,13 @@ import type { OwnedItem } from "@hoh-tools/equipment/model";
 import type { InventoryReview, ItemReview } from "@hoh-tools/equipment/review";
 
 import {
+  countHidden,
+  SELL_SORTERS,
   sellBlocker,
   sellCandidates,
   stillSellable,
   summarizeSale,
+  withChosen,
 } from "./sell-model.ts";
 
 const entry = (
@@ -88,5 +91,36 @@ describe("summarizeSale", () => {
         entry("b", { rarity: 5 }, { sellEmbers: 200 }),
       ])
     ).toEqual({ embers: 230, legendary: 1, levelled: 1 });
+  });
+});
+
+describe("selecting with filters on", () => {
+  test("selecting what is shown keeps what was chosen, and counts what is hidden", () => {
+    const [hat, ring, neck] = [entry("hat"), entry("ring"), entry("neck")];
+    const candidates = [hat, ring, neck];
+    const chosen = withChosen(new Set(["hat"]), [ring]);
+    expect([...chosen]).toEqual(["hat", "ring"]);
+
+    const selected = stillSellable(chosen, candidates);
+    expect(countHidden(selected, [ring, neck])).toBe(1);
+    expect(countHidden(selected, candidates)).toBe(0);
+  });
+});
+
+describe("SELL_SORTERS", () => {
+  const plain = entry("plain", { level: 3, rarity: 2 }, { fit: 0.4 });
+  const rich = entry(
+    "rich",
+    { level: 1, rarity: 5 },
+    { fit: 0.2, sellEmbers: 500 }
+  );
+  const order = (sort: keyof typeof SELL_SORTERS): string[] =>
+    [plain, rich].toSorted(SELL_SORTERS[sort]).map(({ item }) => item.id);
+
+  test("each puts the easiest to let go, or the most embers, first", () => {
+    expect(order("fit")).toEqual(["rich", "plain"]);
+    expect(order("embers")).toEqual(["rich", "plain"]);
+    expect(order("rarity")).toEqual(["plain", "rich"]);
+    expect(order("level")).toEqual(["rich", "plain"]);
   });
 });

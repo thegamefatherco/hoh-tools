@@ -28,7 +28,7 @@ export const MODES: readonly {
   },
   {
     description:
-      "Score items as if levelled to max, locked subs at an average roll",
+      "Score items with the main stat at max level. Unlocked subs keep their roll; locked subs use the game's estimate",
     id: "potential",
     label: "Levelled",
   },
@@ -63,7 +63,7 @@ export const Segmented = <T extends string | number>({
   options: readonly { description?: string; id: T; label: string }[];
   value: T;
 }) => (
-  <div aria-label={label} className="flex" role="group">
+  <div aria-label={label} className="flex flex-wrap" role="group">
     {options.map((option) => (
       <Button
         aria-pressed={option.id === value}

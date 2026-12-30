@@ -150,6 +150,35 @@ describe("build search is exact", () => {
   });
 });
 
+describe("custom weights", () => {
+  const items = syntheticInventory(SEED);
+  const tell = hero("WilliamTell");
+
+  test("the hero's own weights are the default", () => {
+    expect(
+      recommendBuilds(tell, items, { weights: heroWeights(tell) })
+    ).toEqual(recommendBuilds(tell, items));
+  });
+
+  test("builds are ranked and scored by the weights given", () => {
+    const weights: Weights = { MaxHitPoints: 1 };
+    const builds = recommendBuilds(tell, items, { weights });
+    expect(builds.length).toBeGreaterThan(0);
+    for (const build of builds) {
+      expect(build.score).toBeCloseTo(
+        buildScore(build.items, weights, "current"),
+        DIGITS
+      );
+    }
+  });
+
+  test("no builds when no stat counts", () => {
+    expect(
+      recommendBuilds(tell, items, { weights: { MaxHitPoints: 0 } })
+    ).toEqual([]);
+  });
+});
+
 describe("set versus no set", () => {
   const base = { heroId: null, level: 4, rarity: 2, subs: [] };
   // Hunter's bonus is +15 Attack; the off-set Rare level 8 pieces carry 19 against 9.

@@ -10,6 +10,8 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@hoh-tools/ui/components/dialog";
+import { ScrollArea } from "@hoh-tools/ui/components/scroll-area";
+import { VirtualList } from "@hoh-tools/ui/components/virtual-list";
 import { useState } from "react";
 
 import { errorText } from "./game-actions.ts";
@@ -17,6 +19,11 @@ import { HoldButton } from "./hold-button.tsx";
 import { Embers } from "./icons.tsx";
 import { ItemName } from "./item-card.tsx";
 import { stillSellable, summarizeSale } from "./sell-model.ts";
+
+/** About the height of a row, before it is measured. */
+const ROW_HEIGHT = 27;
+
+const itemIdOf = (review: ItemReview): string => review.item.id;
 
 const plural = (count: number): string => (count === 1 ? "item" : "items");
 
@@ -87,25 +94,26 @@ export const SellDialog = ({
               longer a sell candidate.
             </p>
           )}
-          <ul
-            aria-label="Items to sell"
-            className="border-border min-h-0 overflow-y-auto border"
-          >
-            {reviews.map(({ item, sellEmbers }) => (
-              <li
-                className="border-border flex items-baseline gap-2 border-b px-2 py-1 last:border-b-0"
-                key={item.id}
-              >
-                <ItemName className="min-w-0 truncate" item={item} />
-                <span className="text-muted-foreground shrink-0 tabular-nums">
-                  {rarityName(item.rarity)} · Lv {item.level}
-                </span>
-                <span className="ml-auto shrink-0">
-                  <Embers embers={sellEmbers} />
-                </span>
-              </li>
-            ))}
-          </ul>
+          <ScrollArea className="border-border border">
+            <VirtualList
+              aria-label="Items to sell"
+              estimateRowHeight={ROW_HEIGHT}
+              getKey={itemIdOf}
+              itemClassName="border-border flex items-baseline gap-2 border-b px-2 py-1 pr-3 last:border-b-0"
+              items={reviews}
+              renderItem={({ item, sellEmbers }) => (
+                <>
+                  <ItemName className="min-w-0 truncate" item={item} />
+                  <span className="text-muted-foreground shrink-0 tabular-nums">
+                    {rarityName(item.rarity)} · Lv {item.level}
+                  </span>
+                  <span className="ml-auto shrink-0">
+                    <Embers embers={sellEmbers} />
+                  </span>
+                </>
+              )}
+            />
+          </ScrollArea>
           <p className="flex justify-between font-medium">
             <span>You get</span>
             <Embers embers={embers} />

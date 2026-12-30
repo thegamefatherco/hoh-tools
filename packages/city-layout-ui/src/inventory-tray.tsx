@@ -1,6 +1,7 @@
 import { buildingById, familyName } from "@hoh-tools/city-layout/data";
 import type { EngineInput, Layout } from "@hoh-tools/city-layout/input";
 import { Button } from "@hoh-tools/ui/components/button";
+import { ScrollArea } from "@hoh-tools/ui/components/scroll-area";
 import { cn } from "@hoh-tools/ui/lib/utils";
 import { Lock, LockOpen, PackagePlus, RotateCw } from "lucide-react";
 
@@ -173,43 +174,48 @@ export const InventoryTray = ({
           Empty. Drag a building here or press <kbd>S</kbd> to stash it.
         </p>
       ) : (
-        <ul className="flex max-h-44 flex-wrap gap-1.5 overflow-y-auto">
-          {groups.map((group) => (
-            <li key={group.buildingId}>
-              <button
-                aria-label={`${nameOf(group.buildingId)}, ${group.count} in the inventory. Press Enter to place one.`}
-                className={cn(
-                  "border-border bg-background hover:bg-muted focus-visible:ring-ring/50 flex cursor-grab touch-none items-center gap-1.5 border py-0.5 pr-2 pl-0.5 text-xs outline-none select-none focus-visible:ring-2",
-                  drag?.source === "inventory" &&
-                    input.items[drag.index].buildingId === group.buildingId &&
-                    "ring-primary ring-2"
-                )}
-                onClick={(event) => {
-                  // Keyboard activation (no pointer): straight onto the first free spot.
-                  if (event.detail === 0) {
-                    editor.beginFromInventory(group.buildingId);
-                  }
-                }}
-                onPointerDown={(event) => {
-                  editor.beginFromInventory(group.buildingId, event);
-                }}
-                title={nameOf(group.buildingId)}
-                type="button"
-              >
-                <ChipArt
-                  buildingId={group.buildingId}
-                  fill={itemFill(input.items[group.index])}
-                />
-                <span className="max-w-36 truncate">
-                  {shortLabel(group.buildingId)}
-                </span>
-                <span className="text-muted-foreground tabular-nums">
-                  ×{group.count}
-                </span>
-              </button>
-            </li>
-          ))}
-        </ul>
+        <ScrollArea
+          contentClassName="pr-3"
+          viewportClassName="max-h-44 @4xl:max-h-[min(11rem,14cqh)]"
+        >
+          <ul className="flex flex-wrap gap-1.5">
+            {groups.map((group) => (
+              <li key={group.buildingId}>
+                <button
+                  aria-label={`${nameOf(group.buildingId)}, ${group.count} in the inventory. Press Enter to place one.`}
+                  className={cn(
+                    "border-border bg-background hover:bg-muted focus-visible:ring-ring/50 flex cursor-grab touch-none items-center gap-1.5 border py-0.5 pr-2 pl-0.5 text-xs outline-none select-none focus-visible:ring-2",
+                    drag?.source === "inventory" &&
+                      input.items[drag.index].buildingId === group.buildingId &&
+                      "ring-primary ring-2"
+                  )}
+                  onClick={(event) => {
+                    // Keyboard activation (no pointer): straight onto the first free spot.
+                    if (event.detail === 0) {
+                      editor.beginFromInventory(group.buildingId);
+                    }
+                  }}
+                  onPointerDown={(event) => {
+                    editor.beginFromInventory(group.buildingId, event);
+                  }}
+                  title={nameOf(group.buildingId)}
+                  type="button"
+                >
+                  <ChipArt
+                    buildingId={group.buildingId}
+                    fill={itemFill(input.items[group.index])}
+                  />
+                  <span className="max-w-36 truncate">
+                    {shortLabel(group.buildingId)}
+                  </span>
+                  <span className="text-muted-foreground tabular-nums">
+                    ×{group.count}
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </ScrollArea>
       )}
       <SelectionBar editor={editor} input={input} layout={layout} />
     </section>

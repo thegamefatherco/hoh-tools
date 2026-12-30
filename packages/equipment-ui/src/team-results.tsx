@@ -1,5 +1,4 @@
-import { FACTOR_NAMES } from "@hoh-tools/battles/tuning";
-import type { Factor, FactorId } from "@hoh-tools/battles/tuning";
+import type { FactorId } from "@hoh-tools/battles/tuning";
 import { currentBuild } from "@hoh-tools/equipment/builds";
 import {
   className as classLabel,
@@ -10,19 +9,13 @@ import {
 import type { OwnedItem } from "@hoh-tools/equipment/model";
 import type { StatMode } from "@hoh-tools/equipment/stats";
 import type { MemberPlan, TeamPlan } from "@hoh-tools/equipment/team";
-import {
-  Collapsible,
-  CollapsibleContent,
-  CollapsibleTrigger,
-} from "@hoh-tools/ui/components/collapsible";
-import { cn } from "@hoh-tools/ui/lib/utils";
-import { ChevronDown } from "lucide-react";
 
+import { SetBadges, SlotCards } from "./build-cards.tsx";
+import { EncounterTuning } from "./encounter-tuning.tsx";
 import { EquipButton } from "./equip-controls.tsx";
+import type { Equipping } from "./equip-controls.tsx";
 import { planEquip } from "./equip-plan.ts";
-import type { EquipMove } from "./equip-plan.ts";
 import { formatFit, formatGain } from "./format.ts";
-import { SetBadges, SlotCards } from "./heroes-panel.tsx";
 import { ClassIcon, ElementIcon } from "./icons.tsx";
 import {
   DEFAULT_STAT_LEVEL,
@@ -35,26 +28,6 @@ import type { StatLevels, StatPriorities } from "./stat-priorities.ts";
 import type { TunedMember } from "./team-model.ts";
 
 const ICON_SIZE = 18;
-const PERCENT = 100;
-/** Multipliers this close to 1 are left out of the list. */
-const SHOWN_CHANGE = 0.01;
-
-const multiplierText = (multiplier: number): string => {
-  const change = Math.round((multiplier - 1) * PERCENT);
-  return `${change > 0 ? "+" : ""}${change}%`;
-};
-
-/** "Attack +20%, Defense −10%" for the stats the hero has weights in. */
-const factorChanges = (factor: Factor, weighted: ReadonlySet<string>): string =>
-  Object.entries(factor.multipliers)
-    .filter(
-      ([stat, multiplier]) =>
-        weighted.has(stat) && Math.abs(multiplier - 1) > SHOWN_CHANGE
-    )
-    .map(
-      ([stat, multiplier]) => `${statName(stat)} ${multiplierText(multiplier)}`
-    )
-    .join(", ");
 
 /** "Attack Top, Heal Taken Ignore"; empty when the hero follows the game's recommendation. */
 const changedLevels = (member: TunedMember, levels: StatLevels): string =>
@@ -66,54 +39,6 @@ const changedLevels = (member: TunedMember, levels: StatLevels): string =>
         `${statName(stat)} ${STAT_LEVELS.find((entry) => entry.id === level)?.label ?? ""}`
     )
     .join(", ");
-
-const FactorList = ({
-  disabled,
-  member,
-}: {
-  disabled: ReadonlySet<FactorId>;
-  member: TunedMember;
-}) => {
-  const weighted = new Set(
-    Object.entries(member.member.weights)
-      .filter(([, weight]) => weight !== 0)
-      .map(([stat]) => stat)
-  );
-  const factors = member.factors.filter(
-    (factor) => factorChanges(factor, weighted) !== ""
-  );
-  if (factors.length === 0) {
-    return (
-      <p className="text-muted-foreground">
-        The encounter changes nothing for this hero.
-      </p>
-    );
-  }
-  return (
-    <ul className="flex flex-col gap-1">
-      {factors.map((factor) => (
-        <li
-          className={cn(
-            disabled.has(factor.id) && "text-muted-foreground line-through"
-          )}
-          key={factor.id}
-        >
-          <span className="font-medium">{FACTOR_NAMES[factor.id]}</span>:{" "}
-          {factor.reason}.{" "}
-          <span className="text-muted-foreground">
-            {factorChanges(factor, weighted)}
-          </span>
-        </li>
-      ))}
-    </ul>
-  );
-};
-
-/** Equipping from the results, when the game can be told. */
-export interface Equipping {
-  isBusy: boolean;
-  onEquip: (moves: readonly EquipMove[]) => void;
-}
 
 const MemberResult = ({
   disabled,
@@ -195,18 +120,11 @@ const MemberResult = ({
         items={build.items}
         mode={mode}
       />
-      <Collapsible>
-        <CollapsibleTrigger className="group text-muted-foreground hover:text-foreground flex items-center gap-1 outline-none focus-visible:underline">
-          Encounter tuning
-          <ChevronDown
-            aria-hidden
-            className="size-4 transition-transform group-data-panel-open:rotate-180 motion-reduce:transition-none"
-          />
-        </CollapsibleTrigger>
-        <CollapsibleContent className="pt-1">
-          <FactorList disabled={disabled} member={member} />
-        </CollapsibleContent>
-      </Collapsible>
+      <EncounterTuning
+        disabled={disabled}
+        factors={member.factors}
+        weights={member.member.weights}
+      />
     </section>
   );
 };

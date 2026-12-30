@@ -6,6 +6,7 @@ import {
   CollapsibleContent,
   CollapsibleTrigger,
 } from "@hoh-tools/ui/components/collapsible";
+import { cn } from "@hoh-tools/ui/lib/utils";
 import { ChevronDown, RotateCcw } from "lucide-react";
 
 import { Segmented } from "./controls.tsx";
@@ -39,10 +40,12 @@ export const StatPriorityEditor = ({
   hero,
   onChange,
   priorities,
+  triggerClassName,
 }: {
   hero: OwnedHero;
   onChange: (update: (priorities: StatPriorities) => StatPriorities) => void;
   priorities: StatPriorities;
+  triggerClassName?: string;
 }) => {
   const levels = priorities[hero.id] ?? NO_STAT_LEVELS;
   const stats = recommendedStats(hero);
@@ -54,7 +57,12 @@ export const StatPriorityEditor = ({
   );
   return (
     <Collapsible>
-      <CollapsibleTrigger className="group text-muted-foreground hover:text-foreground ml-12 flex items-center gap-1 outline-none focus-visible:underline">
+      <CollapsibleTrigger
+        className={cn(
+          "group text-muted-foreground hover:text-foreground flex items-center gap-1 outline-none focus-visible:underline",
+          triggerClassName
+        )}
+      >
         <span>
           Stat priorities:{" "}
           {changed === 0 ? (

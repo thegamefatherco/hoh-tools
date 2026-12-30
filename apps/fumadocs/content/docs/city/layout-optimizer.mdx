@@ -5,7 +5,9 @@ description: Place your buildings where culture boosts the resources you care ab
 
 The city layout optimizer takes the expansions you have unlocked and the buildings you own, and searches for the placement that captures the most **culture bonus** for the resources you care about: coins, food, workshop goods, or a city's own resource.
 
-Open it on the web at `/city/layout-optimizer`, or in the [browser extension](/docs/treasure-hunt/extension) from the tool menu. In the extension's side panel the page stacks into one column; **Open in tab** shows the same tool in a full tab, with the map next to the settings.
+Open it from the [extension's](/docs/getting-started/extension) tool menu. In the side panel the page stacks into one column; **Open in tab** shows the same tool in a full tab, with the map next to the settings.
+
+![The optimizer in a full tab: results at the top, settings on the left and the finished layout on the right](../../../src/assets/guides/city/overview.webp)
 
 ## Set up your city
 
@@ -16,9 +18,11 @@ Open it on the web at `/city/layout-optimizer`, or in the [browser extension](/d
 
 The space summary under the building list tells you whether everything fits in the unlocked land.
 
-### Read your city from the game (extension)
+![The Expansions panel: unlocked expansions in green, the starting ones sandy](../../../src/assets/guides/city/expansions.webp)
 
-With the extension installed, it reads your city every time the game loads: the buildings, the unlocked expansions and where everything stands. Open the optimizer after the game has loaded.
+### Read your city from the game
+
+The extension reads your city every time the game loads: the buildings, the unlocked expansions and where everything stands. Open the optimizer after the game has loaded.
 
 - A city with no setup yet fills itself, and the map shows your city as it is in the game.
 - A city that already has a setup shows **Your city from the game** after each new load. **Import from game** replaces the city's buildings, expansions and map. Your objective weights, culture values and row order stay. **Dismiss** hides it until the game loads again.
@@ -43,6 +47,8 @@ Hover the **?** next to the match count for a reminder.
 
 ### Edit your list
 
+![The Buildings panel: the box to add a building, the filter, and the list with levels and quantities](../../../src/assets/guides/city/buildings.webp)
+
 - **Level**: change a building's level from the menu on its row instead of removing and re-adding it. Pins stay if the new level has the same footprint. If that level is already in the list, the two rows merge.
 - **The layout stays**: adding, removing or changing buildings keeps the current layout. Buildings that are new, or no longer fit (for example on an expansion you locked again), wait in the [inventory](#edit-the-layout) until you place them or press **Continue**.
 - **Reorder**: drag a row by its handle, or focus the handle and use Space and the arrow keys. The order is only for you: it doesn't change the search or the layout. Clear the filter to reorder.
@@ -61,6 +67,8 @@ Their culture values are not in the game files. Enter the points and range on th
 Press **Optimize**. The search runs for the time you picked (20 seconds by default) in several parallel searches, and the map shows the best layout found so far while it runs. **Stop** keeps the best layout found until then. **Continue** starts a new search from the layout on the map, which often finds the last few percent. It keeps pinned buildings where they are and also places the buildings in the inventory.
 
 Results are good but not provably optimal: two runs can differ by a few percent.
+
+![The Objective & model panel: weights, model options, search time, intensity and the Optimize button](../../../src/assets/guides/city/objective.webp)
 
 ### Intensity
 
@@ -98,9 +106,13 @@ On the map, buildings are coloured by the resource they boost. Culture sites are
 - **Click** a building to pin it where it is (outside edit mode). Pinned buildings are darkened with a lock and stay put in the next search; click again to unpin. **Unpin all** releases them all.
 - **Isometric view** tilts the map like the game; **Culture ranges** outlines the reach of every culture site.
 
+![The isometric view, with one building's happiness, tier and bonus shown](../../../src/assets/guides/city/isometric.webp)
+
 ## Edit the layout
 
 Use edit mode to start from a layout you already have, such as your city as it is in the game, and let the search improve it from there.
+
+![Edit mode: three buildings wait in the inventory above the map](../../../src/assets/guides/city/edit-mode.webp)
 
 1. Press **Edit layout** above the map, or press <kbd>E</kbd>. The **inventory** appears above the map: the buildings that aren't on the map. With no result yet, all your buildings start there.
 2. **Drag** buildings on the map to move them. While you drag, the outline is blue on a free spot and red where the building doesn't fit (wrong terrain, a fixed building, another building, or off the unlocked land). Let go on a red spot and the building goes back.
@@ -127,11 +139,13 @@ You can always rotate by hand. If **Allow rotation** is off, the search may turn
 
 ## Save and load
 
-Your setup saves in the browser automatically; in the extension the side panel and the tab share it. **Save / load** shows it as JSON: copy it to keep a backup or move it to another device, then paste it back and press **Load from box**, or load a file. The format is the same as the original optimizer page, so setups move between them.
+Your setup saves in the browser automatically, and the side panel and the tab share it. **Save / load** shows it as JSON: copy it to keep a backup or move it to another device, then paste it back and press **Load from box**, or load a file. The format is the same as the original optimizer page, so setups move between them.
 
 ## Presets
 
 **Presets** keeps named versions of a city: its buildings, unlocked expansions, weights and optimized layout. Type a name and press **Save** to keep the current city; saving again under the same name updates that preset. **Load** replaces the city's current setup with the preset (save it first if you want to keep it).
+
+![The Presets window with one saved preset of the Capital](../../../src/assets/guides/city/presets.webp)
 
 Presets stay in the browser, next to your setup. To share one, press the download button on its row: it saves a `.json` file. Anyone can press **Import a file…** to add it to their list, then **Load** it. A full Save / load setup is not a preset file; load that from **Save / load** instead.
 

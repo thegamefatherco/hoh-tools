@@ -1,3 +1,10 @@
 {
-  "pages": ["index", "treasure-hunt", "city", "events"]
+  "pages": [
+    "index",
+    "getting-started",
+    "treasure-hunt",
+    "equipment",
+    "city",
+    "events"
+  ]
 }

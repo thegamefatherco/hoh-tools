@@ -11,11 +11,13 @@
     "./postcss.config": "./postcss.config.mjs"
   },
   "scripts": {
-    "check-types": "tsc --noEmit"
+    "check-types": "tsc --noEmit",
+    "test": "bun test"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",
     "@shadcn/react": "^0.3.1",
+    "@tanstack/react-virtual": "^3.15.4",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.0",
     "lucide-react": "^1.41.0",
@@ -29,6 +31,7 @@
   "devDependencies": {
     "@hoh-tools/config": "workspace:*",
     "@tailwindcss/postcss": "^4.3.3",
+    "@types/bun": "latest",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.7",
     "tailwindcss": "catalog:",
