@@ -63,6 +63,18 @@ describe("applyQueueEvents", () => {
     expect(next.cities).toEqual({ 7: "City7", 8: "City8" });
   });
 
+  test("a reload keeps a tracked completion pending during the settling delay", () => {
+    const end = NOW + MINUTE;
+    const state = after([
+      load([upgrade("a", end), upgrade("b", end + MINUTE)]),
+    ]);
+    const reloaded = after([load([])], state, end + SECOND);
+    expect(idsOf(reloaded)).toEqual(["building:a"]);
+    expect(takeDue(reloaded, end + 5 * SECOND).due).toEqual([
+      { cityId: "City7", count: 1, gameId: "7", kind: "building" },
+    ]);
+  });
+
   test("a building replaces its own timers only", () => {
     const state = after([
       load([
@@ -131,6 +143,23 @@ describe("takeDue", () => {
       { cityId: "City8", count: 1, gameId: "8", kind: "production" },
     ]);
     expect(idsOf(left)).toEqual(["production:late:1"]);
+  });
+
+  test("an early batch requires a settled timer of the same city and kind", () => {
+    const later = END + 35 * SECOND;
+    const state = after([
+      load([production("a", END), production("b", later), upgrade("c", later)]),
+      load([production("d", later)], "8"),
+    ]);
+    const first = takeDue(state, END + 5 * SECOND);
+    expect(first.due).toEqual([
+      { cityId: "City7", count: 2, gameId: "7", kind: "production" },
+    ]);
+    expect(idsOf(first.state)).toEqual(["building:c", "production:d:1"]);
+    expect(takeDue(first.state, later + 5 * SECOND).due).toEqual([
+      { cityId: "City7", count: 1, gameId: "7", kind: "building" },
+      { cityId: "City8", count: 1, gameId: "8", kind: "production" },
+    ]);
   });
 
   test("waking up early doesn't split a batch", () => {

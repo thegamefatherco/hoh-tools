@@ -13,6 +13,7 @@ const time = new Intl.DateTimeFormat("en", {
 });
 
 interface RunningCity {
+  gameId: string;
   /** One line per kind of queue: "12 productions, next at Mon 14:05". */
   lines: string[];
   name: string;
@@ -23,7 +24,8 @@ const runningCities = (
   servers: Readonly<Record<string, QueueState>>
 ): RunningCity[] =>
   Object.entries(servers).flatMap(([server, { cities, timers }]) =>
-    Object.entries(cities).flatMap(([gameId, cityId]) => {
+    [...new Set(timers.map(({ gameId }) => gameId))].map((gameId) => {
+      const cityId = cities[gameId];
       const lines = ALERT_KINDS.flatMap((kind) => {
         const ends = timers
           .filter((timer) => timer.gameId === gameId && timer.kind === kind)
@@ -34,9 +36,12 @@ const runningCities = (
               `${countOf(kind, ends.length)}, next at ${time.format(Math.min(...ends))}`,
             ];
       });
-      return lines.length === 0
-        ? []
-        : [{ lines, name: cityLabel(cityId), server }];
+      return {
+        gameId,
+        lines,
+        name: cityId === undefined ? "Your city" : cityLabel(cityId),
+        server,
+      };
     })
   );
 
@@ -59,10 +64,10 @@ export const RunningQueues = ({
         </p>
       ) : (
         <ul className="flex flex-col gap-2">
-          {cities.map(({ lines, name, server }) => (
+          {cities.map(({ gameId, lines, name, server }) => (
             <li
               className="flex flex-col gap-1 border p-2 text-xs"
-              key={`${server}|${name}`}
+              key={`${server}|${gameId}`}
             >
               <span className="font-medium">
                 {name}{" "}

@@ -62,7 +62,9 @@ const applyEvent = (
     isReplaced: (timer: QueueTimer) => boolean
   ): readonly QueueTimer[] => [
     ...state.timers.filter(
-      (timer) => timer.gameId !== gameId || !isReplaced(timer)
+      // Known completions are kept until the alert check consumes them.
+      (timer) =>
+        timer.endsAt <= now || timer.gameId !== gameId || !isReplaced(timer)
     ),
     ...timers
       .map((timer): QueueTimer => ({ ...timer, gameId }))
@@ -147,8 +149,8 @@ export const nextCheckAt = ({ timers }: QueueState): number | null => {
 };
 
 /**
- * Takes the finished timers out, grouped by city and kind. Nothing is due before the first one has
- * settled: the background also wakes up for other reasons, and must not split a batch.
+ * Takes the finished timers out, grouped by city and kind. Each group waits for its own first
+ * timer to settle before taking timers in the early reporting window.
  */
 export const takeDue = (
   state: QueueState,
@@ -158,13 +160,19 @@ export const takeDue = (
   if (checkAt === null || checkAt > now) {
     return { due: [], state };
   }
+  const groupKey = ({ gameId, kind }: QueueTimer): string =>
+    `${gameId}|${kind}`;
+  const settled = new Set(
+    state.timers.filter(({ endsAt }) => endsAt + SETTLE_MS <= now).map(groupKey)
+  );
   const groups = new Map<string, DueGroup>();
   const reported: Record<string, number> = {
     ...endedLater(state.reported, now),
   };
   const timers: QueueTimer[] = [];
   for (const timer of state.timers) {
-    if (timer.endsAt > now + WINDOW_MS) {
+    const key = groupKey(timer);
+    if (!settled.has(key) || timer.endsAt > now + WINDOW_MS) {
       timers.push(timer);
       continue;
     }
@@ -172,7 +180,6 @@ export const takeDue = (
       reported[reportKey(timer)] = timer.endsAt;
     }
     const { gameId, kind } = timer;
-    const key = `${gameId}|${kind}`;
     const group = groups.get(key) ?? {
       cityId: state.cities[gameId],
       count: 0,

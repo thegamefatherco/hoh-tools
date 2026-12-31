@@ -14,7 +14,8 @@ export type Updater<T> = (current: T) => T;
  */
 export const createQueuedUpdater = <T>(
   item: UpdatableItem<T>,
-  label: string
+  label: string,
+  lockName?: string
 ): ((update: Updater<T>) => Promise<boolean>) => {
   let pending: Promise<boolean> = Promise.resolve(true);
 
@@ -23,12 +24,18 @@ export const createQueuedUpdater = <T>(
     update: Updater<T>
   ): Promise<boolean> => {
     await previous;
-    try {
+    const save = async (): Promise<void> => {
       const current = await item.getValue();
       const next = update(current);
       if (next !== current) {
         await item.setValue(next);
       }
+    };
+    try {
+      // A named Web Lock also serializes writers in other extension views.
+      await (lockName === undefined
+        ? save()
+        : navigator.locks.request(lockName, save));
       return true;
     } catch (error) {
       console.error(`[hoh-tools] Could not update ${label}`, error);

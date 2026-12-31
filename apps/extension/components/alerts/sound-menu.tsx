@@ -40,14 +40,20 @@ export const SoundMenu = ({
   const add = async (file: File): Promise<void> => {
     onProblem(null);
     setIsAdding(true);
-    const result = await addSound(file);
-    setIsAdding(false);
-    if ("problem" in result) {
-      onProblem(result.problem);
-      return;
+    try {
+      const result = await addSound(file).finally(() => {
+        setIsAdding(false);
+      });
+      if ("problem" in result) {
+        onProblem(result.problem);
+        return;
+      }
+      onChange(result.id);
+      void previewSound(result.sound);
+    } catch (error) {
+      console.error("[hoh-tools] Could not add the sound", error);
+      onProblem("Could not add the sound.");
     }
-    onChange(result.id);
-    await previewSound(result.sound);
   };
 
   return (

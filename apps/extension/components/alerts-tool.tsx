@@ -29,7 +29,8 @@ const LABELS: Readonly<Record<TimerKind, string>> = {
 
 const updateSettings = createQueuedUpdater(
   alertSettingsItem,
-  "the alert settings"
+  "the alert settings",
+  "hoh-tools:alert-settings"
 );
 
 const changeRule = async (

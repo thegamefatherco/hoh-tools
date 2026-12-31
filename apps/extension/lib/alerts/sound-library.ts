@@ -8,7 +8,11 @@ export type SoundLibrary = Readonly<Record<string, AlertSound>>;
 
 const NO_ROOM = "There is no room for more sounds. Delete one you don't use.";
 
-const updateSounds = createQueuedUpdater(alertSoundsItem, "the sounds");
+const updateSounds = createQueuedUpdater(
+  alertSoundsItem,
+  "the sounds",
+  "hoh-tools:alert-sounds"
+);
 
 /** Stores a file the player picked, or says why it can't be used. */
 export const addSound = async (
@@ -19,12 +23,16 @@ export const addSound = async (
     return result;
   }
   const { sound } = result;
-  if (!hasRoomFor(await alertSoundsItem.getValue(), sound)) {
-    return { problem: NO_ROOM };
-  }
   const id = crypto.randomUUID();
-  const isSaved = await updateSounds((sounds) => ({ ...sounds, [id]: sound }));
-  return isSaved ? { id, sound } : { problem: "Could not save the sound." };
+  let fits = false;
+  const isSaved = await updateSounds((sounds) => {
+    fits = hasRoomFor(sounds, sound);
+    return fits ? { ...sounds, [id]: sound } : sounds;
+  });
+  if (!isSaved) {
+    return { problem: "Could not save the sound." };
+  }
+  return fits ? { id, sound } : { problem: NO_ROOM };
 };
 
 /** Lets the player hear a sound, as loud as an alert would play it. */

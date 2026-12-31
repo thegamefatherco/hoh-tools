@@ -90,7 +90,7 @@ const saveCityChanges = async (payload: unknown): Promise<void> => {
 
 const saveCapture = async (payload: unknown): Promise<void> => {
   // First: it queues its updates before anything is awaited, so changes apply in the game's order.
-  await saveCityChanges(payload);
+  const cityChanges = saveCityChanges(payload);
   try {
     await recordCapture(payload);
   } catch (error) {
@@ -122,6 +122,7 @@ const saveCapture = async (payload: unknown): Promise<void> => {
       error
     );
   }
+  await cityChanges;
 };
 
 /** Responses the content script captured from the game (see entrypoints/content.ts). */

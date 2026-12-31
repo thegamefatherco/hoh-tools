@@ -19,6 +19,7 @@ import { alertSettingsItem, alertSoundsItem, queueTimersItem } from "./storage";
 const SEPARATOR = "|";
 /** Alarms and notifications are shared by all features, so their ids say whose they are. */
 const ID_PREFIX = "queue";
+const RETRY_DELAY_MINUTES = 0.5;
 
 const idOf = (server: string, ...parts: string[]): string =>
   [ID_PREFIX, server, ...parts].join(SEPARATOR);
@@ -31,11 +32,22 @@ const serverOf = (id: string): string | null => {
 
 const updateServers = createQueuedUpdater(queueTimersItem, "the queue timers");
 
+const retryCheck = async (server: string): Promise<void> => {
+  try {
+    // Keep the normal timer alarm independent of a retry.
+    await browser.alarms.create(idOf(server, "retry"), {
+      delayInMinutes: RETRY_DELAY_MINUTES,
+    });
+  } catch (error) {
+    console.error("[hoh-tools] Could not schedule another queue check", error);
+  }
+};
+
 /** Updates one server's queues and sets its alarm to match. */
 const updateQueue = async (
   server: string,
   update: (state: QueueState) => QueueState
-): Promise<void> => {
+): Promise<boolean> => {
   let next = EMPTY_QUEUE_STATE;
   const isSaved = await updateServers((servers) => {
     const current = servers[server] ?? EMPTY_QUEUE_STATE;
@@ -43,12 +55,18 @@ const updateQueue = async (
     return next === current ? servers : { ...servers, [server]: next };
   });
   if (!isSaved) {
-    return;
+    return false;
   }
   const checkAt = nextCheckAt(next);
-  await (checkAt === null
-    ? browser.alarms.clear(idOf(server))
-    : browser.alarms.create(idOf(server), { when: checkAt }));
+  try {
+    await (checkAt === null
+      ? browser.alarms.clear(idOf(server))
+      : browser.alarms.create(idOf(server), { when: checkAt }));
+  } catch (error) {
+    console.error("[hoh-tools] Could not update the queue alarm", error);
+    await retryCheck(server);
+  }
+  return true;
 };
 
 /** Plays each sound once. Resolves to the ids of those that started. */
@@ -114,17 +132,23 @@ const alertAbout = async (
 
 const checkServer = async (server: string): Promise<void> => {
   try {
+    const settings = await alertSettingsItem.getValue();
     let due: DueGroup[] = [];
-    await updateQueue(server, (state) => {
+    const isSaved = await updateQueue(server, (state) => {
       const taken = takeDue(state, Date.now());
       ({ due } = taken);
       return taken.state;
     });
+    if (!isSaved) {
+      await retryCheck(server);
+      return;
+    }
     if (due.length > 0) {
-      await alertAbout(server, due, await alertSettingsItem.getValue());
+      await alertAbout(server, due, settings);
     }
   } catch (error) {
     console.error("[hoh-tools] Could not check the queues", error);
+    await retryCheck(server);
   }
 };
 
