@@ -1,0 +1,154 @@
+import { describe, expect, test } from "bun:test";
+
+import type {
+  CityEvent,
+  CityTimer,
+} from "@hoh-tools/gamedata/proto/city-events";
+
+import {
+  applyQueueEvents,
+  EMPTY_QUEUE_STATE,
+  nextCheckAt,
+  takeDue,
+} from "./queue-timers";
+import type { QueueState } from "./queue-timers";
+
+const NOW = 1_000_000;
+const SECOND = 1000;
+const MINUTE = 60 * SECOND;
+
+const production = (key: string, endsAt: number): CityTimer => ({
+  buildingKey: key,
+  endsAt,
+  id: `production:${key}:${endsAt}`,
+  kind: "production",
+});
+const upgrade = (key: string, endsAt: number): CityTimer => ({
+  buildingKey: key,
+  endsAt,
+  id: `building:${key}`,
+  kind: "building",
+});
+
+const load = (timers: CityTimer[], gameId = "7"): CityEvent => ({
+  city: { buildings: [], cityId: `City${gameId}`, expansions: [], gameId },
+  kind: "city",
+  timers,
+});
+const building = (key: string, timers: CityTimer[]): CityEvent => ({
+  building: { id: "Home_1", key, rot: 0, x: 0, y: 0 },
+  gameId: "7",
+  kind: "building",
+  timers,
+});
+
+const after = (
+  events: CityEvent[],
+  state: QueueState = EMPTY_QUEUE_STATE,
+  now = NOW
+): QueueState => applyQueueEvents(state, events, now);
+const idsOf = ({ timers }: QueueState): string[] => timers.map(({ id }) => id);
+
+describe("applyQueueEvents", () => {
+  test("a loaded city replaces its own timers, without the ended ones", () => {
+    const first = after([
+      load([upgrade("a", NOW + MINUTE)]),
+      load([upgrade("b", NOW + MINUTE)], "8"),
+    ]);
+    const next = after(
+      [load([upgrade("c", NOW + MINUTE), upgrade("d", NOW - 1)])],
+      first
+    );
+    expect(idsOf(next)).toEqual(["building:b", "building:c"]);
+    expect(next.cities).toEqual({ 7: "City7", 8: "City8" });
+  });
+
+  test("a building replaces its own timers only", () => {
+    const state = after([
+      load([
+        upgrade("a", NOW + MINUTE),
+        production("a", NOW + MINUTE),
+        upgrade("b", NOW + MINUTE),
+      ]),
+    ]);
+    const next = after(
+      [building("a", [production("a", NOW + 2 * MINUTE)])],
+      state
+    );
+    expect(idsOf(next)).toEqual([
+      "building:b",
+      `production:a:${NOW + 2 * MINUTE}`,
+    ]);
+  });
+
+  test("selling, unlocking and deleting remove timers", () => {
+    const expansion: CityTimer = {
+      endsAt: NOW + MINUTE,
+      id: "expansion:Capital_2",
+      kind: "expansion",
+    };
+    const state = after([load([upgrade("a", NOW + MINUTE), expansion])]);
+    expect(idsOf(after([{ key: "a", kind: "sold" }], state))).toEqual([
+      expansion.id,
+    ]);
+    const unlocked: CityEvent = {
+      gameId: "7",
+      id: "Capital_2",
+      kind: "expansion",
+      timers: [],
+      unlocked: true,
+    };
+    expect(idsOf(after([unlocked], state))).toEqual(["building:a"]);
+    expect(after([{ gameId: "7", kind: "deleted" }], state)).toEqual(
+      EMPTY_QUEUE_STATE
+    );
+  });
+});
+
+describe("takeDue", () => {
+  const END = NOW + MINUTE;
+
+  test("a batch makes one group per city and kind", () => {
+    const farms = Array.from({ length: 20 }, (_value, index) =>
+      production(`farm${index}`, END + index * SECOND)
+    );
+    const state = after([
+      load([...farms, upgrade("a", END), production("late", END + MINUTE)]),
+      load([production("b", END)], "8"),
+    ]);
+    const { due, state: left } = takeDue(state, nextCheckAt(state) ?? 0);
+    expect(due).toEqual([
+      { cityId: "City7", count: 20, gameId: "7", kind: "production" },
+      { cityId: "City7", count: 1, gameId: "7", kind: "building" },
+      { cityId: "City8", count: 1, gameId: "8", kind: "production" },
+    ]);
+    expect(idsOf(left)).toEqual([`production:late:${END + MINUTE}`]);
+  });
+
+  test("waking up early doesn't split a batch", () => {
+    const state = after([load([production("a", END)])]);
+    expect(takeDue(state, END - SECOND)).toEqual({ due: [], state });
+    expect(takeDue(state, END)).toEqual({ due: [], state });
+  });
+
+  test("a game load doesn't bring back what was reported early", () => {
+    const city = load([
+      production("a", END),
+      production("b", END + 20 * SECOND),
+    ]);
+    const { due, state } = takeDue(after([city]), END + 5 * SECOND);
+    expect(due[0]?.count).toBe(2);
+    expect(idsOf(after([city], state, END + 6 * SECOND))).toEqual([]);
+    // The marks don't pile up.
+    expect(after([], state, END + MINUTE).reported).toEqual({});
+  });
+
+  test("timers that ended while the browser was closed come together", () => {
+    const state = after([
+      load([production("a", END), production("b", END + 10 * MINUTE)]),
+    ]);
+    const { due, state: left } = takeDue(state, END + 60 * MINUTE);
+    expect(due.map(({ count }) => count)).toEqual([2]);
+    expect(nextCheckAt(left)).toBeNull();
+  });
+});

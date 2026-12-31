@@ -65,6 +65,15 @@ export const TOOLS: readonly Tool[] = [
     id: "events",
     label: "Event calendar",
   },
+  {
+    component: lazy(async () => {
+      const { AlertsTool } = await import("./alerts-tool");
+      return { default: AlertsTool };
+    }),
+    description: "Notifications when builds and productions finish.",
+    id: "alerts",
+    label: "Alerts",
+  },
 ];
 
 const [DEFAULT_TOOL] = TOOLS;

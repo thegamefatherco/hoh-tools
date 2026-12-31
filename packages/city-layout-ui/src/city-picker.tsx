@@ -2,8 +2,8 @@ import {
   buildingsForCity,
   CITY_IDS,
   cityById,
-  cityLabel,
 } from "@hoh-tools/city-layout/data";
+import { cityLabel } from "@hoh-tools/city-layout/label";
 import {
   Combobox,
   ComboboxContent,

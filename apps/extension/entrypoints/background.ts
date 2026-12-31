@@ -1,7 +1,10 @@
+import type { CityEvent } from "@hoh-tools/gamedata/proto/city-events";
+
+import { saveQueues, setupQueueAlerts } from "@/lib/alerts/queue-alerts";
 import { recordCapture } from "@/lib/capture-log";
 import { CAPTURE_MESSAGE } from "@/lib/game-cities";
 import { GAME_URL_PATTERNS } from "@/lib/game-urls";
-import { saveCities } from "@/lib/save-cities";
+import { readCapturedEvents, saveCities } from "@/lib/save-cities";
 import { saveEquipment } from "@/lib/save-equipment";
 import { saveEvents } from "@/lib/save-events";
 import { saveHunt } from "@/lib/save-hunt";
@@ -48,13 +51,46 @@ const configure = async (): Promise<void> => {
   );
 };
 
-const saveCapture = async (payload: unknown): Promise<void> => {
-  // First: it queues its update before anything is awaited, so changes apply in the game's order.
+const updateCities = async (
+  server: string,
+  events: readonly CityEvent[]
+): Promise<void> => {
   try {
-    await saveCities(payload);
+    await saveCities(server, events);
+  } catch (error) {
+    console.error("[hoh-tools] Could not save the city", error);
+  }
+};
+
+const updateQueues = async (
+  server: string,
+  events: readonly CityEvent[]
+): Promise<void> => {
+  try {
+    await saveQueues(server, events);
+  } catch (error) {
+    console.error("[hoh-tools] Could not save the queues", error);
+  }
+};
+
+const saveCityChanges = async (payload: unknown): Promise<void> => {
+  try {
+    const captured = readCapturedEvents(payload);
+    if (captured !== null) {
+      const { events, server } = captured;
+      await Promise.all([
+        updateCities(server, events),
+        updateQueues(server, events),
+      ]);
+    }
   } catch (error) {
     console.error("[hoh-tools] Could not read the city from the game", error);
   }
+};
+
+const saveCapture = async (payload: unknown): Promise<void> => {
+  // First: it queues its updates before anything is awaited, so changes apply in the game's order.
+  await saveCityChanges(payload);
   try {
     await recordCapture(payload);
   } catch (error) {
@@ -105,6 +141,7 @@ const listenForCaptures = (): void => {
 
 export default defineBackground(() => {
   listenForCaptures();
+  setupQueueAlerts();
 
   // Firefox has no side panel API: there the panel is a sidebar, available on every site.
   if (browser.sidePanel === undefined) {

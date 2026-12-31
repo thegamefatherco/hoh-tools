@@ -13,6 +13,7 @@
     "./geometry": "./src/geometry.ts",
     "./gpu": "./src/gpu/gpu-engine.ts",
     "./input": "./src/input.ts",
+    "./label": "./src/label.ts",
     "./presets": "./src/presets.ts",
     "./query": "./src/query.ts",
     "./scoring": "./src/scoring.ts",

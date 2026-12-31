@@ -4,6 +4,8 @@
     "allowImportingTsExtensions": true,
     "jsx": "react-jsx",
     // The shared negotiation packages are written without unchecked-index narrowing.
-    "noUncheckedIndexedAccess": false
+    "noUncheckedIndexedAccess": false,
+    // For the tests.
+    "types": ["bun"]
   }
 }

@@ -29,6 +29,10 @@ export enum ProxyEvent {
 
 /** Keys in the extension's `browser.storage.local`. */
 export enum StorageKey {
+  /** Which queues to alert about, and how: `AlertSettings`. Only the Alerts tool writes it. */
+  ALERT_SETTINGS = "alert-settings",
+  /** The player's own alert sounds: `Record<id, AlertSound>`. */
+  ALERT_SOUNDS = "alert-sounds",
   /** Cities read from the game: `Record<cityId, StoredGameCity>`. */
   CITY_SNAPSHOTS = "city-snapshots",
   /** Recorded game calls, for working out what the game sends: `CaptureLogEntry[]`. */
@@ -39,6 +43,8 @@ export enum StorageKey {
   EQUIPMENT_SNAPSHOTS = "equipment-snapshots",
   /** In-game events read from the game: `Record<server, StoredEventList>`. */
   GAME_EVENTS = "game-events",
+  /** What is being built and produced: `Record<server, QueueState>`. Only the background writes it. */
+  QUEUE_TIMERS = "queue-timers",
   /** Treasure Hunt progress read from the game: `Record<server, StoredHunt[]>`. */
   HUNT_PROGRESS = "hunt-progress",
   /** The latest negotiation game read from the game: `StoredNegotiation`. */

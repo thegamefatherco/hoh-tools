@@ -26,17 +26,24 @@ const update = async (
 // Game calls arrive in bursts; updates are chained so none is lost.
 let pending: Promise<void> = Promise.resolve();
 
-/** A game load replaces the stored cities it carries; every other call's changes update them. */
-export const saveCities = async (payload: unknown): Promise<void> => {
+/** What a captured game call changed in the player's cities, or null when nothing. */
+export const readCapturedEvents = (
+  payload: unknown
+): { events: CityEvent[]; server: string } | null => {
   const parsed = proxyMessageSchema.safeParse(payload);
   if (!parsed.success) {
-    return;
+    return null;
   }
   const { pathname, request, response, server } = parsed.data;
   const events = readCityEvents(response, { pathname, request });
-  if (events.length === 0) {
-    return;
-  }
+  return events.length === 0 ? null : { events, server };
+};
+
+/** A game load replaces the stored cities it carries; every other call's changes update them. */
+export const saveCities = async (
+  server: string,
+  events: readonly CityEvent[]
+): Promise<void> => {
   const write = update(pending, server, events, Date.now());
   pending = write;
   await write;
