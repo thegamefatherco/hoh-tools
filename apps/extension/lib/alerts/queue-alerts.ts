@@ -1,6 +1,6 @@
 import type { CityEvent } from "@hoh-tools/gamedata/proto/city-events";
 
-import { GAME_URL_PATTERNS } from "../game-urls";
+import { GAME_URL_PATTERNS, gamePageHost } from "../game-urls";
 import { createQueuedUpdater } from "../queued-update";
 import { textOf } from "./alert-text";
 import { playSound } from "./play-sound";
@@ -138,18 +138,18 @@ const checkAllServers = async (): Promise<void> => {
   }
 };
 
-/** Shows the server's game tab, else any game tab, else opens the game. */
+/** Shows the tab the server's game was last played in, else opens the game. */
 const openGame = async (server: string): Promise<void> => {
+  const host = gamePageHost(server);
   try {
     const open = await browser.tabs.query({ url: [...GAME_URL_PATTERNS] });
     const tabs = open.toSorted(
       (left, right) => (right.lastAccessed ?? 0) - (left.lastAccessed ?? 0)
     );
-    const tab =
-      tabs.find(({ url }) => url?.includes(`//${server}.`)) ?? tabs.at(0);
+    const tab = tabs.find(({ url }) => url?.includes(`//${host}.`));
     if (tab?.id === undefined) {
       await browser.tabs.create({
-        url: `https://${server}.heroesofhistorygame.com/`,
+        url: `https://${host}.heroesofhistorygame.com/`,
       });
       return;
     }

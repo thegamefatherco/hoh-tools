@@ -9,11 +9,11 @@ description: Get a notification when constructions, expansions and productions f
 
 Pick **Alerts** in the tool menu and tick what you want to hear about. All of them start off.
 
-| Alert                          | When                                       |
-| ------------------------------ | ------------------------------------------ |
-| **Constructions and upgrades** | A building is built or upgraded.           |
-| **Expansions**                 | An expansion you're unlocking is ready.    |
-| **Productions**                | Goods, coins or food are ready to collect. |
+| Alert | When |
+| --- | --- |
+| **Constructions and upgrades** | A building is built or upgraded. |
+| **Expansions** | An expansion you're unlocking is ready. |
+| **Productions** | A building's production queue is done, or a building such as a farm is full. |
 
 Your choices count for every world you play on. **Pause all alerts** silences them without losing your choices. Whatever finishes during a pause isn't reported afterwards.
 
@@ -34,4 +34,4 @@ The extension reads the end times when the game loads, and follows what you star
 - **The game can be closed, but the browser has to be running.** What finished while it was closed is reported when you open it again.
 - **It can't see what you do elsewhere**, such as in the mobile app. It may report something you have already collected there, until the game loads in this browser again.
 - **Alerts can come a few seconds late**, because it waits for things that finish right after each other.
-- **Queued productions** are followed once they start and the game sends their times to this browser.
+- **Queued productions** make one alert, after the last one in the building. If you add to the queue, the alert moves to the new end.

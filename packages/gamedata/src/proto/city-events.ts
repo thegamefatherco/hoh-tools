@@ -12,6 +12,8 @@ import type { BuildingIdDTO } from "./generated/ts/building.ts";
 import { CityDeletedPush, CityDTO, GridAreaDTO } from "./generated/ts/city.ts";
 import { Any } from "./generated/ts/google/protobuf/any.ts";
 import { Timestamp } from "./generated/ts/google/protobuf/timestamp.ts";
+import type { ProductionDTO } from "./generated/ts/production.ts";
+import type { ProductionType } from "./generated/ts/production_type.ts";
 
 /**
  * City changes of any game response, batched ones included: where buildings stand, which
@@ -112,6 +114,56 @@ const endOf = (
     ? null
     : Timestamp.toDate(work.complete_at).getTime();
 
+/**
+ * When each of a building's production queues is fully done. Queued items run one after the other,
+ * so the waiting ones add to the end of the running one. A production without a queue, like a
+ * farm's, is one item that ends when the building is full.
+ */
+const productionTimers = (
+  buildingKey: string,
+  productions: readonly ProductionDTO[]
+): CityTimer[] => {
+  // What a building makes by itself runs next to its workers' queue.
+  const queues = new Map<
+    ProductionType,
+    { runningEnd: number | null; waitingMs: number }
+  >();
+  for (const production of productions) {
+    if (production.is_complete) {
+      continue;
+    }
+    const { duration, is_started, production_type, started_at } = production;
+    const queue = queues.get(production_type) ?? {
+      runningEnd: null,
+      waitingMs: 0,
+    };
+    const durationMs = duration * MS_PER_SECOND;
+    if (is_started && started_at !== undefined) {
+      // One building can make several goods at once; the player collects them together.
+      queue.runningEnd = Math.max(
+        queue.runningEnd ?? 0,
+        Timestamp.toDate(started_at).getTime() + durationMs
+      );
+    } else {
+      queue.waitingMs += durationMs;
+    }
+    queues.set(production_type, queue);
+  }
+  return [...queues].flatMap(([type, { runningEnd, waitingMs }]) =>
+    // Nothing runs: there is no telling when the waiting ones start.
+    runningEnd === null
+      ? []
+      : [
+          {
+            buildingKey,
+            endsAt: runningEnd + waitingMs,
+            id: `production:${buildingKey}:${type}`,
+            kind: "production" as const,
+          },
+        ]
+  );
+};
+
 const buildingTimers = (building: BuildingDTO): CityTimer[] => {
   const buildingKey = keyOf(building.id);
   const timers: CityTimer[] = [];
@@ -124,28 +176,7 @@ const buildingTimers = (building: BuildingDTO): CityTimer[] => {
       kind: "building",
     });
   }
-  // One building can make several goods at once; the player collects them together.
-  const ends = new Set<number>();
-  for (const production of building.productions) {
-    if (
-      production.is_started &&
-      !production.is_complete &&
-      production.started_at !== undefined
-    ) {
-      ends.add(
-        Timestamp.toDate(production.started_at).getTime() +
-          production.duration * MS_PER_SECOND
-      );
-    }
-  }
-  for (const end of ends) {
-    timers.push({
-      buildingKey,
-      endsAt: end,
-      id: `production:${buildingKey}:${end}`,
-      kind: "production",
-    });
-  }
+  timers.push(...productionTimers(buildingKey, building.productions));
   return timers;
 };
 

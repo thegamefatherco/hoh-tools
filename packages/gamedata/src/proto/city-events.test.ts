@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test";
 
 import { base64encode } from "@protobuf-ts/runtime";
-import type { IMessageType } from "@protobuf-ts/runtime";
+import type { IMessageType, PartialMessage } from "@protobuf-ts/runtime";
 
 import { readCityEvents } from "./city-events.ts";
 import type { CityEvent } from "./city-events.ts";
@@ -22,6 +22,7 @@ import type { SoftErrorType } from "./generated/ts/gamedesign_enums.ts";
 import { Any } from "./generated/ts/google/protobuf/any.ts";
 import { Timestamp } from "./generated/ts/google/protobuf/timestamp.ts";
 import { PlayerDTO } from "./generated/ts/player.ts";
+import { ProductionType } from "./generated/ts/production_type.ts";
 import { OtherCityDTO } from "./generated/ts/visit_city.ts";
 
 const STARTUP = "/game/startup";
@@ -83,6 +84,13 @@ const timersOf = (building: Partial<BuildingDTO>) => {
   );
   return event?.kind === "building" ? event.timers : null;
 };
+
+const productionTimersOf = (
+  productions: PartialMessage<BuildingDTO>["productions"]
+) => timersOf(BuildingDTO.create({ ...home, productions }));
+
+const endsOf = (productions: PartialMessage<BuildingDTO>["productions"]) =>
+  productionTimersOf(productions)?.map(({ endsAt }) => endsAt);
 
 const kinds = (events: CityEvent[]): string[] =>
   events.map((event) => event.kind);
@@ -277,24 +285,58 @@ describe("timers", () => {
     expect(timersOf({ upgrade: { ...work, completed: true } })).toEqual([]);
   });
 
-  test("running productions, once per end time", () => {
-    const production = {
-      duration: 3600,
-      is_started: true,
-      started_at: at(START),
-    };
-    const { productions } = BuildingDTO.create({
-      productions: [
-        production,
-        production,
-        { ...production, duration: 7200 },
-        { ...production, is_complete: true },
-        { duration: 3600 },
-      ],
-    });
-    expect(timersOf({ productions })?.map(({ endsAt }) => endsAt)).toEqual([
-      END,
+  const running = {
+    duration: 3600,
+    is_started: true,
+    started_at: at(START),
+  };
+  const waiting = { duration: 3600 };
+  const done = { ...running, is_complete: true, started_at: at(START - HOUR) };
+  const worker = { production_type: ProductionType.ProductionType_WORKER };
+
+  test("a production queue ends with its last item", () => {
+    expect(
+      productionTimersOf([
+        { ...running, ...worker },
+        { ...waiting, ...worker, slot: 1 },
+        { ...waiting, ...worker, duration: 7200, slot: 2 },
+      ])
+    ).toEqual([
+      {
+        buildingKey: keyOf(1),
+        endsAt: END + 3 * HOUR,
+        id: `production:${keyOf(1)}:${ProductionType.ProductionType_WORKER}`,
+        kind: "production",
+      },
+    ]);
+    // Finished items stay in the queue until they are collected.
+    expect(endsOf([done, running, waiting])).toEqual([END + HOUR]);
+    expect(endsOf([done])).toEqual([]);
+  });
+
+  test("a farm ends when it is full", () => {
+    expect(endsOf([{ ...running, duration: 21_600 }])).toEqual([
+      START + 6 * HOUR,
+    ]);
+  });
+
+  test("goods made at once end with the last one", () => {
+    expect(endsOf([running, { ...running, duration: 7200 }])).toEqual([
       END + HOUR,
     ]);
+  });
+
+  test("what a building makes by itself doesn't wait for its workers", () => {
+    expect(
+      endsOf([
+        { ...running, duration: 14_400 },
+        { ...running, ...worker },
+        { ...waiting, ...worker },
+      ])
+    ).toEqual([START + 4 * HOUR, END + HOUR]);
+  });
+
+  test("a queue that isn't running has no end", () => {
+    expect(endsOf([waiting, waiting])).toEqual([]);
   });
 });

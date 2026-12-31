@@ -20,7 +20,7 @@ const MINUTE = 60 * SECOND;
 const production = (key: string, endsAt: number): CityTimer => ({
   buildingKey: key,
   endsAt,
-  id: `production:${key}:${endsAt}`,
+  id: `production:${key}:1`,
   kind: "production",
 });
 const upgrade = (key: string, endsAt: number): CityTimer => ({
@@ -75,10 +75,18 @@ describe("applyQueueEvents", () => {
       [building("a", [production("a", NOW + 2 * MINUTE)])],
       state
     );
-    expect(idsOf(next)).toEqual([
-      "building:b",
-      `production:a:${NOW + 2 * MINUTE}`,
-    ]);
+    expect(idsOf(next)).toEqual(["building:b", "production:a:1"]);
+  });
+
+  test("queueing more moves a building's end", () => {
+    const end = NOW + MINUTE;
+    const state = after([building("a", [production("a", end)])]);
+    const longer = after(
+      [building("a", [production("a", end + MINUTE)])],
+      state
+    );
+    expect(takeDue(longer, end + 10 * SECOND).due).toEqual([]);
+    expect(nextCheckAt(longer)).toBe(end + MINUTE + 5 * SECOND);
   });
 
   test("selling, unlocking and deleting remove timers", () => {
@@ -122,7 +130,7 @@ describe("takeDue", () => {
       { cityId: "City7", count: 1, gameId: "7", kind: "building" },
       { cityId: "City8", count: 1, gameId: "8", kind: "production" },
     ]);
-    expect(idsOf(left)).toEqual([`production:late:${END + MINUTE}`]);
+    expect(idsOf(left)).toEqual(["production:late:1"]);
   });
 
   test("waking up early doesn't split a batch", () => {
