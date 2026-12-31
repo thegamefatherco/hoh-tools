@@ -3,7 +3,7 @@ import { defineConfig } from "wxt";
 
 // See https://wxt.dev/api/reference/wxt/interfaces/inlineconfig.html
 export default defineConfig({
-  manifest: {
+  manifest: ({ browser }) => ({
     // A toolbar button without a popup: clicking it opens the side panel on game tabs.
     action: {},
     description: "Heroes of History tools in a side panel next to the game.",
@@ -13,8 +13,16 @@ export default defineConfig({
       "*://*.heroesofhistorygame.com/*",
     ],
     name: "HoH Tools",
-    // The content script keeps the cities it reads from the game here.
-    permissions: ["storage"],
+    permissions: [
+      "alarms",
+      "notifications",
+      // Plays the alerts' sounds; Firefox's background can do that itself.
+      ...(browser === "firefox" ? [] : ["offscreen"]),
+      // What the tools read from the game.
+      "storage",
+      // The player's sounds and the call recorder together pass the usual 10 MB.
+      "unlimitedStorage",
+    ],
     // The proxy the content script injects into game pages (entrypoints/injected.ts).
     web_accessible_resources: [
       {
@@ -22,7 +30,7 @@ export default defineConfig({
         resources: ["injected.js"],
       },
     ],
-  },
+  }),
   modules: ["@wxt-dev/module-react", "@wxt-dev/webextension-polyfill"],
   analysis: {
     enabled: false,

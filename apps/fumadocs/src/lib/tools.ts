@@ -31,4 +31,9 @@ export const TOOLS = [
     guide: "/docs/events/calendar",
     name: "Event calendar",
   },
+  {
+    description: "Notifications when builds and productions finish.",
+    guide: "/docs/alerts/queue-alerts",
+    name: "Alerts",
+  },
 ] as const;

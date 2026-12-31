@@ -1,0 +1,37 @@
+---
+title: Alerts
+description: Get a notification when constructions, expansions and productions finish.
+---
+
+**Alerts** is a tool of the [browser extension](/docs/getting-started/extension). It notifies you when something finishes in your cities, so you don't have to keep the game in front of you.
+
+## Turn alerts on
+
+Pick **Alerts** in the tool menu and tick what you want to hear about. All of them start off.
+
+| Alert | When |
+| --- | --- |
+| **Constructions and upgrades** | A building is built or upgraded. |
+| **Expansions** | An expansion you're unlocking is ready. |
+| **Productions** | A building's production queue is done, or a building such as a farm is full. |
+
+Your choices count for every world you play on. **Pause all alerts** silences them without losing your choices. Completions checked while alerts are paused are skipped. If you resume before a completion is checked, it can still trigger an alert.
+
+Things that finish together in one city make one notification, such as _12 productions ready_. It names the city and the world. Click it to go to the game.
+
+If nothing shows up, press **Send a test notification**. Without one, allow notifications from your browser in your system settings, and check that no focus or do-not-disturb mode is on.
+
+## Sounds
+
+Notifications make your browser's own sound. To use another one, press the note next to an alert and pick **Add a sound…**. A sound can be up to 1 MB and 30 seconds long. **Sound volume** applies to the sounds you added.
+
+**Your sounds** lists them, to play or delete. An alert whose sound you delete goes back to the browser's own.
+
+## What it knows
+
+The extension reads the end times when the game loads, and follows what you start, finish or sell after that. **Running now** shows what it is waiting for in each city. If that's empty or out of date, reload the game.
+
+- **The game can be closed, but the browser has to be running.** What finished while it was closed is reported when you open it again.
+- **It can't see what you do elsewhere**, such as in the mobile app. It may report something you have already collected there, until the game loads in this browser again.
+- **Alerts can come a few seconds late**, because it waits for things that finish right after each other.
+- **Queued productions** make one alert, after the last one in the building. If you add to the queue, the alert moves to the new end.

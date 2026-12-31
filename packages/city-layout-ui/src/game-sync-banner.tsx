@@ -28,7 +28,7 @@ export const capturedAgo = (capturedAt: number, now = Date.now()): string => {
   return relative.format(-Math.round(hours / HOURS_PER_DAY), "day");
 };
 
-/** Offers the city the extension read from the game when the setup already has buildings. */
+/** Offers the city read from the game when the player's own changes kept it from updating. */
 export const GameSyncBanner = ({
   capture,
   running,
@@ -46,9 +46,9 @@ export const GameSyncBanner = ({
     <AlertTitle>Your city from the game</AlertTitle>
     <AlertDescription className="grid gap-2">
       <p>
-        Read {capturedAgo(capture.capturedAt)}. Importing replaces this city's
-        buildings, expansions and map; your objective weights and culture values
-        stay.
+        Read {capturedAgo(capture.capturedAt)}. You have changes here, so this
+        city wasn't updated. Importing replaces its buildings, expansions and
+        map; your objective weights and culture values stay.
         {running ? " It also stops the running search." : null}
       </p>
       <div className="flex flex-wrap gap-2">

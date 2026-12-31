@@ -42,7 +42,7 @@ Everything copied out of the game, and everything derived from it:
 import { GAME_DATA } from "@hoh-tools/gamedata/equipment";
 import { BATTLE_DATA } from "@hoh-tools/gamedata/battles";
 import { EVENT_DATA } from "@hoh-tools/gamedata/events";
-import { readStartupCities } from "@hoh-tools/gamedata/proto/startup";
+import { readCityEvents } from "@hoh-tools/gamedata/proto/city-events";
 ```
 
 The feature packages (`@hoh-tools/equipment/data`, …) wrap this data with their lookups. App code imports those, not this package.

@@ -5,7 +5,10 @@ import {
   BatchResponse,
   WrappedResponse,
 } from "./generated/ts/communication.ts";
-import type { PushContextDTO } from "./generated/ts/communication.ts";
+import type {
+  BatchRequest_BatchedRequest,
+  PushContextDTO,
+} from "./generated/ts/communication.ts";
 import {
   EquipmentPush,
   EquipmentRemovedPush,
@@ -50,10 +53,10 @@ export interface GameCall {
 
 const HTTP_OK = 200;
 const STARTUP_PATH = "/game/startup";
-const BATCH_PATH = "/game/batch";
 export const TOGGLE_PIN_PATH = "/game/pin/toggle";
 
-const contextMessages = (context: PushContextDTO | undefined): Any[] =>
+/** Every push of a context, child contexts included. */
+export const contextMessages = (context: PushContextDTO | undefined): Any[] =>
   context === undefined
     ? []
     : [
@@ -138,57 +141,92 @@ const toLockEvent = (request: TogglePinnedRequest): EquipmentEvent[] =>
       ]
     : [];
 
-const batchLocks = (
-  request: Uint8Array,
-  wrapped: WrappedResponse
-): EquipmentEvent[] => {
-  if (
-    wrapped.response === undefined ||
-    !Any.contains(wrapped.response, BatchResponse)
-  ) {
-    return [];
+/** One call with its own answer: a captured call, or one of the calls inside a batch. */
+export interface AnsweredCall {
+  answer: WrappedResponse | undefined;
+  /** The game did what was asked. */
+  isDone: boolean;
+  /** Unknown for a batched answer whose request couldn't be read. */
+  pathname: string | undefined;
+  request: Uint8Array | undefined;
+}
+
+const decodeRequest = (request: string | undefined): Uint8Array | undefined => {
+  try {
+    return request === undefined ? undefined : base64decode(request);
+  } catch {
+    return undefined;
   }
-  const answers = new Map(
-    Any.unpack(wrapped.response, BatchResponse).responses.map((answer) => [
-      String(answer.uuid?.bytes),
-      answer,
-    ])
-  );
-  return BatchRequest.fromBinary(request).requests.flatMap((entry) => {
-    const answer = answers.get(String(entry.uuid?.bytes));
-    const isDone =
-      answer !== undefined &&
-      answer.status_code === HTTP_OK &&
-      (answer.response === undefined || !isRefused(answer.response));
-    return isDone &&
-      entry.url === TOGGLE_PIN_PATH &&
-      entry.request !== undefined &&
-      Any.contains(entry.request, TogglePinnedRequest)
-      ? toLockEvent(Any.unpack(entry.request, TogglePinnedRequest))
-      : [];
+};
+
+const batchedRequests = (
+  request: Uint8Array | undefined
+): Map<string, BatchRequest_BatchedRequest> => {
+  if (request === undefined) {
+    return new Map();
+  }
+  try {
+    return new Map(
+      BatchRequest.fromBinary(request).requests.map((entry) => [
+        String(entry.uuid?.bytes),
+        entry,
+      ])
+    );
+  } catch {
+    return new Map();
+  }
+};
+
+/** The calls a captured response answers, in order; the batch itself comes last. */
+export const readCalls = (
+  call: GameCall,
+  wrapped: WrappedResponse
+): AnsweredCall[] => {
+  const request = decodeRequest(call.request);
+  const calls: AnsweredCall[] = [];
+  if (
+    wrapped.response !== undefined &&
+    Any.contains(wrapped.response, BatchResponse)
+  ) {
+    const requests = batchedRequests(request);
+    const batch = Any.unpack(wrapped.response, BatchResponse);
+    for (const { response, status_code, uuid } of batch.responses) {
+      const entry = requests.get(String(uuid?.bytes));
+      calls.push({
+        answer: response,
+        isDone:
+          status_code === HTTP_OK &&
+          (response === undefined || !isRefused(response)),
+        pathname: entry?.url,
+        request: entry?.request?.value,
+      });
+    }
+  }
+  calls.push({
+    answer: wrapped,
+    isDone: !isRefused(wrapped),
+    pathname: call.pathname,
+    request,
   });
+  return calls;
 };
 
 /** Items locked or unlocked by a call, read from its request. */
 const readToggles = (
-  { pathname, request }: GameCall,
+  call: GameCall,
   wrapped: WrappedResponse
-): EquipmentEvent[] => {
-  if (request === undefined || isRefused(wrapped)) {
-    return [];
-  }
-  try {
-    if (pathname === TOGGLE_PIN_PATH) {
-      return toLockEvent(TogglePinnedRequest.fromBinary(base64decode(request)));
+): EquipmentEvent[] =>
+  readCalls(call, wrapped).flatMap(({ isDone, pathname, request }) => {
+    if (!isDone || pathname !== TOGGLE_PIN_PATH || request === undefined) {
+      return [];
     }
-    return pathname === BATCH_PATH
-      ? batchLocks(base64decode(request), wrapped)
-      : [];
-  } catch {
-    // Not the request this path should carry: nothing is known to have changed.
-    return [];
-  }
-};
+    try {
+      return toLockEvent(TogglePinnedRequest.fromBinary(request));
+    } catch {
+      // Not the request this path should carry: nothing is known to have changed.
+      return [];
+    }
+  });
 
 /**
  * The equipment events of a captured response (base64). A response with the full hero list

@@ -3,6 +3,7 @@ import { describe, expect, test } from "bun:test";
 import {
   defaultState,
   emptyCitySetup,
+  hasPendingChanges,
   inventorySignature,
 } from "@hoh-tools/city-layout/setup";
 import type { CitySetup } from "@hoh-tools/city-layout/setup";
@@ -11,10 +12,12 @@ import {
   changeLevel,
   commitEdit,
   markImported,
+  markSynced,
   orderedRows,
   reduce,
   reorderRows,
   unpinRow,
+  withoutSyncMarks,
 } from "./state";
 
 const HOME_42 = "LateGothicEra_Home_Average_3";
@@ -165,6 +168,35 @@ describe("commitEdit", () => {
     expect(next.inv[0].locks).toEqual([[5, 6, 1]]);
     expect(next.inv[1].locks).toEqual([null]);
     expect(setup.inv[0].locks).toEqual([[1, 2, 0]]);
+  });
+});
+
+describe("game sync", () => {
+  test("a synced city has pending changes only while it differs", () => {
+    const setup = markSynced(42)(setupWith([{ id: FARM, qty: 2 }]));
+    expect(setup.imported).toBe(42);
+    expect(hasPendingChanges(setup)).toBe(false);
+    const changed = { ...setup, inv: [{ id: FARM, qty: 3 }] };
+    expect(hasPendingChanges(changed)).toBe(true);
+    expect(hasPendingChanges({ ...changed, inv: setup.inv })).toBe(false);
+  });
+
+  test("a preset or a loaded setup counts as the player's own", () => {
+    const synced = reduce(defaultState(), {
+      type: "update-city",
+      update: () => markSynced(42)(setupWith([{ id: FARM, qty: 2 }])),
+    });
+    const preset = markSynced(1)(setupWith([{ id: HOME_42, qty: 1 }]));
+    const { Capital } = reduce(synced, {
+      city: "Capital",
+      setup: preset,
+      type: "apply-preset",
+    }).cities;
+    expect(Capital && hasPendingChanges(Capital)).toBe(true);
+
+    const loaded = withoutSyncMarks(synced).cities.Capital;
+    expect(loaded && hasPendingChanges(loaded)).toBe(true);
+    expect(loaded?.imported).toBe(42);
   });
 });
 

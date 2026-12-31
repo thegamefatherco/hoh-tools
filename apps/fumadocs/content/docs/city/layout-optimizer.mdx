@@ -22,12 +22,13 @@ The space summary under the building list tells you whether everything fits in t
 
 ### Read your city from the game
 
-The extension reads your city every time the game loads: the buildings, the unlocked expansions and where everything stands. Open the optimizer after the game has loaded.
+The extension reads your city when the game loads, and follows what you do after that: buildings you move, build, upgrade or sell, and expansions you unlock. Open the optimizer after the game has loaded.
 
-- A city with no setup yet fills itself, and the map shows your city as it is in the game.
-- A city that already has a setup shows **Your city from the game** after each new load. **Import from game** replaces the city's buildings, expansions and map. Your objective weights, culture values and row order stay. **Dismiss** hides it until the game loads again.
+- **A city you haven't changed here follows the game.** It fills itself the first time, and updates by itself from then on. Your objective weights, culture values and row order stay.
+- **A city you have changed here is left alone.** That's any search result, moved or pinned building, or edit to the building list or expansions. You can switch between cities, here or in the game, without losing it. A city also waits while a search runs or edit mode is on.
+- **To follow the game again**, press **Import from game** in **Your city from the game**, which appears after the next game load. It replaces the city's buildings, expansions and map. **Dismiss** hides it until the game loads again. Undoing your changes works too. If you rebuild the same layout in the game, remove any pins you added to movable buildings so the layouts can match.
 
-The game only sends the cities it loads: the Capital and your current allied city. Cities read earlier are remembered. Buildings that expansions place (ritual sites, irrigation, extraction points) are already on the map, so they're not added to the list. Evolving buildings still need their culture values (see [Evolving buildings](#evolving-buildings)), and **Reset this city** refills it from the game.
+The game only sends the cities it loads: the Capital and your current allied city. Both are read in the background, whichever one you're looking at. Cities read earlier are remembered. Buildings that expansions place (ritual sites, irrigation, extraction points) are already on the map, so they're not added to the list. Evolving buildings still need their culture values (see [Evolving buildings](#evolving-buildings)), and **Reset this city** refills it from the game.
 
 ### Filter buildings
 
@@ -66,7 +67,7 @@ Their culture values are not in the game files. Enter the points and range on th
 
 ## Run the search
 
-Press **Optimize**. The search runs for the time you picked (20 seconds by default) in several parallel searches, and the map shows the best layout found so far while it runs. **Stop** keeps the best layout found until then. **Continue** starts a new search from the layout on the map, which often finds the last few percent. It keeps pinned buildings where they are and also places the buildings in the inventory.
+Press **Optimize**. The search runs for the time you picked (20 seconds by default) in several parallel searches, and the map shows the best layout found so far while it runs. **Stop** keeps the best layout found until then, and so does picking another city. **Continue** starts a new search from the layout on the map, which often finds the last few percent. It keeps pinned buildings where they are and also places the buildings in the inventory.
 
 Results are good but not provably optimal: two runs can differ by a few percent.
 

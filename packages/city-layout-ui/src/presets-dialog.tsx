@@ -1,4 +1,4 @@
-import { cityLabel } from "@hoh-tools/city-layout/data";
+import { cityLabel } from "@hoh-tools/city-layout/label";
 import {
   PRESET_NAME_MAX,
   presetFileName,

@@ -92,10 +92,6 @@ export const displayName = (building: RawBuilding): string => {
 
 export const typeLabel = (type: string): string => capitalize(splitCamel(type));
 
-/** "Arabia_Petra" -> "Arabia · Petra" */
-export const cityLabel = (id: string): string =>
-  id.replaceAll("_", " · ").replaceAll(LOWER_UPPER, "$<lower> $<upper>");
-
 /** Position of an age in game order; city-specific "ages" come first. */
 export const ageOrder = (age: string): number =>
   (AGE_IDS as readonly string[]).indexOf(age);
