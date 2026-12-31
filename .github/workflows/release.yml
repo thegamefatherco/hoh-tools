@@ -2,8 +2,8 @@
 # deploys the other apps affected since the previous one. The docs have their own workflow
 # (docs.yml), which publishes them from main.
 #
-# 1. Bump "version" in the root package.json, commit.
-# 2. Tag the commit `vX.Y.Z` (must match that version) and push the tag.
+# Push a `vX.Y.Z` tag to release. The tag sets the version: the builds use it, and once the
+# GitHub Release exists, the bump job commits it to the root package.json on main.
 #
 # Affected apps are computed with Turborepo's dependency graph, so a change in a shared
 # package (e.g. packages/negotiation) releases every app that depends on it. The first tag
@@ -59,7 +59,7 @@ jobs:
       - name: Setup
         uses: ./.github/actions/setup
 
-      - name: Verify tag matches package.json version
+      - name: Read version from tag
         id: version
         env:
           REF_TYPE: ${{ github.ref_type }}
@@ -69,12 +69,12 @@ jobs:
             echo "::error::Run this workflow from a vX.Y.Z tag, not a branch."
             exit 1
           fi
-          VERSION="$(jq -r .version package.json)"
-          if [ "$TAG" != "v$VERSION" ]; then
-            echo "::error::Tag $TAG does not match package.json version $VERSION (expected v$VERSION)."
+          # Numbers only: browsers reject extension versions such as 1.2.3-beta.
+          if ! [[ "$TAG" =~ ^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]]; then
+            echo "::error::Tag $TAG is not a vX.Y.Z version."
             exit 1
           fi
-          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "version=${TAG#v}" >> "$GITHUB_OUTPUT"
 
       - name: Compute affected apps
         id: affected
@@ -174,6 +174,52 @@ jobs:
           path: apps/extension/.output/*.zip
           retention-days: 7
           include-hidden-files: true
+
+  # Pushes made with the built-in token start no workflows, so this cannot trigger another run.
+  bump:
+    name: Commit version to main
+    needs: [changes, extension]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Bump the root package.json
+        env:
+          BRANCH: ${{ github.event.repository.default_branch }}
+          VERSION: ${{ needs.changes.outputs.version }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Starts over from the latest commit when someone else pushes in between.
+          for attempt in 1 2 3; do
+            git fetch --depth=1 origin "$BRANCH"
+            git reset --hard FETCH_HEAD
+
+            CURRENT="$(jq -r .version package.json)"
+            NEWEST="$(printf '%s\n' "$CURRENT" "$VERSION" | sort -V | tail -n 1)"
+            if [ "$NEWEST" = "$CURRENT" ]; then
+              echo "$BRANCH is already at $CURRENT; nothing to bump to $VERSION."
+              exit 0
+            fi
+
+            jq --arg v "$VERSION" '.version = $v' package.json > package.json.tmp
+            mv package.json.tmp package.json
+            git commit -m "chore: release v$VERSION" -- package.json
+            if git push origin "HEAD:refs/heads/$BRANCH"; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed."
+          done
+
+          echo "::error::Could not push the version bump to $BRANCH. Set package.json to $VERSION by hand."
+          exit 1
 
   extension-stores:
     name: Extension (store submission)

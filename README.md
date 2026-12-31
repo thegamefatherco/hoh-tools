@@ -87,12 +87,16 @@ GitHub Pages has to be turned on once: **Settings → Pages → Source: GitHub A
 
 ### Releasing
 
-All apps share one version, the `version` in the root `package.json`.
+The tag sets the release version. Tag a commit on `main` and push the tag:
 
-1. Bump `version` in the root `package.json` and commit.
-2. Tag that commit `vX.Y.Z` (it must match the version) and push the tag.
+```bash
+git tag vX.Y.Z
+git push origin vX.Y.Z
+```
 
 [`.github/workflows/release.yml`](.github/workflows/release.yml) then runs CI, builds the extension and creates a GitHub Release with the Chrome and Firefox zips, their checksums, install steps and generated notes. If a zip can't be built, no release is created. It also deploys the web and native apps, but **only the ones affected since the previous `v*` tag**. It works these out with Turborepo's dependency graph (`turbo ls --filter="...[prev...tag]"`), so a change in a shared package deploys every app that uses it. The first tag deploys everything. To release everything again, run the workflow manually from a tag ref with `force_all`.
+
+Don't bump `package.json` yourself. Once the GitHub Release exists, CI commits the new `version` to the root `package.json` on `main`, so pull afterwards.
 
 | App | Release |
 | --- | --- |
