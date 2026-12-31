@@ -75,6 +75,28 @@ describe("applyQueueEvents", () => {
     ]);
   });
 
+  test("a reload drops a completion whose queue runs again", () => {
+    const end = NOW + MINUTE;
+    const state = after([load([production("a", end)])]);
+    const restarted = production("a", end + 20 * SECOND);
+    const reloaded = after([load([restarted])], state, end + 2 * SECOND);
+    expect(reloaded.timers).toEqual([{ ...restarted, gameId: "7" }]);
+  });
+
+  test("collecting or extending right after the end cancels the alert", () => {
+    const end = NOW + MINUTE;
+    const state = after([building("a", [production("a", end)])]);
+    const collected = after([building("a", [])], state, end + 2 * SECOND);
+    expect(collected.timers).toEqual([]);
+    const extended = after(
+      [building("a", [production("a", end + MINUTE)])],
+      state,
+      end + 2 * SECOND
+    );
+    expect(takeDue(extended, end + 5 * SECOND).due).toEqual([]);
+    expect(nextCheckAt(extended)).toBe(end + MINUTE + 5 * SECOND);
+  });
+
   test("a building replaces its own timers only", () => {
     const state = after([
       load([

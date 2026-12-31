@@ -62,9 +62,7 @@ const applyEvent = (
     isReplaced: (timer: QueueTimer) => boolean
   ): readonly QueueTimer[] => [
     ...state.timers.filter(
-      // Known completions are kept until the alert check consumes them.
-      (timer) =>
-        timer.endsAt <= now || timer.gameId !== gameId || !isReplaced(timer)
+      (timer) => timer.gameId !== gameId || !isReplaced(timer)
     ),
     ...timers
       .map((timer): QueueTimer => ({ ...timer, gameId }))
@@ -78,10 +76,19 @@ const applyEvent = (
   switch (event.kind) {
     case "city": {
       const { cityId, gameId } = event.city;
+      const running = new Set(
+        event.timers.filter(({ endsAt }) => endsAt > now).map(({ id }) => id)
+      );
       return {
         ...state,
         cities: { ...state.cities, [gameId]: cityId },
-        timers: replace(gameId, event.timers, () => true),
+        // A load leaves out what has ended, so that stays until the alert check takes it, unless
+        // the same queue runs again. Other events show what the player did, such as collecting.
+        timers: replace(
+          gameId,
+          event.timers,
+          ({ endsAt, id }) => endsAt > now || running.has(id)
+        ),
       };
     }
     case "building": {
