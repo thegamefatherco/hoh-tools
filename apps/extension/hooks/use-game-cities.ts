@@ -1,9 +1,9 @@
+import type { StoredGameCities } from "@hoh-tools/city-layout/game-snapshot";
 import { useEffect, useState } from "react";
 
 import { asGameCities, GAME_CITIES_KEY } from "@/lib/game-cities";
-import type { StoredGameCities } from "@/lib/game-cities";
 
-/** The cities read from the game, kept up to date while the game reloads. */
+/** The cities read from the game, kept up to date while the player plays. */
 export const useGameCities = (): StoredGameCities => {
   const [cities, setCities] = useState<StoredGameCities>({});
 

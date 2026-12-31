@@ -1,13 +1,5 @@
-import type { CapturedGameCity } from "@hoh-tools/city-layout/game-import";
+import type { StoredGameCities } from "@hoh-tools/city-layout/game-snapshot";
 import { StorageKey } from "@hoh-tools/proxy/enums";
-
-/** A city read from the game, as kept in `browser.storage.local`. */
-export interface StoredGameCity extends CapturedGameCity {
-  /** First label of the game host, for example "un0". */
-  server: string;
-}
-
-export type StoredGameCities = Record<string, StoredGameCity>;
 
 /** The runtime message that carries a captured game response from the content script. */
 export const CAPTURE_MESSAGE = "hoh-tools:capture";

@@ -1,11 +1,11 @@
 import { recordCapture } from "@/lib/capture-log";
 import { CAPTURE_MESSAGE } from "@/lib/game-cities";
 import { GAME_URL_PATTERNS } from "@/lib/game-urls";
+import { saveCities } from "@/lib/save-cities";
 import { saveEquipment } from "@/lib/save-equipment";
 import { saveEvents } from "@/lib/save-events";
 import { saveHunt } from "@/lib/save-hunt";
 import { saveNegotiation } from "@/lib/save-negotiation";
-import { saveStartupCities } from "@/lib/save-startup";
 
 /** Game pages: the side panel and the toolbar button are enabled on these tabs only. */
 const GAME_URL =
@@ -49,6 +49,12 @@ const configure = async (): Promise<void> => {
 };
 
 const saveCapture = async (payload: unknown): Promise<void> => {
+  // First: it queues its update before anything is awaited, so changes apply in the game's order.
+  try {
+    await saveCities(payload);
+  } catch (error) {
+    console.error("[hoh-tools] Could not read the city from the game", error);
+  }
   try {
     await recordCapture(payload);
   } catch (error) {
@@ -79,11 +85,6 @@ const saveCapture = async (payload: unknown): Promise<void> => {
       "[hoh-tools] Could not read the negotiation from the game",
       error
     );
-  }
-  try {
-    await saveStartupCities(payload);
-  } catch (error) {
-    console.error("[hoh-tools] Could not read the city from the game", error);
   }
 };
 

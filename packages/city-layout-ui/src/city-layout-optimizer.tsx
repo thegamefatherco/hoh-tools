@@ -47,6 +47,7 @@ export const CityLayoutOptimizer = ({
     showNotice: handleNotice,
     start: handleStart,
     stop: handleStop,
+    switchCity: handleCityChange,
   } = layout;
   const {
     city,
@@ -102,9 +103,7 @@ export const CityLayoutOptimizer = ({
                 </label>
                 <CityPicker
                   id={cityId}
-                  onChange={(next) => {
-                    dispatchCancelling({ city: next, type: "city" });
-                  }}
+                  onChange={handleCityChange}
                   value={city.id}
                 />
               </div>

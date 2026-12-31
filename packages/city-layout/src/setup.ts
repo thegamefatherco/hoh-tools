@@ -30,6 +30,7 @@ const resultSchema = z.object({
 
 /** A setup that no game capture has touched. */
 const NOT_IMPORTED: number | undefined = undefined;
+const NOT_SYNCED: string | undefined = undefined;
 
 export const citySetupSchema = z.object({
   /** `capturedAt` of the game capture last imported or dismissed (extension only). */
@@ -38,6 +39,8 @@ export const citySetupSchema = z.object({
   /** Display order of the inventory rows by building id; cosmetic, the engine ignores it. */
   order: z.array(z.string()).optional().catch([]),
   result: resultSchema.nullable().catch(null),
+  /** `setupFingerprint` when the city last matched the game (extension only). */
+  synced: z.string().optional().catch(NOT_SYNCED),
   unlocked: z.array(z.string()).catch([]),
   weights: z.record(z.string(), z.number()).catch({}),
 });
@@ -261,3 +264,40 @@ export const inventorySignature = (inv: readonly InventoryRow[]): string =>
         : []
     )
     .join("|");
+
+export const isEmptySetup = (setup: CitySetup): boolean =>
+  setup.inv.length === 0 &&
+  setup.unlocked.length === 0 &&
+  setup.result === null;
+
+/**
+ * What a city is made of, as text: its buildings, pins, expansions and layout, whatever their
+ * order. Weights, culture values and row order are left out: an import from the game keeps them.
+ */
+export const setupFingerprint = (setup: CitySetup): string => {
+  const rows = setup.inv.map(({ id, locks, qty }) =>
+    [
+      id,
+      qty,
+      ...(locks ?? []).flatMap((pin) => pin?.join(",") ?? []).toSorted(),
+    ]
+      .join(" ")
+      .trim()
+  );
+  const { result } = setup;
+  const ids = result?.sig ? result.sig.split("|") : [];
+  const placed = ids.flatMap((id, index) =>
+    result?.placed[index]
+      ? [
+          `${id} ${result.px[index]},${result.py[index]},${result.rot[index] || 0}`,
+        ]
+      : []
+  );
+  return [rows, setup.unlocked, placed]
+    .map((lines) => lines.toSorted().join("|"))
+    .join("\n");
+};
+
+/** Whether the player changed the city since it last matched the game. */
+export const hasPendingChanges = (setup: CitySetup): boolean =>
+  !isEmptySetup(setup) && setupFingerprint(setup) !== setup.synced;

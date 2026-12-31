@@ -38,7 +38,7 @@ import type {
   RunConfig,
   RunSummary,
 } from "./optimizer-client";
-import { reduce } from "./state";
+import { reduce, withoutSyncMarks } from "./state";
 import type { Action } from "./state";
 
 const STORAGE_KEY = "hoh-tools.city-layout.setup";
@@ -134,6 +134,8 @@ export interface CityLayout {
   start: (warm: boolean) => void;
   state: SavedState;
   stop: () => void;
+  /** Shows another city; a running search stops and keeps its best layout in its own city. */
+  switchCity: (cityId: string) => void;
   /** Dispatches an action that changes the city or replaces the setup: cancels a running search. */
   dispatchCancelling: Dispatch<Action>;
 }
@@ -306,12 +308,25 @@ export const useCityLayout = (
     runRef.current?.stop();
   };
 
+  const switchCity = (cityId: string): void => {
+    // Saves the best layout right away (`onDone`), before the city changes.
+    runRef.current?.stop();
+    cancel();
+    setEditing(false);
+    // It was about the other city.
+    setNotice(null);
+    dispatch({ city: cityId, type: "city" });
+  };
+
   const load = (text: string): string | null => {
     const parsed = parseStateText(text);
     if (!parsed.ok) {
       return parsed.error;
     }
-    dispatchCancelling({ state: parsed.state, type: "replace" });
+    dispatchCancelling({
+      state: withoutSyncMarks(parsed.state),
+      type: "replace",
+    });
     return null;
   };
 
@@ -332,6 +347,7 @@ export const useCityLayout = (
     start,
     state,
     stop,
+    switchCity,
   };
 };
 

@@ -9,6 +9,7 @@
     "./engine": "./src/engine.ts",
     "./format": "./src/format.ts",
     "./game-import": "./src/game-import.ts",
+    "./game-snapshot": "./src/game-snapshot.ts",
     "./geometry": "./src/geometry.ts",
     "./gpu": "./src/gpu/gpu-engine.ts",
     "./input": "./src/input.ts",

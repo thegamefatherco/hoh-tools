@@ -14,6 +14,7 @@ import {
   defaultState,
   inventorySignature,
   limitUsed,
+  setupFingerprint,
 } from "@hoh-tools/city-layout/setup";
 
 export type Action =
@@ -65,13 +66,17 @@ export const reduce = (state: SavedState, action: Action): SavedState => {
       if (!cityById(action.city)) {
         return state;
       }
-      // The game capture the player already saw stays seen.
-      const { imported } = citySetupOf(state, action.city);
+      // The game capture the player already saw stays seen, and the preset differs from it.
+      const { imported, synced } = citySetupOf(state, action.city);
       return {
         ...state,
         cities: {
           ...state.cities,
-          [action.city]: { ...structuredClone(action.setup), imported },
+          [action.city]: {
+            ...structuredClone(action.setup),
+            imported,
+            synced,
+          },
         },
         city: action.city,
       };
@@ -102,6 +107,26 @@ export const reduce = (state: SavedState, action: Action): SavedState => {
 export const markImported =
   (capturedAt: number) =>
   (setup: CitySetup): CitySetup => ({ ...setup, imported: capturedAt });
+
+/** Marks the city as matching a game capture: from here on, changes are the player's own. */
+export const markSynced =
+  (capturedAt: number) =>
+  (setup: CitySetup): CitySetup => ({
+    ...setup,
+    imported: capturedAt,
+    synced: setupFingerprint(setup),
+  });
+
+/** A setup the player loaded counts as their own work, so the game doesn't overwrite it. */
+export const withoutSyncMarks = (state: SavedState): SavedState => ({
+  ...state,
+  cities: Object.fromEntries(
+    Object.entries(state.cities).map(([city, setup]) => [
+      city,
+      { ...setup, synced: undefined },
+    ])
+  ),
+});
 
 export const setUnlocked =
   (unlocked: readonly string[]) =>

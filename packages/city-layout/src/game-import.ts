@@ -9,6 +9,8 @@ import type { CitySetup, InventoryRow, Pin } from "./setup.ts";
 /** A placed building. `x`/`y` are the min corner; `rot` 1 swaps width and height. */
 export interface GameBuilding {
   id: string;
+  /** The building's own id in the game; absent in cities stored by older versions. */
+  key?: string;
   rot: number;
   x: number;
   y: number;
@@ -24,6 +26,10 @@ export interface GameCity {
 /** A game city as the extension stored it, with the time it was captured (ms since epoch). */
 export interface CapturedGameCity extends GameCity {
   capturedAt: number;
+  /** The player's own id for the city; absent in cities stored by older versions. */
+  gameId?: string;
+  /** When the game last sent the whole city; `capturedAt` also counts later changes. */
+  loadedAt?: number;
 }
 
 export interface GameImport {
