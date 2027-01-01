@@ -1,4 +1,10 @@
 {
   "title": "Heroes and equipment",
-  "pages": ["advisor", "sell-and-level", "team-optimizer", "in-game-actions"]
+  "pages": [
+    "advisor",
+    "sell-and-level",
+    "team-optimizer",
+    "builds",
+    "in-game-actions"
+  ]
 }

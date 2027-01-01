@@ -19,11 +19,11 @@ import {
   DialogTrigger,
 } from "@hoh-tools/ui/components/dialog";
 import { Input } from "@hoh-tools/ui/components/input";
+import { downloadText } from "@hoh-tools/ui/lib/download";
 import { Download, Trash2 } from "lucide-react";
 import { useId, useRef, useState } from "react";
 import type { ChangeEvent, FormEvent } from "react";
 
-import { downloadText } from "./download";
 import type { Presets } from "./use-presets";
 
 interface Message {

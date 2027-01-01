@@ -6,9 +6,12 @@
   "exports": {
     "./builds": "./src/builds.ts",
     "./data": "./src/data.ts",
+    "./guides": "./src/guides.ts",
     "./icons": "./src/icons.ts",
     "./model": "./src/model.ts",
+    "./pantheon": "./src/pantheon.ts",
     "./relevance": "./src/relevance.ts",
+    "./relics": "./src/relics.ts",
     "./review": "./src/review.ts",
     "./score": "./src/score.ts",
     "./snapshot": "./src/snapshot.ts",
@@ -23,7 +26,8 @@
     "build:icons": "bun scripts/build-icons.ts"
   },
   "dependencies": {
-    "@hoh-tools/gamedata": "workspace:*"
+    "@hoh-tools/gamedata": "workspace:*",
+    "zod": "catalog:"
   },
   "devDependencies": {
     "@hoh-tools/config": "workspace:*",

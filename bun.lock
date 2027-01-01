@@ -220,6 +220,7 @@
       "version": "0.1.0",
       "dependencies": {
         "@hoh-tools/gamedata": "workspace:*",
+        "zod": "catalog:",
       },
       "devDependencies": {
         "@hoh-tools/config": "workspace:*",

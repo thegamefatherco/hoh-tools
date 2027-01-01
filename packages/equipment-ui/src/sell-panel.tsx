@@ -5,7 +5,7 @@ import { Progress } from "@hoh-tools/ui/components/progress";
 import { useCallback, useMemo, useState } from "react";
 import type { Ref } from "react";
 
-import { formatEmbers, formatFit } from "./format.ts";
+import { formatAmount, formatFit } from "./format.ts";
 import { plannedHeroName } from "./hero-plans.ts";
 import { Embers } from "./icons.tsx";
 import { SELL_TABLE } from "./item-columns.tsx";
@@ -190,7 +190,7 @@ export const SellPanel = ({
         ref={ref}
       >
         <ItemsHeader
-          description={`Not worn, not locked, and not in the top builds or best pieces of any hero in use or for later, even levelled to max. Selling all returns ${formatEmbers(summarizeSale(candidates).embers)} embers.`}
+          description={`Not worn, not locked, and not in the top builds or best pieces of any hero in use or for later, even levelled to max. Selling all returns ${formatAmount(summarizeSale(candidates).embers)} embers.`}
           title="Sell candidates"
         />
         <ItemToolbar list={list} />

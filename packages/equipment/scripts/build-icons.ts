@@ -9,6 +9,9 @@
  *   all_icons/icon_element_<colour>.png                 hero element colours
  *   equipment/icon_flat_equipment_slot_<slot>.png       slots
  *   all_icons/icon_embers.png                           embers
+ *   all_icons/icon_relic_dust.png, icon_orichalcum_*    what relics and the Pantheon cost
+ *   relics/full_relic_<relic>.png                       relics
+ *   pantheon/icon_pantheon_<node>.png                   Pantheon nodes with their own artwork
  *
  * Each icon is trimmed to its visible pixels, fitted into a transparent square and saved as
  * `<out>/<kind>/<name>.webp`. Missing set, item, class, colour or slot icons fail the build;
@@ -23,6 +26,7 @@ import { mkdir, rm } from "node:fs/promises";
 import path from "node:path";
 
 import { iconsDir } from "@hoh-tools/gamedata/icons";
+import { PANTHEON_DATA } from "@hoh-tools/gamedata/pantheon";
 import sharp from "sharp";
 
 import {
@@ -39,6 +43,7 @@ import {
   statIconCandidates,
   statIconName,
 } from "../src/icons.ts";
+import { RELICS } from "../src/relics.ts";
 
 const PACKAGE_ROOT = path.join(import.meta.dirname, "..");
 const ICONS_DIR = iconsDir("equipment");
@@ -81,6 +86,13 @@ const outFlag = process.argv.indexOf("--out");
 const outDir =
   outFlag > 0 ? path.resolve(process.argv[outFlag + 1] ?? "") : DEFAULT_OUT;
 
+const pantheonNodes = Object.values(PANTHEON_DATA.trees)
+  .flat()
+  .flatMap((layer) => layer.nodes);
+const pantheonIcons = new Set(
+  pantheonNodes.flatMap(({ icon: name }) => name ?? [])
+);
+
 const required: Job[] = [
   ...SETS.map((set) => ({
     kind: "sets",
@@ -112,6 +124,28 @@ const required: Job[] = [
     size: SMALL,
     source: icon("all_icons", "icon_embers"),
   },
+  ...["relic_dust", ...Object.keys(PANTHEON_DATA.resources)].map(
+    (resource) => ({
+      kind: "misc",
+      name: resource,
+      size: SMALL,
+      source: icon("all_icons", `icon_${resource}`),
+    })
+  ),
+  ...RELICS.map((relic) => ({
+    kind: "relics",
+    name: relic.id,
+    size: LARGE,
+    source: icon("relics", `full_relic_${relic.id}`),
+  })),
+  ...[...pantheonIcons].map((name) => ({
+    kind: "pantheon",
+    name,
+    size: LARGE,
+    source: name.startsWith("stat_")
+      ? icon("unit_stats", `icon_unit_${name}`)
+      : icon("pantheon", `icon_pantheon_${name}`),
+  })),
 ];
 
 const missing: string[] = [];
@@ -156,11 +190,12 @@ if (missing.length > 0) {
   );
 }
 
-// Stats: every stat an attribute or a set bonus boosts, by how it applies.
+// Stats: every stat an attribute, a set bonus or a Pantheon node boosts, by how it applies.
 const statKeys = new Map<string, { calc: Calc; stat: string }>();
 for (const { calc, stat } of [
   ...ATTRIBUTES,
   ...SETS.flatMap((set) => set.bonuses),
+  ...pantheonNodes.flatMap((node) => node.boosts),
 ]) {
   statKeys.set(statIconName(stat, calc), { calc, stat });
 }
