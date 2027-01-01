@@ -5,6 +5,7 @@ import {
   highestLevel,
   layerBlock,
   layerPicks,
+  layerSides,
   maxStars,
   pantheonCost,
   pantheonTree,
@@ -51,6 +52,13 @@ const deepest = (heroId: string): number =>
       .filter((layer) => layerPicks(layer, pickAll(heroId)) > 0)
       .map(({ index }) => index)
   );
+
+/** Node names left and right of the middle, layer by layer. */
+const sides = (heroId: string) =>
+  pantheonTree(heroId).map((layer) => {
+    const { left, right } = layerSides(layer);
+    return [left.map(({ name }) => name), right.map(({ name }) => name)];
+  });
 
 describe("pantheon", () => {
   test("a full tree costs the same for every class", () => {
@@ -116,6 +124,42 @@ describe("pantheon", () => {
         ({ id }) => starUp.id === `${id}Legendary` || starUp.id === `${id}Epic`
       );
       expect(hero?.class).toBe(starUp.class);
+    }
+  });
+
+  test("nodes stand where the game places them", () => {
+    // Read off the game's own tree of a Healer, layers 1 to 5.
+    expect(sides(heroWith(5, "Healer"))).toEqual([
+      [
+        ["Vital Initiation", "Mending Touch"],
+        ["Savage Power", "Iron Skin"],
+      ],
+      [
+        ["Vitality", "Mending Grace"],
+        ["Shieldward", "Phantom Step"],
+      ],
+      [
+        ["Blessed Hands", "Quickened Spirit"],
+        ["Raw Power", "Overflow Barrier"],
+      ],
+      [
+        ["Relic Fury", "Sharpened Gear"],
+        ["Armored Gear", "Relic Bulwark"],
+      ],
+      [
+        ["Cling To Life", "Guardian Prayer"],
+        ["Rapid Relief", "Divine Intervention"],
+      ],
+      [["Iron Ascent"], ["Vital Ascent"]],
+    ]);
+    for (const classId of CLASS_IDS) {
+      for (const layer of pantheonTree(heroWith(5, classId))) {
+        const { left, right } = layerSides(layer);
+        const numbers = [...left, ...right].map(({ id }) =>
+          Number(id.split("_node")[1]?.charAt(0))
+        );
+        expect(numbers).toEqual(layer.index === 6 ? [1, 2] : [3, 1, 2, 4]);
+      }
     }
   });
 

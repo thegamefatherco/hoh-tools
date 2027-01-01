@@ -3,6 +3,7 @@ import {
   highestLevel,
   layerBlock,
   layerPicks,
+  layerSides,
   nodeLevel,
   pantheonCost,
   pantheonTree,
@@ -17,7 +18,8 @@ import type {
 import { Button } from "@hoh-tools/ui/components/button";
 import { Toggle } from "@hoh-tools/ui/components/toggle";
 import { cn } from "@hoh-tools/ui/lib/utils";
-import { Eraser, Minus, Plus } from "lucide-react";
+import { Eraser, Lock, Minus, Plus } from "lucide-react";
+import type { ReactNode } from "react";
 
 import { ConfirmButton } from "./confirm-button.tsx";
 import { GuideSection } from "./guide-section.tsx";
@@ -26,6 +28,8 @@ import { PantheonIcon, ResourceAmount } from "./icons.tsx";
 import type { GuideChange } from "./use-guides.ts";
 
 const NODE_ICON_SIZE = 32;
+/** Narrow enough for the nodes of a row to read as one. */
+export const PANTHEON_TREE = "flex w-full max-w-3xl flex-col gap-2";
 
 /** What the picks cost together, per resource. */
 export const PantheonTotal = ({
@@ -51,33 +55,6 @@ export const PantheonTotal = ({
   );
 };
 
-/** A node's icon, name and effect; with a level it shows what it gives at that level. */
-export const NodeText = ({
-  level,
-  node,
-}: {
-  level: number;
-  node: PantheonNode;
-}) => (
-  <>
-    <PantheonIcon node={node} size={NODE_ICON_SIZE} />
-    <span className="grid min-w-0 flex-1 gap-0.5 text-left">
-      <span className="font-medium">
-        {node.name}
-        {node.maxLevel > 1 && level > 0 && (
-          <span className="tabular-nums">
-            {" "}
-            {level}/{node.maxLevel}
-          </span>
-        )}
-      </span>
-      <span className="text-muted-foreground font-normal">
-        {nodeEffect(node, level)}
-      </span>
-    </span>
-  </>
-);
-
 /** What a layer still needs: a warning once it has picks it can't have yet. */
 export const BlockNote = ({
   heroId,
@@ -102,28 +79,212 @@ export const BlockNote = ({
   );
 };
 
+export type NodeState = "available" | "picked" | "unavailable";
+
+const RING: Readonly<Record<NodeState, string>> = {
+  available: "border-foreground/40",
+  picked: "border-primary",
+  unavailable: "border-border",
+};
+
+/** A node in its ring; the ring hides the line that runs behind it. */
+export const NodeRing = ({
+  node,
+  state,
+}: {
+  node: PantheonNode;
+  state: NodeState;
+}) => (
+  <span
+    className={cn(
+      "bg-background relative block shrink-0 rounded-full border-2",
+      RING[state]
+    )}
+  >
+    <span
+      className={cn(
+        "grid size-11 place-items-center rounded-full",
+        state === "picked" && "bg-primary/15",
+        state === "available" && "group-hover/toggle:bg-muted"
+      )}
+    >
+      <PantheonIcon
+        className={cn(
+          "rounded-full",
+          state === "unavailable" && "opacity-40 grayscale"
+        )}
+        node={node}
+        size={NODE_ICON_SIZE}
+      />
+    </span>
+  </span>
+);
+
+/** A node's name and what it gives, in small text for under its ring. */
+export const NodeLabel = ({
+  level,
+  node,
+  state,
+}: {
+  level: number;
+  node: PantheonNode;
+  state: NodeState;
+}) => (
+  <span className="flex w-full min-w-0 flex-col gap-0.5 text-center text-[11px] leading-tight break-words">
+    <span
+      className={cn(
+        "font-medium",
+        state === "unavailable" && "text-muted-foreground"
+      )}
+    >
+      {node.name}
+      {node.maxLevel > 1 && level > 0 && (
+        <span className="tabular-nums">
+          {" "}
+          {level}/{node.maxLevel}
+        </span>
+      )}
+    </span>
+    <span className="text-muted-foreground font-normal">
+      {nodeEffect(node, level)}
+    </span>
+  </span>
+);
+
+/** The line behind a node: towards the middle of the row, and on to a node further out. */
+const lineClass = (isOutermost: boolean, side: "left" | "right"): string => {
+  if (!isOutermost) {
+    return "inset-x-0";
+  }
+  return side === "left" ? "right-0 left-1/2" : "right-1/2 left-0";
+};
+
+/** The middle of a row: the layer's number or a lock, and how many of its picks are used. */
+const LayerMiddle = ({
+  isBlocked,
+  isLast,
+  layer,
+  used,
+}: {
+  isBlocked: boolean;
+  isLast: boolean;
+  layer: PantheonLayer;
+  used: number;
+}) => (
+  <li aria-hidden className="flex flex-col items-center pt-1">
+    <span className="grid h-12 place-items-center text-sm font-semibold tabular-nums">
+      {isBlocked ? (
+        <Lock className="text-muted-foreground size-4" />
+      ) : (
+        layer.index
+      )}
+    </span>
+    {layer.nodes.length < layer.maxPicks ? (
+      <span className="text-muted-foreground tabular-nums">
+        {used}/{layer.maxPicks}
+      </span>
+    ) : (
+      <span className="flex gap-1">
+        {Array.from({ length: layer.maxPicks }, (_, pick) => (
+          <span
+            className={cn(
+              "size-2 rounded-full border",
+              pick < used ? "border-primary bg-primary" : "border-foreground/40"
+            )}
+            key={pick}
+          />
+        ))}
+      </span>
+    )}
+    {!isLast && <span className="bg-border mt-2 w-px flex-1" />}
+  </li>
+);
+
+/** A layer's nodes around its number, where the game places them. */
+export const LayerRow = ({
+  heroId,
+  isLast,
+  layer,
+  picks,
+  renderNode,
+}: {
+  heroId: string;
+  /** No line leads further down. */
+  isLast: boolean;
+  layer: PantheonLayer;
+  picks: PantheonPicks;
+  /** What stands on the line, in a column of its own. */
+  renderNode: (node: PantheonNode) => ReactNode;
+}) => {
+  const { left, right } = layerSides(layer);
+  const column = (
+    node: PantheonNode,
+    isOutermost: boolean,
+    side: "left" | "right"
+  ) => (
+    <li
+      className={cn(
+        "relative min-w-0",
+        // A node alone on its side takes the room of two.
+        (side === "left" ? left : right).length === 1 && "col-span-2"
+      )}
+      key={node.id}
+    >
+      <span
+        aria-hidden
+        className={cn(
+          "bg-border absolute top-7 h-px",
+          lineClass(isOutermost, side)
+        )}
+      />
+      {renderNode(node)}
+    </li>
+  );
+  return (
+    <ul className="grid grid-cols-[1fr_1fr_2.75rem_1fr_1fr]">
+      {left.map((node, index) => column(node, index === 0, "left"))}
+      <LayerMiddle
+        isBlocked={layerBlock(heroId, layer, picks) !== null}
+        isLast={isLast}
+        layer={layer}
+        used={layerPicks(layer, picks)}
+      />
+      {right.map((node, index) =>
+        column(node, index === right.length - 1, "right")
+      )}
+    </ul>
+  );
+};
+
+const nodeState = (level: number, highest: number): NodeState => {
+  if (level > 0) {
+    return "picked";
+  }
+  return highest > 0 ? "available" : "unavailable";
+};
+
 /** A node that is either picked or not. */
 const NodeToggle = ({
-  isAvailable,
   level,
   node,
   onChange,
+  state,
 }: {
-  isAvailable: boolean;
   level: number;
   node: PantheonNode;
   onChange: (level: number) => void;
+  state: NodeState;
 }) => (
   <Toggle
-    className="data-pressed:border-primary data-pressed:bg-primary/15 h-full min-h-12 w-full items-start justify-start gap-2 p-2 whitespace-normal"
-    disabled={level === 0 && !isAvailable}
+    className="relative h-full w-full flex-col justify-start gap-1 p-1 whitespace-normal hover:bg-transparent disabled:opacity-100 aria-pressed:bg-transparent"
+    disabled={state === "unavailable"}
     onPressedChange={(pressed) => {
       onChange(pressed ? 1 : 0);
     }}
     pressed={level > 0}
-    variant="outline"
   >
-    <NodeText level={level} node={node} />
+    <NodeRing node={node} state={state} />
+    <NodeLabel level={level} node={node} state={state} />
   </Toggle>
 );
 
@@ -139,22 +300,21 @@ const NodeStepper = ({
   level,
   node,
   onChange,
+  state,
 }: {
   highest: number;
   level: number;
   node: PantheonNode;
   onChange: (level: number) => void;
+  state: NodeState;
 }) => (
   <div
     aria-label={node.name}
-    className={cn(
-      "flex h-full items-start gap-2 border p-2",
-      level > 0 ? "border-primary bg-primary/15" : "border-input",
-      level === 0 && highest === 0 && "opacity-50"
-    )}
+    className="relative flex flex-col items-center gap-1 p-1"
     role="group"
   >
-    <NodeText level={level} node={node} />
+    <NodeRing node={node} state={state} />
+    <NodeLabel level={level} node={node} state={state} />
     <span className="flex shrink-0 items-center gap-1">
       <Button
         {...LIMITED}
@@ -201,23 +361,24 @@ const NodeStepper = ({
 
 const LayerEditor = ({
   heroId,
+  isLast,
   layer,
   onChange,
   picks,
 }: {
   heroId: string;
+  isLast: boolean;
   layer: PantheonLayer;
   onChange: (nodeId: string, level: number) => void;
   picks: PantheonPicks;
 }) => {
-  const used = layerPicks(layer, picks);
   const unit = layer.nodes.some((node) => node.maxLevel > 1) ? "level" : "node";
   return (
     <li className="flex flex-col gap-1">
-      <div className="flex flex-wrap items-center gap-x-3">
-        <span className="font-medium">Layer {layer.index}</span>
-        <span className="text-muted-foreground tabular-nums">
-          {used} of {layer.maxPicks}
+      <div className="flex flex-wrap items-center justify-center gap-x-3">
+        <span className="sr-only">
+          Layer {layer.index}, {layerPicks(layer, picks)} of {layer.maxPicks}{" "}
+          picked
         </span>
         <span className="text-muted-foreground inline-flex items-center gap-1">
           <ResourceAmount
@@ -229,37 +390,29 @@ const LayerEditor = ({
         </span>
         <BlockNote heroId={heroId} layer={layer} picks={picks} />
       </div>
-      <ul className="grid gap-1.5 @xl:grid-cols-2 @5xl:grid-cols-4">
-        {layer.nodes.map((node) => {
+      <LayerRow
+        heroId={heroId}
+        isLast={isLast}
+        layer={layer}
+        picks={picks}
+        renderNode={(node) => {
           const level = nodeLevel(picks, node.id);
           const highest = highestLevel(heroId, picks, node.id);
-          const change = (next: number): void => {
-            onChange(node.id, next);
+          const props = {
+            level,
+            node,
+            onChange: (next: number): void => {
+              onChange(node.id, next);
+            },
+            state: nodeState(level, highest),
           };
-          return (
-            <li
-              className={cn(node.maxLevel > 1 && "@5xl:col-span-2")}
-              key={node.id}
-            >
-              {node.maxLevel > 1 ? (
-                <NodeStepper
-                  highest={highest}
-                  level={level}
-                  node={node}
-                  onChange={change}
-                />
-              ) : (
-                <NodeToggle
-                  isAvailable={highest > 0}
-                  level={level}
-                  node={node}
-                  onChange={change}
-                />
-              )}
-            </li>
+          return node.maxLevel > 1 ? (
+            <NodeStepper {...props} highest={highest} />
+          ) : (
+            <NodeToggle {...props} />
           );
-        })}
-      </ul>
+        }}
+      />
     </li>
   );
 };
@@ -273,6 +426,7 @@ export const PantheonEditor = ({
   onChange: (change: GuideChange) => void;
 }) => {
   const { heroId, pantheon } = guide;
+  const layers = pantheonTree(heroId);
   return (
     <GuideSection
       actions={
@@ -292,10 +446,11 @@ export const PantheonEditor = ({
       meta={<PantheonTotal heroId={heroId} picks={pantheon} />}
       title="Pantheon"
     >
-      <ol className="flex flex-col gap-3">
-        {pantheonTree(heroId).map((layer) => (
+      <ol className={PANTHEON_TREE}>
+        {layers.map((layer, index) => (
           <LayerEditor
             heroId={heroId}
+            isLast={index === layers.length - 1}
             key={layer.index}
             layer={layer}
             onChange={(nodeId, level) => {

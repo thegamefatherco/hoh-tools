@@ -30,7 +30,14 @@ import { relicById, relicStepLabel } from "@hoh-tools/equipment/relics";
 
 import { SetBadges } from "./build-cards.tsx";
 import { MatchupIcon, matchupDetail } from "./guide-matchups.tsx";
-import { BlockNote, NodeText, PantheonTotal } from "./guide-pantheon.tsx";
+import {
+  BlockNote,
+  LayerRow,
+  NodeLabel,
+  NodeRing,
+  PANTHEON_TREE,
+  PantheonTotal,
+} from "./guide-pantheon.tsx";
 import { RelicCostText, RelicHeading, RelicTotal } from "./guide-relics.tsx";
 import { GuideSection } from "./guide-section.tsx";
 import { LINE_TITLES, mainStatsText, MATCHUP_TITLES } from "./guide-text.ts";
@@ -134,40 +141,49 @@ const RelicsView = ({ guide }: { guide: BuildGuide }) => (
   </GuideSection>
 );
 
-const PantheonView = ({ guide }: { guide: BuildGuide }) => (
-  <GuideSection
-    meta={<PantheonTotal heroId={guide.heroId} picks={guide.pantheon} />}
-    title="Pantheon"
-  >
-    <ol className="grid gap-2 @3xl:grid-cols-2 @6xl:grid-cols-3">
-      {pantheonTree(guide.heroId)
-        .filter((layer) => layerPicks(layer, guide.pantheon) > 0)
-        .map((layer) => (
-          <li
-            className="border-border flex flex-col gap-2 border p-2"
-            key={layer.index}
-          >
-            <span className="text-muted-foreground">Layer {layer.index}</span>
-            <BlockNote
-              heroId={guide.heroId}
+/** The tree as in the game: picked nodes with their effect, the others only to find the place. */
+const PantheonView = ({ guide }: { guide: BuildGuide }) => {
+  const { heroId, pantheon } = guide;
+  const layers = pantheonTree(heroId).filter(
+    (layer) => layerPicks(layer, pantheon) > 0
+  );
+  return (
+    <GuideSection
+      meta={<PantheonTotal heroId={heroId} picks={pantheon} />}
+      title="Pantheon"
+    >
+      <ol className={PANTHEON_TREE}>
+        {layers.map((layer, index) => (
+          <li className="flex flex-col gap-1 text-center" key={layer.index}>
+            <span className="sr-only">Layer {layer.index}</span>
+            <BlockNote heroId={heroId} layer={layer} picks={pantheon} />
+            <LayerRow
+              heroId={heroId}
+              isLast={index === layers.length - 1}
               layer={layer}
-              picks={guide.pantheon}
+              picks={pantheon}
+              renderNode={(node) => {
+                const level = nodeLevel(pantheon, node.id);
+                const state = level > 0 ? "picked" : "unavailable";
+                return (
+                  <span
+                    aria-hidden={level === 0}
+                    className="relative flex flex-col items-center gap-1 p-1"
+                  >
+                    <NodeRing node={node} state={state} />
+                    {level > 0 && (
+                      <NodeLabel level={level} node={node} state={state} />
+                    )}
+                  </span>
+                );
+              }}
             />
-            {layer.nodes
-              .filter((node) => nodeLevel(guide.pantheon, node.id) > 0)
-              .map((node) => (
-                <span className="flex items-start gap-2" key={node.id}>
-                  <NodeText
-                    level={nodeLevel(guide.pantheon, node.id)}
-                    node={node}
-                  />
-                </span>
-              ))}
           </li>
         ))}
-    </ol>
-  </GuideSection>
-);
+      </ol>
+    </GuideSection>
+  );
+};
 
 const MatchupsView = ({
   entries,

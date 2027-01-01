@@ -33,6 +33,17 @@ export const resourceName = (resource: string): string =>
 export const nodeLevel = (picks: PantheonPicks, nodeId: string): number =>
   picks[nodeId] ?? 0;
 
+/**
+ * A layer's nodes as the game places them around the middle: 3 and 1 to the left, 2 and 4 to the
+ * right. Nodes come sorted by position, which starts at 1.
+ */
+export const layerSides = ({
+  nodes,
+}: PantheonLayer): { left: PantheonNode[]; right: PantheonNode[] } => ({
+  left: nodes.filter((_, index) => index % 2 === 0).toReversed(),
+  right: nodes.filter((_, index) => index % 2 === 1),
+});
+
 /** Picks used in a layer: its nodes' levels together. */
 export const layerPicks = (
   layer: PantheonLayer,
