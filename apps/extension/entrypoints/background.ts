@@ -1,5 +1,6 @@
 import type { CityEvent } from "@hoh-tools/gamedata/proto/city-events";
 
+import { setupEventReminders } from "@/lib/alerts/event-reminders";
 import { saveQueues, setupQueueAlerts } from "@/lib/alerts/queue-alerts";
 import { recordCapture } from "@/lib/capture-log";
 import { CAPTURE_MESSAGE } from "@/lib/game-cities";
@@ -143,6 +144,7 @@ const listenForCaptures = (): void => {
 export default defineBackground(() => {
   listenForCaptures();
   setupQueueAlerts();
+  setupEventReminders();
 
   // Firefox has no side panel API: there the panel is a sidebar, available on every site.
   if (browser.sidePanel === undefined) {

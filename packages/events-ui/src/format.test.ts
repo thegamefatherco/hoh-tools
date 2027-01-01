@@ -1,11 +1,7 @@
 import { describe, expect, test } from "bun:test";
 
-import {
-  formatCountdown,
-  formatDay,
-  formatDuration,
-  timeAgo,
-} from "./format.ts";
+import { formatDuration, formatTicking } from "./duration.ts";
+import { formatCountdown, formatDay, timeAgo } from "./format.ts";
 
 const MINUTE = 60_000;
 const HOUR = 60 * MINUTE;
@@ -51,4 +47,13 @@ describe("formatDay", () => {
     expect(formatDay(Date.UTC(2026, 4, 1, 12), now)).toBe("May 1");
     expect(formatDay(Date.UTC(2027, 4, 1, 12), now)).toBe("May 1, 2027");
   });
+});
+
+test("a ticking countdown counts its last minute in seconds", () => {
+  expect([2 * MINUTE, 45_000, 1, -5000].map(formatTicking)).toEqual([
+    "2 min",
+    "45 s",
+    "1 s",
+    "0 s",
+  ]);
 });

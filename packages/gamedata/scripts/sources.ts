@@ -44,6 +44,11 @@ export const SOURCES = {
     ],
     startup: ["TreasureHuntDifficultiesDTO.json"],
   },
+  buildings: {
+    gamedesign: ["BuildingDefinitionDTO.json", "CityDefinitionDTO.json"],
+    loca: ["Base.Buildings", "Base.BuildingTypes", "Base.Resources"],
+    startup: [],
+  },
   "city-layout": {
     gamedesign: [
       "BuildingDefinitionDTO.json",
@@ -105,6 +110,23 @@ export const SOURCES = {
     ],
     loca: [],
     startup: ["TreasureHuntDifficultiesDTO.json"],
+  },
+  rewards: {
+    gamedesign: [
+      "AgeDefinitionDTO.json",
+      "DynamicActionChangeDefinitionDTO.json",
+      "PityDefinitionDTO.json",
+      "RelicRewardDTO.json",
+      "RewardDefinitionDTO.json",
+      "RiftDefinitionDTO.json",
+    ],
+    loca: [
+      "Base.InventoryItems",
+      "Base.Relics",
+      "Base.Resources",
+      "Base.Rifts",
+    ],
+    startup: [],
   },
 } as const satisfies Record<string, Sources>;
 

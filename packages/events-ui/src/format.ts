@@ -1,5 +1,6 @@
 import type { GameEventState } from "@hoh-tools/gamedata/proto/game-events";
 
+import { formatDuration } from "./duration.ts";
 import { statusAt } from "./event-model.ts";
 import type { EventStatus } from "./event-model.ts";
 
@@ -38,21 +39,6 @@ export const formatDay = (at: number, now: number): string =>
 export const formatWeekday = (at: number): string => weekday.format(at);
 /** "Monday, December 21, 2026". */
 export const formatFullDate = (at: number): string => fullDate.format(at);
-
-/** "3 d 4 h", "2 h 10 min", "5 min": the two largest units. */
-export const formatDuration = (duration: number): string => {
-  const minutes = Math.max(1, Math.round(duration / MS_PER_MINUTE));
-  const hours = Math.floor(minutes / MINUTES_PER_HOUR);
-  const days = Math.floor(hours / HOURS_PER_DAY);
-  if (hours === 0) {
-    return `${minutes} min`;
-  }
-  const [large, small] =
-    days > 0
-      ? [`${days} d`, `${hours % HOURS_PER_DAY} h`]
-      : [`${hours} h`, `${minutes % MINUTES_PER_HOUR} min`];
-  return small.startsWith("0 ") ? large : `${large} ${small}`;
-};
 
 /** "Ends in 3 d 4 h", "Starts in 2 h", "Ended 5 h ago". */
 export const formatCountdown = (

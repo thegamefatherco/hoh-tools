@@ -106,7 +106,8 @@ export const laneOf = (event: GameEvent): LaneId => {
 /** "SomeNew_EventName_2" → "Some New Event Name 2", for events the game data has no name for. */
 const readable = (id: string): string => id.replaceAll(WORD_BREAK, " ").trim();
 
-const titleOf = (definitionId: string): string => {
+/** The name of an event; every run of it has the same. */
+export const titleOf = (definitionId: string): string => {
   const name = EVENT_DATA.names[definitionId];
   if (name !== undefined) {
     return name;

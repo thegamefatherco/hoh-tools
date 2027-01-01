@@ -1,6 +1,6 @@
 ---
 title: Alerts
-description: Get a notification when constructions, expansions and productions finish.
+description: Get a notification when constructions, expansions and productions finish, or an event comes up.
 ---
 
 **Alerts** is a tool of the [browser extension](/docs/getting-started/extension). It notifies you when something finishes in your cities, so you don't have to keep the game in front of you.
@@ -17,9 +17,19 @@ Pick **Alerts** in the tool menu and tick what you want to hear about. All of th
 
 Your choices count for every world you play on. **Pause all alerts** silences them without losing your choices. Completions checked while alerts are paused are skipped. If you resume before a completion is checked, it can still trigger an alert.
 
-Things that finish together in one city make one notification, such as _12 productions ready_. It names the city and the world. Click it to go to the game.
+Things that finish together in one city make one notification, such as _12 productions ready_. It names what finished, like _3× Tailor (Cape), 2× Small Home_, the city and the world. Click it to go to the game.
 
 If nothing shows up, press **Send a test notification**. Without one, allow notifications from your browser in your system settings, and check that no focus or do-not-disturb mode is on.
+
+## Choose what you hear about
+
+- **When**: press the sliders next to an alert to hear 5, 15, 30 or 60 minutes before the end instead of at the end. Something that takes no longer than that alerts when it finishes.
+- **Which buildings**: the sliders next to **Productions** also list the kinds of buildings. Untick **Homes** and **Farms**, for example, to hear about workshops only.
+- **Which cities**: under **Cities**, untick the capital or an allied culture. That counts for all of a culture's cities, every time you play it.
+
+## Event reminders
+
+**Event reminders** lists the events you asked to be reminded of. You add them in the [event calendar](/docs/events/calendar#reminders). Here you can delete them and pick their sound. **Pause all alerts** silences them too.
 
 ## Sounds
 
@@ -29,7 +39,7 @@ Notifications make your browser's own sound. To use another one, press the note 
 
 ## What it knows
 
-The extension reads the end times when the game loads, and follows what you start, finish or sell after that. **Running now** shows what it is waiting for in each city. If that's empty or out of date, reload the game.
+The extension reads the end times when the game loads, and follows what you start, finish or sell after that. **Running now** has a card for each city, with a bar and a countdown for everything that runs. Buildings that make the same thing and end together share a row. If a card is missing or out of date, reload the game.
 
 - **The game can be closed, but the browser has to be running.** What finished while it was closed is reported when you open it again.
 - **It can't see what you do elsewhere**, such as in the mobile app. It may report something you have already collected there, until the game loads in this browser again.

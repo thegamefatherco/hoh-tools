@@ -23,6 +23,7 @@ import type { ProductionType } from "./generated/ts/production_type.ts";
 const BUILDING_PREFIX = "building.Building_";
 const CITY_PREFIX = "city.City_";
 const EXPANSION_PREFIX = "expansion.Expansion_";
+const PRODUCTION_PREFIX = "production.";
 
 const MOVE_PATH = "/game/building/multi-move";
 const SELL_PATH = "/game/building/sell";
@@ -61,12 +62,20 @@ export type TimerKind = "building" | "expansion" | "production";
 
 /** Something that finishes by itself. */
 export interface CityTimer {
+  /** The building's definition, like `CityBuilding.id`; absent for expansions. */
+  buildingId?: string;
   /** The building it belongs to; absent for expansions. */
   buildingKey?: string;
   /** Milliseconds since epoch. */
   endsAt: number;
   id: string;
   kind: TimerKind;
+  /** The productions of the queue, without prefix and repeats, in order. */
+  products?: string[];
+  /** Milliseconds since epoch; absent when the game didn't tell. */
+  startsAt?: number;
+  /** Whether a building is new or gets its next level. */
+  work?: "construction" | "upgrade";
 }
 
 /** What a response changes, in the order it happened. */
@@ -106,13 +115,23 @@ const toBuilding = (building: BuildingDTO): CityBuilding => ({
   y: building.y,
 });
 
-/** When a construction or upgrade ends, or null when it isn't running. */
-const endOf = (
-  work: { complete_at?: Timestamp; completed: boolean } | undefined
-): number | null =>
+const millis = (timestamp: Timestamp): number =>
+  Timestamp.toDate(timestamp).getTime();
+
+/** When a construction or upgrade runs, or null when it doesn't. */
+const spanOf = (
+  work:
+    | { complete_at?: Timestamp; completed: boolean; started_at?: Timestamp }
+    | undefined
+): Pick<CityTimer, "endsAt" | "startsAt"> | null =>
   work?.complete_at === undefined || work.completed
     ? null
-    : Timestamp.toDate(work.complete_at).getTime();
+    : {
+        endsAt: millis(work.complete_at),
+        ...(work.started_at !== undefined && {
+          startsAt: millis(work.started_at),
+        }),
+      };
 
 /**
  * When each of a building's production queues is fully done. Queued items run one after the other,
@@ -120,13 +139,18 @@ const endOf = (
  * farm's, is one item that ends when the building is full.
  */
 const productionTimers = (
-  buildingKey: string,
+  { buildingId, buildingKey }: { buildingId: string; buildingKey: string },
   productions: readonly ProductionDTO[]
 ): CityTimer[] => {
   // What a building makes by itself runs next to its workers' queue.
   const queues = new Map<
     ProductionType,
-    { runningEnd: number | null; waitingMs: number }
+    {
+      products: Set<string>;
+      runningEnd: number | null;
+      startsAt: number;
+      waitingMs: number;
+    }
   >();
   for (const production of productions) {
     if (production.is_complete) {
@@ -134,49 +158,60 @@ const productionTimers = (
     }
     const { duration, is_started, production_type, started_at } = production;
     const queue = queues.get(production_type) ?? {
+      products: new Set<string>(),
       runningEnd: null,
+      startsAt: Number.POSITIVE_INFINITY,
       waitingMs: 0,
     };
+    queue.products.add(strip(production.definition_id, PRODUCTION_PREFIX));
     const durationMs = duration * MS_PER_SECOND;
     if (is_started && started_at !== undefined) {
       // One building can make several goods at once; the player collects them together.
-      queue.runningEnd = Math.max(
-        queue.runningEnd ?? 0,
-        Timestamp.toDate(started_at).getTime() + durationMs
-      );
+      const startsAt = millis(started_at);
+      queue.runningEnd = Math.max(queue.runningEnd ?? 0, startsAt + durationMs);
+      queue.startsAt = Math.min(queue.startsAt, startsAt);
     } else {
       queue.waitingMs += durationMs;
     }
     queues.set(production_type, queue);
   }
-  return [...queues].flatMap(([type, { runningEnd, waitingMs }]) =>
-    // Nothing runs: there is no telling when the waiting ones start.
-    runningEnd === null
-      ? []
-      : [
-          {
-            buildingKey,
-            endsAt: runningEnd + waitingMs,
-            id: `production:${buildingKey}:${type}`,
-            kind: "production" as const,
-          },
-        ]
+  return [...queues].flatMap(
+    ([type, { products, runningEnd, startsAt, waitingMs }]) =>
+      // Nothing runs: there is no telling when the waiting ones start.
+      runningEnd === null
+        ? []
+        : [
+            {
+              buildingId,
+              buildingKey,
+              endsAt: runningEnd + waitingMs,
+              id: `production:${buildingKey}:${type}`,
+              kind: "production" as const,
+              products: [...products],
+              startsAt,
+            },
+          ]
   );
 };
 
 const buildingTimers = (building: BuildingDTO): CityTimer[] => {
-  const buildingKey = keyOf(building.id);
+  const ids = {
+    buildingId: strip(building.definition_id, BUILDING_PREFIX),
+    buildingKey: keyOf(building.id),
+  };
   const timers: CityTimer[] = [];
-  const endsAt = endOf(building.construction) ?? endOf(building.upgrade);
-  if (endsAt !== null) {
+  const construction = spanOf(building.construction);
+  const span = construction ?? spanOf(building.upgrade);
+  if (span !== null) {
     timers.push({
-      buildingKey,
-      endsAt,
-      id: `building:${buildingKey}`,
+      ...ids,
+      ...span,
+      id: `building:${ids.buildingKey}`,
       kind: "building",
+      work: construction === null ? "upgrade" : "construction",
     });
   }
-  timers.push(...productionTimers(buildingKey, building.productions));
+  timers.push(...productionTimers(ids, building.productions));
   return timers;
 };
 
@@ -184,12 +219,12 @@ const expansionIdOf = (area: GridAreaDTO): string =>
   strip(area.expansion_definition_id, EXPANSION_PREFIX);
 
 const areaTimers = (area: GridAreaDTO): CityTimer[] => {
-  const endsAt = endOf(area.construction);
-  return endsAt === null
+  const span = spanOf(area.construction);
+  return span === null
     ? []
     : [
         {
-          endsAt,
+          ...span,
           id: `expansion:${expansionIdOf(area)}`,
           kind: "expansion",
         },

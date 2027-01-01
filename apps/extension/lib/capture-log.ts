@@ -44,12 +44,12 @@ export const asCaptureLog = (value: unknown): CaptureLogEntry[] =>
 const sizeOf = (entry: CaptureLogEntry): number =>
   (entry.request?.length ?? 0) + (entry.response?.length ?? 0) + 200;
 
-/** Appends an entry, dropping the oldest ones to stay within the budget. */
-export const appendCaptureEntry = (
+/** Appends entries, dropping the oldest ones to stay within the budget. */
+export const appendCaptureEntries = (
   log: readonly CaptureLogEntry[],
-  entry: CaptureLogEntry
+  entries: readonly CaptureLogEntry[]
 ): CaptureLogEntry[] => {
-  const next = [...log, entry];
+  const next = [...log, ...entries];
   let total = 0;
   for (const kept of next) {
     total += sizeOf(kept);
@@ -90,20 +90,24 @@ const toEntry = (payload: unknown): CaptureLogEntry | null => {
   };
 };
 
-// Captures arrive in bursts; writes are chained so none overwrites another.
+// Captures arrive in bursts, and every write saves the whole log (up to 6 MB). Writes are chained so
+// none overwrites another, and what arrives during one is saved together by the next.
 let pending: Promise<void> = Promise.resolve();
+let waiting: CaptureLogEntry[] = [];
+/** The write that will save what is waiting; null while nothing waits. */
+let nextWrite: Promise<void> | null = null;
 
-const append = async (
-  previous: Promise<void>,
-  entry: CaptureLogEntry
-): Promise<void> => {
+const saveWaiting = async (previous: Promise<void>): Promise<void> => {
   try {
     await previous;
   } catch {
     // The previous write failed on its own; this one goes ahead.
   }
+  const entries = waiting;
+  waiting = [];
+  nextWrite = null;
   const log = asCaptureLog(await storage.getItem(CAPTURE_LOG_KEY));
-  await storage.setItem(CAPTURE_LOG_KEY, appendCaptureEntry(log, entry));
+  await storage.setItem(CAPTURE_LOG_KEY, appendCaptureEntries(log, entries));
 };
 
 /** Records a captured game call when recording is on. Runs in the background. */
@@ -115,7 +119,10 @@ export const recordCapture = async (payload: unknown): Promise<void> => {
   if (entry === null) {
     return;
   }
-  const write = append(pending, entry);
-  pending = write;
-  await write;
+  waiting.push(entry);
+  if (nextWrite === null) {
+    nextWrite = saveWaiting(pending);
+    pending = nextWrite;
+  }
+  await nextWrite;
 };

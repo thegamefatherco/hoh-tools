@@ -41,6 +41,10 @@ export enum StorageKey {
   CAPTURE_LOG_ENABLED = "capture-log-enabled",
   /** Equipment and heroes read from the game: `Record<server, EquipmentSnapshot>`. */
   EQUIPMENT_SNAPSHOTS = "equipment-snapshots",
+  /** The events the player wants to be reminded of: `EventReminder[]`. */
+  EVENT_REMINDERS = "event-reminders",
+  /** Reminders that were sent: `SentReminders`. Only the background writes it. */
+  EVENT_REMINDERS_SENT = "event-reminders-sent",
   /** In-game events read from the game: `Record<server, StoredEventList>`. */
   GAME_EVENTS = "game-events",
   /** What is being built and produced: `Record<server, QueueState>`. Only the background writes it. */

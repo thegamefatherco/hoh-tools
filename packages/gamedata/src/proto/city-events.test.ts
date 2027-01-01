@@ -265,23 +265,28 @@ describe("batches", () => {
 
 describe("timers", () => {
   test("constructions and upgrades until they are completed", () => {
-    const expected = [
-      {
-        buildingKey: keyOf(1),
-        endsAt: END,
-        id: `building:${keyOf(1)}`,
-        kind: "building" as const,
-      },
-    ];
+    const expected = {
+      buildingId: HOME,
+      buildingKey: keyOf(1),
+      endsAt: END,
+      id: `building:${keyOf(1)}`,
+      kind: "building" as const,
+      startsAt: START,
+    };
     const work = {
       complete_at: at(END),
       completed: false,
       definition_id: "",
       id: 1n,
       started: true,
+      started_at: at(START),
     };
-    expect(timersOf({ construction: work })).toEqual(expected);
-    expect(timersOf({ upgrade: work })).toEqual(expected);
+    expect(timersOf({ construction: work })).toEqual([
+      { ...expected, work: "construction" },
+    ]);
+    expect(timersOf({ upgrade: work })).toEqual([
+      { ...expected, work: "upgrade" },
+    ]);
     expect(timersOf({ upgrade: { ...work, completed: true } })).toEqual([]);
   });
 
@@ -295,18 +300,23 @@ describe("timers", () => {
   const worker = { production_type: ProductionType.ProductionType_WORKER };
 
   test("a production queue ends with its last item", () => {
+    const capes = { definition_id: "production.Production10_Building_X" };
+    const wool = { definition_id: "production.Production1_Building_X" };
     expect(
       productionTimersOf([
-        { ...running, ...worker },
-        { ...waiting, ...worker, slot: 1 },
-        { ...waiting, ...worker, duration: 7200, slot: 2 },
+        { ...running, ...worker, ...capes },
+        { ...waiting, ...worker, ...capes, slot: 1 },
+        { ...waiting, ...worker, ...wool, duration: 7200, slot: 2 },
       ])
     ).toEqual([
       {
+        buildingId: HOME,
         buildingKey: keyOf(1),
         endsAt: END + 3 * HOUR,
         id: `production:${keyOf(1)}:${ProductionType.ProductionType_WORKER}`,
         kind: "production",
+        products: ["Production10_Building_X", "Production1_Building_X"],
+        startsAt: START,
       },
     ]);
     // Finished items stay in the queue until they are collected.

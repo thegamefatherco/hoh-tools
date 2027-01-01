@@ -14,6 +14,8 @@ export interface AtlantisPhase extends EventText {
 export interface EventData {
   /** Battle for Atlantis, in order. */
   atlantisPhases: AtlantisPhase[];
+  /** The game's own text about a hero promotion, by event ("SingleHeroRateUp_Achilles"). */
+  descriptions: Record<string, string>;
   /** The rule that changes every week in the Elite Arena, by event ("EliteArena1"). */
   eliteArenaRules: Record<string, EventText>;
   /** Hero names by id ("AlexanderTheGreat"). */

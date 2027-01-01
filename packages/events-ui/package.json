@@ -4,7 +4,11 @@
   "private": true,
   "type": "module",
   "exports": {
-    "./event-calendar": "./src/event-calendar.tsx"
+    "./duration": "./src/duration.ts",
+    "./event-calendar": "./src/event-calendar.tsx",
+    "./event-model": "./src/event-model.ts",
+    "./reminders": "./src/reminders.ts",
+    "./use-now": "./src/use-now.ts"
   },
   "scripts": {
     "check-types": "tsc --noEmit",

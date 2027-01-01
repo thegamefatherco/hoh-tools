@@ -1,3 +1,4 @@
+import type { RewardProfile } from "@hoh-tools/gamedata/proto/event-details";
 import type { GameEvent } from "@hoh-tools/gamedata/proto/game-events";
 import { Checkbox } from "@hoh-tools/ui/components/checkbox";
 import {
@@ -15,16 +16,21 @@ import { useId, useMemo, useState } from "react";
 
 import { EventCombobox } from "./event-combobox.tsx";
 import { EventDetails } from "./event-details.tsx";
-import { toCalendarEvent } from "./event-model.ts";
+import { statusAt, toCalendarEvent } from "./event-model.ts";
 import type { CalendarEvent } from "./event-model.ts";
 import { EventTimeline } from "./event-timeline.tsx";
 import type { JumpTarget } from "./event-timeline.tsx";
 import { timeAgo } from "./format.ts";
+import { ReminderMenu } from "./reminder-menu.tsx";
+import type { EventReminders } from "./reminders.ts";
+import type { RewardContext } from "./reward-text.ts";
 import { useNow } from "./use-now.ts";
 
 /** The events a server listed, and when. */
 export interface EventList {
   events: readonly GameEvent[];
+  /** What decides the player's rewards, where it is known. */
+  profile?: RewardProfile;
   readAt: number;
 }
 
@@ -59,7 +65,17 @@ const NoEvents = () => (
   </Empty>
 );
 
-const ServerCalendar = ({ list, now }: { list: EventList; now: number }) => {
+const ServerCalendar = ({
+  list,
+  now,
+  reminders,
+  server,
+}: {
+  list: EventList;
+  now: number;
+  reminders: EventReminders | undefined;
+  server: string;
+}) => {
   const [showExtras, setShowExtras] = useState(loadExtras);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [jump, setJump] = useState<JumpTarget | null>(null);
@@ -72,6 +88,29 @@ const ServerCalendar = ({ list, now }: { list: EventList; now: number }) => {
     [events, showExtras]
   );
   const selected = events.find((event) => event.id === selectedId);
+  const remindedIds = useMemo(
+    () =>
+      new Set(
+        events
+          .filter(
+            (event) =>
+              statusAt(event, now) !== "ended" &&
+              (reminders?.of(server, event) ?? null) !== null
+          )
+          .map((event) => event.id)
+      ),
+    [events, now, reminders, server]
+  );
+  const context = useMemo(
+    (): RewardContext => ({
+      age: list.profile?.age ?? null,
+      running: list.events
+        .filter((event) => statusAt(event, now) === "running")
+        .map((event) => event.definitionId),
+      tier: list.profile?.tier ?? null,
+    }),
+    [list, now]
+  );
 
   const changeExtras = (isShown: boolean): void => {
     setShowExtras(isShown);
@@ -114,15 +153,30 @@ const ServerCalendar = ({ list, now }: { list: EventList; now: number }) => {
         onSelect={(event) => {
           setSelectedId(event.id === selectedId ? null : event.id);
         }}
+        remindedIds={remindedIds}
         selectedId={selectedId}
       />
       {selected !== undefined && (
         <EventDetails
+          context={context}
           event={selected}
           now={now}
           onClose={() => {
             setSelectedId(null);
           }}
+          reminder={
+            reminders !== undefined &&
+            statusAt(selected, now) !== "ended" && (
+              <ReminderMenu
+                choice={reminders.of(server, selected)}
+                event={selected}
+                now={now}
+                onChange={(choice) => {
+                  reminders.change(server, selected, choice);
+                }}
+              />
+            )
+          }
         />
       )}
     </>
@@ -132,9 +186,12 @@ const ServerCalendar = ({ list, now }: { list: EventList; now: number }) => {
 /** The game's running and upcoming events on a timeline, with search. */
 export const EventCalendar = ({
   lists,
+  reminders,
 }: {
   /** By server ("zz1"). */
   lists: Readonly<Record<string, EventList>>;
+  /** Without them, the calendar offers no reminders. */
+  reminders?: EventReminders;
 }) => {
   const now = useNow();
   const [chosenServer, setChosenServer] = useState<string | null>(null);
@@ -174,7 +231,13 @@ export const EventCalendar = ({
           change.
         </span>
       </div>
-      <ServerCalendar key={server} list={list} now={now} />
+      <ServerCalendar
+        key={server}
+        list={list}
+        now={now}
+        reminders={reminders}
+        server={server}
+      />
     </div>
   );
 };

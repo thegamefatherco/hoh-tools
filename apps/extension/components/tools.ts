@@ -1,7 +1,7 @@
 import { lazy } from "react";
 import type { ComponentType, LazyExoticComponent } from "react";
 
-import { TEAM_TOOL_ID } from "./tool-navigation";
+import { EVENTS_TOOL_ID, TEAM_TOOL_ID } from "./tool-navigation";
 
 export interface Tool {
   component: LazyExoticComponent<ComponentType>;
@@ -62,7 +62,7 @@ export const TOOLS: readonly Tool[] = [
       return { default: EventsTool };
     }),
     description: "Every running and upcoming event on a timeline.",
-    id: "events",
+    id: EVENTS_TOOL_ID,
     label: "Event calendar",
   },
   {
@@ -70,7 +70,7 @@ export const TOOLS: readonly Tool[] = [
       const { AlertsTool } = await import("./alerts-tool");
       return { default: AlertsTool };
     }),
-    description: "Notifications when builds and productions finish.",
+    description: "Notifications for builds, productions and events.",
     id: "alerts",
     label: "Alerts",
   },

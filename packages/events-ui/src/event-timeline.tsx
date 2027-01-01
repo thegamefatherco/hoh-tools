@@ -1,7 +1,7 @@
 import { Button } from "@hoh-tools/ui/components/button";
 import { ScrollArea } from "@hoh-tools/ui/components/scroll-area";
 import { cn } from "@hoh-tools/ui/lib/utils";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { BellRing, ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useLayoutEffect, useMemo, useRef } from "react";
 import type { CSSProperties } from "react";
 
@@ -43,12 +43,17 @@ export interface JumpTarget {
   eventId: string;
 }
 
-const barLabel = (bar: TimelineBar, now: number): string =>
+const barLabel = (
+  bar: TimelineBar,
+  now: number,
+  hasReminder: boolean
+): string =>
   [
     bar.event.title,
     bar.note,
     `${formatDateTime(bar.startsAt, now)} – ${formatDateTime(bar.endsAt, now)}`,
     STATUS_LABELS[statusAt(bar, now)],
+    hasReminder ? "Reminder set" : null,
   ]
     .filter((part) => part !== null)
     .join(", ");
@@ -56,12 +61,14 @@ const barLabel = (bar: TimelineBar, now: number): string =>
 const Bar = ({
   bar,
   bounds,
+  hasReminder,
   isSelected,
   now,
   onSelect,
 }: {
   bar: TimelineBar;
   bounds: readonly number[];
+  hasReminder: boolean;
   isSelected: boolean;
   now: number;
   onSelect: (event: CalendarEvent) => void;
@@ -69,7 +76,7 @@ const Bar = ({
   const left = dayPosition(bounds, bar.startsAt);
   const width = dayPosition(bounds, bar.endsAt) - left;
   const status = statusAt(bar, now);
-  const label = barLabel(bar, now);
+  const label = barLabel(bar, now, hasReminder);
   return (
     <button
       aria-label={label}
@@ -101,6 +108,7 @@ const Bar = ({
             <span className="truncate text-[0.6875rem]">{bar.note}</span>
           )}
         </span>
+        {hasReminder && <BellRing aria-hidden className="size-3 shrink-0" />}
       </span>
     </button>
   );
@@ -111,12 +119,14 @@ const Lane = ({
   lane,
   now,
   onSelect,
+  remindedIds,
   selectedId,
 }: {
   bounds: readonly number[];
   lane: TimelineLane;
   now: number;
   onSelect: (event: CalendarEvent) => void;
+  remindedIds: ReadonlySet<string>;
   selectedId: string | null;
 }) => (
   <section
@@ -133,6 +143,7 @@ const Lane = ({
           <Bar
             bar={bar}
             bounds={bounds}
+            hasReminder={remindedIds.has(bar.event.id)}
             isSelected={bar.event.id === selectedId}
             key={bar.key}
             now={now}
@@ -208,12 +219,15 @@ export const EventTimeline = ({
   jump,
   now,
   onSelect,
+  remindedIds,
   selectedId,
 }: {
   events: readonly CalendarEvent[];
   jump: JumpTarget | null;
   now: number;
   onSelect: (event: CalendarEvent) => void;
+  /** Events the player will be reminded of. */
+  remindedIds: ReadonlySet<string>;
   selectedId: string | null;
 }) => {
   const scrollerRef = useRef<HTMLDivElement>(null);
@@ -359,6 +373,7 @@ export const EventTimeline = ({
               lane={lane}
               now={now}
               onSelect={onSelect}
+              remindedIds={remindedIds}
               selectedId={selectedId}
             />
           ))}

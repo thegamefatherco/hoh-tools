@@ -5,7 +5,8 @@
  * Inputs (`SOURCES.events` in scripts/sources.ts):
  *   gamedesign/WoADefinitionDTO.json   when the Battle for Atlantis conflict phase starts and ends
  *   loca/Base.IngameEvents             event names, Elite Arena rules
- *   loca/Base.Calendar_components      names of allied cultures ("Allied Cultures: Arabia - Petra")
+ *   loca/Base.Calendar_components      names of allied cultures ("Allied Cultures: Arabia - Petra"),
+ *                                      descriptions of hero promotions
  *   loca/Base.Heroes                   hero names, for hero promotions
  *   others                             names of events that have none of their own
  *
@@ -31,6 +32,11 @@ const EVENT_NAME = /^Base\.IngameEvents\.(?<id>.+)_Name$/u;
 const RULE_NAME =
   /^Base\.IngameEvents\.(?<id>EliteArena\d+)_RotationMechanic_Name$/u;
 const CITY_NAME = /^Base\.Calendar_components\.(?<id>EventCity_.+)_Name$/u;
+/** The other events' descriptions don't say what changes. */
+const DESCRIPTION =
+  /^Base\.Calendar_components\.(?<id>[^.]*RateUp[^.]*)_Desc$/u;
+const TAG = /<[^>]*>/gu;
+const SPACES = /\s+/gu;
 const HERO_NAME = /^Base\.Heroes\.hero\.(?<id>[^.]+)_Name$/u;
 const CITY_LABEL = "Allied Cultures: ";
 const SECONDS = /^(?<seconds>\d+)s$/u;
@@ -70,6 +76,10 @@ const textsById = (pattern: RegExp): [id: string, value: string][] =>
     return id === undefined ? [] : [[id, text(key)] as [string, string]];
   });
 
+/** The text of the game's markup, in one paragraph. */
+const plain = (html: string): string =>
+  html.replaceAll(TAG, " ").replaceAll(SPACES, " ").trim();
+
 const milliseconds = (duration: string): number => {
   const seconds = duration.match(SECONDS)?.groups?.seconds;
   if (seconds === undefined) {
@@ -106,6 +116,9 @@ const data: EventData = {
     phase("Conflict", milliseconds(definition.conflict_phase_start)),
     phase("Resolution", milliseconds(definition.conflict_phase_end)),
   ],
+  descriptions: Object.fromEntries(
+    textsById(DESCRIPTION).map(([id, html]) => [id, plain(html)])
+  ),
   eliteArenaRules,
   heroes: Object.fromEntries(textsById(HERO_NAME)),
   names: {

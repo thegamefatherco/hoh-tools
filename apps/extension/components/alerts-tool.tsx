@@ -12,10 +12,14 @@ import type { SoundLibrary } from "@/lib/alerts/sound-library";
 import {
   alertSettingsItem,
   alertSoundsItem,
+  eventRemindersItem,
   queueTimersItem,
 } from "@/lib/alerts/storage";
 import { createQueuedUpdater } from "@/lib/queued-update";
 
+import { AlertOptions, optionsSummary, toggled } from "./alerts/alert-options";
+import { CityFilter } from "./alerts/city-filter";
+import { ReminderList } from "./alerts/reminder-list";
 import { RunningQueues } from "./alerts/running-queues";
 import { SoundList } from "./alerts/sound-list";
 import { SoundMenu } from "./alerts/sound-menu";
@@ -35,14 +39,11 @@ const updateSettings = createQueuedUpdater(
 
 const changeRule = async (
   kind: TimerKind,
-  change: Partial<AlertRule>
+  update: (rule: AlertRule) => AlertRule
 ): Promise<void> => {
   await updateSettings((current) => ({
     ...current,
-    rules: {
-      ...current.rules,
-      [kind]: { ...current.rules[kind], ...change },
-    },
+    rules: { ...current.rules, [kind]: update(current.rules[kind]) },
   }));
 };
 
@@ -57,6 +58,7 @@ const AlertRow = ({
 }) => {
   const checkboxId = useId();
   const [problem, setProblem] = useState<string | null>(null);
+  const summary = optionsSummary(rule);
   return (
     <li className="flex flex-col gap-1 border p-2">
       <div className="flex items-center gap-2">
@@ -64,22 +66,33 @@ const AlertRow = ({
           checked={rule.isOn}
           id={checkboxId}
           onCheckedChange={(isOn) => {
-            void changeRule(kind, { isOn });
+            void changeRule(kind, (current) => ({ ...current, isOn }));
           }}
         />
         <Label className="flex-1" htmlFor={checkboxId}>
           {LABELS[kind]}
         </Label>
+        <AlertOptions
+          description={LABELS[kind]}
+          kind={kind}
+          onChange={(update) => {
+            void changeRule(kind, update);
+          }}
+          rule={rule}
+        />
         <SoundMenu
           description={LABELS[kind]}
           onChange={(soundId) => {
-            void changeRule(kind, { soundId });
+            void changeRule(kind, (current) => ({ ...current, soundId }));
           }}
           onProblem={setProblem}
           soundId={rule.soundId}
           sounds={sounds}
         />
       </div>
+      {summary !== null && (
+        <p className="text-muted-foreground text-xs">{summary}</p>
+      )}
       {problem === null ? null : (
         <p className="text-destructive text-xs" role="alert">
           {problem}
@@ -133,8 +146,14 @@ export const AlertsTool = () => {
   const settings = useStorageItem(alertSettingsItem);
   const sounds = useStorageItem(alertSoundsItem);
   const servers = useStorageItem(queueTimersItem);
+  const reminders = useStorageItem(eventRemindersItem);
   // Nothing to show yet: the defaults would flash before the player's choices.
-  if (settings === undefined || sounds === undefined || servers === undefined) {
+  if (
+    settings === undefined ||
+    sounds === undefined ||
+    servers === undefined ||
+    reminders === undefined
+  ) {
     return null;
   }
   return (
@@ -142,8 +161,9 @@ export const AlertsTool = () => {
       <header className="grid gap-1">
         <h1 className="text-lg font-semibold">Alerts</h1>
         <p className="text-muted-foreground text-xs">
-          Get a notification when something finishes in your cities, on any
-          world. The game can be closed; the browser has to be running.
+          Get a notification when something finishes in your cities or an event
+          comes up, on any world. The game can be closed; the browser has to be
+          running.
         </p>
       </header>
       <ul className="flex flex-col gap-2">
@@ -156,6 +176,23 @@ export const AlertsTool = () => {
           />
         ))}
       </ul>
+      <CityFilter
+        muted={settings.mutedCultures ?? []}
+        onChange={(culture, isMuted) => {
+          void updateSettings((current) => ({
+            ...current,
+            mutedCultures: toggled(current.mutedCultures, culture, isMuted),
+          }));
+        }}
+      />
+      <ReminderList
+        onSoundChange={(reminderSoundId) => {
+          void updateSettings((current) => ({ ...current, reminderSoundId }));
+        }}
+        reminders={reminders}
+        soundId={settings.reminderSoundId}
+        sounds={sounds}
+      />
       <div className="flex items-center gap-2">
         <Checkbox
           checked={settings.isPaused}

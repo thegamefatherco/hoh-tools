@@ -11,7 +11,7 @@ import {
   nextCheckAt,
   takeDue,
 } from "./queue-timers";
-import type { QueueState } from "./queue-timers";
+import type { DueGroup, QueueState } from "./queue-timers";
 
 const NOW = 1_000_000;
 const SECOND = 1000;
@@ -47,6 +47,9 @@ const after = (
   state: QueueState = EMPTY_QUEUE_STATE,
   now = NOW
 ): QueueState => applyQueueEvents(state, events, now);
+/** The groups with the number of their items, which most tests are about. */
+const countsOf = (due: readonly DueGroup[]) =>
+  due.map(({ items, ...group }) => ({ ...group, count: items.length }));
 const idsOf = ({ timers }: QueueState): string[] => timers.map(({ id }) => id);
 
 describe("applyQueueEvents", () => {
@@ -70,7 +73,7 @@ describe("applyQueueEvents", () => {
     ]);
     const reloaded = after([load([])], state, end + SECOND);
     expect(idsOf(reloaded)).toEqual(["building:a"]);
-    expect(takeDue(reloaded, end + 5 * SECOND).due).toEqual([
+    expect(countsOf(takeDue(reloaded, end + 5 * SECOND).due)).toEqual([
       { cityId: "City7", count: 1, gameId: "7", kind: "building" },
     ]);
   });
@@ -123,6 +126,11 @@ describe("applyQueueEvents", () => {
     expect(nextCheckAt(longer)).toBe(end + MINUTE + 5 * SECOND);
   });
 
+  test("a call that changes no timer keeps the same state", () => {
+    const state = after([load([upgrade("a", NOW + MINUTE)])]);
+    expect(after([{ kind: "moved", spots: [] }], state)).toBe(state);
+  });
+
   test("selling, unlocking and deleting remove timers", () => {
     const expansion: CityTimer = {
       endsAt: NOW + MINUTE,
@@ -159,12 +167,15 @@ describe("takeDue", () => {
       load([production("b", END)], "8"),
     ]);
     const { due, state: left } = takeDue(state, nextCheckAt(state) ?? 0);
-    expect(due).toEqual([
+    expect(countsOf(due)).toEqual([
       { cityId: "City7", count: 20, gameId: "7", kind: "production" },
       { cityId: "City7", count: 1, gameId: "7", kind: "building" },
       { cityId: "City8", count: 1, gameId: "8", kind: "production" },
     ]);
-    expect(idsOf(left)).toEqual(["production:late:1"]);
+    // The ones that were reported early are left until they end.
+    expect(idsOf(after([], left, END + 30 * SECOND))).toEqual([
+      "production:late:1",
+    ]);
   });
 
   test("an early batch requires a settled timer of the same city and kind", () => {
@@ -174,11 +185,10 @@ describe("takeDue", () => {
       load([production("d", later)], "8"),
     ]);
     const first = takeDue(state, END + 5 * SECOND);
-    expect(first.due).toEqual([
+    expect(countsOf(first.due)).toEqual([
       { cityId: "City7", count: 2, gameId: "7", kind: "production" },
     ]);
-    expect(idsOf(first.state)).toEqual(["building:c", "production:d:1"]);
-    expect(takeDue(first.state, later + 5 * SECOND).due).toEqual([
+    expect(countsOf(takeDue(first.state, later + 5 * SECOND).due)).toEqual([
       { cityId: "City7", count: 1, gameId: "7", kind: "building" },
       { cityId: "City8", count: 1, gameId: "8", kind: "production" },
     ]);
@@ -190,14 +200,17 @@ describe("takeDue", () => {
     expect(takeDue(state, END)).toEqual({ due: [], state });
   });
 
-  test("a game load doesn't bring back what was reported early", () => {
+  test("what was reported early isn't reported again after a game load", () => {
     const city = load([
       production("a", END),
       production("b", END + 20 * SECOND),
     ]);
     const { due, state } = takeDue(after([city]), END + 5 * SECOND);
-    expect(due[0]?.count).toBe(2);
-    expect(idsOf(after([city], state, END + 6 * SECOND))).toEqual([]);
+    expect(due[0]?.items).toHaveLength(2);
+    const reloaded = after([city], state, END + 6 * SECOND);
+    expect(idsOf(reloaded)).toEqual(["production:b:1"]);
+    expect(nextCheckAt(reloaded)).toBeNull();
+    expect(idsOf(after([], reloaded, END + MINUTE))).toEqual([]);
     // The marks don't pile up.
     expect(after([], state, END + MINUTE).reported).toEqual({});
   });
@@ -207,7 +220,48 @@ describe("takeDue", () => {
       load([production("a", END), production("b", END + 10 * MINUTE)]),
     ]);
     const { due, state: left } = takeDue(state, END + 60 * MINUTE);
-    expect(due.map(({ count }) => count)).toEqual([2]);
+    expect(due.map(({ items }) => items.length)).toEqual([2]);
     expect(nextCheckAt(left)).toBeNull();
+  });
+});
+
+describe("early warnings", () => {
+  const LEAD = 5 * MINUTE;
+  const LEADS = { building: 0, expansion: 0, production: LEAD };
+  const END = NOW + 60 * MINUTE;
+  const WARN = END - LEAD + 5 * SECOND;
+
+  test("come before the end, once, and the timer runs on", () => {
+    const state = after([load([production("a", END), upgrade("b", END)])]);
+    expect(nextCheckAt(state, LEADS)).toBe(WARN);
+    const warned = takeDue(state, WARN, LEADS);
+    expect(countsOf(warned.due)).toEqual([
+      { cityId: "City7", count: 1, gameId: "7", kind: "production" },
+    ]);
+    expect(idsOf(warned.state)).toEqual(["production:a:1", "building:b"]);
+    // Next is the upgrade, which has no early warning.
+    expect(nextCheckAt(warned.state, LEADS)).toBe(END + 5 * SECOND);
+    const ended = takeDue(warned.state, END + 5 * SECOND, LEADS);
+    expect(countsOf(ended.due)).toEqual([
+      { cityId: "City7", count: 1, gameId: "7", kind: "building" },
+    ]);
+    expect(ended.state.timers).toEqual([]);
+  });
+
+  test("come again when the queue gets longer", () => {
+    const state = after([load([production("a", END)])]);
+    const warned = takeDue(state, WARN, LEADS).state;
+    const longer = after(
+      [building("a", [production("a", END + 60 * MINUTE)])],
+      warned,
+      WARN + SECOND
+    );
+    expect(nextCheckAt(longer, LEADS)).toBe(WARN + 60 * MINUTE);
+  });
+
+  test("don't come for what takes no longer than the warning", () => {
+    const short = { ...production("a", NOW + LEAD), startsAt: NOW };
+    const state = after([load([short])]);
+    expect(nextCheckAt(state, LEADS)).toBe(NOW + LEAD + 5 * SECOND);
   });
 });
