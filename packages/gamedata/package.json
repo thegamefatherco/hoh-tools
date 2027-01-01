@@ -12,6 +12,8 @@
     "./equipment": "./src/equipment/data.ts",
     "./events": "./src/events/data.ts",
     "./negotiation": "./src/negotiation/data.ts",
+    "./pantheon": "./src/pantheon/data.ts",
+    "./relics": "./src/relics/data.ts",
     "./rewards": "./src/rewards/data.ts",
     "./proto/city-events": "./src/proto/city-events.ts",
     "./proto/event-details": "./src/proto/event-details.ts",

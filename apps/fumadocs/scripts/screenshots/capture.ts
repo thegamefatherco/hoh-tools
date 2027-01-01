@@ -17,7 +17,7 @@ import { chromium } from "playwright";
 import type { BrowserContext, Locator, Page } from "playwright";
 import sharp from "sharp";
 
-import { gameData, IMAGES_DIR } from "./seed.ts";
+import { gameData, IMAGES_DIR, SAMPLE_BUILDS } from "./seed.ts";
 
 const EXTENSION = path.join(
   import.meta.dirname,
@@ -223,6 +223,36 @@ const TOOLS: readonly Tool[] = [
       await save("equipment/worth-levelling");
     },
     tool: "equipment",
+    view: "wide",
+  },
+  {
+    names: [
+      "equipment/builds-list",
+      "equipment/builds-read",
+      "equipment/builds-loadout",
+      "equipment/builds-pantheon",
+    ],
+    shoot: async (page, save) => {
+      await page.getByLabel("File of builds").setInputFiles({
+        buffer: Buffer.from(SAMPLE_BUILDS),
+        mimeType: "application/json",
+        name: "builds.json",
+      });
+      await page.getByText("Imported 3 builds.").waitFor();
+      await save("equipment/builds-list");
+      await button(page, /^Boss killer/u).click();
+      await save("equipment/builds-read");
+      await button(page, "Edit").click();
+      await save(
+        "equipment/builds-loadout",
+        page.getByRole("region", { name: "Loadouts" })
+      );
+      await save(
+        "equipment/builds-pantheon",
+        page.getByRole("region", { name: "Pantheon" })
+      );
+    },
+    tool: "builds",
     view: "wide",
   },
   {

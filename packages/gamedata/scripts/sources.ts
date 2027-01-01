@@ -111,6 +111,32 @@ export const SOURCES = {
     loca: [],
     startup: ["TreasureHuntDifficultiesDTO.json"],
   },
+  pantheon: {
+    gamedesign: [
+      "BattleAbilityDefinitionDTO.json",
+      "HeroStarUpDefinitionDTO.json",
+      "HeroUnitDefinitionDTO.json",
+      "PantheonBlueprintDefinitionDTO.json",
+      "PantheonNodeDefinitionDTO.json",
+    ],
+    loca: [
+      "Base.AbilityDescriptions",
+      "Base.HeroPanel",
+      "Base.PantheonNodes",
+      "Base.Resources",
+      "Base.UnitStats",
+    ],
+    startup: [],
+  },
+  relics: {
+    gamedesign: [
+      "BattleAbilityDefinitionDTO.json",
+      "RelicCostDefinitionDTO.json",
+      "RelicDefinitionDTO.json",
+    ],
+    loca: ["Base.AbilityDescriptions", "Base.Relics"],
+    startup: [],
+  },
   rewards: {
     gamedesign: [
       "AgeDefinitionDTO.json",

@@ -19,6 +19,7 @@ import {
   ComboboxValue,
   useComboboxAnchor,
 } from "@hoh-tools/ui/components/combobox";
+import { useMemo } from "react";
 
 import { SetIcon } from "./icons.tsx";
 
@@ -71,10 +72,18 @@ const isSameSet = (left: SetOption, right: SetOption): boolean =>
 
 /** Pick any number of sets, shown as chips; none means every set. */
 export const SetPicker = ({
+  group,
+  label = "Sets",
   onChange,
+  placeholder = "All sets",
   value,
 }: {
+  /** Offers only the sets of a slot group ("Armament"). */
+  group?: string;
+  label?: string;
   onChange: (sets: string[]) => void;
+  /** Shown while no set is picked. */
+  placeholder?: string;
   value: readonly string[];
 }) => {
   const anchor = useComboboxAnchor();
@@ -83,11 +92,19 @@ export const SetPicker = ({
     return option === undefined ? [] : [option];
   });
 
+  const groups = useMemo(
+    () =>
+      group === undefined
+        ? GROUPED
+        : GROUPED.filter((entry) => entry.value === group),
+    [group]
+  );
+
   return (
     <Combobox
       filter={matchesQuery}
       isItemEqualToValue={isSameSet}
-      items={GROUPED}
+      items={groups}
       multiple
       onValueChange={(next: SetOption[]) => {
         onChange(next.map((option) => option.value));
@@ -105,8 +122,8 @@ export const SetPicker = ({
                 </ComboboxChip>
               ))}
               <ComboboxChipsInput
-                aria-label="Sets"
-                placeholder={chosen.length > 0 ? "" : "All sets"}
+                aria-label={label}
+                placeholder={chosen.length > 0 ? "" : placeholder}
               />
             </>
           )}
@@ -115,9 +132,9 @@ export const SetPicker = ({
       <ComboboxContent anchor={anchor} className="min-w-72">
         <ComboboxEmpty>No set matches.</ComboboxEmpty>
         <ComboboxList>
-          {(group: SetGroup) => (
-            <ComboboxGroup items={group.items} key={group.value}>
-              <ComboboxLabel>{group.value}</ComboboxLabel>
+          {(setGroup: SetGroup) => (
+            <ComboboxGroup items={setGroup.items} key={setGroup.value}>
+              <ComboboxLabel>{setGroup.value}</ComboboxLabel>
               <ComboboxCollection>
                 {(option: SetOption) => (
                   <ComboboxItem

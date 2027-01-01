@@ -1,9 +1,10 @@
 import { attributeById } from "@hoh-tools/equipment/data";
 import type { Calc } from "@hoh-tools/equipment/data";
 import { itemIconName, statIconName } from "@hoh-tools/equipment/icons";
+import type { PantheonNode } from "@hoh-tools/equipment/pantheon";
 import { cn } from "@hoh-tools/ui/lib/utils";
 
-import { formatEmbers } from "./format.ts";
+import { formatAmount } from "./format.ts";
 
 const FILE_NAME = /\/(?<name>[^/]+)\.webp$/u;
 
@@ -54,6 +55,20 @@ const ELEMENTS = byName(
 );
 const SLOTS = byName(
   import.meta.glob<string>("./assets/slots/*.webp", {
+    eager: true,
+    import: "default",
+    query: "?url",
+  })
+);
+const RELICS = byName(
+  import.meta.glob<string>("./assets/relics/*.webp", {
+    eager: true,
+    import: "default",
+    query: "?url",
+  })
+);
+const PANTHEON = byName(
+  import.meta.glob<string>("./assets/pantheon/*.webp", {
     eager: true,
     import: "default",
     query: "?url",
@@ -194,13 +209,54 @@ export const EmbersIcon = ({ size = DEFAULT_SIZE, ...props }: IconProps) => (
   <Icon size={size} url={MISC.get("embers")} {...props} />
 );
 
+export const RelicIcon = ({
+  relic,
+  size = DEFAULT_SIZE,
+  ...props
+}: IconProps & { relic: string }) => (
+  <Icon size={size} url={RELICS.get(relic)} {...props} />
+);
+
+/** A Pantheon node's own artwork, or the icon of the stat it boosts. */
+export const PantheonIcon = ({
+  node,
+  size = DEFAULT_SIZE,
+  ...props
+}: IconProps & { node: PantheonNode }) => {
+  const [boost] = node.boosts;
+  if (node.icon !== null) {
+    return <Icon size={size} url={PANTHEON.get(node.icon)} {...props} />;
+  }
+  return boost === undefined ? null : (
+    <StatIcon calc={boost.calc} size={size} stat={boost.stat} {...props} />
+  );
+};
+
 const EMBERS_ICON_SIZE = 14;
+const RESOURCE_ICON_SIZE = 16;
 
 /** An ember amount next to the game's ember icon. */
 export const Embers = ({ embers }: { embers: number }) => (
   <span className="inline-flex items-center gap-0.5 tabular-nums">
     <EmbersIcon size={EMBERS_ICON_SIZE} />
-    {formatEmbers(embers)}
+    {formatAmount(embers)}
     <span className="sr-only"> embers</span>
+  </span>
+);
+
+/** An amount of Relic Dust or orichalcum next to its icon and name. */
+export const ResourceAmount = ({
+  amount,
+  name,
+  resource,
+}: {
+  amount: number;
+  name: string;
+  /** Resource id, as its icon is called: "orichalcum_shard". */
+  resource: string;
+}) => (
+  <span className="inline-flex items-center gap-1 tabular-nums">
+    <Icon size={RESOURCE_ICON_SIZE} url={MISC.get(resource)} />
+    {formatAmount(amount)} {name}
   </span>
 );

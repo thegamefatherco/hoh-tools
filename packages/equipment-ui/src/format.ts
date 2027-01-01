@@ -47,7 +47,7 @@ export const formatGain = (gain: number, ratio: number | null): string => {
   return `${sign}${Math.round(Math.abs(ratio) * PERCENT)}%`;
 };
 
-export const formatEmbers = (embers: number): string =>
+export const formatAmount = (embers: number): string =>
   embers.toLocaleString("en-US");
 
 const relative = new Intl.RelativeTimeFormat("en", { numeric: "auto" });

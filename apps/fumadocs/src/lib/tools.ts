@@ -22,6 +22,11 @@ export const TOOLS = [
     name: "Team optimizer",
   },
   {
+    description: "Write and share your own builds and guides for any hero.",
+    guide: "/docs/equipment/builds",
+    name: "Builds",
+  },
+  {
     description: "A team for every Treasure Hunt battle, around Exhaustion.",
     guide: "/docs/treasure-hunt/team-planner",
     name: "Treasure Hunt planner",

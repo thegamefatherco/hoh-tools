@@ -130,6 +130,81 @@ export const gameData = async (): Promise<Record<string, unknown>> => {
   };
 };
 
+/** A file of made-up builds, to import into the Builds tool. */
+export const SAMPLE_BUILDS = JSON.stringify({
+  builds: [
+    {
+      cons: [{ text: "Falls quickly when cavalry gets through" }],
+      goodAgainst: [
+        {
+          comment: "They can't heal through the burst",
+          id: "Healer",
+          kind: "class",
+        },
+      ],
+      heroId: "WilliamTell",
+      loadouts: [
+        {
+          name: "Bosses",
+          note: "Crit chance first: crit damage does little without it.",
+          sets: ["Warrior", "Hunter"],
+          slots: {
+            Garment: { subs: ["AttackBonus", "CritDamage"] },
+            Hand: { subs: ["CritDamage", "AttackBonus", "BaseDamageBonus"] },
+            Hat: {
+              main: ["CritChance", "AttackBonus"],
+              subs: ["CritDamage", "AttackBonus", "AttackSpeed"],
+            },
+            Neck: {
+              main: ["CritDamage"],
+              subs: ["CritChance", "AttackBonus"],
+            },
+            Ring: {
+              main: ["AttackSpeed", "CritDamage"],
+              subs: ["CritChance", "AttackBonus"],
+            },
+          },
+        },
+      ],
+      name: "Boss killer",
+      notes: "Keep a Defender in front of him and let him stand still.",
+      pairedWith: [
+        { comment: "Holds the front", id: "JuliusCaesar", kind: "hero" },
+      ],
+      pantheon: {
+        layer1_node1_SingleStriker: 1,
+        layer1_node2_SingleStriker: 1,
+        layer2_node3_SingleStriker: 1,
+        layer2_node4_SingleStriker: 1,
+        layer3_node2_SingleStriker: 1,
+        layer3_node3_SingleStriker: 1,
+        layer4_node1_SingleStriker: 1,
+        layer4_node3_SingleStriker: 1,
+      },
+      pros: [{ text: "High damage on one target" }, { text: "Long range" }],
+      relics: [
+        { id: "Mjolnir", step: 10 },
+        { id: "Lyre", note: "Cheaper to level", step: 9 },
+      ],
+      weakAgainst: [
+        { comment: "Reaches him first", id: "Cavalry", kind: "unitType" },
+      ],
+    },
+    {
+      heroId: "WilliamTell",
+      name: "First steps",
+      relics: [{ id: "Lyre", step: 6 }],
+    },
+    {
+      heroId: "Hatshepsut",
+      name: "Team healer",
+      relics: [{ id: "RodOfAsclepius", step: 9 }],
+    },
+  ],
+  kind: "hoh-tools.hero-builds",
+  version: 1,
+});
+
 /** Where the images go, by guide section. */
 export const IMAGES_DIR = path.join(
   import.meta.dirname,

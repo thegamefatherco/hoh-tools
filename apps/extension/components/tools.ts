@@ -49,6 +49,15 @@ export const TOOLS: readonly Tool[] = [
   },
   {
     component: lazy(async () => {
+      const { BuildsTool } = await import("./builds-tool");
+      return { default: BuildsTool };
+    }),
+    description: "Write and share your own builds and guides for any hero.",
+    id: "builds",
+    label: "Builds",
+  },
+  {
+    component: lazy(async () => {
       const { HuntTool } = await import("./hunt-tool");
       return { default: HuntTool };
     }),

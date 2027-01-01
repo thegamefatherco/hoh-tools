@@ -50,11 +50,13 @@ export const HeroOption = ({
   hero,
   note,
   optionProps,
+  showLevels = true,
 }: {
   disabled?: boolean;
   hero: OwnedHero;
   note?: string;
   optionProps: VirtualOptionProps;
+  showLevels?: boolean;
 }) => {
   const def = heroById(hero.id);
   const classId = def?.class ?? "";
@@ -77,8 +79,12 @@ export const HeroOption = ({
           {note === undefined ? "" : ` · ${note}`}
         </span>
       </span>
-      <Badge>{`Lv ${hero.level}`}</Badge>
-      <Badge>{`Asc ${hero.ascension}`}</Badge>
+      {showLevels && (
+        <>
+          <Badge>{`Lv ${hero.level}`}</Badge>
+          <Badge>{`Asc ${hero.ascension}`}</Badge>
+        </>
+      )}
     </ComboboxItem>
   );
 };
@@ -98,6 +104,7 @@ export const HeroCombobox = ({
   onChange,
   onInputValueChange,
   placeholder = "Search heroes",
+  showLevels,
   value,
 }: {
   className?: string;
@@ -111,6 +118,8 @@ export const HeroCombobox = ({
   onChange: (hero: OwnedHero | null) => void;
   onInputValueChange?: (text: string) => void;
   placeholder?: string;
+  /** Off for lists of every hero, owned or not. */
+  showLevels?: boolean;
   value: OwnedHero | null;
 }) => {
   const [ownSearch, setOwnSearch] = useState("");
@@ -162,6 +171,7 @@ export const HeroCombobox = ({
                 hero={hero}
                 note={disabled ? disabledNote : undefined}
                 optionProps={optionProps}
+                showLevels={showLevels}
               />
             );
           }}
