@@ -7,6 +7,7 @@ import {
   CollapsibleTrigger,
 } from "@hoh-tools/ui/components/collapsible";
 import { Label } from "@hoh-tools/ui/components/label";
+import { Switch } from "@hoh-tools/ui/components/switch";
 import { BellRing, ChevronDown } from "lucide-react";
 import { useId, useState } from "react";
 
@@ -198,12 +199,13 @@ export const AlertRow = ({
         <div className="flex items-center gap-2 p-2">
           {/* Event alerts are picked one by one, in the calendar. */}
           {timing !== "own" && (
-            <Checkbox
+            <Switch
               checked={resolveRule(settings, id).isOn}
               id={checkboxId}
               onCheckedChange={(isOn) => {
                 void changeRule(id, { isOn });
               }}
+              className="w-fit"
             />
           )}
           <span className="grid min-w-0 flex-1 gap-0.5">

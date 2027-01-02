@@ -110,7 +110,7 @@ export const RunningQueues = ({
   const cities = useMemo(() => cityProgress(servers), [servers]);
   return (
     <section aria-labelledby={headingId} className="flex flex-col gap-2">
-      <h2 className="text-xs font-medium" id={headingId}>
+      <h2 className="text-lg font-bold" id={headingId}>
         Running now
       </h2>
       {cities.length === 0 ? (

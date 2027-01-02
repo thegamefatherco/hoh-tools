@@ -135,7 +135,7 @@ export const AlertGroup = ({
   return (
     <section aria-labelledby={headingId} className="flex flex-col gap-2">
       <div className="flex min-h-7 items-center gap-2">
-        <h2 className="flex-1 text-xs font-medium" id={headingId}>
+        <h2 className="flex-1 text-xl font-medium" id={headingId}>
           {label}
         </h2>
         {switchable.length > 0 && (

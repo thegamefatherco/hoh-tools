@@ -88,9 +88,9 @@ export const ResourceTrackers = ({
   const headingId = useId();
   const now = useNow(SECOND_MS);
   return (
-    <section aria-labelledby={headingId} className="flex flex-col gap-2">
-      <h2 className="text-xs font-medium" id={headingId}>
-        Resources now
+    <section aria-labelledby={headingId} className="flex flex-col gap-4">
+      <h2 className="text-xl font-medium" id={headingId}>
+        Current resources
       </h2>
       {servers.length === 0 ? (
         <p className="text-muted-foreground text-xs">
@@ -101,21 +101,21 @@ export const ResourceTrackers = ({
           <Card key={server} size="sm">
             <CardHeader>
               <CardTitle>
-                <h3>{server}</h3>
+                <h3 className="text-lg font-bold">{server}</h3>
               </CardTitle>
             </CardHeader>
-            <CardContent className="grid gap-3">
+            <CardContent className="divide-accent grid gap-3">
               {[...Map.groupBy(resources, ({ group }) => group)].map(
                 ([group, alike]) => (
                   <section
                     aria-label={RESOURCE_GROUP_LABELS[group]}
-                    className="grid gap-2"
+                    className="grid gap-2 border p-4"
                     key={group}
                   >
-                    <h4 className="text-muted-foreground">
+                    <h4 className="font-bold underline">
                       {RESOURCE_GROUP_LABELS[group]}
                     </h4>
-                    <ul className="grid gap-2">
+                    <ul className="grid gap-4">
                       {alike.map((resource) => (
                         <Row
                           key={resource.id}

@@ -98,6 +98,7 @@
   "tailwindCSS.lint.invalidTailwindDirective": "error",
   "tailwindCSS.experimental.configFile": {
     "apps/web/src/index.css": "apps/web/**/*",
+    "apps/extension/entrypoints/sidepanel/style.css": "apps/extension/**/*",
     "packages/ui/src/styles/globals.css": "packages/ui/src/**/*"
   },
   "tailwindCSS.showPixelEquivalents": true,

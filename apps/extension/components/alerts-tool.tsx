@@ -1,7 +1,7 @@
 import { useNow } from "@hoh-tools/events-ui/use-now";
 import { LIMITED_RESOURCES } from "@hoh-tools/gamedata/resources";
-import { Checkbox } from "@hoh-tools/ui/components/checkbox";
 import { Label } from "@hoh-tools/ui/components/label";
+import { Switch } from "@hoh-tools/ui/components/switch";
 import { useId } from "react";
 
 import { useGameEvents } from "@/hooks/use-game-events";
@@ -82,16 +82,16 @@ export const AlertsTool = () => {
   const isListed = (id: string): boolean =>
     MAIN_RESOURCES.has(id) || settings.rules[id]?.isOn === true;
   return (
-    <div className="mx-auto flex w-full max-w-2xl flex-col gap-6 p-4">
+    <div className="mx-auto flex w-full max-w-2xl flex-col gap-6 space-y-4 p-4">
       <header className="grid gap-1">
-        <h1 className="text-lg font-semibold">Alerts</h1>
+        <h1 className="text-lg font-bold">Alerts</h1>
         <p className="text-muted-foreground text-xs">
           Get a notification when a resource is full, something finishes in your
           cities or an event comes up, on any world. The game can be closed; the
           browser has to be running.
         </p>
         <div className="flex items-center gap-2 pt-2">
-          <Checkbox
+          <Switch
             checked={settings.isPaused}
             id={pauseId}
             onCheckedChange={(isPaused) => {
@@ -107,7 +107,7 @@ export const AlertsTool = () => {
       <AlertGroup
         definitions={RESOURCE_ALERTS.filter(({ id }) => isListed(id))}
         id="resources"
-        label="Resource alerts"
+        label="Resources"
         more={RESOURCE_ALERTS.filter(({ id }) => !isListed(id))}
         settings={settings}
         sounds={sounds}
@@ -115,7 +115,7 @@ export const AlertsTool = () => {
       <AlertGroup
         definitions={CITY_ALERTS}
         id="cities"
-        label="City alerts"
+        label="City"
         settings={settings}
         sounds={sounds}
       >
@@ -132,7 +132,7 @@ export const AlertsTool = () => {
       <AlertGroup
         definitions={EVENT_ALERTS}
         id="events"
-        label="Event alerts"
+        label="Events"
         settings={settings}
         sounds={sounds}
       >

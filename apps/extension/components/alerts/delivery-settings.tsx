@@ -5,6 +5,7 @@ import {
   NativeSelect,
   NativeSelectOption,
 } from "@hoh-tools/ui/components/native-select";
+import { Switch } from "@hoh-tools/ui/components/switch";
 import { useId } from "react";
 
 import type { QuietHours } from "@/lib/alerts/quiet-hours";
@@ -63,7 +64,7 @@ export const DeliverySettings = ({
       </h2>
       <div className="flex flex-col gap-2 text-xs">
         <div className="flex flex-wrap items-center gap-2">
-          <Checkbox
+          <Switch
             checked={quietHours.isOn}
             id={quietId}
             onCheckedChange={(isOn) => {
