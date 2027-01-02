@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./column-filters": "./src/column-filters.ts",
+    "./column-header": "./src/column-header.tsx",
     "./confirm-button": "./src/confirm-button.tsx",
     "./controls": "./src/controls.tsx",
     "./equipment-advisor": "./src/equipment-advisor.tsx",
@@ -12,7 +14,9 @@
     "./hero-guides": "./src/hero-guides.tsx",
     "./hunt-planner": "./src/hunt-planner.tsx",
     "./icons": "./src/icons.tsx",
-    "./team-optimizer": "./src/team-optimizer.tsx"
+    "./option-column": "./src/option-column.tsx",
+    "./team-optimizer": "./src/team-optimizer.tsx",
+    "./use-column-choices": "./src/use-column-choices.ts"
   },
   "scripts": {
     "check-types": "tsc --noEmit",

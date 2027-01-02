@@ -401,7 +401,11 @@ const TOOLS: readonly Tool[] = [
           await chrome.runtime.sendMessage(message).catch(() => null);
         }
       }, BATTLE_MESSAGES);
-      await button(page, /^Lost ?Arena/u).waitFor();
+      await page
+        .getByRole("table", { name: "Battles" })
+        .getByRole("button", { name: /^Arena/u })
+        .first()
+        .waitFor();
       await save("battles/list");
       await button(page, /Treasure Hunt .* 20/u).click();
       await page.getByText("What you did").waitFor();

@@ -6,38 +6,20 @@ import type {
   SquadStats,
 } from "@hoh-tools/battle-log/replay-stats";
 import type { Timeline } from "@hoh-tools/battle-log/timeline";
-import {
-  NativeSelect,
-  NativeSelectOptGroup,
-  NativeSelectOption,
-} from "@hoh-tools/ui/components/native-select";
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from "@hoh-tools/ui/components/table";
 import { useId, useMemo, useState } from "react";
 import type { ReactNode } from "react";
 
-import {
-  formatAmount,
-  formatClock,
-  formatExact,
-  formatSeconds,
-  formatShare,
-} from "./format.ts";
-import { HeroLabel } from "./hero-label.tsx";
+import { formatAmount, formatClock, formatShare } from "./format.ts";
 import { LineChart } from "./line-chart.tsx";
+import { MatchupTable } from "./matchup-table.tsx";
 import { ShareBar } from "./share-bar.tsx";
 import { SideDot } from "./side-dot.tsx";
+import { mostDealt } from "./squad-columns.tsx";
+import { SquadCombobox } from "./squad-combobox.tsx";
+import { SquadTable } from "./squad-table.tsx";
 
-const MS_PER_SECOND = 1000;
 /** Counted damage this far from the game's own count is worth a warning. */
 const MAX_MISMATCH = 0.02;
-const MAX_MATCHUPS = 12;
 
 export const Section = ({
   children,
@@ -57,106 +39,6 @@ export const Section = ({
   );
 };
 
-const SquadName = ({ heroId, name, side }: SquadStats) => (
-  <span className="flex items-center gap-1.5">
-    <SideDot side={side} />
-    {heroId === null ? name : <HeroLabel unitId={heroId} />}
-  </span>
-);
-
-const share = (part: number, whole: number): string =>
-  whole === 0 ? "–" : formatShare(part / whole);
-
-const COLUMNS: readonly {
-  label: string;
-  title: string;
-  value: (squad: SquadStats) => string;
-}[] = [
-  {
-    label: "Healed",
-    title: "Health given back to anybody",
-    value: ({ healed }) => formatAmount(healed),
-  },
-  {
-    label: "Taken",
-    title: "Damage taken",
-    value: ({ taken }) => formatAmount(taken),
-  },
-  {
-    label: "Crits",
-    title: "Basic attacks that were critical",
-    value: ({ attacks, crits }) => share(crits, attacks),
-  },
-  {
-    label: "Dodged",
-    title: "Attacks on them that missed",
-    value: ({ dodged }) => formatExact(dodged),
-  },
-  {
-    label: "Casts",
-    title: "Times an ability was used",
-    value: ({ casts }) => formatExact(casts),
-  },
-  {
-    label: "First cast",
-    title: "When an ability was used for the first time",
-    value: ({ firstCast }) =>
-      firstCast === null ? "–" : formatClock(firstCast),
-  },
-  {
-    label: "Disabled",
-    title: "Time stunned, frozen, charmed or taunted, of all of them together",
-    value: ({ controlled }) => formatSeconds(controlled / MS_PER_SECOND),
-  },
-  {
-    label: "Lived",
-    title: "How long the last of them stood",
-    value: ({ aliveFor, isAlive }) =>
-      isAlive ? "To the end" : formatSeconds(aliveFor / MS_PER_SECOND),
-  },
-];
-
-const SquadTable = ({ squads }: { squads: readonly SquadStats[] }) => {
-  const most = Math.max(1, ...squads.map(({ dealt }) => dealt));
-  return (
-    <Table>
-      <TableHeader>
-        <TableRow>
-          <TableHead>Squad</TableHead>
-          <TableHead className="min-w-32">Damage</TableHead>
-          {COLUMNS.map(({ label, title }) => (
-            <TableHead className="text-right" key={label} title={title}>
-              {label}
-            </TableHead>
-          ))}
-        </TableRow>
-      </TableHeader>
-      <TableBody>
-        {squads.map((squad) => (
-          <TableRow key={squad.key}>
-            <TableCell>
-              <SquadName {...squad} />
-            </TableCell>
-            <TableCell title={formatExact(squad.dealt)}>
-              <span className="grid grid-cols-[minmax(0,1fr)_3.5rem] items-center gap-2">
-                <ShareBar share={squad.dealt / most} side={squad.side} />
-                <span className="text-right tabular-nums">
-                  {formatAmount(squad.dealt)}
-                </span>
-              </span>
-            </TableCell>
-            {COLUMNS.map(({ label, value }) => (
-              <TableCell className="text-right tabular-nums" key={label}>
-                {value(squad)}
-              </TableCell>
-            ))}
-          </TableRow>
-        ))}
-      </TableBody>
-    </Table>
-  );
-};
-
 const sourceName = (ability: string | null): string => {
   if (ability === null) {
     return "Basic attacks";
@@ -171,32 +53,16 @@ const AbilityBreakdown = ({ squads }: { squads: readonly SquadStats[] }) => {
   if (squad === undefined) {
     return null;
   }
-  const most = Math.max(1, ...squad.sources.map(({ dealt }) => dealt));
+  const most = mostDealt(squad.sources);
   return (
     <Section title="Damage and healing by ability">
-      <NativeSelect
-        aria-label="Squad"
-        onChange={({ target }) => {
-          setKey(target.value);
+      <SquadCombobox
+        onChange={(next) => {
+          setKey(next.key);
         }}
-        size="sm"
-        value={squad.key}
-      >
-        {(["own", "enemy"] as const).map((side) => (
-          <NativeSelectOptGroup
-            key={side}
-            label={side === "own" ? "Your side" : "Enemy"}
-          >
-            {squads
-              .filter((entry) => entry.side === side)
-              .map((entry) => (
-                <NativeSelectOption key={entry.key} value={entry.key}>
-                  {entry.name}
-                </NativeSelectOption>
-              ))}
-          </NativeSelectOptGroup>
-        ))}
-      </NativeSelect>
+        squads={squads}
+        value={squad}
+      />
       {squad.sources.length === 0 ? (
         <p className="text-muted-foreground">Neither damage nor healing.</p>
       ) : (
@@ -267,49 +133,6 @@ const Kills = ({ kills }: Pick<ReplayStats, "kills">) => {
   );
 };
 
-const Matchups = ({
-  matchups,
-  squads,
-}: Pick<ReplayStats, "matchups" | "squads">) => {
-  const byKey = new Map(squads.map((squad) => [squad.key, squad]));
-  return (
-    <Section title="Who hit whom the most">
-      <Table>
-        <TableHeader>
-          <TableRow>
-            <TableHead>From</TableHead>
-            <TableHead>To</TableHead>
-            <TableHead className="text-right">Damage</TableHead>
-            <TableHead className="text-right">Hits</TableHead>
-          </TableRow>
-        </TableHeader>
-        <TableBody>
-          {matchups.slice(0, MAX_MATCHUPS).map(({ from, hits, to, total }) => {
-            const attacker = byKey.get(from);
-            const target = byKey.get(to);
-            return attacker === undefined || target === undefined ? null : (
-              <TableRow key={`${from}>${to}`}>
-                <TableCell>
-                  <SquadName {...attacker} />
-                </TableCell>
-                <TableCell>
-                  <SquadName {...target} />
-                </TableCell>
-                <TableCell className="text-right tabular-nums">
-                  {formatAmount(total)}
-                </TableCell>
-                <TableCell className="text-right tabular-nums">
-                  {formatExact(hits)}
-                </TableCell>
-              </TableRow>
-            );
-          })}
-        </TableBody>
-      </Table>
-    </Section>
-  );
-};
-
 /** Everything that can be counted in a recording. */
 export const ReplayStatistics = ({ timeline }: { timeline: Timeline }) => {
   const { kills, matchups, series, squads } = useMemo(
@@ -353,7 +176,9 @@ export const ReplayStatistics = ({ timeline }: { timeline: Timeline }) => {
         <AbilityBreakdown squads={squads} />
         <Kills kills={kills} />
       </div>
-      <Matchups matchups={matchups} squads={squads} />
+      <Section title="Who hit whom the most">
+        <MatchupTable matchups={matchups} squads={squads} />
+      </Section>
     </div>
   );
 };

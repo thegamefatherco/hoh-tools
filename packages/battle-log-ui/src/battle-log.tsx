@@ -2,15 +2,20 @@ import type {
   BattleDetails,
   BattleSummary,
 } from "@hoh-tools/battle-log/record";
-import { Button } from "@hoh-tools/ui/components/button";
 import { useEffect, useMemo, useState } from "react";
 
-import { BattleFilterBar, BattleList } from "./battle-list.tsx";
+import { BATTLE_COLUMNS, BATTLE_PINNED_COLUMNS } from "./battle-columns.tsx";
 import { BattlePage } from "./battle-page.tsx";
-import { filterBattles, NO_FILTERS, toGroups } from "./filters.ts";
-import type { BattleFilters } from "./filters.ts";
-import { plural } from "./format.ts";
+import {
+  BATTLE_OPTION_LABELS,
+  BATTLE_VALUES,
+  battleRows,
+} from "./battle-rows.ts";
+import type { BattleRow } from "./battle-rows.ts";
+import { BattleTable, BattleToolbar, NoBattles } from "./battle-table.tsx";
+import { formatExact, plural } from "./format.ts";
 import { LogOverview } from "./log-overview.tsx";
+import { useListTable } from "./use-list-table.ts";
 
 const MINUTE_MS = 60_000;
 
@@ -36,6 +41,8 @@ const useMinute = (): number => {
   return now;
 };
 
+const battleIdOf = ({ battle }: BattleRow): string => battle.id;
+
 /** The battle log: the list with its filters, or the battle that is open. */
 export const BattleLog = ({
   battles,
@@ -44,55 +51,32 @@ export const BattleLog = ({
   onPin,
 }: BattleLogProps) => {
   const now = useMinute();
-  const [filters, setFilters] = useState<BattleFilters>(NO_FILTERS);
   const [openId, setOpenId] = useState<string | null>(null);
   const open = battles.find(({ id }) => id === openId);
+  const rows = useMemo(() => battleRows(battles, now), [battles, now]);
+  // Here, so that the filters are still set after a look at a battle.
+  const { isWidened, ref, table } = useListTable({
+    columns: BATTLE_COLUMNS,
+    getRowId: battleIdOf,
+    name: "battles",
+    optionLabels: BATTLE_OPTION_LABELS,
+    pinned: BATTLE_PINNED_COLUMNS,
+    rows,
+    values: BATTLE_VALUES,
+  });
+  const { rows: filtered } = table.getFilteredRowModel();
   const shown = useMemo(
-    () => filterBattles(battles, filters, now),
-    [battles, filters, now]
+    () => filtered.map(({ original }) => original.battle),
+    [filtered]
   );
-  const groups = useMemo(() => toGroups(shown), [shown]);
-  const servers = useMemo(
-    () => [...new Set(battles.map(({ server }) => server))].toSorted(),
+  const hasWorlds = useMemo(
+    () => new Set(battles.map(({ server }) => server)).size > 1,
     [battles]
   );
-  const isFiltered = shown.length < battles.length;
 
   return (
     <div className="@container mx-auto flex w-full max-w-[96rem] flex-col gap-3 p-3 text-xs">
-      {open === undefined ? (
-        <>
-          <BattleFilterBar
-            filters={filters}
-            onChange={(change) => {
-              setFilters((current) => ({ ...current, ...change }));
-            }}
-            servers={servers}
-          />
-          {isFiltered && (
-            <p className="text-muted-foreground flex items-center gap-2">
-              {plural(shown.length, "battle")} of {battles.length}
-              <Button
-                onClick={() => {
-                  setFilters(NO_FILTERS);
-                }}
-                size="xs"
-                variant="ghost"
-              >
-                Clear the filters
-              </Button>
-            </p>
-          )}
-          <LogOverview battles={shown} />
-          <BattleList
-            groups={groups}
-            hasBattles={battles.length > 0}
-            onOpen={({ id }) => {
-              setOpenId(id);
-            }}
-          />
-        </>
-      ) : (
+      {open !== undefined && (
         <BattlePage
           key={open.id}
           loadDetails={loadDetails}
@@ -108,6 +92,17 @@ export const BattleLog = ({
           }}
           summary={open}
         />
+      )}
+      {open === undefined && battles.length === 0 && <NoBattles />}
+      {open === undefined && battles.length > 0 && (
+        <div className="flex flex-col gap-2" ref={ref}>
+          <BattleToolbar hasWorlds={hasWorlds} table={table} />
+          <p className="text-muted-foreground" role="status">
+            {formatExact(shown.length)} of {plural(battles.length, "battle")}
+          </p>
+          <LogOverview battles={shown} />
+          <BattleTable isWidened={isWidened} onOpen={setOpenId} table={table} />
+        </div>
       )}
     </div>
   );

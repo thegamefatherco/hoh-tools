@@ -1,7 +1,12 @@
 import type { BattleSummary } from "@hoh-tools/battle-log/record";
 import { cn } from "@hoh-tools/ui/lib/utils";
 
-const LABELS = { active: "Unfinished", lost: "Lost", won: "Won" } as const;
+export const RESULT_LABELS = {
+  won: "Won",
+  lost: "Lost",
+  active: "Unfinished",
+  unknown: "Unknown",
+} as const;
 
 /** "Won", "Lost", or that nobody knows. */
 export const ResultLabel = ({
@@ -20,6 +25,6 @@ export const ResultLabel = ({
       className
     )}
   >
-    {result === null ? "Unknown" : LABELS[result]}
+    {RESULT_LABELS[result ?? "unknown"]}
   </span>
 );

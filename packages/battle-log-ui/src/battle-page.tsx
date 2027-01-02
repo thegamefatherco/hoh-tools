@@ -17,7 +17,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 
 import { BattleRecap } from "./battle-recap.tsx";
 import { battleTitle, STYLE_LABELS } from "./battle-title.ts";
-import { formatSeconds } from "./format.ts";
+import { formatSeconds, formatWhen } from "./format.ts";
 import { LineUps } from "./line-ups.tsx";
 import { ReplayPlayer } from "./replay-player.tsx";
 import { ReplayStatistics } from "./replay-statistics.tsx";
@@ -31,12 +31,6 @@ const VIEW_LABELS: Readonly<Record<View, string>> = {
   replay: "Replay",
   statistics: "Statistics",
 };
-
-const when = new Intl.DateTimeFormat("en", {
-  dateStyle: "medium",
-  hourCycle: "h23",
-  timeStyle: "short",
-});
 
 type Recording =
   | { problem: string }
@@ -199,7 +193,7 @@ export const BattlePage = ({
 
   const isPinned = summary.isPinned === true;
   const facts = [
-    when.format(summary.at),
+    formatWhen(summary.at),
     summary.server,
     ...(summary.side === null
       ? []

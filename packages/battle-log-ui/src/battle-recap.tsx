@@ -1,29 +1,17 @@
-import { abilityName } from "@hoh-tools/battle-log/names";
 import {
   bodyNames,
   recapSquads,
   recapWaves,
   teamTotals,
 } from "@hoh-tools/battle-log/recap";
-import type {
-  SquadRecap,
-  TeamTotals,
-  UnitRecap,
-} from "@hoh-tools/battle-log/recap";
+import type { TeamTotals, UnitRecap } from "@hoh-tools/battle-log/recap";
 import type {
   BattleDetails,
   BattleSummary,
 } from "@hoh-tools/battle-log/record";
 import type { Side } from "@hoh-tools/battle-log/replay-stats";
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from "@hoh-tools/ui/components/table";
 import { cn } from "@hoh-tools/ui/lib/utils";
+import { useMemo } from "react";
 
 import {
   formatAmount,
@@ -32,6 +20,7 @@ import {
   formatShare,
 } from "./format.ts";
 import { HeroLabel } from "./hero-label.tsx";
+import { RecapTable } from "./recap-table.tsx";
 import { Section } from "./replay-statistics.tsx";
 import { ShareBar } from "./share-bar.tsx";
 
@@ -87,79 +76,6 @@ const TeamCard = ({
   );
 };
 
-const abilityList = (abilities: SquadRecap["abilities"]): string =>
-  abilities.map(({ count, id }) => `${count}× ${abilityName(id)}`).join(", ");
-
-const SquadTable = ({
-  rows,
-  side,
-}: {
-  rows: readonly SquadRecap[];
-  side: Side;
-}) => {
-  const most = Math.max(1, ...rows.map(({ dealt }) => dealt));
-  return (
-    <Table>
-      <TableHeader>
-        <TableRow>
-          <TableHead>Squad</TableHead>
-          <TableHead className="min-w-32">Damage</TableHead>
-          <TableHead className="text-right" title="Of the whole side's damage">
-            Share
-          </TableHead>
-          <TableHead className="text-right">Taken</TableHead>
-          <TableHead className="text-right">Healed</TableHead>
-          <TableHead>Abilities used</TableHead>
-        </TableRow>
-      </TableHeader>
-      <TableBody>
-        {rows.map((row) => (
-          <TableRow key={row.key}>
-            <TableCell>
-              {row.heroId === null ? (
-                row.name
-              ) : (
-                <HeroLabel unitId={row.heroId} />
-              )}
-              {row.support !== null && (
-                <span className="text-muted-foreground block">
-                  with {row.support.name}
-                </span>
-              )}
-            </TableCell>
-            <TableCell
-              title={
-                row.support === null
-                  ? formatExact(row.dealt)
-                  : `${formatExact(row.dealt)}, of which ${row.support.name} ${formatExact(row.support.dealt)}`
-              }
-            >
-              <span className="grid grid-cols-[minmax(0,1fr)_3.5rem] items-center gap-2">
-                <ShareBar share={row.dealt / most} side={side} />
-                <span className="text-right tabular-nums">
-                  {formatAmount(row.dealt)}
-                </span>
-              </span>
-            </TableCell>
-            <TableCell className="text-right tabular-nums">
-              {formatShare(row.share)}
-            </TableCell>
-            <TableCell className="text-right tabular-nums">
-              {formatAmount(row.taken)}
-            </TableCell>
-            <TableCell className="text-right tabular-nums">
-              {formatAmount(row.healed)}
-            </TableCell>
-            <TableCell className="text-muted-foreground min-w-48 whitespace-normal">
-              {row.abilities.length === 0 ? "None" : abilityList(row.abilities)}
-            </TableCell>
-          </TableRow>
-        ))}
-      </TableBody>
-    </Table>
-  );
-};
-
 const UnitRow = ({ side, unit }: { side: Side; unit: UnitRecap }) => {
   const [before, after] = unit.health;
   const [standing, left] = unit.alive;
@@ -203,10 +119,13 @@ export const BattleRecap = ({
   const waves = recapWaves(details);
   const names = bodyNames(details);
   const teams = totals === null ? null : teamTotals(totals);
-  const squads =
-    totals === null
-      ? null
-      : { enemy: recapSquads(totals.enemies), own: recapSquads(totals.own) };
+  const squads = useMemo(
+    () =>
+      totals === null
+        ? null
+        : { enemy: recapSquads(totals.enemies), own: recapSquads(totals.own) },
+    [totals]
+  );
   return (
     <div className="grid gap-5">
       {teams !== null && (
@@ -222,12 +141,11 @@ export const BattleRecap = ({
           ))}
         </div>
       )}
-      {squads !== null &&
-        SIDES.map(({ label, side }) => (
-          <Section key={side} title={label}>
-            <SquadTable rows={squads[side]} side={side} />
-          </Section>
-        ))}
+      {squads !== null && (
+        <Section title="Squads">
+          <RecapTable {...squads} />
+        </Section>
+      )}
       {inputs.length > 0 && (
         <Section title="What you did">
           <ol className="grid gap-1">

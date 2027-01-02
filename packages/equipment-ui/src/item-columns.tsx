@@ -16,6 +16,7 @@ import type { ColumnDef } from "@tanstack/react-table";
 import { ThumbsUp } from "lucide-react";
 import { createContext, useContext } from "react";
 
+import { hasAll, hasAny, matchesText } from "./column-filters.ts";
 import { NumberHeader, TextHeader } from "./column-header.tsx";
 import {
   ATTRIBUTE_OPTIONS,
@@ -31,13 +32,10 @@ import { ItemName } from "./item-card.tsx";
 import {
   fitAtMax,
   gainAtMax,
-  hasAll,
-  hasAny,
   ITEM_VALUES,
   itemFit,
   itemSearchText,
   levelsToMax,
-  matchesText,
 } from "./item-rows.ts";
 import { levelText, mainText, subText } from "./item-text.ts";
 import { LockButton } from "./lock-button.tsx";

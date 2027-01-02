@@ -10,6 +10,11 @@ const compact = new Intl.NumberFormat("en", {
   maximumFractionDigits: 1,
   notation: "compact",
 });
+const when = new Intl.DateTimeFormat("en", {
+  dateStyle: "medium",
+  hourCycle: "h23",
+  timeStyle: "short",
+});
 const plain = new Intl.NumberFormat("en", { maximumFractionDigits: 0 });
 
 /** "950", "9,870", "12.3K". */
@@ -24,6 +29,9 @@ export const formatExact = (amount: number): string => plain.format(amount);
 /** 0.686 → "69%". */
 export const formatShare = (share: number): string =>
   `${Math.round(share * PERCENT)}%`;
+
+/** "Jan 2, 2027, 06:08". */
+export const formatWhen = (at: number): string => when.format(at);
 
 /** A moment of a battle, in milliseconds: "0:07.3". */
 export const formatClock = (at: number): string => {

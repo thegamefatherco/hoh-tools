@@ -29,12 +29,13 @@ const OptionCell = ({
   );
 };
 
-/** A column to filter by, which only shows once the player picks it from the View menu. */
+/** A column to filter by. Without `showFrom` it only shows once the player picks it from the View menu. */
 export const optionColumn = <TData extends RowData>({
   accessorFn,
   id,
   label,
   options,
+  showFrom = ONLY_WHEN_CHOSEN,
   size,
   ...column
 }: Pick<
@@ -45,6 +46,8 @@ export const optionColumn = <TData extends RowData>({
   id: string;
   label: string;
   options: FilterOptions;
+  /** How wide the table must be to show it by itself, in pixels. */
+  showFrom?: number;
   /** In pixels. */
   size: number;
 }): ColumnDef<DataTableFeatures, TData> => {
@@ -64,7 +67,7 @@ export const optionColumn = <TData extends RowData>({
       className: "w-(--column-size)",
       label,
       options,
-      showFrom: ONLY_WHEN_CHOSEN,
+      showFrom,
       variant: "select",
     },
     size,
