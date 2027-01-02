@@ -2,6 +2,7 @@ import { LIMITED_RESOURCES } from "@hoh-tools/gamedata/resources";
 import type { LimitedResource } from "@hoh-tools/gamedata/resources";
 
 import type { TemplateValues } from "./alert-template";
+import { RESOURCE_GROUP_LABELS } from "./resource-groups";
 
 /**
  * Everything the player can be alerted about. The settings, the tool and the notifications all
@@ -29,6 +30,8 @@ export interface AlertDefinition {
   message: string;
   /** Made-up values, to show what a text looks like. Their names are the placeholders. */
   sample: TemplateValues;
+  /** Alerts with the same one are listed together, under it. */
+  section?: string;
   /** Lists the kinds of buildings it is about, to leave some out. */
   hasBuildingTypes?: boolean;
   timing: AlertTiming;
@@ -116,6 +119,7 @@ export const resourceAlertId = (resourceId: string): string =>
   `${RESOURCE_PREFIX}${resourceId}`;
 
 const resourceAlert = ({
+  group,
   id,
   kind,
   limit,
@@ -133,6 +137,7 @@ const resourceAlert = ({
     status: "full",
     world: "un1",
   },
+  section: RESOURCE_GROUP_LABELS[group],
   timing: kind === "refill" ? "amount" : "reached",
   title: "{name}: {status}",
 });

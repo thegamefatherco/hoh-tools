@@ -116,13 +116,11 @@ test("alerts at an amount, at most at the limit", () => {
 });
 
 test("what nobody can foresee alerts when the game reports it", () => {
-  const few = read("negotiation_wildcard", 10, NOW);
-  const { nextAt, watched } = check(few, "negotiation_wildcard", {}, NOW);
+  const few = read("coins", 10, NOW);
+  const { nextAt, watched } = check(few, "coins", {}, NOW);
   expect(nextAt).toBeNull();
-  const many = read("negotiation_wildcard", 1200, NOW + 1, few);
-  expect(
-    check(many, "negotiation_wildcard", {}, NOW + 1, watched).due
-  ).toHaveLength(1);
+  const many = read("coins", 25_000, NOW + 1, few);
+  expect(check(many, "coins", {}, NOW + 1, watched).due).toHaveLength(1);
 });
 
 test("counts only while the event runs that it is for", () => {

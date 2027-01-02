@@ -68,6 +68,43 @@ const GroupDefaults = ({
   );
 };
 
+/** Alerts that are alike, under what they have in common. */
+const AlertSection = ({
+  definitions,
+  label,
+  settings,
+  sounds,
+}: {
+  definitions: readonly AlertDefinition[];
+  label: string | undefined;
+  settings: AlertSettings;
+  sounds: SoundLibrary;
+}) => {
+  const headingId = useId();
+  return (
+    <div className="flex flex-col gap-2">
+      {label !== undefined && (
+        <h3 className="text-muted-foreground text-xs" id={headingId}>
+          {label}
+        </h3>
+      )}
+      <ul
+        aria-labelledby={label === undefined ? undefined : headingId}
+        className="flex flex-col gap-2"
+      >
+        {definitions.map((definition) => (
+          <AlertRow
+            definition={definition}
+            key={definition.id}
+            settings={settings}
+            sounds={sounds}
+          />
+        ))}
+      </ul>
+    </div>
+  );
+};
+
 /** The alerts of one group, with the rest of what belongs to it below. */
 export const AlertGroup = ({
   children,
@@ -122,16 +159,19 @@ export const AlertGroup = ({
         settings={settings}
         sounds={sounds}
       />
-      <ul className="flex flex-col gap-2">
-        {shown.map((definition) => (
-          <AlertRow
-            definition={definition}
-            key={definition.id}
-            settings={settings}
-            sounds={sounds}
-          />
-        ))}
-      </ul>
+      <div className="flex flex-col gap-3">
+        {[...Map.groupBy(shown, ({ section }) => section)].map(
+          ([section, alike]) => (
+            <AlertSection
+              definitions={alike}
+              key={section ?? id}
+              label={section}
+              settings={settings}
+              sounds={sounds}
+            />
+          )
+        )}
+      </div>
       {hidden.length > 0 && (
         <Button
           className="self-start"

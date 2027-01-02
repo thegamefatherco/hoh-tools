@@ -1,6 +1,7 @@
 /**
  * Extracts every resource with a limit: what refills over time, what buildings store, and what has
- * a cap. A new one in the game shows up in the alerts after the next update, without code.
+ * a cap, except for what nobody waits for (`isLeftOut`). A new one in the game shows up in the
+ * alerts after the next update, without code.
  *
  * Inputs (`SOURCES.resources` in scripts/sources.ts):
  *   gamedesign/ResourceDefinitionDTO.json        limits and refills
@@ -14,8 +15,8 @@
  */
 import type {
   LimitedResource,
-  LimitKind,
   ResourceData,
+  ResourceGroup,
   WonderBoost,
 } from "../../src/resources/types.ts";
 import { sourceReader, writeData } from "../lib.ts";
@@ -32,7 +33,9 @@ interface RawTrait {
   subscription_capacity_multiplier?: number;
 }
 interface RawResource {
+  cities?: string[];
   id: string;
+  resource_type?: string;
   traits: RawTrait[];
 }
 interface RawWonder {
@@ -57,13 +60,42 @@ const PACE_MODIFIER = "RegenerationTraitBoostModifier_DURATION";
 
 /** The game has no text for these, or only a singular. */
 const NAMES: Readonly<Record<string, string>> = {
+  camel: "Camels",
   pvp_energy: "Arena Tokens",
   treasure_hunt_attempt: "Compasses",
-  tribalhealer_legendary_fragment: "Fragment of Tribal Healer",
-  wonder_help_actions: "Wonder help",
 };
-/** The order of the list: what refills matters most. */
-const KIND_ORDER: readonly LimitKind[] = ["refill", "daily", "storage", "cap"];
+const LEFT_OUT: ReadonlySet<string> = new Set([
+  "negotiation_wildcard",
+  "wonder_help_actions",
+]);
+const HERO_FRAGMENT = /_fragment$/u;
+
+/** The order of the list. */
+const GROUP_ORDER: readonly ResourceGroup[] = [
+  "resources",
+  "pvp",
+  "stamina",
+  "hunt",
+  "historic",
+  "events",
+  "allied",
+  "buildings",
+];
+const GROUP_BY_TYPE: Readonly<Record<string, ResourceGroup>> = {
+  building_piece: "buildings",
+  pvp: "pvp",
+  treasure_hunt: "hunt",
+};
+/** The game has the same type for these and for what events use. */
+const GROUP_BY_ID: Readonly<Record<string, ResourceGroup>> = {
+  campaign_energy: "stamina",
+  coins: "resources",
+  food: "resources",
+  research_points: "resources",
+  time_keys: "historic",
+  woa_stamina: "stamina",
+};
+const CAPITAL = "city.City_Capital";
 
 const source = sourceReader("resources");
 const [rawResources, rawWonders, rawBoosts, loca] = await Promise.all([
@@ -97,6 +129,20 @@ for (const { components, id } of rawWonders) {
   }
 }
 
+const isLeftOut = (id: string): boolean =>
+  LEFT_OUT.has(id) || HERO_FRAGMENT.test(id);
+
+const groupOf = (
+  id: string,
+  { cities = [], resource_type: type = "" }: RawResource
+): ResourceGroup => {
+  const isAllied = cities.length > 0 && !cities.includes(CAPITAL);
+  // Most of what refills and is new belongs to an event.
+  return (
+    GROUP_BY_ID[id] ?? GROUP_BY_TYPE[type] ?? (isAllied ? "allied" : "events")
+  );
+};
+
 const nameOf = (id: string, traits: readonly RawTrait[]): string => {
   const names = loca[`Base.Resources.${id}_Name`];
   const building = traits.find(
@@ -116,7 +162,7 @@ const nameOf = (id: string, traits: readonly RawTrait[]): string => {
 
 const limitOf = (
   traits: readonly RawTrait[]
-): Omit<LimitedResource, "id" | "name" | "wonderBoost"> | null => {
+): Omit<LimitedResource, "group" | "id" | "name" | "wonderBoost"> | null => {
   const find = (type: string): RawTrait | undefined =>
     traits.find((trait) => trait["@type"] === `${TYPE_PREFIX}${type}`);
   const refilling = find("GameRegeneratingTraitDTO");
@@ -163,14 +209,15 @@ const limitOf = (
 
 const resources = rawResources
   .flatMap((raw): LimitedResource[] => {
+    const id = raw.id.replace(RESOURCE_PREFIX, "");
     const limit = limitOf(raw.traits);
-    if (limit === null) {
+    if (limit === null || isLeftOut(id)) {
       return [];
     }
-    const id = raw.id.replace(RESOURCE_PREFIX, "");
     const wonderBoost = wonderBoosts.get(raw.id);
     return [
       {
+        group: groupOf(id, raw),
         id,
         ...limit,
         name: nameOf(id, raw.traits),
@@ -180,7 +227,7 @@ const resources = rawResources
   })
   .toSorted(
     (left, right) =>
-      KIND_ORDER.indexOf(left.kind) - KIND_ORDER.indexOf(right.kind) ||
+      GROUP_ORDER.indexOf(left.group) - GROUP_ORDER.indexOf(right.group) ||
       left.name.localeCompare(right.name)
   );
 
