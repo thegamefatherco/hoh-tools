@@ -25,20 +25,13 @@ const GROUP: DueGroup = {
 const settings = (change: Partial<AlertSettings> = {}): AlertSettings => ({
   ...DEFAULT_ALERT_SETTINGS,
   ...change,
-  rules: {
-    ...DEFAULT_ALERT_SETTINGS.rules,
-    production: { isOn: true },
-    ...change.rules,
-  },
+  rules: { production: { isOn: true }, ...change.rules },
 });
 const idsOf = (groups: DueGroup[]): string[] =>
   groups.flatMap(({ items }) => items.map(({ id }) => id));
 const mutedTypes = (types: string[]) =>
   settings({
-    rules: {
-      ...DEFAULT_ALERT_SETTINGS.rules,
-      production: { isOn: true, mutedTypes: types },
-    },
+    rules: { production: { isOn: true, mutedTypes: types } },
   });
 
 test("nothing while paused or off", () => {

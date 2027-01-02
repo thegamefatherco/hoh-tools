@@ -1,6 +1,4 @@
-import { readWrapped } from "./equipment-events.ts";
-import { BatchResponse } from "./generated/ts/communication.ts";
-import type { WrappedResponse } from "./generated/ts/communication.ts";
+import { collectResponses, readWrapped } from "./equipment-events.ts";
 import { Any } from "./generated/ts/google/protobuf/any.ts";
 import { HeroTreasureHuntEncounterLocationDTO } from "./generated/ts/hero_treasure_hunt.ts";
 import {
@@ -84,19 +82,6 @@ const locationOf = (location: Any | undefined): NegotiationLocation | null => {
     HeroTreasureHuntEncounterLocationDTO
   );
   return { difficulty, encounter, stage };
-};
-
-/** Every response of a wrapped response: nested batch responses first, in order. */
-const collectResponses = (wrapped: WrappedResponse): Any[] => {
-  if (wrapped.response === undefined) {
-    return [];
-  }
-  if (!Any.contains(wrapped.response, BatchResponse)) {
-    return [wrapped.response];
-  }
-  return Any.unpack(wrapped.response, BatchResponse).responses.flatMap(
-    ({ response }) => (response === undefined ? [] : collectResponses(response))
-  );
 };
 
 const toUpdate = (dto: NegotiationGameDTO): NegotiationGameUpdate => ({

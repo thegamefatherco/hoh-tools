@@ -37,7 +37,8 @@ export const TOOLS = [
     name: "Event calendar",
   },
   {
-    description: "Notifications when builds and productions finish.",
+    description:
+      "Notifications when resources are full and productions finish.",
     guide: "/docs/alerts/queue-alerts",
     name: "Alerts",
   },

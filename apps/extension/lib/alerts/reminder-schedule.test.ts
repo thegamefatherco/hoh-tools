@@ -4,11 +4,12 @@ import type { GameEvent } from "@hoh-tools/gamedata/proto/game-events";
 
 import {
   checkReminders,
-  reminderText,
+  reminderAlert,
   withoutPast,
   withReminder,
 } from "./reminder-schedule";
-import type { EventReminder } from "./reminder-schedule";
+import type { EventReminder, ReminderPoint } from "./reminder-schedule";
+import { alertContent, DEFAULT_ALERT_SETTINGS } from "./settings";
 
 const MINUTE = 60_000;
 const HOUR = 60 * MINUTE;
@@ -129,11 +130,18 @@ test("a reminder for one run goes when that is over", () => {
 
 test("says what happens and how long is left", () => {
   const due = { event: event("1"), server: "un1", title: "Elite Arena" };
-  expect(reminderText({ ...due, point: "start" }, START)).toEqual({
+  const textOf = (point: ReminderPoint, now: number) => {
+    const { definitionId, values } = reminderAlert({ ...due, point }, now);
+    const { message, title } = alertContent(
+      DEFAULT_ALERT_SETTINGS,
+      definitionId,
+      values
+    );
+    return { message, title };
+  };
+  expect(textOf("start", START)).toEqual({
     message: "Ends in 3 d · un1",
     title: "Elite Arena has started",
   });
-  expect(reminderText({ ...due, point: "end" }, END - HOUR).title).toBe(
-    "Elite Arena ends in 1 h"
-  );
+  expect(textOf("end", END - HOUR).title).toBe("Elite Arena ends in 1 h");
 });

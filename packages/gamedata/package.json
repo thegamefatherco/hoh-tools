@@ -14,6 +14,7 @@
     "./negotiation": "./src/negotiation/data.ts",
     "./pantheon": "./src/pantheon/data.ts",
     "./relics": "./src/relics/data.ts",
+    "./resources": "./src/resources/data.ts",
     "./rewards": "./src/rewards/data.ts",
     "./proto/city-events": "./src/proto/city-events.ts",
     "./proto/event-details": "./src/proto/event-details.ts",
@@ -22,6 +23,7 @@
     "./proto/game-events": "./src/proto/game-events.ts",
     "./proto/hunt-events": "./src/proto/hunt-events.ts",
     "./proto/negotiation-events": "./src/proto/negotiation-events.ts",
+    "./proto/resource-events": "./src/proto/resource-events.ts",
     "./proto/google/*": "./src/proto/generated/ts/google/protobuf/*.ts",
     "./proto/generated/*": "./src/proto/generated/ts/*.ts"
   },

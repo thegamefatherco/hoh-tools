@@ -79,7 +79,7 @@ export const TOOLS: readonly Tool[] = [
       const { AlertsTool } = await import("./alerts-tool");
       return { default: AlertsTool };
     }),
-    description: "Notifications for builds, productions and events.",
+    description: "Notifications for resources, builds, productions and events.",
     id: "alerts",
     label: "Alerts",
   },

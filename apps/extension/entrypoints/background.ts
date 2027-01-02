@@ -1,7 +1,10 @@
-import type { CityEvent } from "@hoh-tools/gamedata/proto/city-events";
-
+import { setupDelivery } from "@/lib/alerts/deliver";
 import { setupEventReminders } from "@/lib/alerts/event-reminders";
 import { saveQueues, setupQueueAlerts } from "@/lib/alerts/queue-alerts";
+import {
+  saveResources,
+  setupResourceAlerts,
+} from "@/lib/alerts/resource-alerts";
 import { recordCapture } from "@/lib/capture-log";
 import { CAPTURE_MESSAGE } from "@/lib/game-cities";
 import { GAME_URL_PATTERNS } from "@/lib/game-urls";
@@ -52,78 +55,54 @@ const configure = async (): Promise<void> => {
   );
 };
 
-const updateCities = async (
-  server: string,
-  events: readonly CityEvent[]
+/** Runs a step of a capture on its own: one that fails must not keep the others from theirs. */
+const attempt = async (
+  label: string,
+  run: () => Promise<void>
 ): Promise<void> => {
   try {
-    await saveCities(server, events);
+    await run();
   } catch (error) {
-    console.error("[hoh-tools] Could not save the city", error);
-  }
-};
-
-const updateQueues = async (
-  server: string,
-  events: readonly CityEvent[]
-): Promise<void> => {
-  try {
-    await saveQueues(server, events);
-  } catch (error) {
-    console.error("[hoh-tools] Could not save the queues", error);
+    console.error(`[hoh-tools] Could not ${label}`, error);
   }
 };
 
 const saveCityChanges = async (payload: unknown): Promise<void> => {
-  try {
-    const captured = readCapturedEvents(payload);
-    if (captured !== null) {
-      const { events, server } = captured;
-      await Promise.all([
-        updateCities(server, events),
-        updateQueues(server, events),
-      ]);
-    }
-  } catch (error) {
-    console.error("[hoh-tools] Could not read the city from the game", error);
+  const captured = readCapturedEvents(payload);
+  if (captured !== null) {
+    const { events, server } = captured;
+    await Promise.all([
+      attempt("save the city", () => saveCities(server, events)),
+      attempt("save the queues", () => saveQueues(server, events)),
+    ]);
   }
 };
 
+/**
+ * What is kept of each game call. All of them start at once and in this order, so each must queue
+ * its update before it awaits anything: that keeps the changes in the game's order. To keep
+ * something new, add it here.
+ */
+const CAPTURE_HANDLERS: readonly {
+  /** In words, for the log: "Could not …". */
+  label: string;
+  save: (payload: unknown) => Promise<void>;
+}[] = [
+  { label: "read the city from the game", save: saveCityChanges },
+  { label: "record a game call", save: recordCapture },
+  { label: "read equipment from the game", save: saveEquipment },
+  { label: "read events from the game", save: saveEvents },
+  { label: "read resources from the game", save: saveResources },
+  { label: "read the Treasure Hunt from the game", save: saveHunt },
+  { label: "read the negotiation from the game", save: saveNegotiation },
+];
+
 const saveCapture = async (payload: unknown): Promise<void> => {
-  // First: it queues its updates before anything is awaited, so changes apply in the game's order.
-  const cityChanges = saveCityChanges(payload);
-  try {
-    await recordCapture(payload);
-  } catch (error) {
-    console.error("[hoh-tools] Could not record a game call", error);
-  }
-  try {
-    await saveEquipment(payload);
-  } catch (error) {
-    console.error("[hoh-tools] Could not read equipment from the game", error);
-  }
-  try {
-    await saveEvents(payload);
-  } catch (error) {
-    console.error("[hoh-tools] Could not read events from the game", error);
-  }
-  try {
-    await saveHunt(payload);
-  } catch (error) {
-    console.error(
-      "[hoh-tools] Could not read the Treasure Hunt from the game",
-      error
-    );
-  }
-  try {
-    await saveNegotiation(payload);
-  } catch (error) {
-    console.error(
-      "[hoh-tools] Could not read the negotiation from the game",
-      error
-    );
-  }
-  await cityChanges;
+  await Promise.all(
+    CAPTURE_HANDLERS.map(({ label, save }) =>
+      attempt(label, () => save(payload))
+    )
+  );
 };
 
 /** Responses the content script captured from the game (see entrypoints/content.ts). */
@@ -143,8 +122,10 @@ const listenForCaptures = (): void => {
 
 export default defineBackground(() => {
   listenForCaptures();
+  setupDelivery();
   setupQueueAlerts();
   setupEventReminders();
+  setupResourceAlerts();
 
   // Firefox has no side panel API: there the panel is a sidebar, available on every site.
   if (browser.sidePanel === undefined) {

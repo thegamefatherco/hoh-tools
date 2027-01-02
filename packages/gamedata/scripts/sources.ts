@@ -137,6 +137,15 @@ export const SOURCES = {
     loca: ["Base.AbilityDescriptions", "Base.Relics"],
     startup: [],
   },
+  resources: {
+    gamedesign: [
+      "BoostDefinitionDTO.json",
+      "ResourceDefinitionDTO.json",
+      "ReworkedWonderDefinitionDTO.json",
+    ],
+    loca: ["Base.Buildings", "Base.Resources"],
+    startup: [],
+  },
   rewards: {
     gamedesign: [
       "AgeDefinitionDTO.json",

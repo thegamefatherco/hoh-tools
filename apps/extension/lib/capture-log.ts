@@ -36,6 +36,9 @@ export const CAPTURE_LOG_ENABLED_KEY =
 const LOG_BUDGET = 6_000_000;
 /** Bodies above this (the startup response) are recorded without their content. */
 const MAX_BODY_LENGTH = 1_000_000;
+/** Battles carry every opponent's line-up, and replays every hit. */
+const MAX_BATTLE_BODY_LENGTH = 5_000_000;
+const BATTLE_PREFIX = "/game/battle/";
 const MAX_ENTRIES = 500;
 
 export const asCaptureLog = (value: unknown): CaptureLogEntry[] =>
@@ -71,6 +74,9 @@ const toEntry = (payload: unknown): CaptureLogEntry | null => {
     return null;
   }
   const { event, method, pathname, request, response, server } = parsed.data;
+  const maxLength = pathname.startsWith(BATTLE_PREFIX)
+    ? MAX_BATTLE_BODY_LENGTH
+    : MAX_BODY_LENGTH;
   return {
     at: Date.now(),
     event,
@@ -78,11 +84,11 @@ const toEntry = (payload: unknown): CaptureLogEntry | null => {
     pathname,
     pushTypes: listPushTypes(response),
     request:
-      request !== undefined && request.length <= MAX_BODY_LENGTH
+      request !== undefined && request.length <= maxLength
         ? request
         : undefined,
     response:
-      event !== ProxyEvent.STARTUP && response.length <= MAX_BODY_LENGTH
+      event !== ProxyEvent.STARTUP && response.length <= maxLength
         ? response
         : undefined,
     responseLength: response.length,

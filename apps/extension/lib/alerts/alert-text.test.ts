@@ -1,7 +1,8 @@
 import { expect, test } from "bun:test";
 
-import { textOf, timerName } from "./alert-text";
+import { queueValues, timerName } from "./alert-text";
 import type { DueGroup, QueueTimer } from "./queue-timers";
+import { alertContent, DEFAULT_ALERT_SETTINGS } from "./settings";
 
 const NOW = 1_000_000;
 const MINUTE = 60_000;
@@ -28,6 +29,20 @@ const group = (items: QueueTimer[], cityId?: string): DueGroup => ({
   items,
   kind: items[0]?.kind ?? "production",
 });
+
+/** The notification as the player gets it who changed no text. */
+const textOf = (
+  due: DueGroup,
+  server: string,
+  now: number
+): { message: string; title: string } => {
+  const { message, title } = alertContent(
+    DEFAULT_ALERT_SETTINGS,
+    due.kind,
+    queueValues(due, server, now)
+  );
+  return { message, title };
+};
 
 test("names a building, and its goods when it has a choice", () => {
   expect(timerName(TAILOR)).toBe("Tailor (Cape)");
