@@ -17,7 +17,12 @@ import { chromium } from "playwright";
 import type { BrowserContext, Locator, Page } from "playwright";
 import sharp from "sharp";
 
-import { gameData, IMAGES_DIR, SAMPLE_BUILDS } from "./seed.ts";
+import {
+  BATTLE_MESSAGES,
+  gameData,
+  IMAGES_DIR,
+  SAMPLE_BUILDS,
+} from "./seed.ts";
 
 const EXTENSION = path.join(
   import.meta.dirname,
@@ -358,6 +363,55 @@ const TOOLS: readonly Tool[] = [
       await save("events/details");
     },
     tool: "events",
+    view: "wide",
+  },
+  {
+    names: ["alerts/resources", "alerts/customize"],
+    shoot: async (page, save) => {
+      await page.getByRole("heading", { name: "Resources now" }).waitFor();
+      const section = (name: string): Locator =>
+        page.getByRole("region", { name });
+      await save("alerts/resources", section("Resources now"));
+      const alerts = section("Resource alerts");
+      await alerts.getByRole("checkbox", { name: "Stamina" }).click();
+      await button(page, "Customize: Stamina").click();
+      await page.getByLabel("When").selectOption("amount");
+      await save(
+        "alerts/customize",
+        alerts.getByRole("listitem").filter({ hasText: "Test this alert" })
+      );
+    },
+    tool: "alerts",
+    view: "wide",
+  },
+  {
+    names: ["battles/list", "battles/recap"],
+    shoot: async (page, save) => {
+      await page.getByText("No battles yet").waitFor();
+      await page.evaluate(async (messages) => {
+        // The extension's own global, as its content script uses it.
+        const { chrome } = globalThis as unknown as {
+          chrome: {
+            runtime: { sendMessage: (message: object) => Promise<unknown> };
+          };
+        };
+        for (const message of messages) {
+          // Nobody answers, which the browser reports as an error.
+          // oxlint-disable-next-line no-await-in-loop
+          await chrome.runtime.sendMessage(message).catch(() => null);
+        }
+      }, BATTLE_MESSAGES);
+      await page
+        .getByRole("table", { name: "Battles" })
+        .getByRole("button", { name: /^Arena/u })
+        .first()
+        .waitFor();
+      await save("battles/list");
+      await button(page, /Treasure Hunt .* 20/u).click();
+      await page.getByText("What you did").waitFor();
+      await save("battles/recap");
+    },
+    tool: "battle-log",
     view: "wide",
   },
 ];

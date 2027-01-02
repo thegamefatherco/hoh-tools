@@ -5,6 +5,7 @@ import {
   saveResources,
   setupResourceAlerts,
 } from "@/lib/alerts/resource-alerts";
+import { saveBattles } from "@/lib/battles/save-battles";
 import { recordCapture } from "@/lib/capture-log";
 import { CAPTURE_MESSAGE } from "@/lib/game-cities";
 import { GAME_URL_PATTERNS } from "@/lib/game-urls";
@@ -93,6 +94,7 @@ const CAPTURE_HANDLERS: readonly {
   { label: "read equipment from the game", save: saveEquipment },
   { label: "read events from the game", save: saveEvents },
   { label: "read resources from the game", save: saveResources },
+  { label: "read battles from the game", save: saveBattles },
   { label: "read the Treasure Hunt from the game", save: saveHunt },
   { label: "read the negotiation from the game", save: saveNegotiation },
 ];

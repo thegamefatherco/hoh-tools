@@ -6,7 +6,7 @@ import {
   NegotiationGameSlotResult,
   NegotiationGameState,
 } from "./generated/ts/negotiation_game.ts";
-import type { UUID } from "./generated/ts/uuid.ts";
+import { hexOf } from "./ids.ts";
 
 /** The negotiation game in a start or turn response: every turn played, with feedback. */
 
@@ -46,8 +46,6 @@ export interface NegotiationGameUpdate {
 }
 
 const GIFT_PREFIX = "negotiation_game_gifts.";
-const HEX_RADIX = 16;
-const BYTE_HEX_LENGTH = 2;
 
 const COLORS: Record<NegotiationGameSlotResult, SlotColor> = {
   [NegotiationGameSlotResult.NegotiationGameSlotResult_CORRECT]: "G",
@@ -61,11 +59,6 @@ const STATES: Record<NegotiationGameState, NegotiationState> = {
   [NegotiationGameState.NegotiationGameState_OUT_OF_TURNS]: "out-of-turns",
   [NegotiationGameState.NegotiationGameState_CANCELED]: "canceled",
 };
-
-const hexOf = (uuid: UUID | undefined): string =>
-  Array.from(uuid?.bytes ?? [], (byte) =>
-    byte.toString(HEX_RADIX).padStart(BYTE_HEX_LENGTH, "0")
-  ).join("");
 
 const giftIdOf = (id: string): string =>
   id.startsWith(GIFT_PREFIX) ? id.slice(GIFT_PREFIX.length) : id;
