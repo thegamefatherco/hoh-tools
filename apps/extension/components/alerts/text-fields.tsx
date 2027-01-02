@@ -8,6 +8,7 @@ import {
   renderTemplate,
   unknownPlaceholders,
 } from "@/lib/alerts/alert-template";
+import type { TemplateValues } from "@/lib/alerts/alert-template";
 import type { ResolvedRule } from "@/lib/alerts/settings";
 
 interface AlertText {
@@ -16,18 +17,18 @@ interface AlertText {
 }
 
 const Preview = ({
-  definition: { sample },
   text,
+  values,
 }: {
-  definition: AlertDefinition;
   text: AlertText;
+  values: TemplateValues;
 }) => (
   <figure className="grid gap-1.5">
     <figcaption className="text-muted-foreground">Looks like</figcaption>
     <div className="bg-muted p-2">
-      <p className="font-medium">{renderTemplate(text.title, sample)}</p>
+      <p className="font-medium">{renderTemplate(text.title, values)}</p>
       <p className="whitespace-pre-line">
-        {renderTemplate(text.message, sample)}
+        {renderTemplate(text.message, values)}
       </p>
     </div>
   </figure>
@@ -38,11 +39,14 @@ export const TextFields = ({
   definition,
   onChange,
   rule,
+  values,
 }: {
   definition: AlertDefinition;
   /** Undefined goes back to the alert's own words. */
   onChange: (text: Partial<AlertText>) => void;
   rule: ResolvedRule;
+  /** Made-up ones, for the preview. */
+  values: TemplateValues;
 }) => {
   const titleId = useId();
   const messageId = useId();
@@ -177,7 +181,7 @@ export const TextFields = ({
           written.
         </p>
       )}
-      <Preview definition={definition} text={text} />
+      <Preview text={text} values={values} />
     </>
   );
 };

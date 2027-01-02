@@ -12,7 +12,7 @@ import { useId, useState } from "react";
 
 import type { AlertDefinition } from "@/lib/alerts/alert-definitions";
 import { testAlert } from "@/lib/alerts/deliver";
-import { resolveRule } from "@/lib/alerts/settings";
+import { resolveRule, sampleValues } from "@/lib/alerts/settings";
 import type { AlertSettings } from "@/lib/alerts/settings";
 import type { SoundLibrary } from "@/lib/alerts/sound-library";
 
@@ -173,6 +173,7 @@ const AlertEditor = ({
           void changeRule(id, text);
         }}
         rule={rule}
+        values={sampleValues(settings, id)}
       />
       <TestButton id={id} />
     </div>

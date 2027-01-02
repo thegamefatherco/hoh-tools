@@ -1,3 +1,4 @@
+import { formatDuration } from "@hoh-tools/events-ui/duration";
 import type { TimerKind } from "@hoh-tools/gamedata/proto/city-events";
 
 import { alertDefinition } from "./alert-definitions";
@@ -96,6 +97,31 @@ export const resolveRule = (
     title: own.title ?? definition.title,
     when: whenOf(definition, own.when, group.when),
   };
+};
+
+const WORD_AT_THE_END: Readonly<Record<AlertGroupId, string>> = {
+  cities: "ready",
+  events: "",
+  resources: "full",
+};
+
+/** Made-up values as an alert would have them when it comes as the player chose. */
+export const sampleValues = (
+  settings: AlertSettings,
+  id: string
+): TemplateValues => {
+  const { group, sample } = alertDefinition(id);
+  const { when } = resolveRule(settings, id);
+  if (when.kind === "amount") {
+    const amount = when.amount.toLocaleString("en");
+    return { ...sample, amount, status: `reached ${amount}` };
+  }
+  return when.minutes === 0
+    ? sample
+    : {
+        ...sample,
+        status: `${WORD_AT_THE_END[group]} in ${formatDuration(when.minutes * MS_PER_MINUTE)}`,
+      };
 };
 
 /** The notification of an alert, in the player's words. */

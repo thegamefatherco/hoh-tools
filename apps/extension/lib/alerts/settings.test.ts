@@ -7,6 +7,7 @@ import {
   DEFAULT_ALERT_SETTINGS,
   leadTimesOf,
   resolveRule,
+  sampleValues,
 } from "./settings";
 import type { AlertSettings } from "./settings";
 import { migrateSettings } from "./settings-migration";
@@ -91,6 +92,20 @@ test("uses the player's words", () => {
     soundId: undefined,
     title: "Go: PvP",
   });
+});
+
+test("previews an alert as it would come", () => {
+  const own = settings({
+    rules: {
+      building: { when: { kind: "before", minutes: 15 } },
+      "resource:campaign_energy": { when: { amount: 80, kind: "amount" } },
+    },
+  });
+  const titleOf = (id: string): string =>
+    alertContent(own, id, sampleValues(own, id)).title;
+  expect(titleOf("resource:campaign_energy")).toBe("Stamina: reached 80");
+  expect(titleOf("resource:pvp_energy")).toBe("Arena Tokens: full");
+  expect(titleOf("building")).toBe("2 buildings ready in 15 min");
 });
 
 describe("migrateSettings", () => {

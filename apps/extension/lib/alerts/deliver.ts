@@ -1,9 +1,8 @@
 import { createQueuedUpdater } from "../queued-update";
 import { createAlertChecks } from "./alert-checks";
-import { alertDefinition } from "./alert-definitions";
 import { alertId, gameServerOf } from "./alert-id";
 import { openGame } from "./open-game";
-import { alertContent } from "./settings";
+import { alertContent, sampleValues } from "./settings";
 import { showAlerts } from "./show-alert";
 import type { Alert } from "./show-alert";
 import { alertQueueItem, alertSettingsItem } from "./storage";
@@ -69,7 +68,7 @@ export const testAlert = async (definitionId: string): Promise<void> => {
     ...alertContent(
       settings,
       definitionId,
-      alertDefinition(definitionId).sample
+      sampleValues(settings, definitionId)
     ),
     id: alertId("test", definitionId),
   };
