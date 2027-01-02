@@ -1,19 +1,19 @@
+import { ConfirmButton } from "@hoh-tools/equipment-ui/confirm-button";
 import { EquipmentAdvisor } from "@hoh-tools/equipment-ui/equipment-advisor";
 import { Button } from "@hoh-tools/ui/components/button";
 import { Checkbox } from "@hoh-tools/ui/components/checkbox";
-import {
-  Collapsible,
-  CollapsibleContent,
-  CollapsibleTrigger,
-} from "@hoh-tools/ui/components/collapsible";
+import { CollapsibleSection } from "@hoh-tools/ui/components/collapsible-section";
 import { Label } from "@hoh-tools/ui/components/label";
-import { ChevronDown, Download, Trash2 } from "lucide-react";
+import { Download, Trash2 } from "lucide-react";
 import { useId } from "react";
 
 import { useCaptureLog } from "@/hooks/use-capture-log";
 import { useGameEquipment } from "@/hooks/use-game-equipment";
 import type { CaptureLogEntry } from "@/lib/capture-log";
 import { gameActions } from "@/lib/game-actions";
+
+import { NotReady } from "./not-ready";
+import { reportSave } from "./report-save";
 
 const RECENT_COUNT = 20;
 const BASE64_BYTES = 0.75;
@@ -58,7 +58,10 @@ const CaptureLogPanel = () => {
           checked={isRecording}
           id={checkboxId}
           onCheckedChange={(checked) => {
-            void setRecording(checked);
+            void reportSave(
+              setRecording(checked),
+              "Could not change the recording."
+            );
           }}
         />
         <Label htmlFor={checkboxId}>Record game calls</Label>
@@ -76,17 +79,18 @@ const CaptureLogPanel = () => {
           <Download aria-hidden data-icon="inline-start" />
           Export
         </Button>
-        <Button
-          disabled={entries.length === 0}
-          onClick={() => {
-            void clear();
-          }}
-          size="sm"
-          variant="ghost"
-        >
-          <Trash2 aria-hidden data-icon="inline-start" />
-          Clear
-        </Button>
+        {entries.length > 0 && (
+          <ConfirmButton
+            confirmLabel={`Delete ${entries.length} recorded?`}
+            label="Delete the recorded calls"
+            onConfirm={() => {
+              void reportSave(clear(), "Could not delete the recorded calls.");
+            }}
+          >
+            <Trash2 aria-hidden data-icon="inline-start" />
+            Clear
+          </ConfirmButton>
+        )}
       </div>
       {recent.length > 0 && (
         <ol aria-label="Latest recorded calls">
@@ -101,27 +105,24 @@ const CaptureLogPanel = () => {
 
 /** Debug tools, folded away under the advisor. */
 const DebugSection = () => (
-  <Collapsible className="border-border border">
-    <CollapsibleTrigger className="group hover:bg-muted focus-visible:ring-ring/50 flex w-full items-center gap-2 px-3 py-2 text-left text-xs font-medium outline-none focus-visible:ring-2">
-      <span>Debug: game call recorder</span>
-      <ChevronDown
-        aria-hidden
-        className="text-muted-foreground ml-auto size-4 shrink-0 transition-transform group-data-panel-open:rotate-180 motion-reduce:transition-none"
-      />
-    </CollapsibleTrigger>
-    <CollapsibleContent className="border-border border-t p-3">
-      <CaptureLogPanel />
-    </CollapsibleContent>
-  </Collapsible>
+  <CollapsibleSection defaultOpen={false} title="Debug: game call recorder">
+    <CaptureLogPanel />
+  </CollapsibleSection>
 );
 
 export const EquipmentTool = () => {
-  const snapshots = useGameEquipment();
-  return (
+  const equipment = useGameEquipment();
+  return equipment.status === "ready" ? (
     <EquipmentAdvisor
       actions={gameActions}
       footer={<DebugSection />}
-      snapshots={snapshots}
+      snapshots={equipment.value}
+    />
+  ) : (
+    <NotReady
+      onRetry={equipment.handleRetry}
+      state={equipment}
+      title="Could not read your equipment"
     />
   );
 };

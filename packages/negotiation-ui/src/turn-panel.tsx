@@ -6,6 +6,7 @@ import {
   formatPercent,
   letterOf,
 } from "@hoh-tools/negotiation/format";
+import { Alert, AlertTitle } from "@hoh-tools/ui/components/alert";
 import { Button } from "@hoh-tools/ui/components/button";
 import {
   Card,
@@ -13,8 +14,8 @@ import {
   CardHeader,
   CardTitle,
 } from "@hoh-tools/ui/components/card";
+import { Spinner } from "@hoh-tools/ui/components/spinner";
 import { cn } from "@hoh-tools/ui/lib/utils";
-import { Loader2 } from "lucide-react";
 import type { Dispatch } from "react";
 
 import { ItemIcon } from "./item-art";
@@ -198,7 +199,7 @@ export const TurnPanel = ({
     <Card>
       <CardHeader>
         <CardTitle className="flex items-center justify-between gap-2">
-          <h2>
+          <h2 className="text-base font-semibold">
             Stage {game.encounter.stage + 1} · Encounter{" "}
             {game.encounter.encounterId + 1} ·{" "}
             {titleSuffix(session, game, status)}
@@ -210,7 +211,10 @@ export const TurnPanel = ({
             {/* The spinner alone when narrow: the text would wrap the title. */}
             {busy ? (
               <>
-                <Loader2 className="size-3.5 animate-spin motion-reduce:animate-none" />
+                <Spinner
+                  aria-hidden
+                  className="size-3.5 motion-reduce:animate-none"
+                />
                 <span className="sr-only sm:not-sr-only">Calculating…</span>
               </>
             ) : null}
@@ -270,16 +274,13 @@ export const TurnPanel = ({
           </p>
         </div>
         {session.syncNotice === null ? null : (
-          <p className="text-destructive text-xs" role="status">
-            {session.syncNotice}
-          </p>
+          <Alert role="status" variant="destructive">
+            <AlertTitle>{session.syncNotice}</AlertTitle>
+          </Alert>
         )}
 
         <section aria-labelledby="negotiation-history" className="grid gap-2">
-          <h3
-            className="text-muted-foreground text-xs font-medium"
-            id="negotiation-history"
-          >
+          <h3 className="text-sm font-medium" id="negotiation-history">
             History
           </h3>
           {turns.length === 0 ? (

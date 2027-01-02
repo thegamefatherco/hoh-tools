@@ -2,16 +2,20 @@ import type { OwnedHero, OwnedItem } from "@hoh-tools/equipment/model";
 import { reviewInventory } from "@hoh-tools/equipment/review";
 import type { EquipmentSnapshot } from "@hoh-tools/equipment/snapshot";
 import type { StatMode } from "@hoh-tools/equipment/stats";
+import { Alert, AlertTitle } from "@hoh-tools/ui/components/alert";
+import { PageHeader } from "@hoh-tools/ui/components/page-header";
 import {
-  NativeSelect,
-  NativeSelectOption,
-} from "@hoh-tools/ui/components/native-select";
+  Tabs,
+  TabsContent,
+  TabsList,
+  TabsTrigger,
+} from "@hoh-tools/ui/components/tabs";
+import { useServerChoice } from "@hoh-tools/ui/hooks/use-server-choice";
 import type { ReactNode } from "react";
 import { useMemo, useState } from "react";
 
-import { latestServer, MODES, NoData, Segmented } from "./controls.tsx";
+import { MODES, NoData, Segmented } from "./controls.tsx";
 import { EquipStatus } from "./equip-controls.tsx";
-import { timeAgo } from "./format.ts";
 import type { GameActions } from "./game-actions.ts";
 import { GameNotice } from "./game-notice.tsx";
 import { HeroesPanel } from "./heroes-panel.tsx";
@@ -20,6 +24,7 @@ import { LevellingPanel } from "./levelling-panel.tsx";
 import { sellBlocker } from "./sell-model.ts";
 import { SellPanel } from "./sell-panel.tsx";
 import type { Selling } from "./sell-panel.tsx";
+import { readTimes, ServerStatus } from "./server-status.tsx";
 import { useEquipRun } from "./use-equip-run.ts";
 import type { EquipRun } from "./use-equip-run.ts";
 import { useHeroPlans } from "./use-hero-plans.ts";
@@ -33,49 +38,6 @@ const VIEWS: readonly { id: View; label: string }[] = [
   { id: "sell", label: "Sell candidates" },
   { id: "levelling", label: "Worth levelling" },
 ];
-
-/** Which server is shown, what was read from it and when. */
-const ServerBar = ({
-  disabled,
-  heroCount,
-  itemCount,
-  onChange,
-  server,
-  servers,
-  updatedAt,
-}: {
-  disabled: boolean;
-  heroCount: number;
-  itemCount: number;
-  onChange: (server: string) => void;
-  server: string | null;
-  servers: readonly string[];
-  updatedAt: number;
-}) => (
-  <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-    {servers.length > 1 && server !== null && (
-      <NativeSelect
-        aria-label="Server"
-        disabled={disabled}
-        onChange={(event) => {
-          onChange(event.target.value);
-        }}
-        size="sm"
-        value={server}
-      >
-        {servers.map((name) => (
-          <NativeSelectOption key={name} value={name}>
-            {name}
-          </NativeSelectOption>
-        ))}
-      </NativeSelect>
-    )}
-    <span className="tabular-nums">
-      {itemCount} items · {heroCount} heroes
-    </span>
-    <span className="text-muted-foreground">Updated {timeAgo(updatedAt)}</span>
-  </div>
-);
 
 /** What came of the actions sent to the game. */
 const ActionStatus = ({
@@ -99,9 +61,9 @@ const ActionStatus = ({
       <GameNotice onReload={onReload} />
     )}
     {lockError !== null && (
-      <p className="text-destructive" role="alert">
-        {lockError}
-      </p>
+      <Alert variant="destructive">
+        <AlertTitle>{lockError}</AlertTitle>
+      </Alert>
     )}
   </>
 );
@@ -119,7 +81,6 @@ export const EquipmentAdvisor = ({
   footer?: ReactNode;
   snapshots: Readonly<Record<string, EquipmentSnapshot>>;
 }) => {
-  const [chosenServer, setChosenServer] = useState<string | null>(null);
   const [view, setView] = useState<View>("heroes");
   const [mode, setMode] = useState<StatMode>("current");
   const [heroId, setHeroId] = useState<string | null>(null);
@@ -127,11 +88,7 @@ export const EquipmentAdvisor = ({
   /** The server whose game tab is behind after an action from here. */
   const [changedServer, setChangedServer] = useState<string | null>(null);
 
-  const servers = Object.keys(snapshots).toSorted();
-  const server =
-    chosenServer !== null && Object.hasOwn(snapshots, chosenServer)
-      ? chosenServer
-      : latestServer(snapshots);
+  const { choose, server, servers } = useServerChoice(readTimes(snapshots));
   const snapshot = server === null ? undefined : snapshots[server];
 
   const { heroes, items } = useMemo(
@@ -183,38 +140,39 @@ export const EquipmentAdvisor = ({
   return (
     <div className="@container mx-auto flex w-full max-w-[96rem] flex-col gap-3 p-3 text-xs">
       {snapshot === undefined ? (
-        <NoData />
+        <>
+          <PageHeader title="Equipment advisor" />
+          <NoData />
+        </>
       ) : (
         <>
-          <ServerBar
-            disabled={isEquipping}
-            heroCount={heroes.length}
-            itemCount={items.length}
-            onChange={(next) => {
-              setChosenServer(next);
-              setHeroId(null);
-            }}
-            server={server}
-            servers={servers}
-            updatedAt={snapshot.updatedAt}
-          />
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <Segmented
-              label="View"
+          <PageHeader
+            actions={
+              <>
+                <span className="text-muted-foreground">Score gear</span>
+                <Segmented
+                  label="Scoring"
+                  onChange={setMode}
+                  options={MODES}
+                  value={mode}
+                />
+              </>
+            }
+            title="Equipment advisor"
+          >
+            <ServerStatus
+              disabled={isEquipping}
               onChange={(next) => {
-                setView(next);
+                choose(next);
                 setHeroId(null);
               }}
-              options={VIEWS}
-              value={view}
-            />
-            <Segmented
-              label="Scoring"
-              onChange={setMode}
-              options={MODES}
-              value={mode}
-            />
-          </div>
+              server={server}
+              servers={servers}
+              updatedAt={snapshot.updatedAt}
+            >
+              {items.length} items · {heroes.length} heroes
+            </ServerStatus>
+          </PageHeader>
           <ActionStatus
             equipRun={equipRun}
             lockError={locks?.error ?? null}
@@ -229,45 +187,65 @@ export const EquipmentAdvisor = ({
                   }
             }
           />
-          {view === "heroes" && (
-            <HeroesPanel
-              builds={review.builds}
-              equipping={
-                actions === undefined
-                  ? null
-                  : { isBusy: isEquipping, onEquip: equipRun.start }
-              }
-              heroes={heroes}
-              items={items}
-              mode={mode}
-              onPlansChange={updateOverrides}
-              onSelect={setHeroId}
-              overrides={overrides}
-              plans={review.plans}
-              selectedId={heroId}
-              server={server}
-            />
-          )}
-          {view === "inventory" && (
-            <InventoryPanel locks={locks} mode={mode} reviews={review.items} />
-          )}
-          {view === "sell" && (
-            <SellPanel
-              key={server}
-              locks={locks}
-              mode={mode}
-              review={review}
-              selling={selling}
-            />
-          )}
-          {view === "levelling" && (
-            <LevellingPanel
-              heroes={heroes}
-              key={server}
-              locks={locks}
-              review={review}
-            />
-          )}
+          <Tabs
+            className="gap-3"
+            onValueChange={(next: View) => {
+              setView(next);
+              setHeroId(null);
+            }}
+            value={view}
+          >
+            <TabsList className="no-scrollbar max-w-full justify-start overflow-x-auto">
+              {VIEWS.map(({ id, label }) => (
+                <TabsTrigger className="flex-none" key={id} value={id}>
+                  {label}
+                </TabsTrigger>
+              ))}
+            </TabsList>
+            <TabsContent className="text-xs" value="heroes">
+              <HeroesPanel
+                builds={review.builds}
+                equipping={
+                  actions === undefined
+                    ? null
+                    : { isBusy: isEquipping, onEquip: equipRun.start }
+                }
+                heroes={heroes}
+                items={items}
+                mode={mode}
+                onPlansChange={updateOverrides}
+                onSelect={setHeroId}
+                overrides={overrides}
+                plans={review.plans}
+                selectedId={heroId}
+                server={server}
+              />
+            </TabsContent>
+            <TabsContent className="text-xs" value="inventory">
+              <InventoryPanel
+                locks={locks}
+                mode={mode}
+                reviews={review.items}
+              />
+            </TabsContent>
+            <TabsContent className="text-xs" value="sell">
+              <SellPanel
+                key={server}
+                locks={locks}
+                mode={mode}
+                review={review}
+                selling={selling}
+              />
+            </TabsContent>
+            <TabsContent className="text-xs" value="levelling">
+              <LevellingPanel
+                heroes={heroes}
+                key={server}
+                locks={locks}
+                review={review}
+              />
+            </TabsContent>
+          </Tabs>
         </>
       )}
       {footer}

@@ -2,13 +2,8 @@ import { FACTOR_NAMES } from "@hoh-tools/battles/tuning";
 import type { Factor, FactorId } from "@hoh-tools/battles/tuning";
 import { statName } from "@hoh-tools/equipment/data";
 import type { Weights } from "@hoh-tools/equipment/data";
-import {
-  Collapsible,
-  CollapsibleContent,
-  CollapsibleTrigger,
-} from "@hoh-tools/ui/components/collapsible";
+import { Disclosure } from "@hoh-tools/ui/components/disclosure";
 import { cn } from "@hoh-tools/ui/lib/utils";
-import { ChevronDown } from "lucide-react";
 
 import type { TunedHero } from "./team-model.ts";
 
@@ -49,7 +44,7 @@ export const Matchup = ({ matchup }: { matchup: TunedHero["matchup"] }) => {
     <span className="flex gap-2 tabular-nums">
       <span
         className={cn(
-          dealt > 1 + EVEN && "text-emerald-700 dark:text-emerald-400",
+          dealt > 1 + EVEN && "text-positive",
           dealt < 1 - EVEN && "text-red-700 dark:text-red-400"
         )}
         title="Damage dealt to these enemies, from colours"
@@ -58,7 +53,7 @@ export const Matchup = ({ matchup }: { matchup: TunedHero["matchup"] }) => {
       </span>
       <span
         className={cn(
-          taken < 1 - EVEN && "text-emerald-700 dark:text-emerald-400",
+          taken < 1 - EVEN && "text-positive",
           taken > 1 + EVEN && "text-red-700 dark:text-red-400"
         )}
         title="Damage taken from these enemies, from colours"
@@ -124,16 +119,7 @@ export const EncounterTuning = ({
   /** The hero's weights: stats without one are left out. */
   weights: Weights;
 }) => (
-  <Collapsible>
-    <CollapsibleTrigger className="group text-muted-foreground hover:text-foreground flex items-center gap-1 outline-none focus-visible:underline">
-      Encounter tuning
-      <ChevronDown
-        aria-hidden
-        className="size-4 transition-transform group-data-panel-open:rotate-180 motion-reduce:transition-none"
-      />
-    </CollapsibleTrigger>
-    <CollapsibleContent className="pt-1">
-      <FactorList disabled={disabled} factors={factors} weights={weights} />
-    </CollapsibleContent>
-  </Collapsible>
+  <Disclosure contentClassName="pt-1" label="Encounter tuning">
+    <FactorList disabled={disabled} factors={factors} weights={weights} />
+  </Disclosure>
 );

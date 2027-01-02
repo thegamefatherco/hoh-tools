@@ -14,13 +14,19 @@ import {
 } from "@hoh-tools/equipment/guides";
 import type { BuildGuide } from "@hoh-tools/equipment/guides";
 import { Button } from "@hoh-tools/ui/components/button";
+import { Field, FieldLabel } from "@hoh-tools/ui/components/field";
 import { Input } from "@hoh-tools/ui/components/input";
+import {
+  Tabs,
+  TabsContent,
+  TabsList,
+  TabsTrigger,
+} from "@hoh-tools/ui/components/tabs";
 import { Textarea } from "@hoh-tools/ui/components/textarea";
 import { downloadText } from "@hoh-tools/ui/lib/download";
 import { ArrowLeft, Download } from "lucide-react";
 import { useEffect, useId, useRef } from "react";
 
-import { Segmented } from "./controls.tsx";
 import { LinesEditor } from "./guide-lines.tsx";
 import { LoadoutsEditor } from "./guide-loadouts.tsx";
 import { MatchupsEditor } from "./guide-matchups.tsx";
@@ -47,13 +53,9 @@ export const exportGuides = (guides: readonly BuildGuide[]): void => {
 const GuideHeading = ({
   guide,
   onBack,
-  onViewChange,
-  view,
 }: {
   guide: BuildGuide;
   onBack: () => void;
-  onViewChange: (view: GuideView) => void;
-  view: GuideView;
 }) => {
   const hero = heroById(guide.heroId);
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -78,24 +80,25 @@ const GuideHeading = ({
         size={ICON_SIZE}
         title={colorName(hero?.color ?? "")}
       />
-      <h3
-        className="text-sm font-semibold outline-none"
+      <h2
+        className="text-base font-semibold outline-none"
         ref={headingRef}
         tabIndex={-1}
       >
         {heroName(guide.heroId)}
-      </h3>
+      </h2>
       <span className="text-muted-foreground flex items-center gap-1">
         <ClassIcon classId={hero?.class ?? ""} size={ICON_SIZE} />
         {classLabel(hero?.class ?? "")}
       </span>
       <span className="ml-auto flex items-center gap-2">
-        <Segmented
-          label="View"
-          onChange={onViewChange}
-          options={VIEWS}
-          value={view}
-        />
+        <TabsList>
+          {VIEWS.map(({ id, label }) => (
+            <TabsTrigger key={id} value={id}>
+              {label}
+            </TabsTrigger>
+          ))}
+        </TabsList>
         <Button
           onClick={() => {
             exportGuides([guide]);
@@ -122,10 +125,10 @@ const GuideEditor = ({
   const nameId = useId();
   return (
     <>
-      <div className="flex max-w-xl flex-col gap-1">
-        <label className="text-muted-foreground" htmlFor={nameId}>
+      <Field className="max-w-xl">
+        <FieldLabel className="text-muted-foreground" htmlFor={nameId}>
           Build name
-        </label>
+        </FieldLabel>
         <Input
           id={nameId}
           maxLength={GUIDE_LIMITS.name}
@@ -136,7 +139,7 @@ const GuideEditor = ({
           placeholder="Untitled build"
           value={guide.name}
         />
-      </div>
+      </Field>
       <LoadoutsEditor guide={guide} onChange={onChange} />
       <RelicsEditor guide={guide} onChange={onChange} />
       <PantheonEditor guide={guide} onChange={onChange} />
@@ -191,20 +194,20 @@ export const GuidePage = ({
   onViewChange: (view: GuideView) => void;
   view: GuideView;
 }) => (
-  <div className="flex flex-col gap-4">
-    <GuideHeading
-      guide={guide}
-      onBack={onBack}
-      onViewChange={onViewChange}
-      view={view}
-    />
-    {view === "edit" ? (
+  <Tabs
+    className="gap-4"
+    onValueChange={(next: GuideView) => {
+      onViewChange(next);
+    }}
+    value={view}
+  >
+    <GuideHeading guide={guide} onBack={onBack} />
+    <TabsContent className="flex flex-col gap-4 text-xs" value="read">
+      <h3 className="text-sm font-medium break-words">{guideName(guide)}</h3>
+      <GuideRead guide={guide} />
+    </TabsContent>
+    <TabsContent className="flex flex-col gap-4 text-xs" value="edit">
       <GuideEditor guide={guide} onChange={onChange} />
-    ) : (
-      <>
-        <h4 className="text-sm font-medium break-words">{guideName(guide)}</h4>
-        <GuideRead guide={guide} />
-      </>
-    )}
-  </div>
+    </TabsContent>
+  </Tabs>
 );

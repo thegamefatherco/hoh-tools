@@ -1,33 +1,20 @@
-import { useEffect, useState } from "react";
-
+import type { StoredSource } from "@/lib/loadable";
 import { asStoredEquipment, GAME_EQUIPMENT_KEY } from "@/lib/save-equipment";
 import type { StoredEquipment } from "@/lib/save-equipment";
 
-/** Equipment and heroes read from the game, per server, kept current as the game plays. */
-export const useGameEquipment = (): StoredEquipment => {
-  const [equipment, setEquipment] = useState<StoredEquipment>({});
+import { useStored } from "./use-stored";
+import type { Stored } from "./use-stored";
 
-  useEffect(() => {
-    let isActive = true;
-    const load = async (): Promise<void> => {
-      try {
-        const value = await storage.getItem(GAME_EQUIPMENT_KEY);
-        if (isActive) {
-          setEquipment(asStoredEquipment(value));
-        }
-      } catch {
-        // Storage is unavailable: the advisor shows its empty state.
-      }
-    };
-    void load();
-    const unwatch = storage.watch(GAME_EQUIPMENT_KEY, (value) => {
-      setEquipment(asStoredEquipment(value));
-    });
-    return () => {
-      isActive = false;
-      unwatch();
-    };
-  }, []);
-
-  return equipment;
+const SOURCE: StoredSource<StoredEquipment> = {
+  label: "the equipment",
+  read: async () =>
+    asStoredEquipment(await storage.getItem(GAME_EQUIPMENT_KEY)),
+  watch: (onValue) =>
+    storage.watch(GAME_EQUIPMENT_KEY, (value) => {
+      onValue(asStoredEquipment(value));
+    }),
 };
+
+/** Equipment and heroes read from the game, per server, kept current as the game plays. */
+export const useGameEquipment = (): Stored<StoredEquipment> =>
+  useStored(SOURCE);

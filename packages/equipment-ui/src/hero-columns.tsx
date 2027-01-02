@@ -106,7 +106,7 @@ const FitCell = ({ row }: { row: HeroRow }) => {
 
 const GainCell = ({ best }: HeroRow) =>
   best !== undefined && best.gain > 0 ? (
-    <span className="text-emerald-700 dark:text-emerald-400">
+    <span className="text-positive">
       {formatGain(best.gain, best.gainRatio)}
     </span>
   ) : (

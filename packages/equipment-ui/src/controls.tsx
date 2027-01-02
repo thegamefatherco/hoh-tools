@@ -1,12 +1,17 @@
-import type { EquipmentSnapshot } from "@hoh-tools/equipment/snapshot";
 import type { StatMode } from "@hoh-tools/equipment/stats";
-import { Button } from "@hoh-tools/ui/components/button";
 import {
   Empty,
   EmptyDescription,
   EmptyHeader,
   EmptyTitle,
 } from "@hoh-tools/ui/components/empty";
+import {
+  ToggleGroup,
+  ToggleGroupItem,
+} from "@hoh-tools/ui/components/toggle-group";
+
+import { pressedOption } from "./segmented-option.ts";
+import type { SegmentedOption } from "./segmented-option.ts";
 
 /** Combobox input changes that come from typing, not from picking an item. */
 export const TYPED_REASONS: ReadonlySet<string> = new Set([
@@ -34,52 +39,41 @@ export const MODES: readonly {
   },
 ];
 
-/** The server whose snapshot changed last. */
-export const latestServer = (
-  snapshots: Readonly<Record<string, EquipmentSnapshot>>
-): string | null => {
-  let best: string | null = null;
-  let bestAt = -1;
-  for (const [server, snapshot] of Object.entries(snapshots)) {
-    if (snapshot.updatedAt > bestAt) {
-      best = server;
-      bestAt = snapshot.updatedAt;
-    }
-  }
-  return best;
-};
-
 /** A row of buttons where exactly one is on. */
 export const Segmented = <T extends string | number>({
-  buttonClassName,
   label,
   onChange,
   options,
   value,
 }: {
-  buttonClassName?: string;
   label: string;
   onChange: (value: T) => void;
-  options: readonly { description?: string; id: T; label: string }[];
+  options: readonly SegmentedOption<T>[];
   value: T;
 }) => (
-  <div aria-label={label} className="flex flex-wrap" role="group">
+  <ToggleGroup
+    aria-label={label}
+    className="flex-wrap"
+    onValueChange={(pressed) => {
+      const next = pressedOption(options, pressed);
+      if (next !== undefined) {
+        onChange(next.id);
+      }
+    }}
+    size="sm"
+    spacing={1}
+    value={[String(value)]}
+  >
     {options.map((option) => (
-      <Button
-        aria-pressed={option.id === value}
-        className={buttonClassName}
+      <ToggleGroupItem
         key={option.id}
-        onClick={() => {
-          onChange(option.id);
-        }}
-        size="sm"
         title={option.description}
-        variant={option.id === value ? "secondary" : "ghost"}
+        value={String(option.id)}
       >
         {option.label}
-      </Button>
+      </ToggleGroupItem>
     ))}
-  </div>
+  </ToggleGroup>
 );
 
 export const NoData = () => (

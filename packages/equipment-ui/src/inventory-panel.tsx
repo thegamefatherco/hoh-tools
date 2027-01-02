@@ -20,7 +20,7 @@ const InventoryFooter = ({ review }: { review: ItemReview }) => (
       </span>
     )}
     {review.thumbsUp && (
-      <span className="flex items-center gap-1 text-emerald-700 dark:text-emerald-400">
+      <span className="text-positive flex items-center gap-1">
         <ThumbsUp aria-hidden className="size-3" />
         Good fit
       </span>
@@ -28,7 +28,7 @@ const InventoryFooter = ({ review }: { review: ItemReview }) => (
     <span
       className={cn(
         "ml-auto flex items-center gap-1",
-        review.verdict === "sell" && "text-amber-700 dark:text-amber-400"
+        review.verdict === "sell" && "text-warning"
       )}
     >
       {review.verdict === "sell" ? (

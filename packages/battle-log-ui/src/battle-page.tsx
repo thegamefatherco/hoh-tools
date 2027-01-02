@@ -5,13 +5,20 @@ import type {
 import { createTimeline, fromDefense } from "@hoh-tools/battle-log/timeline";
 import type { Timeline } from "@hoh-tools/battle-log/timeline";
 import { ConfirmButton } from "@hoh-tools/equipment-ui/confirm-button";
-import { Segmented } from "@hoh-tools/equipment-ui/controls";
 import {
   readReplay,
   UnknownReplayFormatError,
 } from "@hoh-tools/gamedata/proto/battle-replay";
 import type { BattleReplay } from "@hoh-tools/gamedata/proto/battle-replay";
+import { Alert, AlertTitle } from "@hoh-tools/ui/components/alert";
 import { Button } from "@hoh-tools/ui/components/button";
+import { LoadError, LoadingState } from "@hoh-tools/ui/components/load-state";
+import {
+  Tabs,
+  TabsContent,
+  TabsList,
+  TabsTrigger,
+} from "@hoh-tools/ui/components/tabs";
 import { ArrowLeft, Pin, PinOff } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 
@@ -31,6 +38,9 @@ const VIEW_LABELS: Readonly<Record<View, string>> = {
   replay: "Replay",
   statistics: "Statistics",
 };
+
+/** A view spaces its parts like the page does. */
+const PANEL = "flex flex-col gap-3 text-xs";
 
 type Recording =
   | { problem: string }
@@ -99,32 +109,49 @@ const Details = ({
   return (
     <>
       {recording !== null && "problem" in recording && (
-        <p className="text-destructive" role="alert">
-          {recording.problem}
-        </p>
+        <Alert variant="destructive">
+          <AlertTitle>{recording.problem}</AlertTitle>
+        </Alert>
       )}
       {view === undefined ? (
         recording === null && <NothingKnown mode={summary.mode} />
       ) : (
-        <Segmented
-          label="View"
-          onChange={setPicked}
-          options={views.map((id) => ({ id, label: VIEW_LABELS[id] }))}
+        <Tabs
+          className="gap-3"
+          onValueChange={(next: View) => {
+            setPicked(next);
+          }}
           value={view}
-        />
+        >
+          <TabsList>
+            {views.map((id) => (
+              <TabsTrigger key={id} value={id}>
+                {VIEW_LABELS[id]}
+              </TabsTrigger>
+            ))}
+          </TabsList>
+          {recording !== null && "replay" in recording && (
+            <>
+              <TabsContent className={PANEL} value="replay">
+                <ReplayPlayer
+                  isMirrored={isDefense}
+                  replay={recording.replay}
+                  timeline={recording.timeline}
+                />
+              </TabsContent>
+              <TabsContent className={PANEL} value="statistics">
+                <ReplayStatistics timeline={recording.timeline} />
+              </TabsContent>
+            </>
+          )}
+          <TabsContent className={PANEL} value="recap">
+            <BattleRecap details={details} summary={summary} />
+          </TabsContent>
+          <TabsContent className={PANEL} value="lineups">
+            <LineUps details={details} />
+          </TabsContent>
+        </Tabs>
       )}
-      {recording !== null && "replay" in recording && view === "replay" && (
-        <ReplayPlayer
-          isMirrored={isDefense}
-          replay={recording.replay}
-          timeline={recording.timeline}
-        />
-      )}
-      {recording !== null && "replay" in recording && view === "statistics" && (
-        <ReplayStatistics timeline={recording.timeline} />
-      )}
-      {view === "recap" && <BattleRecap details={details} summary={summary} />}
-      {view === "lineups" && <LineUps details={details} />}
     </>
   );
 };
@@ -132,14 +159,16 @@ const Details = ({
 /** Reads what is known beyond the list; keyed, it reads again when more is known. */
 const LoadedDetails = ({
   loadDetails,
+  onRetry,
   summary,
 }: {
   loadDetails: (id: string) => Promise<BattleDetails | null>;
+  onRetry: () => void;
   summary: BattleSummary;
 }) => {
-  const [details, setDetails] = useState<BattleDetails | "missing" | null>(
-    null
-  );
+  const [details, setDetails] = useState<
+    BattleDetails | "failed" | "missing" | null
+  >(null);
   const { id } = summary;
   useEffect(() => {
     let isActive = true;
@@ -152,7 +181,7 @@ const LoadedDetails = ({
       } catch (error) {
         console.error("[hoh-tools] Could not read a battle", error);
         if (isActive) {
-          setDetails("missing");
+          setDetails("failed");
         }
       }
     };
@@ -162,7 +191,10 @@ const LoadedDetails = ({
     };
   }, [id, loadDetails]);
   if (details === null) {
-    return null;
+    return <LoadingState label="Loading the battle…" />;
+  }
+  if (details === "failed") {
+    return <LoadError onRetry={onRetry} title="Could not read this battle" />;
   }
   return details === "missing" ? (
     <NothingKnown mode={summary.mode} />
@@ -186,6 +218,8 @@ export const BattlePage = ({
   summary: BattleSummary;
 }) => {
   const headingRef = useRef<HTMLHeadingElement>(null);
+  /** Counts the reads, to start over after a failed one. */
+  const [attempt, setAttempt] = useState(0);
   // The battle replaces the list: start at its top, wherever the list was scrolled to.
   useEffect(() => {
     headingRef.current?.focus();
@@ -218,13 +252,13 @@ export const BattlePage = ({
           <ArrowLeft aria-hidden />
         </Button>
         <ResultLabel result={summary.result} />
-        <h3
-          className="min-w-0 text-sm font-semibold outline-none"
+        <h1
+          className="min-w-0 text-base font-semibold outline-none"
           ref={headingRef}
           tabIndex={-1}
         >
           {battleTitle(summary)}
-        </h3>
+        </h1>
         <span className="ml-auto flex items-center gap-1">
           <Button
             onClick={() => {
@@ -246,8 +280,11 @@ export const BattlePage = ({
       </div>
       <p className="text-muted-foreground">{facts.join(" · ")}</p>
       <LoadedDetails
-        key={summary.detail}
+        key={`${summary.detail}-${attempt}`}
         loadDetails={loadDetails}
+        onRetry={() => {
+          setAttempt((current) => current + 1);
+        }}
         summary={summary}
       />
     </>

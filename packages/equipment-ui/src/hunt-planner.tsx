@@ -2,16 +2,19 @@ import { HUNT_TIERS, huntTier } from "@hoh-tools/battles/data";
 import type { HuntTier } from "@hoh-tools/battles/data";
 import type { OwnedItem } from "@hoh-tools/equipment/model";
 import type { EquipmentSnapshot } from "@hoh-tools/equipment/snapshot";
-import { Button } from "@hoh-tools/ui/components/button";
 import {
-  NativeSelect,
-  NativeSelectOption,
-} from "@hoh-tools/ui/components/native-select";
+  Alert,
+  AlertDescription,
+  AlertTitle,
+} from "@hoh-tools/ui/components/alert";
+import { Button } from "@hoh-tools/ui/components/button";
+import { PageHeader } from "@hoh-tools/ui/components/page-header";
 import { Progress } from "@hoh-tools/ui/components/progress";
+import { useServerChoice } from "@hoh-tools/ui/hooks/use-server-choice";
 import { Square, Wand2 } from "lucide-react";
 import { useMemo, useState } from "react";
 
-import { latestServer, NoData } from "./controls.tsx";
+import { NoData } from "./controls.tsx";
 import { timeAgo } from "./format.ts";
 import { huntBattles, isStarted, runningHunt, startAt } from "./hunt-model.ts";
 import type { HuntBattle, StoredHunt } from "./hunt-model.ts";
@@ -19,6 +22,7 @@ import { battleName } from "./hunt-options.ts";
 import { StartPicker, TierPicker } from "./hunt-pickers.tsx";
 import { HuntResults } from "./hunt-results.tsx";
 import type { PlannedBattle } from "./hunt-search.ts";
+import { readTimes, ServerStatus } from "./server-status.tsx";
 import { DEFAULT_PRIORITY, pickableHeroes } from "./team-model.ts";
 import { lastPlannedTier, useHuntPlanner } from "./use-hunt-planner.ts";
 import type { PlannerState } from "./use-hunt-planner.ts";
@@ -82,7 +86,10 @@ const followText = (
 const Status = ({ state }: { state: PlannerState }) => {
   if (state.status === "failed") {
     return (
-      <p className="text-destructive">The search failed: {state.message}</p>
+      <Alert variant="destructive">
+        <AlertTitle>The search failed</AlertTitle>
+        <AlertDescription>{state.message}</AlertDescription>
+      </Alert>
     );
   }
   if (state.status !== "done") {
@@ -103,7 +110,7 @@ const Status = ({ state }: { state: PlannerState }) => {
           : "The best plan found. It is not proven to be the best one."}
       </p>
       {emptySlots > 0 && (
-        <p className="text-amber-700 dark:text-amber-400">
+        <p className="text-warning">
           Too few heroes: {emptySlots} {emptySlots === 1 ? "slot" : "slots"}{" "}
           stay empty. Ambrosia lets an exhausted hero fill one.
         </p>
@@ -253,44 +260,28 @@ export const HuntPlanner = ({
   onOpenTeam: () => void;
   snapshots: Readonly<Record<string, EquipmentSnapshot>>;
 }) => {
-  const [chosenServer, setChosenServer] = useState<string | null>(null);
-  const servers = Object.keys(snapshots).toSorted();
-  const server =
-    chosenServer !== null && Object.hasOwn(snapshots, chosenServer)
-      ? chosenServer
-      : latestServer(snapshots);
+  const { choose, server, servers } = useServerChoice(readTimes(snapshots));
   const snapshot = server === null ? undefined : snapshots[server];
 
   return (
     <div className="@container mx-auto flex w-full max-w-[96rem] flex-col gap-3 p-3 text-xs">
       {server === null || snapshot === undefined ? (
-        <NoData />
+        <>
+          <PageHeader title="Treasure Hunt planner" />
+          <NoData />
+        </>
       ) : (
         <>
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-            {servers.length > 1 && (
-              <NativeSelect
-                aria-label="Server"
-                onChange={(event) => {
-                  setChosenServer(event.target.value);
-                }}
-                size="sm"
-                value={server}
-              >
-                {servers.map((name) => (
-                  <NativeSelectOption key={name} value={name}>
-                    {name}
-                  </NativeSelectOption>
-                ))}
-              </NativeSelect>
-            )}
-            <span className="tabular-nums">
+          <PageHeader title="Treasure Hunt planner">
+            <ServerStatus
+              onChange={choose}
+              server={server}
+              servers={servers}
+              updatedAt={snapshot.updatedAt}
+            >
               {Object.keys(snapshot.heroes).length} heroes
-            </span>
-            <span className="text-muted-foreground">
-              Updated {timeAgo(snapshot.updatedAt)}
-            </span>
-          </div>
+            </ServerStatus>
+          </PageHeader>
           <Planner
             hunts={hunts[server] ?? NO_HUNTS}
             key={server}

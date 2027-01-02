@@ -46,8 +46,7 @@ export const previewSound = async ({ dataUrl }: AlertSound): Promise<void> => {
 };
 
 /** Alerts that used the sound go back to the browser's own: their id then finds nothing. */
-export const deleteSound = async (id: string): Promise<void> => {
+export const deleteSound = async (id: string): Promise<boolean> =>
   await updateSounds((sounds) =>
     Object.fromEntries(Object.entries(sounds).filter(([key]) => key !== id))
   );
-};

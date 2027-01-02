@@ -10,6 +10,7 @@ import {
   EmptyHeader,
   EmptyTitle,
 } from "@hoh-tools/ui/components/empty";
+import { NoMatches } from "@hoh-tools/ui/components/no-matches";
 import { useCallback, useMemo } from "react";
 
 import {
@@ -83,9 +84,13 @@ export const BattleTable = ({
     [joined]
   );
   return rows.length === 0 ? (
-    <p className="text-muted-foreground py-4 text-center">
+    <NoMatches
+      onReset={() => {
+        table.resetColumnFilters(true);
+      }}
+    >
       No battle matches these filters.
-    </p>
+    </NoMatches>
   ) : (
     <OpenBattleContext.Provider value={onOpen}>
       <DataTableVirtual

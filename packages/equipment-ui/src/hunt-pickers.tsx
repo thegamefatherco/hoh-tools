@@ -12,6 +12,7 @@ import {
   ComboboxLabel,
   ComboboxList,
 } from "@hoh-tools/ui/components/combobox";
+import { Field, FieldLabel } from "@hoh-tools/ui/components/field";
 import type { ReactNode } from "react";
 import { useDeferredValue, useId, useMemo, useState } from "react";
 
@@ -84,10 +85,10 @@ export const TierPicker = ({
     [query]
   );
   return (
-    <div className="flex min-w-56 flex-1 flex-col gap-1 @3xl:max-w-80">
-      <label className="text-muted-foreground" htmlFor={id}>
+    <Field className="min-w-56 flex-1 @3xl:max-w-80">
+      <FieldLabel className="text-muted-foreground" htmlFor={id}>
         Tier
-      </label>
+      </FieldLabel>
       <Combobox<HuntTier>
         autoHighlight
         filter={null}
@@ -135,7 +136,7 @@ export const TierPicker = ({
           </ComboboxList>
         </ComboboxContent>
       </Combobox>
-    </div>
+    </Field>
   );
 };
 
@@ -229,10 +230,10 @@ export const StartPicker = ({
   const labelOf = (option: StartOption): string =>
     option === FOLLOW ? followLabel : battleName(option);
   return (
-    <div className="flex min-w-56 flex-1 flex-col gap-1 @3xl:max-w-80">
-      <label className="text-muted-foreground" htmlFor={id}>
+    <Field className="min-w-56 flex-1 @3xl:max-w-80">
+      <FieldLabel className="text-muted-foreground" htmlFor={id}>
         Start at
-      </label>
+      </FieldLabel>
       <Combobox<StartOption>
         autoHighlight
         filter={null}
@@ -290,6 +291,6 @@ export const StartPicker = ({
           </ComboboxList>
         </ComboboxContent>
       </Combobox>
-    </div>
+    </Field>
   );
 };

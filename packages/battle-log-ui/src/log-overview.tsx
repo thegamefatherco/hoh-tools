@@ -2,12 +2,7 @@ import { logStats } from "@hoh-tools/battle-log/log-stats";
 import type { LogStats, WinRate } from "@hoh-tools/battle-log/log-stats";
 import type { BattleSummary } from "@hoh-tools/battle-log/record";
 import { Segmented } from "@hoh-tools/equipment-ui/controls";
-import {
-  Collapsible,
-  CollapsibleContent,
-  CollapsibleTrigger,
-} from "@hoh-tools/ui/components/collapsible";
-import { ChevronDown } from "lucide-react";
+import { CollapsibleSection } from "@hoh-tools/ui/components/collapsible-section";
 import { useMemo, useState } from "react";
 
 import { formatShare, plural } from "./format.ts";
@@ -59,36 +54,26 @@ export const LogOverview = ({
   }
   const rows = stats[grouping].slice(0, MAX_ROWS);
   return (
-    <Collapsible className="border-border border" defaultOpen>
-      <CollapsibleTrigger className="group hover:bg-muted focus-visible:ring-ring/50 flex w-full items-center gap-2 px-3 py-2 text-left font-medium outline-none focus-visible:ring-2">
-        <span>Win rate</span>
-        <span className="text-muted-foreground ml-auto font-normal tabular-nums">
-          {formatShare(shareOf(stats.total))} of{" "}
-          {plural(stats.total.battles, "battle")}
-        </span>
-        <ChevronDown
-          aria-hidden
-          className="text-muted-foreground size-4 shrink-0 transition-transform group-data-panel-open:rotate-180 motion-reduce:transition-none"
-        />
-      </CollapsibleTrigger>
-      <CollapsibleContent className="border-border grid gap-3 border-t p-3">
-        <Segmented
-          label="Compare"
-          onChange={setGrouping}
-          options={GROUPINGS}
-          value={grouping}
-        />
-        <ul className="grid gap-1.5">
-          {rows.map((rate) => (
-            <WinRow key={rate.key} rate={rate} />
-          ))}
-        </ul>
-        {stats[grouping].length > MAX_ROWS && (
-          <p className="text-muted-foreground">
-            The {MAX_ROWS} you met most often, of {stats[grouping].length}.
-          </p>
-        )}
-      </CollapsibleContent>
-    </Collapsible>
+    <CollapsibleSection
+      meta={`${formatShare(shareOf(stats.total))} of ${plural(stats.total.battles, "battle")}`}
+      title="Win rate"
+    >
+      <Segmented
+        label="Compare"
+        onChange={setGrouping}
+        options={GROUPINGS}
+        value={grouping}
+      />
+      <ul className="grid gap-1.5">
+        {rows.map((rate) => (
+          <WinRow key={rate.key} rate={rate} />
+        ))}
+      </ul>
+      {stats[grouping].length > MAX_ROWS && (
+        <p className="text-muted-foreground">
+          The {MAX_ROWS} you met most often, of {stats[grouping].length}.
+        </p>
+      )}
+    </CollapsibleSection>
   );
 };

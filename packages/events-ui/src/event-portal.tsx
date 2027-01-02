@@ -83,7 +83,7 @@ export const EventPortal = ({
   <section aria-label="Portals" className="grid gap-2">
     {promotions.length > 0 && (
       <div>
-        <h3 className="pb-1 font-medium">Featured in the portal</h3>
+        <h3 className="pb-1 text-sm font-medium">Featured in the portal</h3>
         <ul>
           {promotions.map((promotion) => (
             <Promotion
@@ -111,7 +111,7 @@ export const EventPortal = ({
     ))}
     {pullPoints.length > 0 && (
       <div>
-        <h3 className="pb-1 font-medium">Points for one pull</h3>
+        <h3 className="pb-1 text-sm font-medium">Points for one pull</h3>
         <ul>
           {pullPoints.map(({ names, points }) => (
             <li

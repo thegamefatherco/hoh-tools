@@ -18,6 +18,7 @@ import {
 import type { VirtualOptionProps } from "@hoh-tools/ui/components/virtual-combobox";
 import { cn } from "@hoh-tools/ui/lib/utils";
 import { useDeferredValue, useMemo, useState } from "react";
+import type { Ref } from "react";
 
 import { TYPED_REASONS } from "./controls.tsx";
 import { heroSearchText } from "./filters.ts";
@@ -99,6 +100,7 @@ export const HeroCombobox = ({
   disabledNote,
   heroes,
   id,
+  inputRef,
   inputValue,
   label,
   onChange,
@@ -113,6 +115,7 @@ export const HeroCombobox = ({
   disabledNote?: string;
   heroes: readonly OwnedHero[];
   id?: string;
+  inputRef?: Ref<HTMLInputElement>;
   inputValue?: string;
   label: string;
   onChange: (hero: OwnedHero | null) => void;
@@ -156,6 +159,7 @@ export const HeroCombobox = ({
         className={cn("w-full", className)}
         id={id}
         placeholder={value === null ? placeholder : heroName(value.id)}
+        ref={inputRef}
         showClear={search !== "" || value !== null}
       />
       <ComboboxContent className="min-w-80">

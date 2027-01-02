@@ -8,12 +8,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@hoh-tools/ui/components/card";
-import {
-  Collapsible,
-  CollapsibleContent,
-  CollapsibleTrigger,
-} from "@hoh-tools/ui/components/collapsible";
-import { ChevronDown } from "lucide-react";
+import { CollapsibleSection } from "@hoh-tools/ui/components/collapsible-section";
 import type { ReactNode } from "react";
 
 import { DeductionList } from "./deduction-list";
@@ -42,7 +37,7 @@ const Section = ({
   title: string;
 }) => (
   <section className="grid gap-2">
-    <h3 className="text-muted-foreground text-xs font-medium">{title}</h3>
+    <h3 className="text-sm font-medium">{title}</h3>
     {children}
   </section>
 );
@@ -72,12 +67,12 @@ const Moves = ({
 };
 
 const HowItWorks = () => (
-  <Collapsible>
-    <CollapsibleTrigger className="group border-border hover:bg-muted focus-visible:border-ring focus-visible:ring-ring/50 flex w-full items-center justify-between gap-2 border px-2.5 py-2 text-left text-xs font-medium outline-none focus-visible:ring-2">
-      How the recommendation is worked out
-      <ChevronDown className="size-4 transition-transform group-data-panel-open:rotate-180 motion-reduce:transition-none" />
-    </CollapsibleTrigger>
-    <CollapsibleContent className="border-border text-muted-foreground grid gap-2 border border-t-0 p-2.5 text-xs/relaxed">
+  <CollapsibleSection
+    defaultOpen={false}
+    heading="h3"
+    title="How the recommendation is worked out"
+  >
+    <div className="text-muted-foreground grid gap-2 text-xs/relaxed">
       <p>
         The solver keeps every combination of wants that still fits all the
         colours you entered. Each of them is equally likely, so the chance to
@@ -115,8 +110,8 @@ const HowItWorks = () => (
           from your own age.
         </li>
       </ul>
-    </CollapsibleContent>
-  </Collapsible>
+    </div>
+  </CollapsibleSection>
 );
 
 export const AnalysisPanel = ({
@@ -139,7 +134,7 @@ export const AnalysisPanel = ({
     <Card>
       <CardHeader>
         <CardTitle>
-          <h2>Analysis</h2>
+          <h2 className="text-base font-semibold">Analysis</h2>
         </CardTitle>
       </CardHeader>
       <CardContent className="grid gap-4">

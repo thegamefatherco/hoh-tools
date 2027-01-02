@@ -6,6 +6,13 @@ import {
   CollapsibleContent,
   CollapsibleTrigger,
 } from "@hoh-tools/ui/components/collapsible";
+import {
+  Field,
+  FieldGroup,
+  FieldLabel,
+  FieldLegend,
+  FieldSet,
+} from "@hoh-tools/ui/components/field";
 import { Label } from "@hoh-tools/ui/components/label";
 import { Switch } from "@hoh-tools/ui/components/switch";
 import { BellRing, ChevronDown } from "lucide-react";
@@ -63,11 +70,13 @@ const BuildingTypes = ({
 }) => {
   const id = useId();
   return (
-    <fieldset className="grid gap-1.5">
-      <legend className="text-muted-foreground mb-1.5">Buildings</legend>
-      <div className="grid grid-cols-2 gap-2">
+    <FieldSet>
+      <FieldLegend className="text-muted-foreground" variant="label">
+        Buildings
+      </FieldLegend>
+      <FieldGroup className="grid grid-cols-2 gap-2">
         {PRODUCERS.map(([type, name]) => (
-          <span className="flex items-center gap-2" key={type}>
+          <Field key={type} orientation="horizontal">
             <Checkbox
               checked={!muted.includes(type)}
               id={`${id}-${type}`}
@@ -75,11 +84,11 @@ const BuildingTypes = ({
                 onChange(type, !isOn);
               }}
             />
-            <Label htmlFor={`${id}-${type}`}>{name}</Label>
-          </span>
+            <FieldLabel htmlFor={`${id}-${type}`}>{name}</FieldLabel>
+          </Field>
         ))}
-      </div>
-    </fieldset>
+      </FieldGroup>
+    </FieldSet>
   );
 };
 
@@ -132,7 +141,7 @@ const AlertEditor = ({
   const rule = resolveRule(settings, id);
   const end = atTheEnd(definition);
   return (
-    <div className="grid gap-3 border-t p-2 text-xs">
+    <FieldGroup className="gap-4 border-t p-3 text-xs">
       <div className="flex flex-wrap gap-x-4 gap-y-3">
         {(timing === "amount" || timing === "before") && (
           <WhenField
@@ -177,7 +186,7 @@ const AlertEditor = ({
         values={sampleValues(settings, id)}
       />
       <TestButton id={id} />
-    </div>
+    </FieldGroup>
   );
 };
 
@@ -205,7 +214,6 @@ export const AlertRow = ({
               onCheckedChange={(isOn) => {
                 void changeRule(id, { isOn });
               }}
-              className="w-fit"
             />
           )}
           <span className="grid min-w-0 flex-1 gap-0.5">

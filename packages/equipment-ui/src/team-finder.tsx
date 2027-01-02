@@ -1,8 +1,14 @@
 import type { Battle } from "@hoh-tools/battles/data";
 import type { OwnedHero, OwnedItem } from "@hoh-tools/equipment/model";
+import {
+  Alert,
+  AlertDescription,
+  AlertTitle,
+} from "@hoh-tools/ui/components/alert";
 import { Button } from "@hoh-tools/ui/components/button";
 import { Checkbox } from "@hoh-tools/ui/components/checkbox";
 import { Label } from "@hoh-tools/ui/components/label";
+import { Spinner } from "@hoh-tools/ui/components/spinner";
 import { Check, Square, Wand2 } from "lucide-react";
 import { useId } from "react";
 
@@ -174,16 +180,7 @@ export const TeamFinder = ({
       className="border-border flex flex-col gap-2 border p-3"
     >
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-        <Button
-          disabled={isFull}
-          onClick={isRunning ? stop : start}
-          size="sm"
-          title={
-            isFull
-              ? "Every slot has a hero: empty one, or don't keep them"
-              : undefined
-          }
-        >
+        <Button disabled={isFull} onClick={isRunning ? stop : start} size="sm">
           {isRunning ? (
             <Square aria-hidden data-icon="inline-start" />
           ) : (
@@ -208,14 +205,28 @@ export const TeamFinder = ({
           title="At least one Defender and one Healer or Supporter, where the battle allows it"
         />
       </div>
+      {isFull && (
+        <p>
+          Every slot has a hero. Empty one, or turn off “Keep heroes I placed”,
+          to search again.
+        </p>
+      )}
       <p className="text-muted-foreground">
         Estimated from the game&apos;s hero tiers, levels, colours and your
         gear. It doesn&apos;t simulate the battle or hero synergies.
       </p>
       <div aria-live="polite" className="flex flex-col gap-2">
-        {isRunning && <p>Trying teams…</p>}
+        {isRunning && (
+          <p className="flex items-center gap-2">
+            <Spinner aria-hidden className="motion-reduce:animate-none" />
+            Trying teams…
+          </p>
+        )}
         {state.status === "failed" && (
-          <p className="text-destructive">The search failed: {state.message}</p>
+          <Alert variant="destructive">
+            <AlertTitle>The search failed</AlertTitle>
+            <AlertDescription>{state.message}</AlertDescription>
+          </Alert>
         )}
         {state.status === "done" && (
           <Results

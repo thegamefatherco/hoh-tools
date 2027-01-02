@@ -1,34 +1,40 @@
 import { serializeState } from "@hoh-tools/city-layout/setup";
 import type { SavedState } from "@hoh-tools/city-layout/setup";
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+} from "@hoh-tools/ui/components/alert-dialog";
 import { Button } from "@hoh-tools/ui/components/button";
 import {
   Dialog,
   DialogBody,
-  DialogClose,
   DialogContent,
   DialogDescription,
   DialogFooter,
   DialogHeader,
   DialogTitle,
-  DialogTrigger,
 } from "@hoh-tools/ui/components/dialog";
 import { Textarea } from "@hoh-tools/ui/components/textarea";
 import { useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 
-export const ModelNotesDialog = () => (
-  <Dialog>
-    <DialogTrigger
-      render={
-        <Button
-          size="sm"
-          title="How the numbers are calculated"
-          variant="outline"
-        />
-      }
-    >
-      Model notes
-    </DialogTrigger>
+/** Closing is all these dialogs report: they are only rendered while open. */
+const closesWith =
+  (onClose: () => void) =>
+  (isOpen: boolean): void => {
+    if (!isOpen) {
+      onClose();
+    }
+  };
+
+export const ModelNotesDialog = ({ onClose }: { onClose: () => void }) => (
+  <Dialog onOpenChange={closesWith(onClose)} open>
     <DialogContent className="max-h-[85svh] grid-rows-[auto_minmax(0,1fr)] sm:max-w-lg">
       <DialogHeader>
         <DialogTitle>How the numbers are calculated</DialogTitle>
@@ -96,15 +102,16 @@ export const ModelNotesDialog = () => (
 );
 
 export const SaveLoadDialog = ({
+  onClose,
   onLoad,
   state,
 }: {
+  onClose: () => void;
   /** Returns an error message, or null when the setup was loaded. */
   onLoad: (text: string) => string | null;
   state: SavedState;
 }) => {
-  const [open, setOpen] = useState(false);
-  const [text, setText] = useState("");
+  const [text, setText] = useState(() => serializeState(state));
   const [message, setMessage] = useState<{
     error: boolean;
     text: string;
@@ -115,7 +122,7 @@ export const SaveLoadDialog = ({
   const apply = (value: string): void => {
     const error = onLoad(value);
     if (error === null) {
-      setOpen(false);
+      onClose();
     } else {
       setMessage({ error: true, text: `Could not read setup: ${error}` });
     }
@@ -148,19 +155,7 @@ export const SaveLoadDialog = ({
   };
 
   return (
-    <Dialog
-      onOpenChange={(next) => {
-        setOpen(next);
-        if (next) {
-          setText(serializeState(state));
-          setMessage(null);
-        }
-      }}
-      open={open}
-    >
-      <DialogTrigger render={<Button size="sm" variant="outline" />}>
-        Save / load
-      </DialogTrigger>
+    <Dialog onOpenChange={closesWith(onClose)} open>
       <DialogContent className="sm:max-w-lg">
         <DialogHeader>
           <DialogTitle>Save / load setup</DialogTitle>
@@ -227,40 +222,38 @@ export const SaveLoadDialog = ({
   );
 };
 
+/** Asks once more, naming what is lost. */
 export const ResetDialog = ({
-  onResetAll,
-  onResetCity,
+  confirmLabel,
+  description,
+  onClose,
+  onConfirm,
+  title,
 }: {
-  onResetAll: () => void;
-  onResetCity: () => void;
+  confirmLabel: string;
+  description: string;
+  onClose: () => void;
+  onConfirm: () => void;
+  title: string;
 }) => (
-  <Dialog>
-    <DialogTrigger render={<Button size="sm" variant="destructive" />}>
-      Reset
-    </DialogTrigger>
-    <DialogContent>
-      <DialogHeader>
-        <DialogTitle>Reset</DialogTitle>
-        <DialogDescription>
-          This can't be undone (copy your setup from Save / load first if you
-          want a backup).
-        </DialogDescription>
-      </DialogHeader>
-      <DialogFooter>
-        <DialogClose render={<Button variant="outline" />}>Cancel</DialogClose>
-        <DialogClose
-          onClick={onResetAll}
-          render={<Button variant="destructive" />}
+  <AlertDialog onOpenChange={closesWith(onClose)} open>
+    <AlertDialogContent>
+      <AlertDialogHeader>
+        <AlertDialogTitle>{title}</AlertDialogTitle>
+        <AlertDialogDescription>{description}</AlertDialogDescription>
+      </AlertDialogHeader>
+      <AlertDialogFooter>
+        <AlertDialogCancel>Cancel</AlertDialogCancel>
+        <AlertDialogAction
+          onClick={() => {
+            onConfirm();
+            onClose();
+          }}
+          variant="destructive"
         >
-          Reset all cities
-        </DialogClose>
-        <DialogClose
-          onClick={onResetCity}
-          render={<Button variant="destructive" />}
-        >
-          Reset this city
-        </DialogClose>
-      </DialogFooter>
-    </DialogContent>
-  </Dialog>
+          {confirmLabel}
+        </AlertDialogAction>
+      </AlertDialogFooter>
+    </AlertDialogContent>
+  </AlertDialog>
 );

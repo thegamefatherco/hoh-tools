@@ -4,6 +4,7 @@ import type { HeroPlan, PlanOverrides } from "@hoh-tools/equipment/relevance";
 import type { StatMode } from "@hoh-tools/equipment/stats";
 import { DataTableListToolbar } from "@hoh-tools/ui/components/data-table/data-table-list-toolbar";
 import { DataTableVirtual } from "@hoh-tools/ui/components/data-table/data-table-virtual";
+import { NoMatches } from "@hoh-tools/ui/components/no-matches";
 import { useDataTable } from "@hoh-tools/ui/hooks/use-data-table";
 import {
   facetCounts,
@@ -140,9 +141,13 @@ export const HeroesPanel = ({
         {visibleCount} of {rows.length} heroes
       </p>
       {visibleCount === 0 ? (
-        <p className="text-muted-foreground py-4 text-center">
+        <NoMatches
+          onReset={() => {
+            table.resetColumnFilters(true);
+          }}
+        >
           No hero matches these filters.
-        </p>
+        </NoMatches>
       ) : (
         <SelectHeroContext.Provider value={onSelect}>
           <DataTableVirtual

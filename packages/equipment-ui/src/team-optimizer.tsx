@@ -1,22 +1,20 @@
 import type { OwnedHero, OwnedItem } from "@hoh-tools/equipment/model";
 import type { EquipmentSnapshot } from "@hoh-tools/equipment/snapshot";
 import { Button } from "@hoh-tools/ui/components/button";
-import {
-  NativeSelect,
-  NativeSelectOption,
-} from "@hoh-tools/ui/components/native-select";
+import { PageHeader } from "@hoh-tools/ui/components/page-header";
+import { useServerChoice } from "@hoh-tools/ui/hooks/use-server-choice";
 import { Eraser } from "lucide-react";
 import { useMemo, useState } from "react";
 
 import { BattlePicker } from "./battle-picker.tsx";
-import { latestServer, MODES, NoData, Segmented } from "./controls.tsx";
+import { MODES, NoData, Segmented } from "./controls.tsx";
 import { EncounterSummary } from "./encounter-summary.tsx";
 import { EquipStatus } from "./equip-controls.tsx";
-import { timeAgo } from "./format.ts";
 import type { GameActions } from "./game-actions.ts";
 import { GameNotice } from "./game-notice.tsx";
 import { LaneSlots } from "./lane-slots.tsx";
 import { TakingOption, TuningToggles } from "./optimizer-options.tsx";
+import { readTimes, ServerStatus } from "./server-status.tsx";
 import { TeamFinder } from "./team-finder.tsx";
 import {
   pickableHeroes,
@@ -30,7 +28,7 @@ import {
 import type { SlotPick } from "./team-model.ts";
 import { TeamResults } from "./team-results.tsx";
 import { useEquipRun } from "./use-equip-run.ts";
-import { handedOverServer, useTeamSetup } from "./use-team-setup.ts";
+import { useTeamSetup } from "./use-team-setup.ts";
 
 /** Without `actions`, the recommended gear can be looked at but not equipped. */
 export const TeamOptimizer = ({
@@ -40,12 +38,7 @@ export const TeamOptimizer = ({
   actions?: GameActions;
   snapshots: Readonly<Record<string, EquipmentSnapshot>>;
 }) => {
-  const [chosenServer, setChosenServer] = useState(handedOverServer);
-  const servers = Object.keys(snapshots).toSorted();
-  const server =
-    chosenServer !== null && Object.hasOwn(snapshots, chosenServer)
-      ? chosenServer
-      : latestServer(snapshots);
+  const { choose, server, servers } = useServerChoice(readTimes(snapshots));
   const snapshot = server === null ? undefined : snapshots[server];
   const [setup, update] = useTeamSetup(server);
   /** The server whose game tab is behind after equipping from here. */
@@ -91,7 +84,8 @@ export const TeamOptimizer = ({
 
   if (snapshot === undefined) {
     return (
-      <div className="mx-auto w-full max-w-[96rem] p-3 text-xs">
+      <div className="mx-auto flex w-full max-w-[96rem] flex-col gap-3 p-3 text-xs">
+        <PageHeader title="Team optimizer" />
         <NoData />
       </div>
     );
@@ -99,41 +93,32 @@ export const TeamOptimizer = ({
 
   return (
     <div className="@container mx-auto flex w-full max-w-[96rem] flex-col gap-3 p-3 text-xs">
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-        {servers.length > 1 && server !== null && (
-          <NativeSelect
-            aria-label="Server"
-            disabled={isEquipping}
-            onChange={(event) => {
-              setChosenServer(event.target.value);
-            }}
-            size="sm"
-            value={server}
-          >
-            {servers.map((name) => (
-              <NativeSelectOption key={name} value={name}>
-                {name}
-              </NativeSelectOption>
-            ))}
-          </NativeSelect>
-        )}
-        <span className="tabular-nums">
+      <PageHeader
+        actions={
+          <>
+            <span className="text-muted-foreground">Score gear</span>
+            <Segmented
+              label="Scoring"
+              onChange={(mode) => {
+                update((current) => ({ ...current, mode }));
+              }}
+              options={MODES}
+              value={setup.mode}
+            />
+          </>
+        }
+        title="Team optimizer"
+      >
+        <ServerStatus
+          disabled={isEquipping}
+          onChange={choose}
+          server={server}
+          servers={servers}
+          updatedAt={snapshot.updatedAt}
+        >
           {items.length} items · {pickable.length} heroes
-        </span>
-        <span className="text-muted-foreground">
-          Updated {timeAgo(snapshot.updatedAt)}
-        </span>
-        <span className="ml-auto">
-          <Segmented
-            label="Scoring"
-            onChange={(mode) => {
-              update((current) => ({ ...current, mode }));
-            }}
-            options={MODES}
-            value={setup.mode}
-          />
-        </span>
-      </div>
+        </ServerStatus>
+      </PageHeader>
       <BattlePicker
         difficulty={setup.difficulty}
         onDifficultyChange={(difficulty) => {

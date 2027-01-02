@@ -4,6 +4,7 @@ import { ALERT_DEFINITIONS } from "./alert-definitions";
 import { renderTemplate, unknownPlaceholders } from "./alert-template";
 import {
   alertContent,
+  alertsWithSound,
   DEFAULT_ALERT_SETTINGS,
   leadTimesOf,
   resolveRule,
@@ -144,4 +145,17 @@ describe("migrateSettings", () => {
       DEFAULT_ALERT_SETTINGS
     );
   });
+});
+
+test("counts the alerts that play a sound: on, by their own choice or their group's", () => {
+  const sounding = settings({
+    groups: { cities: { soundId: "bell" } },
+    rules: {
+      building: { isOn: true },
+      expansion: { isOn: true, soundId: null },
+      production: { isOn: false },
+    },
+  });
+  expect(alertsWithSound(sounding, "bell")).toBe(1);
+  expect(alertsWithSound(sounding, "other")).toBe(0);
 });

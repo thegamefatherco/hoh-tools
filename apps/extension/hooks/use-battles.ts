@@ -1,36 +1,17 @@
 import type { BattleSummary } from "@hoh-tools/battle-log/record";
-import { useEffect, useState } from "react";
 
 import { listBattles, watchBattles } from "@/lib/battles/battle-store";
+import type { StoredSource } from "@/lib/loadable";
 
-/** The battle log, kept current as the game plays; undefined until it has loaded. */
-export const useBattles = (): readonly BattleSummary[] | undefined => {
-  const [battles, setBattles] = useState<readonly BattleSummary[]>();
+import { useStored } from "./use-stored";
+import type { Stored } from "./use-stored";
 
-  useEffect(() => {
-    let isActive = true;
-    const load = async (): Promise<void> => {
-      try {
-        const loaded = await listBattles();
-        if (isActive) {
-          setBattles(loaded);
-        }
-      } catch (error) {
-        console.error("[hoh-tools] Could not read the battle log", error);
-        if (isActive) {
-          setBattles([]);
-        }
-      }
-    };
-    void load();
-    const unwatch = watchBattles(() => {
-      void load();
-    });
-    return () => {
-      isActive = false;
-      unwatch();
-    };
-  }, []);
-
-  return battles;
+const SOURCE: StoredSource<readonly BattleSummary[]> = {
+  label: "the battle log",
+  read: listBattles,
+  watch: (_onValue, onStale) => watchBattles(onStale),
 };
+
+/** The battle log, kept current as the game plays. */
+export const useBattles = (): Stored<readonly BattleSummary[]> =>
+  useStored(SOURCE);

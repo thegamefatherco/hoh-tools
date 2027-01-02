@@ -1,3 +1,9 @@
+import {
+  Alert,
+  AlertDescription,
+  AlertTitle,
+} from "@hoh-tools/ui/components/alert";
+import { PageHeader } from "@hoh-tools/ui/components/page-header";
 import { useState } from "react";
 
 import { GuideList } from "./guide-list.tsx";
@@ -19,11 +25,18 @@ export const HeroGuides = () => {
 
   return (
     <div className="@container mx-auto flex w-full max-w-[96rem] flex-col gap-3 p-3 text-xs">
+      <PageHeader
+        description="Your own builds and guides, for every hero of the game."
+        title="Builds"
+      />
       {saveFailed && (
-        <p className="text-destructive" role="alert">
-          Your last change could not be saved: the browser&apos;s storage is
-          full or blocked. Export your builds before closing this page.
-        </p>
+        <Alert variant="destructive">
+          <AlertTitle>Your last change could not be saved</AlertTitle>
+          <AlertDescription>
+            The browser&apos;s storage is full or blocked. Export your builds
+            before closing this page.
+          </AlertDescription>
+        </Alert>
       )}
       {open === null || guide === undefined ? (
         <GuideList

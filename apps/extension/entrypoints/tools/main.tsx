@@ -1,7 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 
-import { ToolShell } from "@/components/tool-shell";
+import { TabShell } from "@/components/tab-shell";
 
 import "../sidepanel/style.css";
 
@@ -12,6 +12,6 @@ if (root === null) {
 
 createRoot(root).render(
   <StrictMode>
-    <ToolShell mode="tab" />
+    <TabShell />
   </StrictMode>
 );

@@ -1,7 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 
-import { ToolShell } from "@/components/tool-shell";
+import { PanelShell } from "@/components/panel-shell";
 
 import "./style.css";
 
@@ -12,6 +12,6 @@ if (root === null) {
 
 createRoot(root).render(
   <StrictMode>
-    <ToolShell mode="panel" />
+    <PanelShell />
   </StrictMode>
 );

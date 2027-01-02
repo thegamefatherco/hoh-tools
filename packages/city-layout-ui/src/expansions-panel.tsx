@@ -7,10 +7,10 @@ import {
 } from "@hoh-tools/city-layout/geometry";
 import type { CitySetup } from "@hoh-tools/city-layout/setup";
 import { Button } from "@hoh-tools/ui/components/button";
+import { CollapsibleSection } from "@hoh-tools/ui/components/collapsible-section";
 import { useMemo, useRef, useState } from "react";
 import type { Dispatch, PointerEvent } from "react";
 
-import { PanelSection } from "./panel-section";
 import { setExpansion, setUnlocked } from "./state";
 import type { Action } from "./state";
 
@@ -157,7 +157,7 @@ export const ExpansionsPanel = ({
   }, [city, H, size, x0, y0]);
 
   return (
-    <PanelSection
+    <CollapsibleSection
       meta={`${unlocked.size} / ${city.exp.length} · ${tiles} tiles`}
       title="Expansions"
     >
@@ -332,6 +332,6 @@ export const ExpansionsPanel = ({
         toggle them. Hatched = blocker plot, blue = water, pink = city culture
         area, outline = fixed building placed with that expansion.
       </p>
-    </PanelSection>
+    </CollapsibleSection>
   );
 };

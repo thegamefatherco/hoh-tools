@@ -4,12 +4,12 @@ import { spaceSummary } from "@hoh-tools/city-layout/input";
 import { addToInventory, limitViolations } from "@hoh-tools/city-layout/setup";
 import type { CitySetup } from "@hoh-tools/city-layout/setup";
 import { Alert, AlertDescription } from "@hoh-tools/ui/components/alert";
+import { CollapsibleSection } from "@hoh-tools/ui/components/collapsible-section";
 import { TriangleAlert } from "lucide-react";
 import type { Dispatch } from "react";
 
 import { BuildingPicker } from "./building-picker";
 import { InventoryList } from "./inventory-list";
-import { PanelSection } from "./panel-section";
 import { setInventory } from "./state";
 import type { Action } from "./state";
 import { nameOf } from "./use-city-layout";
@@ -88,7 +88,10 @@ export const BuildingsPanel = ({
   };
 
   return (
-    <PanelSection meta={`${input.items.length} buildings`} title="Buildings">
+    <CollapsibleSection
+      meta={`${input.items.length} buildings`}
+      title="Buildings"
+    >
       <BuildingPicker city={city} inventory={setup.inv} onAdd={add} />
       <InventoryList
         city={city}
@@ -103,6 +106,6 @@ export const BuildingsPanel = ({
         per row (needed for evolving buildings). Drag the handles to reorder the
         list; the order is only for you and doesn't change the optimization.
       </p>
-    </PanelSection>
+    </CollapsibleSection>
   );
 };

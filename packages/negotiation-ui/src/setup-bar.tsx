@@ -7,9 +7,9 @@ import type { Difficulty } from "@hoh-tools/negotiation/data";
 import { formatCount } from "@hoh-tools/negotiation/format";
 import { Button } from "@hoh-tools/ui/components/button";
 import { ComboboxItem } from "@hoh-tools/ui/components/combobox";
-import { Label } from "@hoh-tools/ui/components/label";
+import { Field, FieldLabel } from "@hoh-tools/ui/components/field";
 import { cn } from "@hoh-tools/ui/lib/utils";
-import type { Dispatch, ReactNode } from "react";
+import type { Dispatch } from "react";
 import { useMemo } from "react";
 
 import {
@@ -21,23 +21,6 @@ import {
 import type { DifficultyOdds } from "./encounter-list";
 import { SearchCombobox } from "./search-combobox";
 import type { Action, Game, Setup } from "./session";
-
-const Field = ({
-  children,
-  id,
-  label,
-}: {
-  children: ReactNode;
-  id: string;
-  label: string;
-}) => (
-  <div className="grid gap-1.5">
-    <Label className="text-muted-foreground" htmlFor={id}>
-      {label}
-    </Label>
-    {children}
-  </div>
-);
 
 const AGES: readonly number[] = AGE_LABELS.map((_, age) => age);
 
@@ -105,7 +88,13 @@ export const SetupBar = ({
   return (
     <div className="grid gap-2">
       <div className="flex flex-wrap items-end gap-3">
-        <Field id="negotiation-difficulty" label="Difficulty">
+        <Field className="w-auto">
+          <FieldLabel
+            className="text-muted-foreground"
+            htmlFor="negotiation-difficulty"
+          >
+            Difficulty
+          </FieldLabel>
           <SearchCombobox<Difficulty>
             className="min-w-52"
             contentClassName="min-w-96"
@@ -136,7 +125,13 @@ export const SetupBar = ({
           />
         </Field>
 
-        <Field id="negotiation-age" label="Your age">
+        <Field className="w-auto">
+          <FieldLabel
+            className="text-muted-foreground"
+            htmlFor="negotiation-age"
+          >
+            Your age
+          </FieldLabel>
           <SearchCombobox<number>
             className="min-w-40"
             contentClassName="min-w-80"
@@ -163,7 +158,13 @@ export const SetupBar = ({
           />
         </Field>
 
-        <Field id="negotiation-encounter" label="Negotiation">
+        <Field className="w-auto">
+          <FieldLabel
+            className="text-muted-foreground"
+            htmlFor="negotiation-encounter"
+          >
+            Negotiation
+          </FieldLabel>
           <EncounterSelect
             encounterKey={setup.encounterKey}
             id="negotiation-encounter"

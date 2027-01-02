@@ -6,7 +6,10 @@ import { withoutPast, withReminder } from "./reminder-schedule";
 import type { EventReminder } from "./reminder-schedule";
 import { eventRemindersItem } from "./storage";
 
-/** Changes the player's reminders, from any of the extension's pages. */
+/**
+ * Changes the player's reminders, from any of the extension's pages. Changes resolve to whether they
+ * were saved.
+ */
 
 const updateReminders = createQueuedUpdater<readonly EventReminder[]>(
   eventRemindersItem,
@@ -18,19 +21,17 @@ export const changeReminder = async (
   server: string,
   event: { id: string; title: string },
   choice: ReminderChoice | null
-): Promise<void> => {
+): Promise<boolean> =>
   await updateReminders((reminders) =>
     withReminder(reminders, server, event, choice, Date.now())
   );
-};
 
 export const removeReminder = async ({
   eventId,
   server,
   title,
-}: EventReminder): Promise<void> => {
+}: EventReminder): Promise<boolean> =>
   await changeReminder(server, { id: eventId, title }, null);
-};
 
 export const removePastReminders = async (
   servers: StoredEvents

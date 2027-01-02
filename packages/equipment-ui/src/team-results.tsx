@@ -75,7 +75,7 @@ const MemberResult = ({
             size={ICON_SIZE}
             title={classLabel(def?.class ?? "")}
           />
-          <h3 className="font-semibold">{heroName(plan.heroId)}</h3>
+          <h3 className="text-sm font-medium">{heroName(plan.heroId)}</h3>
         </span>
         {twoLanes && (
           <span className="text-muted-foreground">Lane {member.lane + 1}</span>
@@ -88,7 +88,7 @@ const MemberResult = ({
         </span>
         {build.gain > 0 && (
           <span
-            className="text-emerald-700 tabular-nums dark:text-emerald-400"
+            className="text-positive tabular-nums"
             title="Over what the hero wears now, with this hero's stat priorities and the encounter tuning"
           >
             {formatGain(build.gain, build.gainRatio)}
@@ -157,6 +157,7 @@ export const TeamResults = ({
   return (
     <div className="flex flex-col gap-3">
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+        <h2 className="text-base font-semibold">Best gear</h2>
         <span className="font-medium tabular-nums">
           Team fit {formatFit(totalWeight > 0 ? plan.total / totalWeight : 0)}
         </span>
@@ -164,7 +165,7 @@ export const TeamResults = ({
           Weighted by item priority; no item is used twice.
         </span>
         {!plan.exact && (
-          <span className="text-amber-700 dark:text-amber-400">
+          <span className="text-warning">
             Search capped: this plan is very good but not proven best.
           </span>
         )}

@@ -1,26 +1,27 @@
 import { compareCategories } from "@hoh-tools/city-layout/data";
 import { weightOf } from "@hoh-tools/city-layout/input";
 import { Alert, AlertDescription } from "@hoh-tools/ui/components/alert";
+import { Field, FieldLabel } from "@hoh-tools/ui/components/field";
+import { PageHeader } from "@hoh-tools/ui/components/page-header";
 import { ScrollArea } from "@hoh-tools/ui/components/scroll-area";
 import { TooltipProvider } from "@hoh-tools/ui/components/tooltip";
 import { useId } from "react";
 
 import { BuildingsPanel } from "./buildings-panel";
 import { CityPicker } from "./city-picker";
-import { ModelNotesDialog, ResetDialog, SaveLoadDialog } from "./dialogs";
 import { ExpansionsPanel } from "./expansions-panel";
 import { GameSyncBanner } from "./game-sync-banner";
 import { LayoutMap } from "./layout-map";
+import { MoreMenu } from "./more-menu";
 import { ObjectivePanel } from "./objective-panel";
 import type { OptimizerWorker } from "./optimizer-client";
 import { PresetsDialog } from "./presets-dialog";
+import { RunBar } from "./run-bar";
 import { StatChips } from "./stat-chips";
 import { useCityLayout } from "./use-city-layout";
 import { useGameImport } from "./use-game-import";
 import type { GameCities } from "./use-game-import";
 import { usePresets } from "./use-presets";
-
-const PERCENT = 100;
 
 /**
  * The optimizer page (client-only). `createWorker` must be module-level; `gameCities` comes
@@ -76,6 +77,8 @@ export const CityLayoutOptimizer = ({
   } else if (reports.length === 0) {
     placeholder = "Nothing in this layout benefits from culture";
   }
+  /** The map shows a finished layout the search can go on from. */
+  const canContinue = evaluation.kind === "ready" && !layout.isPreview;
   const legendCategories = Object.keys(input.norm)
     .filter(weighted)
     .toSorted(compareCategories);
@@ -85,30 +88,9 @@ export const CityLayoutOptimizer = ({
       <div className="@container mx-auto w-full max-w-[96rem] px-4">
         {/* With two columns it fills the page exactly (100cqh), and each column scrolls on its own. */}
         <div className="flex flex-col gap-4 py-4 @4xl:h-[100cqh]">
-          <header className="grid gap-3">
-            <div className="grid gap-1">
-              <h1 className="text-lg font-semibold">City layout optimizer</h1>
-              <p className="text-muted-foreground text-xs">
-                Place your buildings where culture boosts the resources you care
-                about most. Results are good, not provably optimal.
-              </p>
-            </div>
-            <div className="flex flex-wrap items-end gap-2">
-              <div className="grid gap-1.5">
-                <label
-                  className="text-muted-foreground text-xs"
-                  htmlFor={cityId}
-                >
-                  City
-                </label>
-                <CityPicker
-                  id={cityId}
-                  onChange={handleCityChange}
-                  value={city.id}
-                />
-              </div>
-              <div className="ml-auto flex flex-wrap gap-2">
-                <ModelNotesDialog />
+          <PageHeader
+            actions={
+              <>
                 <PresetsDialog
                   city={city.id}
                   onApply={(preset) => {
@@ -122,8 +104,10 @@ export const CityLayoutOptimizer = ({
                   presets={presets}
                   setup={setup}
                 />
-                <SaveLoadDialog onLoad={handleLoad} state={state} />
-                <ResetDialog
+                <MoreMenu
+                  city={city.id}
+                  isInGame={gameCities?.[city.id] !== undefined}
+                  onLoad={handleLoad}
                   onResetAll={() => {
                     dispatchCancelling({ type: "reset-all" });
                     handleNotice("All cities were reset.");
@@ -132,27 +116,45 @@ export const CityLayoutOptimizer = ({
                     dispatchCancelling({ type: "reset-city" });
                     handleNotice("This city was reset.");
                   }}
+                  state={state}
                 />
-              </div>
-            </div>
-            {gameCapture ? (
-              <GameSyncBanner
-                capture={gameCapture}
-                onDismiss={handleGameDismiss}
-                onImport={handleGameImport}
-                running={run.running}
+              </>
+            }
+            description="Place your buildings where culture boosts the resources you care about most. Results are good, not provably optimal."
+            title="City layout optimizer"
+          />
+          {gameCapture ? (
+            <GameSyncBanner
+              capture={gameCapture}
+              onDismiss={handleGameDismiss}
+              onImport={handleGameImport}
+              running={run.running}
+            />
+          ) : null}
+          <div className="flex flex-wrap items-end gap-x-4 gap-y-3">
+            <Field className="w-auto">
+              <FieldLabel className="text-muted-foreground" htmlFor={cityId}>
+                City
+              </FieldLabel>
+              <CityPicker
+                id={cityId}
+                onChange={handleCityChange}
+                value={city.id}
               />
-            ) : null}
+            </Field>
             <StatChips placeholder={placeholder} reports={reports} />
-            <div className="bg-muted h-0.5 w-full overflow-hidden" aria-hidden>
-              {run.running ? (
-                <div
-                  className="bg-primary h-full transition-[width] motion-reduce:transition-none"
-                  style={{ width: `${(run.fraction * PERCENT).toFixed(1)}%` }}
-                />
-              ) : null}
-            </div>
-          </header>
+          </div>
+          <RunBar
+            canContinue={canContinue}
+            inventoryCount={
+              canContinue && evaluation.kind === "ready"
+                ? evaluation.report.unplaced.length
+                : 0
+            }
+            onStart={handleStart}
+            onStop={handleStop}
+            run={run}
+          />
 
           {layout.notice ? (
             <Alert role="status">
@@ -181,18 +183,9 @@ export const CityLayoutOptimizer = ({
                 setup={setup}
               />
               <ObjectivePanel
-                canContinue={evaluation.kind === "ready" && !layout.isPreview}
                 dispatch={dispatch}
-                inventoryCount={
-                  evaluation.kind === "ready" && !layout.isPreview
-                    ? evaluation.report.unplaced.length
-                    : 0
-                }
                 input={input}
-                onStart={handleStart}
-                onStop={handleStop}
                 options={state.opts}
-                run={run}
                 setup={setup}
               />
             </ScrollArea>

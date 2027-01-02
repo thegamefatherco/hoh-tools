@@ -113,7 +113,7 @@ export const EventMilestones = ({
   return (
     <section aria-labelledby={headingId} className="grid gap-1">
       <div className="flex flex-wrap items-baseline justify-between gap-x-3">
-        <h3 className="font-medium" id={headingId}>
+        <h3 className="text-sm font-medium" id={headingId}>
           {titleOf(track)}
         </h3>
         <span className="text-muted-foreground tabular-nums">

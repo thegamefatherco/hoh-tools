@@ -78,7 +78,7 @@ export const EventDetails = ({
       <div className="flex items-center gap-2">
         <EventIcon className="size-8" name={event.icon} />
         <div className="grid min-w-0 flex-1">
-          <h2 className="truncate text-sm font-semibold">{event.title}</h2>
+          <h2 className="truncate text-base font-semibold">{event.title}</h2>
           <p className="text-muted-foreground truncate">
             {laneLabel(event.lane)}
           </p>

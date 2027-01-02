@@ -13,6 +13,7 @@ import {
   ComboboxInput,
   ComboboxItem,
 } from "@hoh-tools/ui/components/combobox";
+import { Field, FieldLabel } from "@hoh-tools/ui/components/field";
 import {
   VirtualCombobox,
   VirtualComboboxList,
@@ -158,10 +159,10 @@ export const BattlePicker = ({
 
   return (
     <div className="flex flex-wrap items-end gap-2">
-      <div className="flex min-w-64 flex-1 flex-col gap-1">
-        <label className="text-muted-foreground" htmlFor={inputId}>
+      <Field className="min-w-64 flex-1">
+        <FieldLabel className="text-muted-foreground" htmlFor={inputId}>
           {label}
-        </label>
+        </FieldLabel>
         <VirtualCombobox<Stage>
           autoHighlight
           filter={null}
@@ -197,7 +198,7 @@ export const BattlePicker = ({
             />
           </ComboboxContent>
         </VirtualCombobox>
-      </div>
+      </Field>
       {hasDifficulties && (
         <Segmented
           label="Difficulty"

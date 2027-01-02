@@ -1,10 +1,11 @@
+import { ConfirmButton } from "@hoh-tools/equipment-ui/confirm-button";
 import { Button } from "@hoh-tools/ui/components/button";
-import { Trash2 } from "lucide-react";
 import { useId } from "react";
 
 import type { EventReminder } from "@/lib/alerts/reminder-schedule";
 import { removeReminder } from "@/lib/alerts/reminder-store";
 
+import { reportSave } from "../report-save";
 import { EVENTS_TOOL_ID, useOpenTool } from "../tool-navigation";
 
 const MINUTES_PER_HOUR = 60;
@@ -41,7 +42,7 @@ export const ReminderList = ({
   const openTool = useOpenTool();
   return (
     <div className="flex flex-col gap-2">
-      <h3 className="text-muted-foreground text-xs" id={headingId}>
+      <h3 className="text-sm font-medium" id={headingId}>
         Events you follow
       </h3>
       {reminders.length === 0 ? (
@@ -63,17 +64,15 @@ export const ReminderList = ({
                   {detailsOf(reminder)}
                 </span>
               </span>
-              <Button
-                aria-label={`Delete: ${reminder.title}`}
-                onClick={() => {
-                  void removeReminder(reminder);
+              <ConfirmButton
+                label={`Delete: ${reminder.title}`}
+                onConfirm={() => {
+                  void reportSave(
+                    removeReminder(reminder),
+                    "Could not delete the reminder."
+                  );
                 }}
-                size="icon-sm"
-                title="Delete"
-                variant="ghost"
-              >
-                <Trash2 aria-hidden />
-              </Button>
+              />
             </li>
           ))}
         </ul>

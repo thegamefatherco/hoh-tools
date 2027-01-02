@@ -1,8 +1,4 @@
-import {
-  Collapsible,
-  CollapsibleContent,
-  CollapsibleTrigger,
-} from "@hoh-tools/ui/components/collapsible";
+import { Disclosure } from "@hoh-tools/ui/components/disclosure";
 import {
   Table,
   TableBody,
@@ -11,7 +7,6 @@ import {
   TableHeader,
   TableRow,
 } from "@hoh-tools/ui/components/table";
-import { ChevronDown } from "lucide-react";
 import { useId, useState } from "react";
 import type { PointerEvent } from "react";
 
@@ -69,43 +64,34 @@ const ValuesTable = ({
     (_point, index) => index % step === 0 || index === points.length - 1
   );
   return (
-    <Collapsible>
-      <CollapsibleTrigger className="group text-muted-foreground hover:text-foreground flex items-center gap-1 outline-none focus-visible:underline">
-        Show values
-        <ChevronDown
-          aria-hidden
-          className="size-4 transition-transform group-data-panel-open:rotate-180 motion-reduce:transition-none"
-        />
-      </CollapsibleTrigger>
-      <CollapsibleContent>
-        <Table>
-          <TableHeader>
-            <TableRow>
-              <TableHead>Time</TableHead>
-              {SERIES.map(({ key, label }) => (
-                <TableHead className="text-right" key={key}>
-                  {label}
-                </TableHead>
+    <Disclosure label="Show values">
+      <Table>
+        <TableHeader>
+          <TableRow>
+            <TableHead>Time</TableHead>
+            {SERIES.map(({ key, label }) => (
+              <TableHead className="text-right" key={key}>
+                {label}
+              </TableHead>
+            ))}
+          </TableRow>
+        </TableHeader>
+        <TableBody>
+          {rows.map((point) => (
+            <TableRow key={point.at}>
+              <TableCell className="tabular-nums">
+                {formatClock(point.at)}
+              </TableCell>
+              {SERIES.map(({ key }) => (
+                <TableCell className="text-right tabular-nums" key={key}>
+                  {format(point[key])}
+                </TableCell>
               ))}
             </TableRow>
-          </TableHeader>
-          <TableBody>
-            {rows.map((point) => (
-              <TableRow key={point.at}>
-                <TableCell className="tabular-nums">
-                  {formatClock(point.at)}
-                </TableCell>
-                {SERIES.map(({ key }) => (
-                  <TableCell className="text-right tabular-nums" key={key}>
-                    {format(point[key])}
-                  </TableCell>
-                ))}
-              </TableRow>
-            ))}
-          </TableBody>
-        </Table>
-      </CollapsibleContent>
-    </Collapsible>
+          ))}
+        </TableBody>
+      </Table>
+    </Disclosure>
   );
 };
 

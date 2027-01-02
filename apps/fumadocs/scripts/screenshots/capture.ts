@@ -57,6 +57,10 @@ interface Tool {
 const button = (page: Page, name: RegExp | string): Locator =>
   page.getByRole("button", { exact: typeof name === "string", name });
 
+/** A view of a tool, such as "Inventory" in the Equipment advisor. */
+const tab = (page: Page, name: string): Locator =>
+  page.getByRole("tab", { exact: true, name });
+
 const pick = async (
   page: Page,
   label: string,
@@ -206,14 +210,14 @@ const TOOLS: readonly Tool[] = [
       await priorities.click();
       await save("equipment/stat-priorities", priorities.locator(".."));
 
-      await button(page, "Inventory").click();
+      await tab(page, "Inventory").click();
       await button(page, /^Stats of/u)
         .first()
         .click();
       await page.getByRole("article").first().waitFor();
       await save("equipment/inventory");
 
-      await button(page, "Sell candidates").click();
+      await tab(page, "Sell candidates").click();
       const boxes = page.getByRole("checkbox", { name: /to sell$/u });
       for (const index of [0, 1, 2, 3]) {
         await boxes.nth(index).click();
@@ -223,7 +227,7 @@ const TOOLS: readonly Tool[] = [
       await save("equipment/sell-dialog", page.getByRole("dialog"));
       await button(page, "Cancel").click();
 
-      await button(page, "Worth levelling").click();
+      await tab(page, "Worth levelling").click();
       await page.getByRole("table", { name: "Worth levelling" }).waitFor();
       await save("equipment/worth-levelling");
     },
@@ -247,7 +251,7 @@ const TOOLS: readonly Tool[] = [
       await save("equipment/builds-list");
       await button(page, /^Boss killer/u).click();
       await save("equipment/builds-read");
-      await button(page, "Edit").click();
+      await tab(page, "Edit").click();
       await save(
         "equipment/builds-loadout",
         page.getByRole("region", { name: "Loadouts" })
@@ -308,13 +312,13 @@ const TOOLS: readonly Tool[] = [
       "city/presets",
     ],
     shoot: async (page, save) => {
-      // A panel's heading is the button that folds it.
+      // A panel folds with the button in its heading.
       const panel = (title: string): Locator =>
         page
           .locator("aside")
           .getByRole("button", { name: new RegExp(`^${title}`, "u") })
           .first()
-          .locator("..");
+          .locator("../..");
       const optimize = button(page, "Optimize");
       await optimize.click();
       await button(page, "Stop").isEnabled();
@@ -368,12 +372,13 @@ const TOOLS: readonly Tool[] = [
   {
     names: ["alerts/resources", "alerts/customize"],
     shoot: async (page, save) => {
-      await page.getByRole("heading", { name: "Resources now" }).waitFor();
+      await page.getByRole("heading", { name: "Current resources" }).waitFor();
       const section = (name: string): Locator =>
         page.getByRole("region", { name });
-      await save("alerts/resources", section("Resources now"));
-      const alerts = section("Resource alerts");
-      await alerts.getByRole("checkbox", { name: "Stamina" }).click();
+      await save("alerts/resources", section("Current resources"));
+      await tab(page, "Alerts").click();
+      const alerts = section("Resources").first();
+      await alerts.getByRole("switch", { name: "Stamina" }).click();
       await button(page, "Customize: Stamina").click();
       await page.getByLabel("When").selectOption("amount");
       await save(

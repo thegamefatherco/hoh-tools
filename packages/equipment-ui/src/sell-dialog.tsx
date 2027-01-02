@@ -84,7 +84,7 @@ export const SellDialog = ({
         </DialogHeader>
         <div className="flex min-h-0 flex-col gap-2">
           {caution !== "" && (
-            <p className="text-amber-700 dark:text-amber-400">
+            <p className="text-warning">
               Check twice: this includes {caution}.
             </p>
           )}

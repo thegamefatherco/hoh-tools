@@ -1,3 +1,4 @@
+import { Field, FieldLabel } from "@hoh-tools/ui/components/field";
 import { Input } from "@hoh-tools/ui/components/input";
 import {
   NativeSelect,
@@ -79,10 +80,10 @@ export const WhenField = ({
   const fallback = inherited === undefined ? "0" : INHERITED;
   const chosen = when?.kind === "amount" ? AMOUNT : when?.minutes.toString();
   return (
-    <div className="grid min-w-0 gap-1.5">
-      <label className="text-muted-foreground" htmlFor={id}>
+    <Field className="w-auto min-w-0">
+      <FieldLabel className="text-muted-foreground" htmlFor={id}>
         When
-      </label>
+      </FieldLabel>
       <div className="flex items-center gap-2">
         <NativeSelect
           id={id}
@@ -125,6 +126,6 @@ export const WhenField = ({
           />
         )}
       </div>
-    </div>
+    </Field>
   );
 };

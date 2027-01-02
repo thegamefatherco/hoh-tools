@@ -96,7 +96,6 @@ export const StatPriorityEditor = ({
                 </span>
               </span>
               <Segmented
-                buttonClassName="px-1.5"
                 label={`${statName(stat)} priority`}
                 onChange={(level) => {
                   onChange((current) =>
@@ -110,7 +109,7 @@ export const StatPriorityEditor = ({
           ))}
         </ul>
         {allIgnored && (
-          <p className="text-amber-700 dark:text-amber-400">
+          <p className="text-warning">
             Every stat is ignored, so no gear can be suggested.
           </p>
         )}

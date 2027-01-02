@@ -7,27 +7,30 @@ import {
   pinBattle,
 } from "@/lib/battles/battle-store";
 
-const attempt = async (change: Promise<void>): Promise<void> => {
-  try {
-    await change;
-  } catch (error) {
-    console.error("[hoh-tools] Could not change the battle log", error);
-  }
-};
+import { NotReady } from "./not-ready";
+import { reportSave } from "./report-save";
 
 export const BattleLogTool = () => {
   const battles = useBattles();
-  // Nothing to show yet: "No battles yet" would flash before the battles.
-  return battles === undefined ? null : (
+  return battles.status === "ready" ? (
     <BattleLog
-      battles={battles}
+      battles={battles.value}
       loadDetails={loadDetails}
       onDelete={(ids) => {
-        void attempt(deleteBattles(ids));
+        void reportSave(deleteBattles(ids), "Could not delete the battle.");
       }}
       onPin={(id, isPinned) => {
-        void attempt(pinBattle(id, isPinned));
+        void reportSave(
+          pinBattle(id, isPinned),
+          isPinned ? "Could not pin the battle." : "Could not unpin the battle."
+        );
       }}
+    />
+  ) : (
+    <NotReady
+      onRetry={battles.handleRetry}
+      state={battles}
+      title="Could not read your battles"
     />
   );
 };

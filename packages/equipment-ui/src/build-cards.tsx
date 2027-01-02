@@ -70,9 +70,7 @@ export const SlotCards = ({
             >
               {changed && <span className="text-primary">New</span>}
               {takenFrom !== null && (
-                <span className="text-amber-700 dark:text-amber-400">
-                  From {heroName(takenFrom)}
-                </span>
+                <span className="text-warning">From {heroName(takenFrom)}</span>
               )}
             </ItemCard>
           )}

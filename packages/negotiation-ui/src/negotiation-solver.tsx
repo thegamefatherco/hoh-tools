@@ -1,5 +1,6 @@
 import { deduce } from "@hoh-tools/negotiation/deductions";
 import { Card, CardContent } from "@hoh-tools/ui/components/card";
+import { PageHeader } from "@hoh-tools/ui/components/page-header";
 import { useMemo } from "react";
 
 import { AnalysisPanel } from "./analysis-panel";
@@ -38,13 +39,10 @@ export const NegotiationSolver = ({
 
   return (
     <div className="mx-auto grid w-full max-w-6xl gap-4 px-4 py-4">
-      <header className="grid gap-1">
-        <h1 className="text-lg font-semibold">Negotiation solver</h1>
-        <p className="text-muted-foreground text-xs">
-          Treasure Hunt negotiations: place what it recommends, mark the colours
-          the game shows, repeat.
-        </p>
-      </header>
+      <PageHeader
+        description="Treasure Hunt negotiations: place what it recommends, mark the colours the game shows, repeat."
+        title="Negotiation solver"
+      />
 
       <Card>
         <CardContent className="grid gap-4">

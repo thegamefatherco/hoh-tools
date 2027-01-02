@@ -84,7 +84,7 @@ const BattleRow = ({
           ))}
         </ul>
         {(battle.emptySlots > 0 || battle.missingRoles.length > 0) && (
-          <p className="text-amber-700 dark:text-amber-400">
+          <p className="text-warning">
             {[
               ...(battle.emptySlots > 0
                 ? [plural(battle.emptySlots, "empty slot")]
@@ -95,7 +95,7 @@ const BattleRow = ({
         )}
       </div>
       <Button
-        aria-label={`Gear the team for ${name}`}
+        aria-label={`Gear this team: ${name}`}
         disabled={battle.heroes.length === 0}
         onClick={() => {
           onGear(battle);
@@ -143,7 +143,7 @@ export const HuntResults = ({
             // oxlint-disable-next-line react/no-array-index-key
             key={stage}
           >
-            <h3 className="pb-2 font-semibold">Stage {stage + 1}</h3>
+            <h2 className="pb-2 text-base font-semibold">Stage {stage + 1}</h2>
             <ol>
               {encounters.slice(first).map((encounter) => {
                 const battle =

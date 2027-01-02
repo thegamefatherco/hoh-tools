@@ -1,4 +1,5 @@
 import { heroName } from "@hoh-tools/equipment/data";
+import { Alert, AlertTitle } from "@hoh-tools/ui/components/alert";
 import { Button } from "@hoh-tools/ui/components/button";
 import {
   Dialog,
@@ -10,7 +11,7 @@ import {
   DialogTitle,
 } from "@hoh-tools/ui/components/dialog";
 import { Progress } from "@hoh-tools/ui/components/progress";
-import { Shirt, Square } from "lucide-react";
+import { Check, Shirt, Square } from "lucide-react";
 import { useState } from "react";
 
 import type { EquipMove, EquipPlan } from "./equip-plan.ts";
@@ -50,11 +51,14 @@ export const EquipButton = ({
           setIsOpen(true);
         }}
         size="sm"
-        title={count === 0 ? "Already wearing these pieces" : undefined}
         variant="outline"
       >
-        <Shirt aria-hidden data-icon="inline-start" />
-        {label}
+        {count === 0 ? (
+          <Check aria-hidden data-icon="inline-start" />
+        ) : (
+          <Shirt aria-hidden data-icon="inline-start" />
+        )}
+        {count === 0 ? "Equipped" : label}
       </Button>
       <Dialog onOpenChange={setIsOpen} open={isOpen}>
         <DialogContent>
@@ -66,7 +70,7 @@ export const EquipButton = ({
             </DialogDescription>
           </DialogHeader>
           {losers.length > 0 && (
-            <p className="text-amber-700 dark:text-amber-400">
+            <p className="text-warning">
               Takes pieces from {losers.map(heroName).join(", ")}.
             </p>
           )}
@@ -103,12 +107,12 @@ export const EquipStatus = ({
   }
   if (state.status === "over") {
     return (
-      <p
-        className={state.isError ? "text-destructive" : undefined}
+      <Alert
         role={state.isError ? "alert" : "status"}
+        variant={state.isError ? "destructive" : "default"}
       >
-        {state.message}
-      </p>
+        <AlertTitle>{state.message}</AlertTitle>
+      </Alert>
     );
   }
   return (

@@ -1,10 +1,5 @@
 import { Button } from "@hoh-tools/ui/components/button";
-import {
-  Collapsible,
-  CollapsibleContent,
-  CollapsibleTrigger,
-} from "@hoh-tools/ui/components/collapsible";
-import { ChevronDown } from "lucide-react";
+import { Disclosure } from "@hoh-tools/ui/components/disclosure";
 import { useId, useState } from "react";
 import type { ReactNode } from "react";
 
@@ -37,34 +32,28 @@ const GroupDefaults = ({
 }) => {
   const { soundId, when } = settings.groups[id] ?? {};
   return (
-    <Collapsible className="text-xs">
-      <CollapsibleTrigger className="group text-muted-foreground hover:text-foreground flex items-center gap-1 outline-none focus-visible:underline">
-        Defaults for all
-        <ChevronDown
-          aria-hidden
-          className="size-4 transition-transform group-data-panel-open:rotate-180 motion-reduce:transition-none"
-        />
-      </CollapsibleTrigger>
-      <CollapsibleContent className="flex flex-wrap gap-x-4 gap-y-3 pt-2">
-        {hasTiming && (
-          <WhenField
-            atTheEnd={atTheEnd({ group: id })}
-            onChange={(next) => {
-              void changeGroup(id, { when: next });
-            }}
-            when={when}
-          />
-        )}
-        <SoundField
-          description={`all ${label.toLowerCase()}`}
+    <Disclosure
+      contentClassName="flex flex-wrap gap-x-4 gap-y-3 pt-2"
+      label="Defaults for all"
+    >
+      {hasTiming && (
+        <WhenField
+          atTheEnd={atTheEnd({ group: id })}
           onChange={(next) => {
-            void changeGroup(id, { soundId: next });
+            void changeGroup(id, { when: next });
           }}
-          soundId={soundId}
-          sounds={sounds}
+          when={when}
         />
-      </CollapsibleContent>
-    </Collapsible>
+      )}
+      <SoundField
+        description={`all ${label.toLowerCase()}`}
+        onChange={(next) => {
+          void changeGroup(id, { soundId: next });
+        }}
+        soundId={soundId}
+        sounds={sounds}
+      />
+    </Disclosure>
   );
 };
 
@@ -84,7 +73,7 @@ const AlertSection = ({
   return (
     <div className="flex flex-col gap-2">
       {label !== undefined && (
-        <h3 className="text-muted-foreground text-xs" id={headingId}>
+        <h3 className="text-sm font-medium" id={headingId}>
           {label}
         </h3>
       )}
@@ -133,9 +122,9 @@ export const AlertGroup = ({
     switchable.length > 0 &&
     switchable.every((entry) => resolveRule(settings, entry.id).isOn);
   return (
-    <section aria-labelledby={headingId} className="flex flex-col gap-2">
+    <section aria-labelledby={headingId} className="flex flex-col gap-3">
       <div className="flex min-h-7 items-center gap-2">
-        <h2 className="flex-1 text-xl font-medium" id={headingId}>
+        <h2 className="flex-1 text-base font-semibold" id={headingId}>
           {label}
         </h2>
         {switchable.length > 0 && (
@@ -159,13 +148,14 @@ export const AlertGroup = ({
         settings={settings}
         sounds={sounds}
       />
-      <div className="flex flex-col gap-3">
+      <div className="flex flex-col gap-4">
         {[...Map.groupBy(shown, ({ section }) => section)].map(
           ([section, alike]) => (
             <AlertSection
               definitions={alike}
               key={section ?? id}
-              label={section}
+              // "Resources" under "Resources" says nothing new.
+              label={section === label ? undefined : section}
               settings={settings}
               sounds={sounds}
             />

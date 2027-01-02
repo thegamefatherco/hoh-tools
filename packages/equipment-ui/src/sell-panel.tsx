@@ -1,7 +1,9 @@
 import type { InventoryReview, ItemReview } from "@hoh-tools/equipment/review";
 import type { StatMode } from "@hoh-tools/equipment/stats";
+import { Alert, AlertTitle } from "@hoh-tools/ui/components/alert";
 import { Button } from "@hoh-tools/ui/components/button";
 import { Progress } from "@hoh-tools/ui/components/progress";
+import { TriangleAlert } from "lucide-react";
 import { useCallback, useMemo, useState } from "react";
 import type { Ref } from "react";
 
@@ -99,9 +101,7 @@ const SellBar = ({
       >
         {selected.length} selected
         {hidden > 0 && (
-          <span className="text-amber-700 dark:text-amber-400">
-            · {hidden} hidden by filters
-          </span>
+          <span className="text-warning">· {hidden} hidden by filters</span>
         )}
         {selected.length > 0 && (
           <Embers embers={summarizeSale(selected).embers} />
@@ -195,9 +195,10 @@ export const SellPanel = ({
         />
         <ItemToolbar list={list} />
         {selling !== null && selling.blocker !== null && (
-          <p className="text-amber-700 dark:text-amber-400">
-            {selling.blocker}
-          </p>
+          <Alert role="status">
+            <TriangleAlert aria-hidden className="text-warning" />
+            <AlertTitle>{selling.blocker}</AlertTitle>
+          </Alert>
         )}
         {canSell && (
           <SellBar

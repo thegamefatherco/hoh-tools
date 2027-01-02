@@ -18,6 +18,7 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@hoh-tools/ui/components/dialog";
+import { Field, FieldLabel } from "@hoh-tools/ui/components/field";
 import { Input } from "@hoh-tools/ui/components/input";
 import { downloadText } from "@hoh-tools/ui/lib/download";
 import { Download, Trash2 } from "lucide-react";
@@ -237,10 +238,10 @@ export const PresetsDialog = ({
         </DialogHeader>
         <DialogBody contentClassName="grid gap-4">
           <form className="flex items-end gap-2" onSubmit={save}>
-            <div className="grid flex-1 gap-1.5">
-              <label className="text-muted-foreground text-xs" htmlFor={nameId}>
+            <Field className="flex-1">
+              <FieldLabel className="text-muted-foreground" htmlFor={nameId}>
                 Save {cityLabel(city)} as
-              </label>
+              </FieldLabel>
               <Input
                 id={nameId}
                 maxLength={PRESET_NAME_MAX}
@@ -250,7 +251,7 @@ export const PresetsDialog = ({
                 placeholder="Preset name"
                 value={name}
               />
-            </div>
+            </Field>
             <Button type="submit">Save</Button>
           </form>
           {message ? (

@@ -1,6 +1,10 @@
-import { Checkbox } from "@hoh-tools/ui/components/checkbox";
+import {
+  Field,
+  FieldDescription,
+  FieldGroup,
+  FieldLabel,
+} from "@hoh-tools/ui/components/field";
 import { Input } from "@hoh-tools/ui/components/input";
-import { Label } from "@hoh-tools/ui/components/label";
 import {
   NativeSelect,
   NativeSelectOption,
@@ -59,70 +63,79 @@ export const DeliverySettings = ({
   const snoozeId = useId();
   return (
     <section aria-labelledby={headingId} className="flex flex-col gap-3">
-      <h2 className="text-xs font-medium" id={headingId}>
+      <h2 className="text-base font-semibold" id={headingId}>
         Notifications
       </h2>
-      <div className="flex flex-col gap-2 text-xs">
-        <div className="flex flex-wrap items-center gap-2">
-          <Switch
-            checked={quietHours.isOn}
-            id={quietId}
-            onCheckedChange={(isOn) => {
-              void changeQuietHours({ isOn });
-            }}
-          />
-          <Label htmlFor={quietId}>Quiet hours</Label>
-          <TimeInput
-            isDisabled={!quietHours.isOn}
-            label="Quiet from"
-            onChange={(from) => {
-              void changeQuietHours({ from });
-            }}
-            value={quietHours.from}
-          />
-          <span aria-hidden>to</span>
-          <TimeInput
-            isDisabled={!quietHours.isOn}
-            label="Quiet until"
-            onChange={(to) => {
-              void changeQuietHours({ to });
-            }}
-            value={quietHours.to}
-          />
-        </div>
-        <p className="text-muted-foreground">
-          What comes up in between is summed up in one notification afterwards.
-        </p>
-      </div>
-      {/* Only Chrome's notifications have buttons. */}
-      {browser.offscreen !== undefined && (
-        <div className="flex items-center gap-2 text-xs">
-          <Label htmlFor={snoozeId}>Snooze for</Label>
-          <NativeSelect
-            id={snoozeId}
-            onChange={({ target }) => {
-              void updateSettings((current) => ({
-                ...current,
-                snoozeMinutes: Number(target.value),
-              }));
-            }}
-            size="sm"
-            value={snoozeMinutes}
-          >
-            {SNOOZE_MINUTES.map((minutes) => (
-              <NativeSelectOption key={minutes} value={minutes}>
-                {minutes} min
-              </NativeSelectOption>
-            ))}
-          </NativeSelect>
-        </div>
-      )}
-      <VolumeSlider
-        onChange={async (next) =>
-          await updateSettings((current) => ({ ...current, volume: next }))
-        }
-        volume={volume}
-      />
+      <FieldGroup>
+        <Field>
+          <div className="flex flex-wrap items-center gap-2">
+            <Switch
+              checked={quietHours.isOn}
+              id={quietId}
+              onCheckedChange={(isOn) => {
+                void changeQuietHours({ isOn });
+              }}
+            />
+            <FieldLabel htmlFor={quietId}>Quiet hours</FieldLabel>
+            <TimeInput
+              isDisabled={!quietHours.isOn}
+              label="Quiet from"
+              onChange={(from) => {
+                void changeQuietHours({ from });
+              }}
+              value={quietHours.from}
+            />
+            <span aria-hidden>to</span>
+            <TimeInput
+              isDisabled={!quietHours.isOn}
+              label="Quiet until"
+              onChange={(to) => {
+                void changeQuietHours({ to });
+              }}
+              value={quietHours.to}
+            />
+          </div>
+          <FieldDescription>
+            What comes up in between is summed up in one notification
+            afterwards.
+          </FieldDescription>
+        </Field>
+        {/* Only Chrome's notifications have buttons. */}
+        {browser.offscreen !== undefined && (
+          <Field>
+            <div className="flex items-center gap-2">
+              <FieldLabel htmlFor={snoozeId}>Snooze for</FieldLabel>
+              <NativeSelect
+                id={snoozeId}
+                onChange={({ target }) => {
+                  void updateSettings((current) => ({
+                    ...current,
+                    snoozeMinutes: Number(target.value),
+                  }));
+                }}
+                size="sm"
+                value={snoozeMinutes}
+              >
+                {SNOOZE_MINUTES.map((minutes) => (
+                  <NativeSelectOption key={minutes} value={minutes}>
+                    {minutes} min
+                  </NativeSelectOption>
+                ))}
+              </NativeSelect>
+            </div>
+            <FieldDescription>
+              How much later a notification comes back after you press Snooze on
+              it.
+            </FieldDescription>
+          </Field>
+        )}
+        <VolumeSlider
+          onChange={async (next) =>
+            await updateSettings((current) => ({ ...current, volume: next }))
+          }
+          volume={volume}
+        />
+      </FieldGroup>
     </section>
   );
 };

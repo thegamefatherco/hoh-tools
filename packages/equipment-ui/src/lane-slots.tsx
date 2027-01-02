@@ -140,9 +140,9 @@ export const LaneSlots = ({
           className="border-border flex flex-col border px-3 py-1"
           key={lane.index}
         >
-          <h3 className="pt-1 font-medium">
+          <h2 className="pt-1 text-base font-semibold">
             {twoLanes ? `Lane ${lane.index + 1}` : "Heroes"}
-          </h3>
+          </h2>
           <ul>
             {lane.slots.map((slot) => {
               const pick = picks.get(slot.id);

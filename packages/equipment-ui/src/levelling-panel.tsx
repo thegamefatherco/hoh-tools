@@ -63,6 +63,10 @@ export const LevellingPanel = ({
     setFilters((previous) => ({ ...previous, ...patch }));
   };
 
+  const resetFilters = (): void => {
+    setFilters(NO_LEVELLING_FILTERS);
+  };
+
   return (
     <section
       aria-label="Worth levelling"
@@ -76,9 +80,7 @@ export const LevellingPanel = ({
       <ItemToolbar
         hasOtherFilters={filters.heroId !== null || filters.plan !== "all"}
         list={list}
-        onReset={() => {
-          setFilters(NO_LEVELLING_FILTERS);
-        }}
+        onReset={resetFilters}
       >
         <HeroCombobox
           className="w-full @xl:w-56"
@@ -106,6 +108,7 @@ export const LevellingPanel = ({
         list={list}
         locks={locks}
         mode="potential"
+        onReset={resetFilters}
         total={items.length}
       />
     </section>

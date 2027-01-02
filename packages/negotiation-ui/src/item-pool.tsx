@@ -14,10 +14,7 @@ export const ItemPool = ({
   pool: readonly PoolItem[];
 }) => (
   <section aria-labelledby="negotiation-pool" className="grid gap-2">
-    <h2
-      className="text-muted-foreground text-xs font-medium"
-      id="negotiation-pool"
-    >
+    <h2 className="text-sm font-medium" id="negotiation-pool">
       Item pool
     </h2>
     <ul className="flex flex-wrap gap-1.5">

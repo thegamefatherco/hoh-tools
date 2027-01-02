@@ -6,10 +6,12 @@ import {
 } from "@hoh-tools/ui/components/data-table/data-table-list-toolbar";
 import { DataTableVirtual } from "@hoh-tools/ui/components/data-table/data-table-virtual";
 import type { DataTableInstance } from "@hoh-tools/ui/components/data-table/data-table-virtual";
+import { Empty, EmptyHeader, EmptyTitle } from "@hoh-tools/ui/components/empty";
 import {
   NativeSelect,
   NativeSelectOption,
 } from "@hoh-tools/ui/components/native-select";
+import { NoMatches } from "@hoh-tools/ui/components/no-matches";
 import { useDataTable } from "@hoh-tools/ui/hooks/use-data-table";
 import {
   facetCounts,
@@ -88,8 +90,8 @@ export const ItemsHeader = ({
   description: string;
   title: string;
 }) => (
-  <header className="flex flex-col gap-0.5">
-    <h3 className="text-sm font-semibold">{title}</h3>
+  <header className="flex flex-col gap-1">
+    <h2 className="text-base font-semibold">{title}</h2>
     <p className="text-muted-foreground">{description}</p>
   </header>
 );
@@ -165,6 +167,26 @@ export const ItemToolbar = ({
   );
 };
 
+/** Why the table isn't there: nothing to list, or nothing the filters let through. */
+const NothingListed = ({
+  emptyText,
+  onReset,
+  total,
+}: {
+  emptyText: string;
+  onReset: () => void;
+  total: number;
+}) =>
+  total === 0 ? (
+    <Empty>
+      <EmptyHeader>
+        <EmptyTitle>{emptyText}</EmptyTitle>
+      </EmptyHeader>
+    </Empty>
+  ) : (
+    <NoMatches onReset={onReset}>{NO_MATCH}</NoMatches>
+  );
+
 /** How many items the filters let through, and their table; a row opens to the item's card. */
 export const ItemTable = ({
   emptyText = NO_MATCH,
@@ -174,6 +196,7 @@ export const ItemTable = ({
   list: { isWidened, table },
   locks,
   mode,
+  onReset,
   selection = null,
   total,
 }: {
@@ -188,6 +211,8 @@ export const ItemTable = ({
   /** Lock buttons on the items, when the game can be told. */
   locks: LockToggles | null;
   mode: StatMode;
+  /** Clears the filters outside the table. */
+  onReset?: () => void;
   selection?: ItemSelection | null;
   /** Items before the filters. */
   total: number;
@@ -203,9 +228,14 @@ export const ItemTable = ({
         {count} of {total} items
       </p>
       {count === 0 ? (
-        <p className="text-muted-foreground py-4 text-center">
-          {total === 0 ? emptyText : NO_MATCH}
-        </p>
+        <NothingListed
+          emptyText={emptyText}
+          onReset={() => {
+            table.resetColumnFilters(true);
+            onReset?.();
+          }}
+          total={total}
+        />
       ) : (
         <ItemTableContext.Provider value={context}>
           <DataTableVirtual

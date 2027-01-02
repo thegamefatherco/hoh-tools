@@ -54,7 +54,7 @@ const LaneWaves = ({
   const previews = battle.previews.filter((preview) => preview.lane === lane);
   return (
     <div className="flex min-w-0 flex-col gap-1">
-      {title !== null && <h4 className="font-medium">{title}</h4>}
+      {title !== null && <h3 className="text-sm font-medium">{title}</h3>}
       <ol className="flex flex-col gap-0.5">
         {waves.map((wave, index) => (
           // Waves have no id; their position is what the game shows.
@@ -204,16 +204,17 @@ export const EncounterSummary = ({
               suggesting.onUse();
             }}
             size="sm"
-            title={
-              suggesting.canSuggest
-                ? "Put the suggested heroes you own into free slots"
-                : "You own none of them, or no slot is free"
-            }
+            title="Put the suggested heroes you own into free slots"
             variant="outline"
           >
             <Sparkles aria-hidden data-icon="inline-start" />
             Use suggested
           </Button>
+          {!suggesting.canSuggest && (
+            <span className="text-muted-foreground">
+              You own none of them, or no slot is free.
+            </span>
+          )}
         </div>
       )}
     </section>

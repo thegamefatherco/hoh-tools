@@ -8,10 +8,9 @@ import {
   EmptyTitle,
 } from "@hoh-tools/ui/components/empty";
 import { Label } from "@hoh-tools/ui/components/label";
-import {
-  NativeSelect,
-  NativeSelectOption,
-} from "@hoh-tools/ui/components/native-select";
+import { PageHeader } from "@hoh-tools/ui/components/page-header";
+import { ServerSelect } from "@hoh-tools/ui/components/server-select";
+import { useServerChoice } from "@hoh-tools/ui/hooks/use-server-choice";
 import { useId, useMemo, useState } from "react";
 
 import { EventCombobox } from "./event-combobox.tsx";
@@ -194,43 +193,30 @@ export const EventCalendar = ({
   reminders?: EventReminders;
 }) => {
   const now = useNow();
-  const [chosenServer, setChosenServer] = useState<string | null>(null);
-  const servers = Object.keys(lists).toSorted(
-    (left, right) => (lists[right]?.readAt ?? 0) - (lists[left]?.readAt ?? 0)
+  const { choose, server, servers } = useServerChoice(
+    Object.fromEntries(
+      Object.entries(lists).map(([name, { readAt }]) => [name, readAt])
+    )
   );
-  const server =
-    chosenServer !== null && lists[chosenServer] !== undefined
-      ? chosenServer
-      : servers[0];
-  const list = server === undefined ? undefined : lists[server];
+  const list = server === null ? undefined : lists[server];
 
-  if (server === undefined || list === undefined) {
-    return <NoEvents />;
+  if (server === null || list === undefined) {
+    return (
+      <div className="flex flex-col gap-3 p-3">
+        <PageHeader title="Event calendar" />
+        <NoEvents />
+      </div>
+    );
   }
   return (
     <div className="@container flex h-[100cqh] flex-col gap-2 p-3 text-xs">
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-        {servers.length > 1 && (
-          <NativeSelect
-            aria-label="Server"
-            onChange={(event) => {
-              setChosenServer(event.target.value);
-            }}
-            size="sm"
-            value={server}
-          >
-            {servers.map((name) => (
-              <NativeSelectOption key={name} value={name}>
-                {name}
-              </NativeSelectOption>
-            ))}
-          </NativeSelect>
-        )}
+      <PageHeader title="Event calendar">
+        <ServerSelect onChange={choose} server={server} servers={servers} />
         <span className="text-muted-foreground">
           Read {timeAgo(list.readAt, now)}. Dates are in your time zone and can
           change.
         </span>
-      </div>
+      </PageHeader>
       <ServerCalendar
         key={server}
         list={list}

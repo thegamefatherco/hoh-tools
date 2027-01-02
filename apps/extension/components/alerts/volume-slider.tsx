@@ -1,3 +1,8 @@
+import {
+  Field,
+  FieldDescription,
+  FieldTitle,
+} from "@hoh-tools/ui/components/field";
 import { Slider } from "@hoh-tools/ui/components/slider";
 import { useId, useState } from "react";
 
@@ -27,9 +32,9 @@ export const VolumeSlider = ({
     }
   };
   return (
-    <div className="flex flex-col gap-2 text-xs">
+    <Field>
       <div className="flex justify-between gap-4">
-        <span id={labelId}>Sound volume</span>
+        <FieldTitle id={labelId}>Sound volume</FieldTitle>
         <span className="tabular-nums">{shown}%</span>
       </div>
       <Slider
@@ -51,9 +56,9 @@ export const VolumeSlider = ({
         step={VOLUME_STEP}
         value={[shown]}
       />
-      <p className="text-muted-foreground">
+      <FieldDescription>
         For the sounds you added. The browser's own sound stays as it is.
-      </p>
-    </div>
+      </FieldDescription>
+    </Field>
   );
 };

@@ -15,6 +15,7 @@ import {
   ComboboxInput,
   ComboboxItem,
 } from "@hoh-tools/ui/components/combobox";
+import { Field, FieldLabel } from "@hoh-tools/ui/components/field";
 import { Input } from "@hoh-tools/ui/components/input";
 import {
   VirtualCombobox,
@@ -24,7 +25,6 @@ import type { VirtualOptionProps } from "@hoh-tools/ui/components/virtual-combob
 import { useDeferredValue, useId, useMemo, useState } from "react";
 
 import { effectText, limitText } from "./describe";
-import { Field } from "./panel-section";
 import { QueryHint } from "./query-hint";
 
 /** About the height of an option, before it is measured. */
@@ -137,7 +137,13 @@ export const BuildingPicker = ({
 
   return (
     <>
-      <Field id={`${baseId}-search`} label="Add a building">
+      <Field>
+        <FieldLabel
+          className="text-muted-foreground"
+          htmlFor={`${baseId}-search`}
+        >
+          Add a building
+        </FieldLabel>
         <VirtualCombobox<RawBuilding>
           autoHighlight
           filter={null}
@@ -190,7 +196,13 @@ export const BuildingPicker = ({
         </div>
       ) : null}
       <div className="flex items-end gap-2">
-        <Field id={`${baseId}-qty`} label="Quantity">
+        <Field className="w-auto">
+          <FieldLabel
+            className="text-muted-foreground"
+            htmlFor={`${baseId}-qty`}
+          >
+            Quantity
+          </FieldLabel>
           <Input
             className="w-20"
             id={`${baseId}-qty`}

@@ -1,4 +1,5 @@
 import { Button } from "@hoh-tools/ui/components/button";
+import { Field, FieldError, FieldLabel } from "@hoh-tools/ui/components/field";
 import { Input } from "@hoh-tools/ui/components/input";
 import { Textarea } from "@hoh-tools/ui/components/textarea";
 import { useId, useRef, useState } from "react";
@@ -66,6 +67,8 @@ export const TextFields = ({
     `${text.title}\n${text.message}`,
     placeholders
   );
+  const isWrong = (field: keyof AlertText): boolean =>
+    unknownPlaceholders(text[field], placeholders).length > 0;
   const isOwn =
     text.title !== definition.title || text.message !== definition.message;
 
@@ -101,12 +104,13 @@ export const TextFields = ({
 
   return (
     <>
-      <div className="grid min-w-0 gap-1.5">
-        <label className="text-muted-foreground" htmlFor={titleId}>
+      <Field data-invalid={isWrong("title")}>
+        <FieldLabel className="text-muted-foreground" htmlFor={titleId}>
           Title
-        </label>
+        </FieldLabel>
         <Input
-          aria-describedby={unknown.length > 0 ? problemId : undefined}
+          aria-describedby={isWrong("title") ? problemId : undefined}
+          aria-invalid={isWrong("title")}
           id={titleId}
           onBlur={() => {
             save("title");
@@ -120,13 +124,14 @@ export const TextFields = ({
           ref={titleField}
           value={text.title}
         />
-      </div>
-      <div className="grid min-w-0 gap-1.5">
-        <label className="text-muted-foreground" htmlFor={messageId}>
+      </Field>
+      <Field data-invalid={isWrong("message")}>
+        <FieldLabel className="text-muted-foreground" htmlFor={messageId}>
           Message
-        </label>
+        </FieldLabel>
         <Textarea
-          aria-describedby={unknown.length > 0 ? problemId : undefined}
+          aria-describedby={isWrong("message") ? problemId : undefined}
+          aria-invalid={isWrong("message")}
           id={messageId}
           onBlur={() => {
             save("message");
@@ -140,7 +145,7 @@ export const TextFields = ({
           ref={messageField}
           value={text.message}
         />
-      </div>
+      </Field>
       <div
         aria-label="Insert"
         className="flex flex-wrap items-center gap-1"
@@ -175,11 +180,11 @@ export const TextFields = ({
         )}
       </div>
       {unknown.length > 0 && (
-        <p className="text-destructive" id={problemId} role="alert">
+        <FieldError id={problemId}>
           {unknown.map((name) => `{${name}}`).join(", ")}{" "}
           {unknown.length === 1 ? "is" : "are"} not known and will show as
           written.
-        </p>
+        </FieldError>
       )}
       <Preview text={text} values={values} />
     </>

@@ -14,6 +14,7 @@ import {
 import type { BuildGuide } from "@hoh-tools/equipment/guides";
 import type { OwnedHero } from "@hoh-tools/equipment/model";
 import { relicById, relicStepLabel } from "@hoh-tools/equipment/relics";
+import { Alert, AlertTitle } from "@hoh-tools/ui/components/alert";
 import { Button } from "@hoh-tools/ui/components/button";
 import {
   Empty,
@@ -227,7 +228,7 @@ const HeroGroup = ({
           size={ICON_SIZE}
           title={colorName(hero?.color ?? "")}
         />
-        <h3 className="text-sm font-semibold">{heroName(heroId)}</h3>
+        <h2 className="text-base font-semibold">{heroName(heroId)}</h2>
         <span className="text-muted-foreground flex items-center gap-1">
           <ClassIcon classId={hero?.class ?? ""} size={ICON_SIZE} />
           {classLabel(hero?.class ?? "")}
@@ -291,6 +292,7 @@ export const GuideList = ({
   onRemove: (guide: BuildGuide) => void;
 }) => {
   const [message, setMessage] = useState<Message | null>(null);
+  const heroField = useRef<HTMLInputElement>(null);
   const shown = guides.filter(
     (guide) => heroId === null || guide.heroId === heroId
   );
@@ -299,8 +301,9 @@ export const GuideList = ({
       <div>
         <div className="flex flex-wrap items-center gap-2">
           <HeroCombobox
-            className="min-w-64 flex-1"
+            className="max-w-xl min-w-64 flex-1"
             heroes={ALL_HEROES}
+            inputRef={heroField}
             label="Hero"
             onChange={(hero) => {
               setMessage(null);
@@ -311,14 +314,18 @@ export const GuideList = ({
             value={ALL_HEROES.find(({ id }) => id === heroId) ?? null}
           />
           <Button
-            disabled={heroId === null}
             onClick={() => {
-              if (heroId !== null) {
+              if (heroId === null) {
+                setMessage({
+                  isError: false,
+                  text: "Pick the hero the build is for, then press New build.",
+                });
+                heroField.current?.focus();
+              } else {
                 onCreate(createGuide(heroId));
               }
             }}
             size="sm"
-            title={heroId === null ? "Pick a hero first" : undefined}
           >
             <Plus aria-hidden data-icon="inline-start" />
             New build
@@ -353,9 +360,9 @@ export const GuideList = ({
         </p>
       </div>
       {message?.isError === true && (
-        <p className="text-destructive" role="alert">
-          {message.text}
-        </p>
+        <Alert variant="destructive">
+          <AlertTitle>{message.text}</AlertTitle>
+        </Alert>
       )}
       {shown.length === 0 ? (
         <NoGuides heroId={heroId} />

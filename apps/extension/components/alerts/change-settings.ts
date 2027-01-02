@@ -5,14 +5,23 @@ import type {
 import type { AlertRule, AlertSettings } from "@/lib/alerts/settings";
 import { alertSettingsItem } from "@/lib/alerts/storage";
 import { createQueuedUpdater } from "@/lib/queued-update";
+import type { Updater } from "@/lib/queued-update";
+
+import { reportSave } from "../report-save";
 
 /** Changes the player's alert settings. All of them go through one queue. */
 
-export const updateSettings = createQueuedUpdater<AlertSettings>(
+const queueUpdate = createQueuedUpdater<AlertSettings>(
   alertSettingsItem,
   "the alert settings",
   "hoh-tools:alert-settings"
 );
+
+/** Resolves to whether it was saved; the player is told when it wasn't. */
+export const updateSettings = async (
+  update: Updater<AlertSettings>
+): Promise<boolean> =>
+  await reportSave(queueUpdate(update), "Could not save your alert settings.");
 
 /** An undefined part goes back to what the group or the alert has by default. */
 export const changeRule = async (

@@ -1,3 +1,4 @@
+import { Field, FieldError, FieldTitle } from "@hoh-tools/ui/components/field";
 import { useState } from "react";
 import type { ComponentProps } from "react";
 
@@ -9,16 +10,12 @@ export const SoundField = (
 ) => {
   const [problem, setProblem] = useState<string | null>(null);
   return (
-    <div className="grid min-w-0 justify-items-start gap-1.5">
-      <span aria-hidden className="text-muted-foreground">
+    <Field className="w-auto min-w-0 *:w-fit">
+      <FieldTitle aria-hidden className="text-muted-foreground leading-snug">
         Sound
-      </span>
+      </FieldTitle>
       <SoundMenu {...props} onProblem={setProblem} />
-      {problem !== null && (
-        <p className="text-destructive" role="alert">
-          {problem}
-        </p>
-      )}
-    </div>
+      <FieldError>{problem}</FieldError>
+    </Field>
   );
 };

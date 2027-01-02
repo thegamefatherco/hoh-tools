@@ -2,6 +2,7 @@ import type {
   BattleDetails,
   BattleSummary,
 } from "@hoh-tools/battle-log/record";
+import { PageHeader } from "@hoh-tools/ui/components/page-header";
 import { useEffect, useMemo, useState } from "react";
 
 import { BATTLE_COLUMNS, BATTLE_PINNED_COLUMNS } from "./battle-columns.tsx";
@@ -93,13 +94,19 @@ export const BattleLog = ({
           summary={open}
         />
       )}
+      {open === undefined && (
+        <PageHeader title="Battle log">
+          {battles.length > 0 && (
+            <span className="text-muted-foreground" role="status">
+              {formatExact(shown.length)} of {plural(battles.length, "battle")}
+            </span>
+          )}
+        </PageHeader>
+      )}
       {open === undefined && battles.length === 0 && <NoBattles />}
       {open === undefined && battles.length > 0 && (
         <div className="flex flex-col gap-2" ref={ref}>
           <BattleToolbar hasWorlds={hasWorlds} table={table} />
-          <p className="text-muted-foreground" role="status">
-            {formatExact(shown.length)} of {plural(battles.length, "battle")}
-          </p>
           <LogOverview battles={shown} />
           <BattleTable isWidened={isWidened} onOpen={setOpenId} table={table} />
         </div>

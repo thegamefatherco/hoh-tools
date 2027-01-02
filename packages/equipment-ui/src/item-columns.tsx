@@ -132,7 +132,7 @@ const VerdictCell = ({ sellEmbers, thumbsUp, verdict }: ItemReview) => (
   <span className="flex items-center justify-end gap-1.5">
     {thumbsUp && (
       <span
-        className="text-emerald-700 dark:text-emerald-400"
+        className="text-positive"
         title="Good fit: the game itself gives it a thumbs up"
       >
         <ThumbsUp aria-hidden className="size-3" />
@@ -140,7 +140,7 @@ const VerdictCell = ({ sellEmbers, thumbsUp, verdict }: ItemReview) => (
       </span>
     )}
     {verdict === "sell" ? (
-      <span className="flex items-center gap-1 text-amber-700 dark:text-amber-400">
+      <span className="text-warning flex items-center gap-1">
         Sell <Embers embers={sellEmbers} />
       </span>
     ) : (
@@ -609,7 +609,7 @@ export const LEVELLING_TABLE: ItemTableSetup = {
     {
       accessorFn: gainAtMax,
       cell: ({ row: { original } }) => (
-        <span className="text-emerald-700 dark:text-emerald-400">
+        <span className="text-positive">
           +{Math.round(gainAtMax(original))} pts
         </span>
       ),

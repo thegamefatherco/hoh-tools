@@ -31,9 +31,9 @@ export const Section = ({
   const id = useId();
   return (
     <section aria-labelledby={id} className="grid min-w-0 content-start gap-2">
-      <h4 className="font-medium" id={id}>
+      <h3 className="text-sm font-medium" id={id}>
         {title}
-      </h4>
+      </h3>
       {children}
     </section>
   );

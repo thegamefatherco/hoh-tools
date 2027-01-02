@@ -69,9 +69,7 @@ export const BlockNote = ({
   return block === null ? null : (
     <span
       className={
-        layerPicks(layer, picks) > 0
-          ? "text-amber-700 dark:text-amber-400"
-          : "text-muted-foreground"
+        layerPicks(layer, picks) > 0 ? "text-warning" : "text-muted-foreground"
       }
     >
       {blockText(block)}

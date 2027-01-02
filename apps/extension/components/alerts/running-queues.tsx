@@ -7,12 +7,14 @@ import {
   CardHeader,
   CardTitle,
 } from "@hoh-tools/ui/components/card";
-import { Progress } from "@hoh-tools/ui/components/progress";
-import { useId, useMemo } from "react";
+import { Separator } from "@hoh-tools/ui/components/separator";
+import { Fragment, useId, useMemo } from "react";
 
 import { cityProgress, percentOf } from "@/lib/alerts/queue-progress";
 import type { CityProgress, ProgressRow } from "@/lib/alerts/queue-progress";
 import type { QueueState } from "@/lib/alerts/queue-timers";
+
+import { formatMoment, TrackerGroup, TrackerRow } from "./tracker-row";
 
 const SECOND_MS = 1000;
 const SECTION_LABELS: Readonly<Record<TimerKind, string>> = {
@@ -22,49 +24,20 @@ const SECTION_LABELS: Readonly<Record<TimerKind, string>> = {
 };
 const WORK_LABELS = { construction: "Construction", upgrade: "Upgrade" };
 
-const end = new Intl.DateTimeFormat("en", {
-  hour: "2-digit",
-  hourCycle: "h23",
-  minute: "2-digit",
-  weekday: "short",
-});
-
-/** The bars creep forward every second: animating each step costs a lot and can't be seen. */
-const STILL_BAR = "**:data-[slot=progress-indicator]:transition-none";
-
 const Row = ({ now, row }: { now: number; row: ProgressRow }) => {
   const { count, endsAt, name, work } = row;
-  const percent = percentOf(row, now);
   const label = count === 1 ? name : `${count}× ${name}`;
+  const isReady = endsAt <= now;
   return (
-    // Rows out of view aren't drawn: all of them change every second. The size is a row's own, so
-    // that the scrollbar doesn't jump.
-    <li className="flex flex-col gap-1 [contain-intrinsic-size:auto_1.72rem] [content-visibility:auto]">
-      <span className="flex items-baseline justify-between gap-2">
-        <span className="min-w-0 truncate" title={label}>
-          {label}
-          {work !== undefined && (
-            <span className="text-muted-foreground">
-              {" "}
-              · {WORK_LABELS[work]}
-            </span>
-          )}
-        </span>
-        <span
-          className="text-muted-foreground shrink-0 tabular-nums"
-          title={`Ends ${end.format(endsAt)}`}
-        >
-          {endsAt > now ? formatTicking(endsAt - now) : "Ready"}
-        </span>
-      </span>
-      {percent !== null && (
-        <Progress
-          aria-label={`Progress: ${label}`}
-          className={STILL_BAR}
-          value={percent}
-        />
-      )}
-    </li>
+    <TrackerRow
+      detail={work === undefined ? undefined : `· ${WORK_LABELS[work]}`}
+      isDone={isReady}
+      label={label}
+      percent={percentOf(row, now)}
+      progressLabel={`Progress: ${label}`}
+      status={isReady ? "Ready" : formatTicking(endsAt - now)}
+      statusTitle={`Ends ${formatMoment(endsAt)}`}
+    />
   );
 };
 
@@ -80,20 +53,16 @@ const CityCard = ({ city, now }: { city: CityProgress; now: number }) => (
         </h3>
       </CardTitle>
     </CardHeader>
-    <CardContent className="grid gap-3">
-      {city.sections.map(({ kind, rows }) => (
-        <section
-          aria-label={SECTION_LABELS[kind]}
-          className="grid gap-2"
-          key={kind}
-        >
-          <h4 className="text-muted-foreground">{SECTION_LABELS[kind]}</h4>
-          <ul className="grid gap-2">
+    <CardContent className="flex flex-col gap-3">
+      {city.sections.map(({ kind, rows }, index) => (
+        <Fragment key={kind}>
+          {index > 0 && <Separator />}
+          <TrackerGroup label={SECTION_LABELS[kind]}>
             {rows.map((row) => (
               <Row key={row.key} now={now} row={row} />
             ))}
-          </ul>
-        </section>
+          </TrackerGroup>
+        </Fragment>
       ))}
     </CardContent>
   </Card>
@@ -109,8 +78,8 @@ export const RunningQueues = ({
   const now = useNow(SECOND_MS);
   const cities = useMemo(() => cityProgress(servers), [servers]);
   return (
-    <section aria-labelledby={headingId} className="flex flex-col gap-2">
-      <h2 className="text-lg font-bold" id={headingId}>
+    <section aria-labelledby={headingId} className="flex flex-col gap-3">
+      <h2 className="text-base font-semibold" id={headingId}>
         Running now
       </h2>
       {cities.length === 0 ? (

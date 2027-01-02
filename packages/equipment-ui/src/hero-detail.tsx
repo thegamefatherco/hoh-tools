@@ -63,16 +63,14 @@ const BuildSection = ({
 }) => (
   <section aria-label={`Build ${rank}`} className="flex flex-col gap-2">
     <header className="flex flex-wrap items-center gap-x-3 gap-y-1">
-      <h4 className="font-semibold">Build {rank}</h4>
+      <h3 className="text-sm font-medium">Build {rank}</h3>
       <span className="tabular-nums">
         Fit {formatFit(build.fit)} · score {formatScore(build.score)}
       </span>
       <span
         className={cn(
           "tabular-nums",
-          build.gain > 0
-            ? "text-emerald-700 dark:text-emerald-400"
-            : "text-muted-foreground"
+          build.gain > 0 ? "text-positive" : "text-muted-foreground"
         )}
       >
         {build.gain > 0
@@ -123,7 +121,7 @@ const HeroHeading = ({
         size={ICON_SIZE}
         title={colorName(def?.color ?? "")}
       />
-      <h3 className="text-sm font-semibold">{heroName(hero.id)}</h3>
+      <h2 className="text-base font-semibold">{heroName(hero.id)}</h2>
       <span className="text-muted-foreground flex items-center gap-1">
         <ClassIcon classId={def?.class ?? ""} size={ICON_SIZE} />
         <span title="The tier is from the game's hero list for the campaign">
@@ -219,7 +217,7 @@ const EncounterSection = ({
         </div>
       )}
       {!isAllowed && (
-        <p className="text-amber-700 dark:text-amber-400">
+        <p className="text-warning">
           {heroName(heroId)} can&apos;t be placed in this{" "}
           {twoLanes ? "lane" : "battle"}. The builds below only show what would
           suit it.
@@ -362,7 +360,7 @@ export const HeroDetail = ({
       </section>
       <section aria-label="Worn now" className="flex flex-col gap-2">
         <header className="flex flex-wrap items-baseline gap-x-3">
-          <h4 className="font-semibold">Worn now</h4>
+          <h3 className="text-sm font-medium">Worn now</h3>
           <span className="tabular-nums">
             Fit {formatFit(buildFit(currentScore, weights))} · score{" "}
             {formatScore(currentScore)}

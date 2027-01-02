@@ -1,7 +1,7 @@
 import { formatDuration } from "@hoh-tools/events-ui/duration";
 import type { TimerKind } from "@hoh-tools/gamedata/proto/city-events";
 
-import { alertDefinition } from "./alert-definitions";
+import { ALERT_DEFINITIONS, alertDefinition } from "./alert-definitions";
 import type { AlertDefinition, AlertGroupId } from "./alert-definitions";
 import { renderTemplate } from "./alert-template";
 import type { TemplateValues } from "./alert-template";
@@ -98,6 +98,16 @@ export const resolveRule = (
     when: whenOf(definition, own.when, group.when),
   };
 };
+
+/** How many alerts that are on play a sound, by their own choice or their group's. */
+export const alertsWithSound = (
+  settings: AlertSettings,
+  soundId: string
+): number =>
+  ALERT_DEFINITIONS.filter(({ id }) => {
+    const rule = resolveRule(settings, id);
+    return rule.isOn && rule.soundId === soundId;
+  }).length;
 
 const WORD_AT_THE_END: Readonly<Record<AlertGroupId, string>> = {
   cities: "ready",

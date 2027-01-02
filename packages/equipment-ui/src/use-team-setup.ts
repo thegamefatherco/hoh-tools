@@ -1,3 +1,5 @@
+import { chooseServer } from "@hoh-tools/ui/lib/server-choice";
+
 import { EMPTY_SETUP, parseSetup } from "./team-model.ts";
 import type { TeamSetup } from "./team-model.ts";
 import {
@@ -13,9 +15,6 @@ const STORE: ServerStore<TeamSetup> = {
   prefix: "hoh-tools.team-setup.",
 };
 
-/** The server of the last team another tool handed over, until the optimizer opens on it. */
-let handedOver: string | null = null;
-
 /** Places a team in a battle for the team optimizer to show when it opens next. */
 export const handOverTeam = (
   server: string,
@@ -26,11 +25,8 @@ export const handOverTeam = (
     ...team,
     difficulty: "Normal",
   });
-  handedOver = server;
+  chooseServer(server);
 };
-
-/** The server the optimizer should open on, if a team was just handed over. */
-export const handedOverServer = (): string | null => handedOver;
 
 /**
  * The team optimizer's setup for a server, kept in `localStorage` so the last battle and team
