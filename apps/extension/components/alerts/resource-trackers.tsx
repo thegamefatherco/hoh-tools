@@ -10,6 +10,7 @@ import {
 import { Progress } from "@hoh-tools/ui/components/progress";
 import { useId } from "react";
 
+import { RESOURCE_GROUP_LABELS } from "@/lib/alerts/resource-groups";
 import { amountAt, fullAt, limitOf } from "@/lib/alerts/resource-state";
 import type { ResourceState } from "@/lib/alerts/resource-state";
 
@@ -103,17 +104,30 @@ export const ResourceTrackers = ({
                 <h3>{server}</h3>
               </CardTitle>
             </CardHeader>
-            <CardContent>
-              <ul className="grid gap-2">
-                {resources.map((resource) => (
-                  <Row
-                    key={resource.id}
-                    now={now}
-                    resource={resource}
-                    state={state}
-                  />
-                ))}
-              </ul>
+            <CardContent className="grid gap-3">
+              {[...Map.groupBy(resources, ({ group }) => group)].map(
+                ([group, alike]) => (
+                  <section
+                    aria-label={RESOURCE_GROUP_LABELS[group]}
+                    className="grid gap-2"
+                    key={group}
+                  >
+                    <h4 className="text-muted-foreground">
+                      {RESOURCE_GROUP_LABELS[group]}
+                    </h4>
+                    <ul className="grid gap-2">
+                      {alike.map((resource) => (
+                        <Row
+                          key={resource.id}
+                          now={now}
+                          resource={resource}
+                          state={state}
+                        />
+                      ))}
+                    </ul>
+                  </section>
+                )
+              )}
             </CardContent>
           </Card>
         ))
