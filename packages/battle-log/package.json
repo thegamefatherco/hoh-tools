@@ -1,0 +1,30 @@
+{
+  "name": "@hoh-tools/battle-log",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./log-stats": "./src/log-stats.ts",
+    "./merge": "./src/merge.ts",
+    "./modes": "./src/modes.ts",
+    "./names": "./src/names.ts",
+    "./recap": "./src/recap.ts",
+    "./record": "./src/record.ts",
+    "./replay-stats": "./src/replay-stats.ts",
+    "./timeline": "./src/timeline.ts"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@hoh-tools/battles": "workspace:*",
+    "@hoh-tools/equipment": "workspace:*",
+    "@hoh-tools/gamedata": "workspace:*"
+  },
+  "devDependencies": {
+    "@hoh-tools/config": "workspace:*",
+    "@types/bun": "latest",
+    "typescript": "^6.0.3"
+  }
+}

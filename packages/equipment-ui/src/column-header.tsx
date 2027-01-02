@@ -15,13 +15,17 @@ export const TextHeader = <TData extends RowData>({
 export const NumberHeader = <TData extends RowData>({
   column,
   label,
+  title,
 }: HeaderProps<TData> & {
   /** Shorter than the column's own label, which its filter shows. */
   label?: string;
+  /** What the column says, when its name alone doesn't tell. */
+  title?: string;
 }) => (
   <DataTableColumnHeader
     className="ms-auto -me-2 px-2 @max-md:[&_svg]:hidden"
     column={column}
     label={label}
+    {...(title !== undefined && { title })}
   />
 );

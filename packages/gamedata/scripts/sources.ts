@@ -22,6 +22,11 @@ export const SOURCE_KINDS = [
 ] as const satisfies readonly SourceKind[];
 
 export const SOURCES = {
+  "battle-text": {
+    gamedesign: [],
+    loca: ["Base.Abilities", "Base.Relics", "Base.Units"],
+    startup: [],
+  },
   battles: {
     gamedesign: [
       "BattlefieldLaneDefinitionDTO.json",
@@ -135,6 +140,15 @@ export const SOURCES = {
       "RelicDefinitionDTO.json",
     ],
     loca: ["Base.AbilityDescriptions", "Base.Relics"],
+    startup: [],
+  },
+  resources: {
+    gamedesign: [
+      "BoostDefinitionDTO.json",
+      "ResourceDefinitionDTO.json",
+      "ReworkedWonderDefinitionDTO.json",
+    ],
+    loca: ["Base.Buildings", "Base.Resources"],
     startup: [],
   },
   rewards: {

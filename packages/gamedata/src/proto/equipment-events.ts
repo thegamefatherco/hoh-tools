@@ -81,6 +81,19 @@ export const collectPushes = (wrapped: WrappedResponse): Any[] => {
   return [...nested, ...contextMessages(wrapped.root_context)];
 };
 
+/** Every response of a wrapped response: nested batch responses first, in order. */
+export const collectResponses = (wrapped: WrappedResponse): Any[] => {
+  if (wrapped.response === undefined) {
+    return [];
+  }
+  if (!Any.contains(wrapped.response, BatchResponse)) {
+    return [wrapped.response];
+  }
+  return Any.unpack(wrapped.response, BatchResponse).responses.flatMap(
+    ({ response }) => (response === undefined ? [] : collectResponses(response))
+  );
+};
+
 /** The wrapped response of a captured body, or null when it isn't one. */
 export const readWrapped = (base64: string): WrappedResponse | null => {
   try {

@@ -6,6 +6,7 @@ import type {
   TimerKind,
 } from "@hoh-tools/gamedata/proto/city-events";
 
+import type { TemplateValues } from "./alert-template";
 import type { DueGroup } from "./queue-timers";
 
 const NAMES: Readonly<Record<TimerKind, string>> = {
@@ -67,18 +68,18 @@ const namesOf = (items: readonly CityTimer[]): string | null => {
   return rest === 0 ? names.join(", ") : `${names.join(", ")} and ${rest} more`;
 };
 
-/** The words of a group's notification. */
-export const textOf = (
+/** What the text of a group's notification can say. */
+export const queueValues = (
   { cityId, items, kind }: DueGroup,
   server: string,
   now: number
-): { message: string; title: string } => {
+): TemplateValues => {
   const left = Math.max(...items.map(({ endsAt }) => endsAt)) - now;
-  const when = left > READY_MS ? `ready in ${formatDuration(left)}` : "ready";
-  const names = namesOf(items);
-  const place = `${cityNameOf(cityId)} · ${server}`;
   return {
-    message: names === null ? place : `${names}\n${place}`,
-    title: `${countOf(kind, items.length)} ${when}`,
+    city: cityNameOf(cityId),
+    count: countOf(kind, items.length),
+    names: namesOf(items),
+    status: left > READY_MS ? `ready in ${formatDuration(left)}` : "ready",
+    world: server,
   };
 };

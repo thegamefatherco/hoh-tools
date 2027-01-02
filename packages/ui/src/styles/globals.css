@@ -7,6 +7,7 @@
 @source "../../../city-layout-ui/src";
 @source "../../../equipment-ui/src";
 @source "../../../events-ui/src";
+@source "../../../battle-log-ui/src";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -74,6 +75,9 @@
   --event-arena: #ec4647;
   --event-other: oklch(0.6 0.02 255);
   --event-extra: oklch(0.6 0 0);
+  /* The two sides of a battle. They stay apart for colour-blind players on both surfaces. */
+  --battle-own: #2a78d6;
+  --battle-enemy: #e0662b;
 }
 
 .dark {
@@ -136,9 +140,13 @@
   --event-arena: #eb6263;
   --event-other: oklch(0.65 0.02 255);
   --event-extra: oklch(0.65 0 0);
+  --battle-own: #3987e5;
+  --battle-enemy: #d95926;
 }
 
 @theme inline {
+  --color-battle-own: var(--battle-own);
+  --color-battle-enemy: var(--battle-enemy);
   --color-city-land: var(--city-land);
   --color-city-water: var(--city-water);
   --color-city-locked: var(--city-locked);

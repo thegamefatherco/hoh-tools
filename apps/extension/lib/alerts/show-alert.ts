@@ -1,4 +1,5 @@
 import { playSound } from "./play-sound";
+import type { AlertSettings } from "./settings";
 import { alertSoundsItem } from "./storage";
 
 /** Shows notifications with the player's sounds. Runs in the background. */
@@ -40,7 +41,8 @@ const playSounds = async (
 
 const notify = async (
   { id, message, title }: Alert,
-  hasOwnSound: boolean
+  hasOwnSound: boolean,
+  snoozeMinutes: number
 ): Promise<void> => {
   try {
     await browser.notifications.create(id, {
@@ -48,8 +50,12 @@ const notify = async (
       message,
       title,
       type: "basic",
-      // Only where offscreen pages exist (Chrome): Firefox doesn't document this option.
-      ...(hasOwnSound && browser.offscreen !== undefined && { silent: true }),
+      // Only where offscreen pages exist (Chrome): Firefox rejects buttons, and doesn't document
+      // the other option.
+      ...(browser.offscreen !== undefined && {
+        buttons: [{ title: `Snooze ${snoozeMinutes} min` }],
+        ...(hasOwnSound && { silent: true }),
+      }),
     });
   } catch (error) {
     console.error("[hoh-tools] Could not show a notification", error);
@@ -58,12 +64,14 @@ const notify = async (
 
 export const showAlerts = async (
   alerts: readonly Alert[],
-  volume: number
+  { snoozeMinutes, volume }: Pick<AlertSettings, "snoozeMinutes" | "volume">
 ): Promise<void> => {
   const soundIds = new Set(alerts.flatMap(({ soundId }) => soundId ?? []));
   // First, so an alert whose sound doesn't play still makes the browser's own.
   const started = await playSounds(soundIds, volume);
   await Promise.all(
-    alerts.map((alert) => notify(alert, started.has(alert.soundId ?? "")))
+    alerts.map((alert) =>
+      notify(alert, started.has(alert.soundId ?? ""), snoozeMinutes)
+    )
   );
 };

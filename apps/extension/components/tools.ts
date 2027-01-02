@@ -67,6 +67,15 @@ export const TOOLS: readonly Tool[] = [
   },
   {
     component: lazy(async () => {
+      const { BattleLogTool } = await import("./battle-log-tool");
+      return { default: BattleLogTool };
+    }),
+    description: "Replays and statistics of the battles you fight.",
+    id: "battle-log",
+    label: "Battle log",
+  },
+  {
+    component: lazy(async () => {
       const { EventsTool } = await import("./events-tool");
       return { default: EventsTool };
     }),
@@ -79,7 +88,7 @@ export const TOOLS: readonly Tool[] = [
       const { AlertsTool } = await import("./alerts-tool");
       return { default: AlertsTool };
     }),
-    description: "Notifications for builds, productions and events.",
+    description: "Notifications for resources, builds, productions and events.",
     id: "alerts",
     label: "Alerts",
   },

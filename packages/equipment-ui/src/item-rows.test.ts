@@ -4,15 +4,13 @@ import { maxLevel } from "@hoh-tools/equipment/data";
 import type { OwnedItem } from "@hoh-tools/equipment/model";
 import type { ItemReview } from "@hoh-tools/equipment/review";
 
+import { matchesText } from "./column-filters.ts";
 import {
   fitAtMax,
   gainAtMax,
-  hasAll,
-  hasAny,
   ITEM_VALUES,
   itemSearchText,
   levelsToMax,
-  matchesText,
 } from "./item-rows.ts";
 
 const review = (
@@ -65,21 +63,6 @@ describe("ITEM_VALUES", () => {
 
   test("sub stats count while they are still locked", () => {
     expect(ITEM_VALUES.subs(review())).toEqual(["CritChance", "Defense"]);
-  });
-});
-
-describe("filters on several values", () => {
-  const subs = rowOf(ITEM_VALUES.subs(review()));
-
-  test("hasAll needs every chosen value", () => {
-    expect(hasAll(subs, "subs", ["CritChance"])).toBe(true);
-    expect(hasAll(subs, "subs", ["CritChance", "Defense"])).toBe(true);
-    expect(hasAll(subs, "subs", ["CritChance", "Attack"])).toBe(false);
-  });
-
-  test("hasAny needs one", () => {
-    expect(hasAny(subs, "subs", ["CritChance", "Attack"])).toBe(true);
-    expect(hasAny(subs, "subs", ["Attack"])).toBe(false);
   });
 });
 

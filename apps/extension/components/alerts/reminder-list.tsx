@@ -1,13 +1,11 @@
 import { Button } from "@hoh-tools/ui/components/button";
 import { Trash2 } from "lucide-react";
-import { useId, useState } from "react";
+import { useId } from "react";
 
 import type { EventReminder } from "@/lib/alerts/reminder-schedule";
 import { removeReminder } from "@/lib/alerts/reminder-store";
-import type { SoundLibrary } from "@/lib/alerts/sound-library";
 
 import { EVENTS_TOOL_ID, useOpenTool } from "../tool-navigation";
-import { SoundMenu } from "./sound-menu";
 
 const MINUTES_PER_HOUR = 60;
 const HOURS_PER_DAY = 24;
@@ -35,44 +33,23 @@ const detailsOf = ({
 
 /** The events the player is reminded of; they are picked in the event calendar. */
 export const ReminderList = ({
-  onSoundChange,
   reminders,
-  soundId,
-  sounds,
 }: {
-  onSoundChange: (soundId: string | undefined) => void;
   reminders: readonly EventReminder[];
-  soundId: string | undefined;
-  sounds: SoundLibrary;
 }) => {
   const headingId = useId();
   const openTool = useOpenTool();
-  const [problem, setProblem] = useState<string | null>(null);
   return (
-    <section aria-labelledby={headingId} className="flex flex-col gap-2">
-      <div className="flex items-center gap-2">
-        <h2 className="flex-1 text-xs font-medium" id={headingId}>
-          Event reminders
-        </h2>
-        <SoundMenu
-          description="Event reminders"
-          onChange={onSoundChange}
-          onProblem={setProblem}
-          soundId={soundId}
-          sounds={sounds}
-        />
-      </div>
-      {problem === null ? null : (
-        <p className="text-destructive text-xs" role="alert">
-          {problem}
-        </p>
-      )}
+    <div className="flex flex-col gap-2">
+      <h3 className="text-muted-foreground text-xs" id={headingId}>
+        Events you follow
+      </h3>
       {reminders.length === 0 ? (
         <p className="text-muted-foreground text-xs">
           None yet. Select an event in the calendar and press its bell.
         </p>
       ) : (
-        <ul className="flex flex-col gap-2">
+        <ul aria-labelledby={headingId} className="flex flex-col gap-2">
           {reminders.map((reminder) => (
             <li
               className="flex items-center gap-1 border p-2 text-xs"
@@ -111,6 +88,6 @@ export const ReminderList = ({
       >
         Open the event calendar
       </Button>
-    </section>
+    </div>
   );
 };

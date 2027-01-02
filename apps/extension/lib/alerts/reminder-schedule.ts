@@ -3,6 +3,8 @@ import { titleOf } from "@hoh-tools/events-ui/event-model";
 import type { ReminderChoice } from "@hoh-tools/events-ui/reminders";
 import type { GameEvent } from "@hoh-tools/gamedata/proto/game-events";
 
+import type { TemplateValues } from "./alert-template";
+
 /** Which event reminders are due, and when the next one is. */
 
 export interface EventReminder extends ReminderChoice {
@@ -174,12 +176,11 @@ export const checkReminders = (
   };
 };
 
-export const reminderText = (
+/** Which of the alerts a reminder is, and what its text can say. */
+export const reminderAlert = (
   { event: { endsAt }, point, server, title }: DueReminder,
   now: number
-): { message: string; title: string } => {
-  const left = formatDuration(endsAt - now);
-  return point === "start"
-    ? { message: `Ends in ${left} · ${server}`, title: `${title} has started` }
-    : { message: server, title: `${title} ends in ${left}` };
-};
+): { definitionId: string; values: TemplateValues } => ({
+  definitionId: point === "start" ? "event-start" : "event-end",
+  values: { name: title, time: formatDuration(endsAt - now), world: server },
+});

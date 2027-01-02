@@ -32,12 +32,18 @@ export const TOOLS = [
     name: "Treasure Hunt planner",
   },
   {
+    description: "Replays and statistics of the battles you fight.",
+    guide: "/docs/battles/battle-log",
+    name: "Battle log",
+  },
+  {
     description: "Every running and upcoming event on a timeline.",
     guide: "/docs/events/calendar",
     name: "Event calendar",
   },
   {
-    description: "Notifications when builds and productions finish.",
+    description:
+      "Notifications when resources are full and productions finish.",
     guide: "/docs/alerts/queue-alerts",
     name: "Alerts",
   },

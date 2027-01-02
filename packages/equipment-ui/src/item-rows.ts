@@ -11,7 +11,6 @@ import {
 import type { ItemReview } from "@hoh-tools/equipment/review";
 
 import { levellingGain } from "./levelling-model.ts";
-import { matchesSearch } from "./team-model.ts";
 
 const PERCENT = 100;
 
@@ -62,39 +61,3 @@ export const gainAtMax = (review: ItemReview): number =>
 
 export const levelsToMax = ({ item }: ItemReview): number =>
   Math.max(0, maxLevel(item.rarity) - item.level);
-
-interface ValueRow {
-  getValue: (columnId: string) => unknown;
-}
-
-const valuesIn = (row: ValueRow, columnId: string): unknown[] => {
-  const values = row.getValue(columnId);
-  return Array.isArray(values) ? values : [];
-};
-
-/** Every chosen value is there: an item with both crit chance and crit damage. */
-export const hasAll = (
-  row: ValueRow,
-  columnId: string,
-  chosen: readonly string[]
-): boolean => {
-  const values = valuesIn(row, columnId);
-  return chosen.every((value) => values.includes(value));
-};
-
-/** At least one chosen value is there. */
-export const hasAny = (
-  row: ValueRow,
-  columnId: string,
-  chosen: readonly string[]
-): boolean => {
-  const values = valuesIn(row, columnId);
-  return chosen.some((value) => values.includes(value));
-};
-
-/** Every word of the search is in the column's text. */
-export const matchesText = (
-  row: ValueRow,
-  columnId: string,
-  query: string
-): boolean => matchesSearch(String(row.getValue(columnId)), query);
