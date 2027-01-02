@@ -17,6 +17,8 @@
     "test": "bun test"
   },
   "dependencies": {
+    "@hoh-tools/battle-log": "workspace:*",
+    "@hoh-tools/battle-log-ui": "workspace:*",
     "@hoh-tools/city-layout": "workspace:*",
     "@hoh-tools/city-layout-ui": "workspace:*",
     "@hoh-tools/equipment": "workspace:*",

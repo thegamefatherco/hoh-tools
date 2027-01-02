@@ -12,6 +12,7 @@ import {
 } from "../../../../packages/equipment/tests/fixture.ts";
 import { loadSampleEvents } from "../../../../packages/events-ui/src/sample-events.ts";
 import cityCapture from "../../../../packages/gamedata/startup/CityDTO.json" with { type: "json" };
+import battleCalls from "../../../../packages/gamedata/tests/fixtures/battle-calls.json" with { type: "json" };
 import { StorageKey } from "../../../../packages/proxy/src/enums.ts";
 
 const SERVER = "demo";
@@ -118,6 +119,57 @@ const hunt = (now: number): unknown => ({
   tier: HUNT_TIER,
 });
 
+/** What is there of each resource with a limit: some full, some on their way. */
+const resources = (now: number): unknown => {
+  const amounts: Record<string, [amount: number, extraLimit?: number]> = {
+    campaign_energy: [64],
+    coins: [647_458, 975_000],
+    elite_arena_energy: [5],
+    food: [634_471, 975_000],
+    pvp_energy: [3],
+    research_points: [6],
+    time_keys: [2],
+    treasure_hunt_attempt: [8],
+  };
+  return {
+    benefits: [],
+    resources: Object.fromEntries(
+      Object.entries(amounts).map(([id, [amount, extraLimit = 0]]) => [
+        id,
+        {
+          amount,
+          changedAt: now,
+          extraLimit,
+          readAt: now,
+          refillAt: now - MINUTE,
+        },
+      ])
+    ),
+    wonders: {},
+  };
+};
+
+/** Game calls of recorded battles, as the page hands them to the extension. */
+export const BATTLE_MESSAGES: readonly object[] = Object.values(
+  battleCalls as Record<
+    string,
+    { pathname: string; request?: string; response?: string }[]
+  >
+)
+  .flat()
+  .filter(({ response }) => response !== undefined)
+  .map(({ pathname, request, response }) => ({
+    payload: {
+      event: "game",
+      pathname,
+      response,
+      server: SERVER,
+      source: "hoh-tools",
+      ...(request !== undefined && { request }),
+    },
+    type: "hoh-tools:capture",
+  }));
+
 export const gameData = async (): Promise<Record<string, unknown>> => {
   const now = Date.now();
   return {
@@ -127,6 +179,7 @@ export const gameData = async (): Promise<Record<string, unknown>> => {
       [SERVER]: { events: await events(now), readAt: now - 5 * MINUTE },
     },
     [StorageKey.HUNT_PROGRESS]: { [SERVER]: [hunt(now)] },
+    [StorageKey.RESOURCE_STATES]: { [SERVER]: resources(now) },
   };
 };
 
